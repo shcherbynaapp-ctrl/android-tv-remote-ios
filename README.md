@@ -31,6 +31,28 @@
 > С бесплатной Personal Team приложение работает 7 дней, потом просто нажмите ▶︎ в Xcode ещё раз.
 > С платным аккаунтом разработчика — год.
 
+## Установка без Xcode (через TestFlight)
+
+Приложение собирается в облаке GitHub и приходит на iPhone через приложение TestFlight.
+
+1. **Bundle ID:** [developer.apple.com](https://developer.apple.com/account/resources/identifiers/list) →
+   Identifiers → «+» → App IDs → App → Description `TV Remote`, Bundle ID (Explicit) `com.shcherbyna.tvremote` → Register.
+2. **Приложение в App Store Connect:** [appstoreconnect.apple.com](https://appstoreconnect.apple.com/apps) → «+» → New App →
+   iOS, любое уникальное имя, язык русский, Bundle ID `com.shcherbyna.tvremote`, SKU `tvremote001` → Create.
+3. **API-ключ:** App Store Connect → Users and Access → Integrations → App Store Connect API → Team Keys → «+»,
+   доступ **Admin** → скачайте файл `.p8` (скачать можно только один раз), запишите **Key ID** и **Issuer ID**.
+4. **Team ID:** developer.apple.com → Account → Membership details → Team ID.
+5. **Секреты в GitHub:** репозиторий → Settings → Secrets and variables → Actions → New repository secret:
+   - `APPLE_TEAM_ID` — Team ID
+   - `ASC_KEY_ID` — Key ID
+   - `ASC_ISSUER_ID` — Issuer ID
+   - `ASC_KEY_P8` — весь текст файла `.p8` (откройте его в TextEdit и скопируйте целиком)
+6. **Запуск:** вкладка **Actions** → **TestFlight** → **Run workflow**. Сборка идёт 10–20 минут.
+7. **Установка:** через 10–30 минут после сборки: App Store Connect → ваше приложение → TestFlight →
+   Internal Testing → «+» группа → добавьте себя. На iPhone установите **TestFlight** из App Store и нажмите «Установить».
+
+Для новой версии просто снова нажмите **Run workflow**.
+
 ## Первый запуск
 
 1. Пролистайте обучение.
