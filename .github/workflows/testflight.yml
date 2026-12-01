@@ -4,7 +4,7 @@ name: TestFlight
 # Run it from the Actions tab: TestFlight -> Run workflow.
 #
 # Required repository secrets (Settings -> Secrets and variables -> Actions):
-#   APPLE_TEAM_ID   - 10-character Team ID (developer.apple.com -> Account -> Membership details)
+#   APPLE_TEAM_ID   - optional, defaults to K2D223J9QH
 #   ASC_KEY_ID      - App Store Connect API key ID
 #   ASC_ISSUER_ID   - App Store Connect API issuer ID
 #   ASC_KEY_P8      - full text of the downloaded AuthKey_XXXX.p8 file (key with Admin access)
@@ -17,7 +17,7 @@ jobs:
     runs-on: macos-15
     timeout-minutes: 60
     env:
-      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID || 'K2D223J9QH' }}
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
       ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
       ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
@@ -27,7 +27,7 @@ jobs:
       - name: Check secrets
         run: |
           missing=""
-          for name in APPLE_TEAM_ID ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8; do
+          for name in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8; do
             if [ -z "${!name}" ]; then missing="$missing $name"; fi
           done
           if [ -n "$missing" ]; then

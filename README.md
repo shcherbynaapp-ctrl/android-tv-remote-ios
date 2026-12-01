@@ -1,4 +1,4 @@
-# TV Пульт для Xiaomi / Android TV (iPhone)
+# Neon Remote — пульт для Xiaomi / Android TV (iPhone)
 
 Приложение-пульт для телевизоров Xiaomi и любых Android TV / Google TV.
 Тёмный неоновый дизайн, анимации в стиле iOS.
@@ -19,8 +19,8 @@
 4. **Выберите команду (Team).** Слева кликните синюю иконку **TVRemote** → в центре выберите цель
    **TVRemote** → вкладка **Signing & Capabilities** → в поле **Team** выберите своё имя.
    - Если аккаунт разработчика ещё на проверке, выберите вариант **«(Personal Team)»** — это бесплатно и работает.
-5. **Bundle Identifier.** Там же стоит `com.shcherbyna.tvremote`. Если Xcode пишет, что идентификатор занят,
-   допишите в конец что угодно, например `com.shcherbyna.tvremote2`.
+5. **Bundle Identifier.** Там же стоит `com.mi.tvremote`. Если Xcode пишет, что идентификатор занят,
+   допишите в конец что угодно, например `com.mi.tvremote2`.
 6. **Подключите iPhone** кабелем, разблокируйте его и нажмите «Доверять этому компьютеру».
 7. **Включите режим разработчика на iPhone** (один раз): **Настройки → Конфиденциальность и безопасность →
    Режим разработчика → Вкл**, телефон перезагрузится.
@@ -35,15 +35,12 @@
 
 Приложение собирается в облаке GitHub и приходит на iPhone через приложение TestFlight.
 
-1. **Bundle ID:** [developer.apple.com](https://developer.apple.com/account/resources/identifiers/list) →
-   Identifiers → «+» → App IDs → App → Description `TV Remote`, Bundle ID (Explicit) `com.shcherbyna.tvremote` → Register.
+1. **Bundle ID** `com.mi.tvremote` уже зарегистрирован, Team ID `K2D223J9QH` уже вписан в проект.
 2. **Приложение в App Store Connect:** [appstoreconnect.apple.com](https://appstoreconnect.apple.com/apps) → «+» → New App →
-   iOS, любое уникальное имя, язык русский, Bundle ID `com.shcherbyna.tvremote`, SKU `tvremote001` → Create.
+   iOS, любое уникальное имя, язык русский, Bundle ID `com.mi.tvremote`, SKU `tvremote001` → Create.
 3. **API-ключ:** App Store Connect → Users and Access → Integrations → App Store Connect API → Team Keys → «+»,
    доступ **Admin** → скачайте файл `.p8` (скачать можно только один раз), запишите **Key ID** и **Issuer ID**.
-4. **Team ID:** developer.apple.com → Account → Membership details → Team ID.
 5. **Секреты в GitHub:** репозиторий → Settings → Secrets and variables → Actions → New repository secret:
-   - `APPLE_TEAM_ID` — Team ID
    - `ASC_KEY_ID` — Key ID
    - `ASC_ISSUER_ID` — Issuer ID
    - `ASC_KEY_P8` — весь текст файла `.p8` (откройте его в TextEdit и скопируйте целиком)
@@ -63,7 +60,7 @@
 ## Если что-то не работает
 
 - **Телевизор не находится:** iPhone и ТВ должны быть в одной Wi-Fi сети. Проверьте
-  **Настройки iPhone → Конфиденциальность → Локальная сеть → TV Пульт = вкл.** Или введите IP вручную.
+  **Настройки iPhone → Конфиденциальность → Локальная сеть → Neon Remote = вкл.** Или введите IP вручную.
 - **Код не появляется на ТВ:** на телевизоре должны быть приложение/сервис «Android TV Remote Service»
   (на Xiaomi с Android TV / Google TV есть по умолчанию). Перезагрузите ТВ.
 - **Клавиатура:** сначала откройте поле поиска на телевизоре, потом печатайте в приложении.
