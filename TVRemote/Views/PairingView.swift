@@ -2,7 +2,7 @@ import SwiftUI
 
 struct PairingView: View {
     @EnvironmentObject var model: AppModel
-    @State private var code = ""
+    @State private var code = ScreenshotMode.scene == "pairing" ? "4F9" : ""
     @State private var shake: CGFloat = 0
     @State private var successScale: CGFloat = 0.2
 

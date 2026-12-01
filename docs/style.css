@@ -1,0 +1,16 @@
+:root{--bg:#07060f;--ink:#f3f1ff;--muted:#a19cc0;--cyan:#3ef3ff;--violet:#8a5cff;--magenta:#ff3ec8;--card:rgba(255,255,255,.05);--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 600px at 10% -10%,rgba(138,92,255,.25),transparent 60%),radial-gradient(900px 500px at 110% 10%,rgba(62,243,255,.12),transparent 60%),var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;min-height:100vh}
+main{max-width:760px;margin:0 auto;padding:48px 22px 80px}
+h1{font-size:34px;line-height:1.15;margin:0 0 6px;background:linear-gradient(90deg,var(--cyan),var(--violet),var(--magenta));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:20px;margin:32px 0 8px;color:var(--cyan)}
+p,li{color:#d9d5f0}
+.muted{color:var(--muted);font-size:14px}
+a{color:var(--cyan)}
+nav{display:flex;gap:14px;flex-wrap:wrap;margin:0 0 28px;font-size:15px}
+nav a{text-decoration:none;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.lang{margin:0 0 24px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:14px 0}
+.card h3{margin:0 0 6px;font-size:17px}
+hr{border:0;border-top:1px solid var(--line);margin:48px 0}
+footer{margin-top:48px;font-size:13px;color:var(--muted)}

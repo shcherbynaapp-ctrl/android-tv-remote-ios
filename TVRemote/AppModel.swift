@@ -46,6 +46,22 @@ final class AppModel: ObservableObject {
             current = savedTVs.first { $0.host == host }
         }
         if current == nil { showDevices = true }
+        if let scene = ScreenshotMode.scene { setUpScreenshot(scene) }
+    }
+
+    private func setUpScreenshot(_ scene: String) {
+        let tv = SavedTV(name: "Xiaomi TV", host: "192.168.1.42")
+        savedTVs = [tv, SavedTV(name: "Mi Box S", host: "192.168.1.57")]
+        current = tv
+        connection = .connected
+        volume = 24
+        volumeMax = 100
+        showDevices = scene == "devices"
+        if scene == "pairing" {
+            connection = .pairing
+            pairingStatus = .waitingForCode
+            showPairing = true
+        }
     }
 
     var isConnected: Bool { connection == .connected }
@@ -79,6 +95,7 @@ final class AppModel: ObservableObject {
     // MARK: Connection
 
     func connect() {
+        if ScreenshotMode.isOn { return }
         guard let tv = current else { showDevices = true; return }
         remote?.stop()
         connection = .connecting
