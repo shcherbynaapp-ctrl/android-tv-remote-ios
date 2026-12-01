@@ -8,7 +8,9 @@ name: TestFlight
 #   ASC_KEY_ID      - App Store Connect API key ID
 #   ASC_ISSUER_ID   - App Store Connect API issuer ID
 #   ASC_KEY_P8      - full text of the downloaded AuthKey_XXXX.p8 file (key with Admin access)
-#   GOOGLE_SERVICE_INFO_PLIST - optional, full text of GoogleService-Info.plist from Firebase
+#   FIREBASE_SERVICE_ACCOUNT  - optional, service account .json; the Firebase config is
+#                               then downloaded (and the app registered) automatically
+#   GOOGLE_SERVICE_INFO_PLIST - optional fallback, full text of GoogleService-Info.plist
 
 on:
   workflow_dispatch:
@@ -23,6 +25,8 @@ jobs:
       ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
       ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
       GOOGLE_SERVICE_INFO_PLIST: ${{ secrets.GOOGLE_SERVICE_INFO_PLIST }}
+      FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+      FIREBASE_PROJECT_ID: ${{ vars.FIREBASE_PROJECT_ID }}
     steps:
       - uses: actions/checkout@v4
 
@@ -45,7 +49,12 @@ jobs:
 
       - name: Add Firebase config
         run: |
-          if [ -n "$GOOGLE_SERVICE_INFO_PLIST" ]; then
+          if [ -n "$FIREBASE_SERVICE_ACCOUNT" ]; then
+            bundle=$(grep -m1 -o 'PRODUCT_BUNDLE_IDENTIFIER = [^;]*' TVRemote.xcodeproj/project.pbxproj | sed 's/.*= //; s/"//g')
+            python3 .github/scripts/firebase_ios_config.py --bundle-id "$bundle" --out TVRemote/GoogleService-Info.plist
+            plutil -lint TVRemote/GoogleService-Info.plist
+            echo "Firebase: on (config downloaded for $bundle)"
+          elif [ -n "$GOOGLE_SERVICE_INFO_PLIST" ]; then
             if printf '%s' "$GOOGLE_SERVICE_INFO_PLIST" | grep -q "<plist"; then
               printf '%s\n' "$GOOGLE_SERVICE_INFO_PLIST" > TVRemote/GoogleService-Info.plist
             else
@@ -54,7 +63,7 @@ jobs:
             plutil -lint TVRemote/GoogleService-Info.plist
             echo "Firebase: on"
           else
-            echo "Firebase: off (secret GOOGLE_SERVICE_INFO_PLIST is not set)"
+            echo "Firebase: off (no FIREBASE_SERVICE_ACCOUNT or GOOGLE_SERVICE_INFO_PLIST secret)"
           fi
 
       - name: Write API key

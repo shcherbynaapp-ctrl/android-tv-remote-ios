@@ -50,6 +50,12 @@
 
 Для новой версии просто снова нажмите **Run workflow**.
 
+## Firebase без ручных шагов
+
+1. В [Google Cloud Console → Service accounts](https://console.cloud.google.com/iam-admin/serviceaccounts) выберите проект Firebase, создайте сервисный аккаунт с ролью **Firebase Admin** и скачайте ключ JSON (Keys → Add key → JSON).
+2. Вставьте весь текст JSON в секрет `FIREBASE_SERVICE_ACCOUNT` (Settings → Secrets and variables → Actions).
+3. Запустите Actions → **Firebase app** с нужным Bundle ID: приложение зарегистрируется в Firebase. Workflow **TestFlight** сам скачивает `GoogleService-Info.plist` при сборке, в репозиторий ничего не попадает.
+
 ## Первый запуск
 
 1. Пролистайте обучение.
