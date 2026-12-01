@@ -54,14 +54,19 @@ struct NeonBackground: View {
     @State private var drift = false
 
     var body: some View {
-        ZStack {
-            Neon.base
-            glow(Neon.violet.opacity(0.42), size: 760)
-                .offset(x: drift ? -120 : -60, y: drift ? -320 : -260)
-            glow(Neon.cyan.opacity(0.24), size: 680)
-                .offset(x: drift ? 150 : 90, y: drift ? 260 : 320)
-        }
-        .ignoresSafeArea()
+        // The glows live in an overlay so their size never affects layout:
+        // the background always takes exactly the screen size.
+        Neon.base
+            .overlay {
+                ZStack {
+                    glow(Neon.violet.opacity(0.42), size: 760)
+                        .offset(x: drift ? -120 : -60, y: drift ? -320 : -260)
+                    glow(Neon.cyan.opacity(0.24), size: 680)
+                        .offset(x: drift ? 150 : 90, y: drift ? 260 : 320)
+                }
+            }
+            .clipped()
+            .ignoresSafeArea()
         .allowsHitTesting(false)
         .onAppear {
             guard !Motion.reduced else { return }
