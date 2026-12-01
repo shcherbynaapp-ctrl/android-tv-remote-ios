@@ -1,0 +1,71 @@
+{
+  "sourceLanguage": "ru",
+  "strings": {
+    "NSLocalNetworkUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The app needs local network access to find and control your TV."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La app necesita acceso a la red local para encontrar y controlar tu televisor."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O app precisa de acesso à rede local para encontrar e controlar sua TV."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'app a besoin d'accéder au réseau local pour trouver et contrôler votre téléviseur."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die App benötigt Zugriff auf das lokale Netzwerk, um deinen Fernseher zu finden und zu steuern."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'app ha bisogno dell'accesso alla rete locale per trovare e controllare la tua TV."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Застосунку потрібен доступ до локальної мережі, щоб знайти та керувати вашим телевізором."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uygulamanın TV'nizi bulup kontrol edebilmesi için yerel ağ erişimi gerekiyor."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビを見つけて操作するために、ローカルネットワークへのアクセスが必要です。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Приложению нужен доступ к локальной сети, чтобы найти ваш телевизор и управлять им."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

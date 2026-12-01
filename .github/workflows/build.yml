@@ -1,0 +1,34 @@
+name: Build
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate Info.plist and string catalogs
+        run: |
+          python3 -c "import plistlib; plistlib.load(open('Config/Info.plist','rb')); print('Info.plist OK')"
+          python3 -c "import json; [json.load(open(f)) for f in ['TVRemote/Localizable.xcstrings','TVRemote/InfoPlist.xcstrings']]; print('String catalogs OK')"
+
+  build:
+    runs-on: macos-15-intel
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select newest Xcode
+        run: |
+          latest=$(ls -d /Applications/Xcode_*.app | grep -v beta | sort -V | tail -1)
+          sudo xcode-select -s "$latest"
+          xcodebuild -version
+      - name: Build for iOS Simulator
+        run: |
+          xcodebuild -project TVRemote.xcodeproj -scheme TVRemote \
+            -destination 'generic/platform=iOS Simulator' -configuration Debug \
+            CODE_SIGNING_ALLOWED=NO build > build.log 2>&1 || true
+          grep -E "error:|warning: .*TVRemote/|BUILD (SUCCEEDED|FAILED)" build.log | head -100 || true
+          grep -q "BUILD SUCCEEDED" build.log
