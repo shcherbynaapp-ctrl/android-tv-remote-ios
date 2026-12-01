@@ -11,6 +11,8 @@ name: Firebase app
 #   FIREBASE_PROJECT_ID      - defaults to the project of the service account
 
 on:
+  push:
+    branches: [feature/firebase-auto-config]  # temporary: verify before merge
   workflow_dispatch:
     inputs:
       bundle_id:
@@ -29,7 +31,7 @@ jobs:
     env:
       FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
       FIREBASE_PROJECT_ID: ${{ vars.FIREBASE_PROJECT_ID }}
-      BUNDLE_ID: ${{ inputs.bundle_id }}
+      BUNDLE_ID: ${{ inputs.bundle_id || 'com.mi.tvremote' }}
       DISPLAY_NAME: ${{ inputs.display_name }}
     steps:
       - uses: actions/checkout@v4
