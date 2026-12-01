@@ -3,27 +3,154 @@ import Security
 import CryptoKit
 
 /// The client certificate the app presents to the TV.
-/// The TV remembers this certificate after pairing, so it must stay the same between launches.
+/// It is generated on the device on first launch and kept in the Keychain,
+/// because the TV remembers this certificate after pairing.
 struct ClientIdentity {
     let identity: SecIdentity
     let certificate: SecCertificate
 
-    static let shared: ClientIdentity? = load()
+    static let shared: ClientIdentity? = loadOrCreate()
+
+    private static let label = "tvremote.client.identity"
+    private static let keyTag = Data("tvremote.client.key".utf8)
+
+    private static func loadOrCreate() -> ClientIdentity? {
+        if let existing = load() { return existing }
+        // Clean any half-created leftovers, then generate a new key and certificate.
+        SecItemDelete([kSecClass as String: kSecClassKey, kSecAttrApplicationTag as String: keyTag] as CFDictionary)
+        SecItemDelete([kSecClass as String: kSecClassCertificate, kSecAttrLabel as String: label] as CFDictionary)
+        guard create() else { return nil }
+        return load()
+    }
 
     private static func load() -> ClientIdentity? {
-        guard let url = Bundle.main.url(forResource: "client", withExtension: "p12"),
-              let data = try? Data(contentsOf: url) else { return nil }
-        let options: [String: Any] = [kSecImportExportPassphrase as String: "atvremote"]
-        var items: CFArray?
-        guard SecPKCS12Import(data as CFData, options as CFDictionary, &items) == errSecSuccess,
-              let array = items as? [[String: Any]],
-              let entry = array.first,
-              let rawIdentity = entry[kSecImportItemIdentity as String] else { return nil }
-        let identity = rawIdentity as! SecIdentity
+        let query: [String: Any] = [
+            kSecClass as String: kSecClassIdentity,
+            kSecAttrLabel as String: label,
+            kSecReturnRef as String: true,
+            kSecMatchLimit as String: kSecMatchLimitOne
+        ]
+        var result: CFTypeRef?
+        let identity: SecIdentity
+        if SecItemCopyMatching(query as CFDictionary, &result) == errSecSuccess, let result {
+            identity = result as! SecIdentity
+        } else if let found = findBySubject() {
+            identity = found
+        } else {
+            return nil
+        }
         var certificate: SecCertificate?
-        guard SecIdentityCopyCertificate(identity, &certificate) == errSecSuccess,
-              let certificate else { return nil }
+        guard SecIdentityCopyCertificate(identity, &certificate) == errSecSuccess, let certificate else { return nil }
         return ClientIdentity(identity: identity, certificate: certificate)
+    }
+
+    /// Fallback lookup: any identity whose certificate is our CN=atvremote certificate.
+    private static func findBySubject() -> SecIdentity? {
+        let query: [String: Any] = [
+            kSecClass as String: kSecClassIdentity,
+            kSecReturnRef as String: true,
+            kSecMatchLimit as String: kSecMatchLimitAll
+        ]
+        var result: CFTypeRef?
+        guard SecItemCopyMatching(query as CFDictionary, &result) == errSecSuccess,
+              let items = result as? [SecIdentity] else { return nil }
+        return items.first { identity in
+            var cert: SecCertificate?
+            SecIdentityCopyCertificate(identity, &cert)
+            return cert.flatMap { SecCertificateCopySubjectSummary($0) as String? } == "atvremote"
+        }
+    }
+
+    private static func create() -> Bool {
+        let keyAttributes: [String: Any] = [
+            kSecAttrKeyType as String: kSecAttrKeyTypeRSA,
+            kSecAttrKeySizeInBits as String: 2048,
+            kSecPrivateKeyAttrs as String: [
+                kSecAttrIsPermanent as String: true,
+                kSecAttrApplicationTag as String: keyTag,
+                kSecAttrLabel as String: label,
+                kSecAttrAccessible as String: kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
+            ] as [String: Any]
+        ]
+        var error: Unmanaged<CFError>?
+        guard let privateKey = SecKeyCreateRandomKey(keyAttributes as CFDictionary, &error),
+              let publicKey = SecKeyCopyPublicKey(privateKey),
+              let publicDER = SecKeyCopyExternalRepresentation(publicKey, nil) as Data?,
+              let certDER = SelfSignedCertificate.make(publicKeyPKCS1: [UInt8](publicDER), privateKey: privateKey),
+              let certificate = SecCertificateCreateWithData(nil, Data(certDER) as CFData) else { return false }
+
+        let add: [String: Any] = [
+            kSecClass as String: kSecClassCertificate,
+            kSecValueRef as String: certificate,
+            kSecAttrLabel as String: label,
+            kSecAttrAccessible as String: kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
+        ]
+        let status = SecItemAdd(add as CFDictionary, nil)
+        return status == errSecSuccess || status == errSecDuplicateItem
+    }
+}
+
+/// Builds a minimal self-signed X.509 v3 certificate (RSA / SHA-256), CN=atvremote.
+enum SelfSignedCertificate {
+    private static let sha256WithRSA: [UInt8] = [0x06, 0x09, 0x2A, 0x86, 0x48, 0x86, 0xF7, 0x0D, 0x01, 0x01, 0x0B]
+    private static let rsaEncryption: [UInt8] = [0x06, 0x09, 0x2A, 0x86, 0x48, 0x86, 0xF7, 0x0D, 0x01, 0x01, 0x01]
+    private static let commonName: [UInt8] = [0x06, 0x03, 0x55, 0x04, 0x03]
+    private static let null: [UInt8] = [0x05, 0x00]
+
+    static func make(publicKeyPKCS1: [UInt8], privateKey: SecKey) -> [UInt8]? {
+        let algorithm = der(0x30, sha256WithRSA + null)
+        let name = der(0x30, der(0x31, der(0x30, commonName + der(0x0C, Array("atvremote".utf8)))))
+
+        var serial = (0..<8).map { _ in UInt8.random(in: 0...255) }
+        serial[0] = (serial[0] & 0x7F) | 0x01
+
+        let now = Date()
+        let notBefore = now.addingTimeInterval(-86_400)
+        let notAfter = now.addingTimeInterval(20 * 365 * 86_400)
+        let validity = der(0x30, utcTime(notBefore) + utcTime(notAfter))
+
+        let spki = der(0x30, der(0x30, rsaEncryption + null) + der(0x03, [0x00] + publicKeyPKCS1))
+
+        let tbs = der(0x30,
+                      der(0xA0, der(0x02, [0x02])) +   // version v3
+                      der(0x02, serial) +
+                      algorithm +
+                      name +                            // issuer
+                      validity +
+                      name +                            // subject
+                      spki)
+
+        var error: Unmanaged<CFError>?
+        guard let signature = SecKeyCreateSignature(privateKey, .rsaSignatureMessagePKCS1v15SHA256,
+                                                    Data(tbs) as CFData, &error) as Data? else { return nil }
+        return der(0x30, tbs + algorithm + der(0x03, [0x00] + [UInt8](signature)))
+    }
+
+    private static func der(_ tag: UInt8, _ content: [UInt8]) -> [UInt8] {
+        var out: [UInt8] = [tag]
+        let n = content.count
+        if n < 0x80 {
+            out.append(UInt8(n))
+        } else {
+            var lengthBytes: [UInt8] = []
+            var v = n
+            while v > 0 {
+                lengthBytes.insert(UInt8(v & 0xFF), at: 0)
+                v >>= 8
+            }
+            out.append(0x80 | UInt8(lengthBytes.count))
+            out.append(contentsOf: lengthBytes)
+        }
+        out.append(contentsOf: content)
+        return out
+    }
+
+    private static func utcTime(_ date: Date) -> [UInt8] {
+        let formatter = DateFormatter()
+        formatter.locale = Locale(identifier: "en_US_POSIX")
+        formatter.timeZone = TimeZone(identifier: "UTC")
+        formatter.dateFormat = "yyMMddHHmmss'Z'"
+        return der(0x17, Array(formatter.string(from: date).utf8))
     }
 }
 
