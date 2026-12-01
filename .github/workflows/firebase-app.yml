@@ -1,0 +1,44 @@
+name: Firebase app
+
+# Registers an iOS app in the shared Firebase project (or finds it if it already
+# exists) and checks that its GoogleService-Info.plist can be downloaded.
+# The TestFlight workflow downloads that file automatically at build time,
+# so no Firebase files are ever stored in this public repository.
+#
+# Required repository secret:
+#   FIREBASE_SERVICE_ACCOUNT - full text of the service account .json key
+# Optional repository variable:
+#   FIREBASE_PROJECT_ID      - defaults to the project of the service account
+
+on:
+  workflow_dispatch:
+    inputs:
+      bundle_id:
+        description: "Bundle ID of the iOS app"
+        required: true
+        default: com.mi.tvremote
+      display_name:
+        description: "Name shown in Firebase (optional)"
+        required: false
+        default: ""
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+      FIREBASE_PROJECT_ID: ${{ vars.FIREBASE_PROJECT_ID }}
+      BUNDLE_ID: ${{ inputs.bundle_id }}
+      DISPLAY_NAME: ${{ inputs.display_name }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Register app and fetch config
+        run: |
+          out="$RUNNER_TEMP/GoogleService-Info.plist"
+          python3 .github/scripts/firebase_ios_config.py \
+            --bundle-id "$BUNDLE_ID" --display-name "$DISPLAY_NAME" --out "$out"
+          python3 -c "import plistlib,sys; d=plistlib.load(open(sys.argv[1],'rb')); assert d['BUNDLE_ID']==sys.argv[2], 'bundle mismatch'; print('config OK')" "$out" "$BUNDLE_ID"
+          rm -f "$out"
+          echo "### Firebase готов для $BUNDLE_ID. TestFlight подтянет конфиг сам." >> "$GITHUB_STEP_SUMMARY"
