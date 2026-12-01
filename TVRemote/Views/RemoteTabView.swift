@@ -84,6 +84,7 @@ struct DPadView: View {
         .aspectRatio(1, contentMode: .fit)
         .frame(maxWidth: 290)
         .onAppear {
+            guard !Motion.reduced else { return }
             withAnimation(.linear(duration: 12).repeatForever(autoreverses: false)) { hue = 360 }
         }
     }
@@ -99,6 +100,7 @@ struct DPadView: View {
                 .contentShape(Circle())
         }
         .buttonStyle(.plain)
+        .accessibilityLabel(icon.replacingOccurrences(of: "chevron.", with: ""))
     }
 
     private func fire(_ key: TVKey) {
@@ -152,7 +154,7 @@ struct Rocker: View {
             RepeatButton(icon: downIcon) { model.press(down) }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(.ultraThinMaterial))
+        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Neon.panel))
         .overlay(RoundedRectangle(cornerRadius: 24, style: .continuous).stroke(Neon.line))
     }
 }
@@ -220,7 +222,7 @@ struct VolumeMeter: View {
         .padding(12)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .frame(minWidth: 110)
-        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(.ultraThinMaterial))
+        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Neon.panel))
         .overlay(RoundedRectangle(cornerRadius: 24, style: .continuous).stroke(Neon.line))
     }
 

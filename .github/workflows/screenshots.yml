@@ -12,9 +12,17 @@ on:
         required: false
         default: "en ru"
       device:
-        description: "Simulator: 'Pro Max' gives 1320x2868 (+6.5in copy), 'Pro' gives 1206x2622"
+        description: "Simulator: 'Pro Max' gives 1320x2868 (+6.5in copy), 'Pro' gives 1206x2622, 'iPad Pro 13' for iPad"
         required: false
         default: "Pro Max"
+      scenes:
+        description: "Screens: remote touchpad more pairing devices settings review onboarding:N"
+        required: false
+        default: "remote touchpad more pairing devices"
+      branch:
+        description: "Branch to publish the screenshots to"
+        required: false
+        default: "app-store-screenshots"
 
 permissions:
   contents: write
@@ -26,6 +34,8 @@ jobs:
     env:
       LANGS: ${{ inputs.languages || 'en ru' }}
       DEVICE: ${{ inputs.device || 'Pro Max' }}
+      SCENES: ${{ inputs.scenes || 'remote touchpad more pairing devices' }}
+      SHOTS_BRANCH: ${{ inputs.branch || 'app-store-screenshots' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -38,7 +48,7 @@ jobs:
       - name: Create simulator
         run: |
           runtime=$(xcrun simctl list runtimes -j | python3 -c "import json,sys; r=[x for x in json.load(sys.stdin)['runtimes'] if x['isAvailable'] and x['platform']=='iOS']; print(sorted(r,key=lambda x:[int(p) for p in x['version'].split('.')])[-1]['identifier'])")
-          devtype=$(xcrun simctl list devicetypes -j | python3 -c "import json,sys,re; d=[x for x in json.load(sys.stdin)['devicetypes'] if re.fullmatch(r'iPhone \d+ '+re.escape(sys.argv[1]), x['name'])]; print(sorted(d,key=lambda x:int(re.findall(r'\d+',x['name'])[0]))[-1]['identifier'])" "$DEVICE")
+          devtype=$(xcrun simctl list devicetypes -j | python3 -c "import json,sys,re; d=[x for x in json.load(sys.stdin)['devicetypes'] if (x['name'].startswith(sys.argv[1]) if sys.argv[1].startswith('iPad') else re.fullmatch(r'iPhone \d+ '+re.escape(sys.argv[1]), x['name']))]; print(sorted(d,key=lambda x:[int(n) for n in re.findall(r'\d+',x['name'])])[-1]['identifier'])" "$DEVICE")
           echo "runtime=$runtime devtype=$devtype"
           udid=$(xcrun simctl create Shots "$devtype" "$runtime")
           echo "UDID=$udid" >> "$GITHUB_ENV"
@@ -65,22 +75,26 @@ jobs:
           n=0
           for lang in $LANGS; do
             locale=$(echo "$lang" | tr '-' '_'); [ "$lang" = "en" ] && locale=en_US
-            if [ "$DEVICE" = "Pro Max" ]; then big=6.9; else big=6.3; fi
+            case "$DEVICE" in "Pro Max") big=6.9 ;; iPad*) big=ipad-13 ;; *) big=6.3 ;; esac
             mkdir -p "$out/$big/$lang"
             if [ "$big" = 6.9 ]; then mkdir -p "$out/6.5/$lang"; fi
             n=0
-            for scene in remote touchpad more pairing devices; do
+            for item in $SCENES; do
               n=$((n+1))
+              scene="${item%%:*}"
+              page="${item#*:}"; [ "$page" = "$item" ] && page=0
+              done_flag=YES; [ "$scene" = "onboarding" ] && done_flag=NO
               xcrun simctl terminate "$UDID" "$BUNDLE" 2>/dev/null || true
               xcrun simctl launch "$UDID" "$BUNDLE" -AppleLanguages "($lang)" -AppleLocale "$locale" \
-                -onboardingDone YES -screenshotScene "$scene" >/dev/null
+                -onboardingDone "$done_flag" -onboardingPage "$page" -settingsTipShown YES \
+                -screenshotScene "$scene" >/dev/null
               sleep 6
-              file="$out/$big/$lang/${n}_${scene}.png"
+              file="$out/$big/$lang/${n}_${scene}${page#0}.png"
               xcrun simctl io "$UDID" screenshot "$file"
               if [ "$big" = 6.9 ]; then
-                cp "$file" "$out/6.5/$lang/${n}_${scene}.png"
-                sips -z 2790 1284 "$out/6.5/$lang/${n}_${scene}.png" >/dev/null
-                sips -c 2778 1284 "$out/6.5/$lang/${n}_${scene}.png" >/dev/null
+                cp "$file" "$out/6.5/$lang/${n}_${scene}${page#0}.png"
+                sips -z 2790 1284 "$out/6.5/$lang/${n}_${scene}${page#0}.png" >/dev/null
+                sips -c 2778 1284 "$out/6.5/$lang/${n}_${scene}${page#0}.png" >/dev/null
               fi
             done
           done
@@ -98,9 +112,9 @@ jobs:
           dir="$RUNNER_TEMP/branch"
           mkdir -p "$dir" && cp -R "$OUT"/. "$dir"/
           cd "$dir"
-          git init -q -b app-store-screenshots
+          git init -q -b "$SHOTS_BRANCH"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A && git commit -q -m "Screenshots ($DEVICE) from run ${{ github.run_number }}"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" app-store-screenshots
-          echo "### Скриншоты: https://github.com/${{ github.repository }}/tree/app-store-screenshots" >> "$GITHUB_STEP_SUMMARY"
+          echo "### Скриншоты: https://github.com/${{ github.repository }}/tree/$SHOTS_BRANCH" >> "$GITHUB_STEP_SUMMARY"

@@ -155,7 +155,7 @@ struct DeviceRow: View {
                 }
             }
             .padding(14)
-            .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(.ultraThinMaterial))
+            .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Neon.panel))
             .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous)
                 .stroke(selected ? Neon.cyan.opacity(0.5) : Neon.line))
         }

@@ -2,7 +2,6 @@ import SwiftUI
 
 struct MoreTabView: View {
     @EnvironmentObject var model: AppModel
-    @AppStorage("onboardingDone") private var onboardingDone = false
     @State private var text = ScreenshotMode.isOn ? "lofi music" : ""
     @State private var sentPulse = false
     @State private var hint: String?
@@ -39,7 +38,7 @@ struct MoreTabView: View {
 
                 SectionLabel(text: L("Кнопки"))
                 LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 10), count: 4), spacing: 10) {
-                    extra(.settings, "gearshape", L("Настройки"))
+                    extra(.settings, "gearshape", L("Настройки ТВ"))
                     extra(.assistant, "mic", L("Ассистент"))
                     extra(.guide, "list.bullet.rectangle", L("Гид"))
                     extra(.info, "info.circle", L("Инфо"))
@@ -50,24 +49,6 @@ struct MoreTabView: View {
                 }
                 .stagger(10, appeared)
 
-                SectionLabel(text: L("Приложение"))
-                GlassCard {
-                    VStack(spacing: 12) {
-                        Toggle(isOn: $model.hapticsOn) {
-                            Label(L("Вибро-отклик"), systemImage: "iphone.radiowaves.left.and.right")
-                        }
-                        .tint(Neon.cyan)
-                        Divider().overlay(Neon.line)
-                        row(L("Телевизоры"), "tv") { model.showDevices = true }
-                        Divider().overlay(Neon.line)
-                        row(L("Показать обучение"), "sparkles") {
-                            withAnimation(.spring()) { onboardingDone = false }
-                        }
-                    }
-                    .font(.system(size: 15))
-                    .foregroundStyle(Neon.ink)
-                }
-                .stagger(11, appeared)
             }
             .padding(.bottom, 12)
         }
@@ -141,17 +122,6 @@ struct MoreTabView: View {
         .buttonStyle(GlassKeyStyle(cornerRadius: 16, height: 60))
     }
 
-    private func row(_ title: String, _ icon: String, action: @escaping () -> Void) -> some View {
-        Button(action: action) {
-            HStack {
-                Label(title, systemImage: icon)
-                Spacer()
-                Image(systemName: "chevron.right").foregroundStyle(Neon.muted)
-            }
-            .contentShape(Rectangle())
-        }
-        .buttonStyle(.plain)
-    }
 }
 
 struct AppTile: View {
@@ -161,16 +131,19 @@ struct AppTile: View {
     var body: some View {
         Button { model.open(app) } label: {
             VStack(spacing: 6) {
-                Text(app.short)
-                    .font(.system(size: 17, weight: .heavy, design: .rounded))
-                    .foregroundStyle(.white)
-                    .frame(maxWidth: .infinity)
+                RoundedRectangle(cornerRadius: 18, style: .continuous)
+                    .fill(LinearGradient(colors: app.colors, startPoint: .topLeading, endPoint: .bottomTrailing))
                     .aspectRatio(1, contentMode: .fit)
-                    .background(
-                        RoundedRectangle(cornerRadius: 18, style: .continuous)
-                            .fill(LinearGradient(colors: app.colors, startPoint: .topLeading, endPoint: .bottomTrailing))
+                    .overlay(
+                        Text(app.short)
+                            .font(.system(size: 19, weight: .heavy, design: .rounded))
+                            .foregroundStyle(.white)
+                            .shadow(color: .black.opacity(0.25), radius: 2, y: 1)
                     )
-                    .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).stroke(Color.white.opacity(0.15)))
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 18, style: .continuous)
+                            .stroke(LinearGradient(colors: [Color.white.opacity(0.35), Color.white.opacity(0.05)], startPoint: .top, endPoint: .bottom))
+                    )
                     .shadow(color: app.colors[0].opacity(0.45), radius: 10, y: 4)
                 Text(app.name)
                     .font(.system(size: 10, weight: .medium))

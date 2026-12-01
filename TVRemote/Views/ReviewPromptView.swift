@@ -1,11 +1,22 @@
 import SwiftUI
 import StoreKit
 
-/// Asks for a rating on the second launch (and once more later if postponed).
+/// When to ask for a rating.
+///
+/// From the 2nd launch, once the remote has really been used in this session
+/// (a "happy moment"). If the person taps "Not now", we ask again later with
+/// growing gaps (3, 5, 8, 12, 20 launches, at least a day apart). After
+/// "Rate" we stop asking.
 enum ReviewPolicy {
     private static let launchesKey = "launchCount"
     private static let doneKey = "reviewPromptDone"
     private static let nextKey = "reviewPromptNextLaunch"
+    private static let askedKey = "reviewPromptAsked"
+    private static let lastKey = "reviewPromptLastDate"
+    private static let gaps = [3, 5, 8, 12, 20]
+
+    /// Button presses in one session before we ask.
+    static let pressesBeforePrompt = 12
 
     /// Call once per app launch.
     static func registerLaunch() {
@@ -17,15 +28,23 @@ enum ReviewPolicy {
         let d = UserDefaults.standard
         guard !d.bool(forKey: doneKey) else { return false }
         let next = d.object(forKey: nextKey) as? Int ?? 2
-        return d.integer(forKey: launchesKey) >= next
+        guard d.integer(forKey: launchesKey) >= next else { return false }
+        if let last = d.object(forKey: lastKey) as? Date, Date().timeIntervalSince(last) < 20 * 3600 { return false }
+        return true
+    }
+
+    static func markShown() {
+        UserDefaults.standard.set(Date(), forKey: lastKey)
     }
 
     static func postpone() {
         let d = UserDefaults.standard
-        if d.object(forKey: nextKey) != nil {
-            d.set(true, forKey: doneKey)          // asked twice already: stop asking
+        let asked = d.integer(forKey: askedKey)
+        d.set(asked + 1, forKey: askedKey)
+        if asked >= gaps.count {
+            d.set(true, forKey: doneKey) // asked enough times: stop
         } else {
-            d.set(d.integer(forKey: launchesKey) + 4, forKey: nextKey)
+            d.set(d.integer(forKey: launchesKey) + gaps[asked], forKey: nextKey)
         }
     }
 
@@ -36,80 +55,123 @@ struct ReviewPromptView: View {
     var onRate: () -> Void
     var onLater: () -> Void
 
+    @EnvironmentObject var model: AppModel
     @State private var appeared = false
     @State private var litStars = 0
+    @State private var chosen = 0
+    @State private var drag: CGFloat = 0
+    @State private var finished = false
 
     var body: some View {
-        ZStack {
-            Color.black.opacity(appeared ? 0.6 : 0)
+        ZStack(alignment: .bottom) {
+            Color.black.opacity(appeared ? 0.45 : 0)
                 .ignoresSafeArea()
-                .onTapGesture(perform: onLater)
+                .onTapGesture(perform: close)
 
-            VStack(spacing: 18) {
+            VStack(spacing: 16) {
+                Capsule().fill(Neon.line).frame(width: 38, height: 5).padding(.top, 2)
+
                 ZStack {
-                    Circle()
-                        .fill(RadialGradient(colors: [Neon.violet.opacity(0.6), .clear], center: .center, startRadius: 0, endRadius: 80))
-                        .frame(width: 160, height: 160)
-                        .blur(radius: 10)
-                    Image(systemName: "heart.fill")
-                        .font(.system(size: 54))
-                        .foregroundStyle(LinearGradient(colors: [Neon.magenta, Neon.violet], startPoint: .top, endPoint: .bottom))
-                        .shadow(color: Neon.magenta, radius: 16)
-                        .scaleEffect(appeared ? 1 : 0.3)
-                        .rotationEffect(.degrees(appeared ? 0 : -30))
+                    RoundedRectangle(cornerRadius: 20, style: .continuous)
+                        .fill(LinearGradient(colors: [Color(red: 0.1, green: 0.1, blue: 0.2), Neon.base], startPoint: .top, endPoint: .bottom))
+                        .frame(width: 68, height: 68)
+                        .overlay(RoundedRectangle(cornerRadius: 20, style: .continuous).stroke(Neon.cyan.opacity(0.45)))
+                        .shadow(color: Neon.cyan.opacity(0.35), radius: 16)
+                    Image(systemName: "av.remote")
+                        .font(.system(size: 30, weight: .medium))
+                        .foregroundStyle(LinearGradient(colors: [Neon.cyan, Neon.magenta], startPoint: .top, endPoint: .bottom))
                 }
-                .frame(height: 110)
+                .scaleEffect(appeared ? 1 : 0.6)
 
-                Text(L("Нравится пульт?"))
-                    .font(.system(size: 26, weight: .bold, design: .rounded))
-                    .foregroundStyle(Neon.ink)
-                Text(L("Ваша оценка очень помогает нам развивать приложение. Это займёт всего пару секунд."))
-                    .font(.system(size: 15))
-                    .foregroundStyle(Neon.muted)
-                    .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
+                VStack(spacing: 6) {
+                    Text(L("Нравится пульт?"))
+                        .font(.system(size: 22, weight: .bold, design: .rounded))
+                        .foregroundStyle(Neon.ink)
+                    Text(L("Ваша оценка очень помогает нам развивать приложение. Это займёт всего пару секунд."))
+                        .font(.system(size: 14))
+                        .foregroundStyle(Neon.muted)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
 
-                HStack(spacing: 10) {
+                HStack(spacing: 12) {
                     ForEach(1...5, id: \.self) { i in
-                        Image(systemName: "star.fill")
-                            .font(.system(size: 30))
-                            .foregroundStyle(i <= litStars ? Color.yellow : Neon.line)
-                            .shadow(color: i <= litStars ? .yellow.opacity(0.8) : .clear, radius: 10)
-                            .scaleEffect(i <= litStars ? 1.15 : 0.85)
-                            .animation(.spring(response: 0.35, dampingFraction: 0.45), value: litStars)
+                        let lit = i <= max(litStars, chosen)
+                        Button {
+                            Haptics.tap(enabled: model.hapticsOn)
+                            withAnimation(.spring(response: 0.3, dampingFraction: 0.5)) { chosen = i }
+                            DispatchQueue.main.asyncAfter(deadline: .now() + 0.35, execute: rate)
+                        } label: {
+                            Image(systemName: "star.fill")
+                                .font(.system(size: 30))
+                                .foregroundStyle(lit ? Color(red: 1, green: 0.8, blue: 0.25) : Color.white.opacity(0.12))
+                                .shadow(color: lit ? Color.yellow.opacity(0.6) : .clear, radius: 8)
+                                .scaleEffect(i == chosen ? 1.25 : (lit ? 1.05 : 0.9))
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel("\(i)")
+                        .animation(.spring(response: 0.35, dampingFraction: 0.55), value: litStars)
                     }
                 }
-                .padding(.vertical, 4)
+                .padding(.vertical, 2)
 
-                Button(action: onRate) {
+                Button(action: rate) {
                     Text(L("Оценить"))
-                        .font(.system(size: 18, weight: .semibold, design: .rounded))
+                        .font(.system(size: 17, weight: .semibold, design: .rounded))
                         .foregroundStyle(Neon.base)
-                        .frame(maxWidth: .infinity, minHeight: 54)
-                        .background(RoundedRectangle(cornerRadius: 18, style: .continuous)
-                            .fill(LinearGradient(colors: [Neon.cyan, Neon.violet], startPoint: .leading, endPoint: .trailing)))
-                        .shadow(color: Neon.cyan.opacity(0.5), radius: 16)
+                        .frame(maxWidth: .infinity, minHeight: 52)
+                        .background(Capsule().fill(Neon.cyan))
+                        .shadow(color: Neon.cyan.opacity(0.45), radius: 14)
                 }
                 .buttonStyle(SpringPressStyle())
 
-                Button(L("Позже"), action: onLater)
+                Button(L("Не сейчас"), action: close)
                     .font(.system(size: 15, weight: .medium))
                     .foregroundStyle(Neon.muted)
+                    .padding(.bottom, 4)
             }
-            .padding(24)
-            .frame(maxWidth: 360)
-            .background(RoundedRectangle(cornerRadius: 32, style: .continuous).fill(.ultraThinMaterial))
-            .overlay(RoundedRectangle(cornerRadius: 32, style: .continuous).stroke(Neon.cyan.opacity(0.3)))
-            .shadow(color: Neon.violet.opacity(0.4), radius: 40)
-            .padding(24)
-            .scaleEffect(appeared ? 1 : 0.85)
-            .opacity(appeared ? 1 : 0)
+            .padding(.horizontal, 24)
+            .padding(.top, 10)
+            .padding(.bottom, 18)
+            .frame(maxWidth: 440)
+            .background(
+                RoundedRectangle(cornerRadius: 34, style: .continuous)
+                    .fill(Color(red: 0.06, green: 0.065, blue: 0.11))
+                    .overlay(RoundedRectangle(cornerRadius: 34, style: .continuous)
+                        .stroke(LinearGradient(colors: [Neon.cyan.opacity(0.35), Neon.line], startPoint: .top, endPoint: .bottom)))
+                    .shadow(color: .black.opacity(0.5), radius: 30, y: 10)
+            )
+            .padding(.horizontal, 12)
+            .padding(.bottom, 8)
+            .offset(y: appeared ? max(0, drag) : 500)
+            .gesture(
+                DragGesture()
+                    .onChanged { drag = $0.translation.height }
+                    .onEnded { value in
+                        if value.translation.height > 90 { close() } else {
+                            withAnimation(.spring(response: 0.35, dampingFraction: 0.8)) { drag = 0 }
+                        }
+                    }
+            )
         }
         .onAppear {
-            withAnimation(.spring(response: 0.55, dampingFraction: 0.75)) { appeared = true }
+            withAnimation(.spring(response: 0.55, dampingFraction: 0.82)) { appeared = true }
             for i in 1...5 {
-                DispatchQueue.main.asyncAfter(deadline: .now() + 0.35 + Double(i) * 0.12) { litStars = i }
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.45 + Double(i) * 0.1) { litStars = i }
             }
         }
+    }
+
+    private func rate() {
+        guard !finished else { return }
+        finished = true
+        onRate()
+    }
+
+    private func close() {
+        guard !finished else { return }
+        finished = true
+        withAnimation(.spring(response: 0.4, dampingFraction: 0.9)) { appeared = false }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.3, execute: onLater)
     }
 }

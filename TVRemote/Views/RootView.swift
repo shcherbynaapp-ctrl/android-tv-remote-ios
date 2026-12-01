@@ -24,36 +24,82 @@ enum RemoteTab: String, CaseIterable, Identifiable {
 
 struct RootView: View {
     @EnvironmentObject var model: AppModel
-    @State private var tab: RemoteTab = RemoteTab(rawValue: ScreenshotMode.scene ?? "") ?? .remote
+    @State private var tab: RemoteTab = RemoteTab(rawValue: ScreenshotMode.scene ?? UserDefaults.standard.string(forKey: "startTab") ?? "") ?? .remote
+    @State private var forward = true
     @AppStorage("onboardingDone") private var onboardingDone = false
+    @AppStorage("settingsTipShown") private var settingsTipShown = false
+    @AppStorage("accent") private var accent = Accent.cyan.rawValue
+    @AppStorage("keepAwake") private var keepAwake = true
+    @AppStorage("volumeButtons") private var volumeButtons = true
     @State private var showReview = false
+    @State private var showSettingsTip = false
     @Environment(\.requestReview) private var requestReview
+    @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
         ZStack {
             NeonBackground()
-            VStack(spacing: 16) {
-                HeaderView()
-                ZStack {
-                    switch tab {
-                    case .remote:
-                        RemoteTabView().transition(.asymmetric(insertion: .move(edge: .leading).combined(with: .opacity), removal: .opacity))
-                    case .touchpad:
-                        TouchpadTabView().transition(.scale(scale: 0.94).combined(with: .opacity))
-                    case .more:
-                        MoreTabView().transition(.asymmetric(insertion: .move(edge: .trailing).combined(with: .opacity), removal: .opacity))
+            GeometryReader { geo in
+                let wide = geo.size.width >= 700
+                VStack(spacing: 16) {
+                    HeaderView()
+                    Group {
+                        if wide {
+                            // iPad and unfolded phones: remote on the left, touchpad or "More" on the right.
+                            HStack(alignment: .top, spacing: 28) {
+                                RemoteTabView()
+                                    .frame(maxWidth: 420)
+                                ZStack {
+                                    if tab == .more {
+                                        MoreTabView().transition(.tabSlide(forward))
+                                    } else {
+                                        TouchpadTabView().transition(.tabSlide(forward))
+                                    }
+                                }
+                                .frame(maxWidth: 520)
+                            }
+                            .frame(maxWidth: .infinity)
+                        } else {
+                            ZStack {
+                                switch tab {
+                                case .remote:
+                                    RemoteTabView().transition(.tabSlide(forward))
+                                case .touchpad:
+                                    TouchpadTabView().transition(.tabSlide(forward))
+                                case .more:
+                                    MoreTabView().transition(.tabSlide(forward))
+                                }
+                            }
+                        }
                     }
+                    .frame(maxHeight: .infinity, alignment: .top)
+                    .disabled(!model.isConnected)
+                    .opacity(model.isConnected ? 1 : 0.35)
+                    .blur(radius: model.isConnected ? 0 : 2)
+                    .animation(.easeInOut(duration: 0.3), value: model.isConnected)
+                    TabBar(selection: $tab, forward: $forward, tabs: wide ? [.touchpad, .more] : RemoteTab.allCases)
+                        .frame(maxWidth: wide ? 420 : .infinity)
                 }
-                .frame(maxHeight: .infinity, alignment: .top)
-                .disabled(!model.isConnected)
-                .opacity(model.isConnected ? 1 : 0.35)
-                .blur(radius: model.isConnected ? 0 : 2)
-                .animation(.easeInOut(duration: 0.3), value: model.isConnected)
-                TabBar(selection: $tab)
+                .frame(maxWidth: wide ? 1100 : .infinity)
+                .frame(maxWidth: .infinity)
+                .padding(.horizontal, wide ? 32 : 18)
+                .padding(.top, 8)
+                .padding(.bottom, 6)
+                .onAppear { if wide && tab == .remote { tab = .touchpad } }
+                .onChange(of: wide) { isWide in if isWide && tab == .remote { tab = .touchpad } }
             }
-            .padding(.horizontal, 18)
-            .padding(.top, 8)
-            .padding(.bottom, 6)
+
+            if showSettingsTip {
+                SettingsTip {
+                    withAnimation(.spring(response: 0.4, dampingFraction: 0.8)) { showSettingsTip = false }
+                    settingsTipShown = true
+                }
+                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topTrailing)
+                .padding(.top, 66)
+                .padding(.trailing, 58)
+                .transition(.scale(scale: 0.6, anchor: .topTrailing).combined(with: .opacity))
+                .zIndex(5)
+            }
 
             if !model.isConnected {
                 ConnectionOverlay()
@@ -87,7 +133,32 @@ struct RootView: View {
                 .zIndex(10)
             }
         }
+        .id(accent)
+        .background {
+            if volumeButtons { SystemVolumeHost().frame(width: 1, height: 1) }
+        }
         .animation(.spring(response: 0.45, dampingFraction: 0.8), value: model.connection)
+        .sheet(isPresented: $model.showSettings) {
+            SettingsView()
+                .environmentObject(model)
+                .presentationDragIndicator(.visible)
+                .presentationCornerRadius(32)
+        }
+        .onAppear {
+            if ScreenshotMode.scene == "review" { showReview = true }
+            UIApplication.shared.isIdleTimerDisabled = keepAwake
+            updateVolumeButtons()
+            scheduleSettingsTip()
+        }
+        .onChange(of: keepAwake) { UIApplication.shared.isIdleTimerDisabled = $0 }
+        .onChange(of: volumeActive) { _ in updateVolumeButtons() }
+        .onChange(of: onboardingDone) { _ in scheduleSettingsTip() }
+        .onChange(of: model.showSettings) { open in
+            if open, showSettingsTip {
+                showSettingsTip = false
+                settingsTipShown = true
+            }
+        }
         .sheet(isPresented: Binding(get: { model.showDevices && onboardingDone },
                                     set: { model.showDevices = $0 })) {
             DevicesView().environmentObject(model)
@@ -96,13 +167,46 @@ struct RootView: View {
             PairingView().environmentObject(model)
         }
         .onAppear { model.reconnectIfNeeded() }
-        .onChange(of: model.connection) { state in
-            // Ask for a rating once the remote is actually working on the 2nd launch.
-            guard state == .connected, onboardingDone, !showReview, !ScreenshotMode.isOn, ReviewPolicy.shouldPrompt else { return }
-            DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) {
-                guard model.isConnected, !model.showDevices, !model.showPairing else { return }
+        .onChange(of: model.sessionPresses) { presses in
+            // Ask for a rating once the remote has really been used in this session.
+            guard presses == ReviewPolicy.pressesBeforePrompt, onboardingDone, !showReview,
+                  !ScreenshotMode.isOn, ReviewPolicy.shouldPrompt else { return }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) {
+                guard model.isConnected, !model.showDevices, !model.showPairing, !model.showSettings else { return }
+                ReviewPolicy.markShown()
                 AppAnalytics.log("review_prompt_shown")
                 withAnimation { showReview = true }
+            }
+        }
+    }
+
+    private var volumeActive: Bool {
+        volumeButtons && model.isConnected && scenePhase == .active && !ScreenshotMode.isOn
+    }
+
+    private func updateVolumeButtons() {
+        let hardware = HardwareVolume.shared
+        hardware.onUp = { [weak m = model] in m?.press(.volumeUp) }
+        hardware.onDown = { [weak m = model] in m?.press(.volumeDown) }
+        if volumeActive {
+            // Give the hidden volume view a moment to appear first.
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {
+                if volumeActive { hardware.start() }
+            }
+        } else {
+            hardware.stop()
+        }
+    }
+
+    private func scheduleSettingsTip() {
+        guard onboardingDone, !settingsTipShown, !ScreenshotMode.isOn else { return }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.2) {
+            guard onboardingDone, !settingsTipShown, !model.showSettings else { return }
+            withAnimation(.spring(response: 0.5, dampingFraction: 0.7)) { showSettingsTip = true }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 8) {
+                guard showSettingsTip else { return }
+                withAnimation(.easeOut(duration: 0.3)) { showSettingsTip = false }
+                settingsTipShown = true
             }
         }
     }
@@ -110,6 +214,7 @@ struct RootView: View {
 
 struct HeaderView: View {
     @EnvironmentObject var model: AppModel
+    @State private var gearTurn = 0.0
 
     var body: some View {
         HStack(spacing: 12) {
@@ -138,6 +243,19 @@ struct HeaderView: View {
             .buttonStyle(.plain)
             Spacer()
             Button {
+                Haptics.tap(enabled: model.hapticsOn)
+                withAnimation(.spring(response: 0.6, dampingFraction: 0.6)) { gearTurn += 120 }
+                model.showSettings = true
+            } label: {
+                Image(systemName: "gearshape.fill")
+                    .font(.system(size: 19, weight: .semibold))
+                    .rotationEffect(.degrees(gearTurn))
+            }
+            .buttonStyle(GlassKeyStyle(cornerRadius: 24, height: 48))
+            .frame(width: 48)
+            .foregroundStyle(Neon.cyan)
+            .accessibilityLabel(L("Настройки"))
+            Button {
                 model.press(.power)
             } label: {
                 Image(systemName: "power")
@@ -148,6 +266,7 @@ struct HeaderView: View {
             .foregroundStyle(Neon.magenta)
             .shadow(color: Neon.magenta.opacity(model.isOn ? 0.5 : 0.1), radius: 12)
             .disabled(!model.isConnected)
+            .accessibilityLabel(L("Питание"))
         }
     }
 
@@ -216,7 +335,7 @@ struct ConnectionOverlay: View {
         }
         .padding(24)
         .frame(maxWidth: 340)
-        .background(RoundedRectangle(cornerRadius: 30, style: .continuous).fill(.ultraThinMaterial))
+        .background(RoundedRectangle(cornerRadius: 30, style: .continuous).fill(Neon.panel))
         .overlay(RoundedRectangle(cornerRadius: 30, style: .continuous).stroke(Neon.cyan.opacity(0.3)))
         .shadow(color: Neon.cyan.opacity(0.25), radius: 30)
     }
@@ -244,18 +363,28 @@ struct ConnectionOverlay: View {
 
 struct TabBar: View {
     @Binding var selection: RemoteTab
+    @Binding var forward: Bool
+    var tabs: [RemoteTab] = RemoteTab.allCases
     @EnvironmentObject var model: AppModel
     @Namespace private var ns
 
     var body: some View {
         HStack(spacing: 6) {
-            ForEach(RemoteTab.allCases) { item in
+            ForEach(tabs) { item in
                 Button {
+                    guard item != selection else { return }
                     Haptics.tap(enabled: model.hapticsOn)
-                    withAnimation(.spring(response: 0.4, dampingFraction: 0.78)) { selection = item }
+                    let all = RemoteTab.allCases
+                    forward = all.firstIndex(of: item)! > all.firstIndex(of: selection)!
+                    // Change the tab in the next pass so the old screen leaves in the new direction.
+                    DispatchQueue.main.async {
+                        withAnimation(.spring(response: 0.42, dampingFraction: 0.82)) { selection = item }
+                    }
                 } label: {
                     VStack(spacing: 3) {
-                        Image(systemName: item.icon).font(.system(size: 19, weight: .medium))
+                        Image(systemName: item.icon)
+                            .font(.system(size: 19, weight: .medium))
+                            .symbolEffect(.bounce, value: selection == item)
                         Text(item.title).font(.system(size: 11, weight: .medium))
                     }
                     .foregroundStyle(selection == item ? Neon.cyan : Neon.muted)
@@ -274,7 +403,79 @@ struct TabBar: View {
             }
         }
         .padding(6)
-        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(.ultraThinMaterial))
+        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Neon.panel))
         .overlay(RoundedRectangle(cornerRadius: 24, style: .continuous).stroke(Neon.line))
+    }
+}
+
+/// Tabs slide a little in the direction of travel and fade.
+private struct SlideFade: ViewModifier {
+    let x: CGFloat
+    let opacity: Double
+    let scale: CGFloat
+
+    func body(content: Content) -> some View {
+        content.offset(x: x).opacity(opacity).scaleEffect(scale)
+    }
+}
+
+extension AnyTransition {
+    static func tabSlide(_ forward: Bool) -> AnyTransition {
+        let distance: CGFloat = Motion.reduced ? 0 : 48
+        return .asymmetric(
+            insertion: .modifier(active: SlideFade(x: forward ? distance : -distance, opacity: 0, scale: 0.97),
+                                 identity: SlideFade(x: 0, opacity: 1, scale: 1)),
+            removal: .modifier(active: SlideFade(x: forward ? -distance : distance, opacity: 0, scale: 0.97),
+                               identity: SlideFade(x: 0, opacity: 1, scale: 1))
+        )
+    }
+}
+
+/// One-time hint that points at the settings button.
+struct SettingsTip: View {
+    let onClose: () -> Void
+    @State private var bob = false
+
+    var body: some View {
+        VStack(alignment: .trailing, spacing: 0) {
+            Triangle()
+                .fill(Neon.cyan)
+                .frame(width: 18, height: 10)
+                .padding(.trailing, 35)
+            HStack(spacing: 10) {
+                Image(systemName: "gearshape.fill")
+                    .font(.system(size: 16, weight: .semibold))
+                Text(L("Здесь настройки и повтор обучения"))
+                    .font(.system(size: 14, weight: .semibold))
+                    .fixedSize(horizontal: false, vertical: true)
+                Button(action: onClose) {
+                    Image(systemName: "xmark").font(.system(size: 11, weight: .bold))
+                }
+                .accessibilityLabel(L("Закрыть"))
+            }
+            .foregroundStyle(Neon.base)
+            .padding(.horizontal, 14)
+            .padding(.vertical, 11)
+            .frame(maxWidth: 250)
+            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Neon.cyan))
+            .shadow(color: Neon.cyan.opacity(0.6), radius: 16)
+        }
+        .offset(y: bob ? 4 : 0)
+        .onAppear {
+            guard !Motion.reduced else { return }
+            withAnimation(.easeInOut(duration: 0.9).repeatForever(autoreverses: true)) { bob = true }
+        }
+        .onTapGesture(perform: onClose)
+    }
+}
+
+private struct Triangle: Shape {
+    func path(in rect: CGRect) -> Path {
+        var p = Path()
+        p.move(to: CGPoint(x: rect.midX, y: rect.minY))
+        p.addLine(to: CGPoint(x: rect.maxX, y: rect.maxY))
+        p.addLine(to: CGPoint(x: rect.minX, y: rect.maxY))
+        p.closeSubpath()
+        return p
     }
 }

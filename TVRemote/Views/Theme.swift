@@ -1,7 +1,44 @@
 import SwiftUI
 
+/// Accent colour chosen in Settings. The whole UI is rebuilt when it changes.
+enum Accent: String, CaseIterable, Identifiable {
+    case cyan, mint, pink, gold
+    var id: String { rawValue }
+
+    static var current: Accent {
+        Accent(rawValue: UserDefaults.standard.string(forKey: "accent") ?? "") ?? .cyan
+    }
+
+    var color: Color {
+        switch self {
+        case .cyan: return Color(red: 0.18, green: 0.95, blue: 1.0)
+        case .mint: return Color(red: 0.25, green: 1.0, blue: 0.62)
+        case .pink: return Color(red: 1.0, green: 0.45, blue: 0.78)
+        case .gold: return Color(red: 1.0, green: 0.8, blue: 0.3)
+        }
+    }
+
+    var title: String {
+        switch self {
+        case .cyan: return L("Циан")
+        case .mint: return L("Мята")
+        case .pink: return L("Розовый")
+        case .gold: return L("Золото")
+        }
+    }
+}
+
+/// Reduced motion: the user's switch in Settings or the system accessibility setting.
+enum Motion {
+    static var reduced: Bool {
+        UserDefaults.standard.bool(forKey: "reduceMotion") || UIAccessibility.isReduceMotionEnabled
+    }
+}
+
 enum Neon {
-    static let cyan = Color(red: 0.18, green: 0.95, blue: 1.0)
+    static var cyan: Color { Accent.current.color }
+    /// Opaque-looking glass used instead of live blur, which is expensive with many keys.
+    static let panel = Color(red: 0.075, green: 0.085, blue: 0.14).opacity(0.78)
     static let magenta = Color(red: 1.0, green: 0.24, blue: 0.85)
     static let violet = Color(red: 0.54, green: 0.36, blue: 1.0)
     static let ink = Color(red: 0.93, green: 0.95, blue: 1.0)
@@ -12,27 +49,30 @@ enum Neon {
 }
 
 /// Deep night background with two slowly drifting neon glows.
+/// Radial gradients instead of blurred circles keep it cheap to render.
 struct NeonBackground: View {
     @State private var drift = false
 
     var body: some View {
         ZStack {
             Neon.base
-            Circle()
-                .fill(Neon.violet.opacity(0.35))
-                .frame(width: 420, height: 420)
-                .blur(radius: 120)
+            glow(Neon.violet.opacity(0.42), size: 760)
                 .offset(x: drift ? -120 : -60, y: drift ? -320 : -260)
-            Circle()
-                .fill(Neon.cyan.opacity(0.22))
-                .frame(width: 360, height: 360)
-                .blur(radius: 120)
+            glow(Neon.cyan.opacity(0.24), size: 680)
                 .offset(x: drift ? 150 : 90, y: drift ? 260 : 320)
         }
         .ignoresSafeArea()
+        .allowsHitTesting(false)
         .onAppear {
+            guard !Motion.reduced else { return }
             withAnimation(.easeInOut(duration: 9).repeatForever(autoreverses: true)) { drift = true }
         }
+    }
+
+    private func glow(_ color: Color, size: CGFloat) -> some View {
+        Circle()
+            .fill(RadialGradient(colors: [color, color.opacity(0)], center: .center, startRadius: 0, endRadius: size / 2))
+            .frame(width: size, height: size)
     }
 }
 
@@ -50,7 +90,7 @@ struct GlassKeyStyle: ButtonStyle {
             .frame(maxWidth: .infinity, minHeight: height)
             .background(
                 RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
-                    .fill(.ultraThinMaterial)
+                    .fill(Neon.panel)
                     .overlay(
                         RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
                             .fill(pressed ? glow.opacity(0.14) : Neon.glass)
@@ -101,7 +141,7 @@ struct GlassCard<Content: View>: View {
             .padding(14)
             .background(
                 RoundedRectangle(cornerRadius: 22, style: .continuous)
-                    .fill(.ultraThinMaterial)
+                    .fill(Neon.panel)
                     .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Neon.glass))
             )
             .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(Neon.line))

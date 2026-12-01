@@ -22,6 +22,9 @@ final class AppModel: ObservableObject {
     @Published var showPairing = false
     @Published var wrongAttempts = 0
     @Published var showDevices = false
+    @Published var showSettings = false
+    /// Keys pressed in this session; used to pick a good moment to ask for a rating.
+    @Published private(set) var sessionPresses = 0
     @Published var savedTVs: [SavedTV] = []
     @Published var current: SavedTV?
     @Published var isOn = true
@@ -57,6 +60,7 @@ final class AppModel: ObservableObject {
         volume = 24
         volumeMax = 100
         showDevices = scene == "devices"
+        showSettings = scene == "settings"
         if scene == "pairing" {
             connection = .pairing
             pairingStatus = .waitingForCode
@@ -198,6 +202,7 @@ final class AppModel: ObservableObject {
     func press(_ key: TVKey, haptic: Bool = true) {
         if haptic { Haptics.tap(enabled: hapticsOn) }
         remote?.send(key)
+        if sessionPresses <= ReviewPolicy.pressesBeforePrompt { sessionPresses += 1 }
         if key == .power { withAnimation(.spring()) { isOn.toggle() } }
     }
 
@@ -224,9 +229,20 @@ final class AppModel: ObservableObject {
 }
 
 enum Haptics {
+    /// 0 = soft, 1 = medium, 2 = strong (Settings).
+    static var strength: Int { UserDefaults.standard.object(forKey: "hapticStrength") as? Int ?? 1 }
+
+    private static let soft = UIImpactFeedbackGenerator(style: .soft)
+    private static let light = UIImpactFeedbackGenerator(style: .light)
+    private static let medium = UIImpactFeedbackGenerator(style: .medium)
+
     static func tap(enabled: Bool) {
         guard enabled else { return }
-        UIImpactFeedbackGenerator(style: .light).impactOccurred()
+        switch strength {
+        case 0: soft.impactOccurred(intensity: 0.7)
+        case 2: medium.impactOccurred()
+        default: light.impactOccurred()
+        }
     }
     static func heavy(enabled: Bool) {
         guard enabled else { return }
