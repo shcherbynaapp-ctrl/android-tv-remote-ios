@@ -6,6 +6,13 @@ on:
     branches: [main]
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate Info.plist
+        run: python3 -c "import plistlib; plistlib.load(open('Config/Info.plist','rb')); print('Info.plist OK')"
+
   build:
     runs-on: macos-15
     timeout-minutes: 30
