@@ -24,7 +24,7 @@ enum RemoteTab: String, CaseIterable, Identifiable {
 
 struct RootView: View {
     @EnvironmentObject var model: AppModel
-    @State private var tab: RemoteTab = .remote
+    @State private var tab: RemoteTab = RemoteTab(rawValue: ScreenshotMode.scene ?? "") ?? .remote
     @AppStorage("onboardingDone") private var onboardingDone = false
     @State private var showReview = false
     @Environment(\.requestReview) private var requestReview
@@ -98,7 +98,7 @@ struct RootView: View {
         .onAppear { model.reconnectIfNeeded() }
         .onChange(of: model.connection) { state in
             // Ask for a rating once the remote is actually working on the 2nd launch.
-            guard state == .connected, onboardingDone, !showReview, ReviewPolicy.shouldPrompt else { return }
+            guard state == .connected, onboardingDone, !showReview, !ScreenshotMode.isOn, ReviewPolicy.shouldPrompt else { return }
             DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) {
                 guard model.isConnected, !model.showDevices, !model.showPairing else { return }
                 AppAnalytics.log("review_prompt_shown")

@@ -1,0 +1,84 @@
+name: Screenshots
+
+# Takes App Store screenshots in the iOS Simulator (debug screenshot mode,
+# no TV needed) and uploads them as a downloadable artifact:
+#   6.9-inch: 1320 x 2868   6.5-inch: 1284 x 2778
+
+on:
+  push:
+    branches: [feature/release-prep]  # temporary: first run before merge
+  workflow_dispatch:
+    inputs:
+      languages:
+        description: "Languages (space separated): en ru es pt-BR fr de it uk tr ja"
+        required: false
+        default: "en ru"
+
+jobs:
+  screenshots:
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    env:
+      LANGS: ${{ inputs.languages || 'en ru' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select newest Xcode
+        run: |
+          latest=$(ls -d /Applications/Xcode_*.app | grep -v beta | sort -V | tail -1)
+          sudo xcode-select -s "$latest"
+          xcodebuild -version
+
+      - name: Create simulator
+        run: |
+          runtime=$(xcrun simctl list runtimes -j | python3 -c "import json,sys; r=[x for x in json.load(sys.stdin)['runtimes'] if x['isAvailable'] and x['platform']=='iOS']; print(sorted(r,key=lambda x:[int(p) for p in x['version'].split('.')])[-1]['identifier'])")
+          devtype=$(xcrun simctl list devicetypes -j | python3 -c "import json,sys,re; d=[x for x in json.load(sys.stdin)['devicetypes'] if re.fullmatch(r'iPhone \d+ Pro Max', x['name'])]; print(sorted(d,key=lambda x:int(re.findall(r'\d+',x['name'])[0]))[-1]['identifier'])")
+          echo "runtime=$runtime devtype=$devtype"
+          udid=$(xcrun simctl create Shots "$devtype" "$runtime")
+          echo "UDID=$udid" >> "$GITHUB_ENV"
+          xcrun simctl boot "$udid"
+          xcrun simctl bootstatus "$udid" -b
+
+      - name: Build app for simulator
+        run: |
+          set -o pipefail
+          xcodebuild -project TVRemote.xcodeproj -scheme TVRemote -configuration Debug \
+            -destination "id=$UDID" -derivedDataPath "$RUNNER_TEMP/dd" \
+            CODE_SIGNING_ALLOWED=NO build | grep -E "error:|BUILD (SUCCEEDED|FAILED)" || true
+          app=$(ls -d "$RUNNER_TEMP"/dd/Build/Products/Debug-iphonesimulator/*.app | head -1)
+          test -d "$app"
+          echo "APP=$app" >> "$GITHUB_ENV"
+          echo "BUNDLE=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app/Info.plist")" >> "$GITHUB_ENV"
+
+      - name: Take screenshots
+        run: |
+          xcrun simctl status_bar "$UDID" override --time "9:41" --dataNetwork wifi --wifiMode active --wifiBars 3 \
+            --cellularMode active --cellularBars 4 --batteryState charged --batteryLevel 100
+          xcrun simctl install "$UDID" "$APP"
+          out="$RUNNER_TEMP/shots"
+          n=0
+          for lang in $LANGS; do
+            locale=$(echo "$lang" | tr '-' '_'); [ "$lang" = "en" ] && locale=en_US
+            mkdir -p "$out/6.9/$lang" "$out/6.5/$lang"
+            n=0
+            for scene in remote touchpad more pairing devices; do
+              n=$((n+1))
+              xcrun simctl terminate "$UDID" "$BUNDLE" 2>/dev/null || true
+              xcrun simctl launch "$UDID" "$BUNDLE" -AppleLanguages "($lang)" -AppleLocale "$locale" \
+                -onboardingDone YES -screenshotScene "$scene" >/dev/null
+              sleep 6
+              file="$out/6.9/$lang/${n}_${scene}.png"
+              xcrun simctl io "$UDID" screenshot "$file"
+              cp "$file" "$out/6.5/$lang/${n}_${scene}.png"
+              sips -z 2790 1284 "$out/6.5/$lang/${n}_${scene}.png" >/dev/null
+              sips -c 2778 1284 "$out/6.5/$lang/${n}_${scene}.png" >/dev/null
+            done
+          done
+          sips -g pixelWidth -g pixelHeight "$out"/6.9/*/1_remote.png "$out"/6.5/*/1_remote.png | grep -E "pixel|png"
+          echo "OUT=$out" >> "$GITHUB_ENV"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: app-store-screenshots
+          path: ${{ env.OUT }}
+          retention-days: 30

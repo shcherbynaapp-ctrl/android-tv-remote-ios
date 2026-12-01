@@ -3,7 +3,7 @@ import SwiftUI
 struct MoreTabView: View {
     @EnvironmentObject var model: AppModel
     @AppStorage("onboardingDone") private var onboardingDone = false
-    @State private var text = ""
+    @State private var text = ScreenshotMode.isOn ? "lofi music" : ""
     @State private var sentPulse = false
     @State private var hint: String?
     @State private var appeared = false
