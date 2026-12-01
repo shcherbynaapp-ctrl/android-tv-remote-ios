@@ -2,7 +2,10 @@ import SwiftUI
 
 struct TouchpadTabView: View {
     @EnvironmentObject var model: AppModel
-    @AppStorage("touchSensitivity") private var sensitivity = 1.0
+    /// Slider position 0…1, mapped exponentially to 0.5×…50× speed.
+    @AppStorage("touchSensitivityLevel") private var level = 0.5
+
+    private var sensitivity: Double { 0.5 * pow(100, level) }
 
     var body: some View {
         VStack(spacing: 14) {
@@ -13,7 +16,7 @@ struct TouchpadTabView: View {
                     HStack {
                         Image(systemName: "tortoise")
                             .foregroundStyle(Neon.muted)
-                        Slider(value: $sensitivity, in: 0.4...2.5) { editing in
+                        Slider(value: $level, in: 0...1) { editing in
                             if !editing { Haptics.tap(enabled: model.hapticsOn) }
                         }
                         .tint(Neon.cyan)
@@ -23,7 +26,7 @@ struct TouchpadTabView: View {
                     HStack {
                         Text(L("Чувствительность"))
                         Spacer()
-                        Text(String(format: "%.1f×", sensitivity))
+                        Text(String(format: sensitivity < 10 ? "%.1f×" : "%.0f×", sensitivity))
                             .monospacedDigit()
                             .foregroundStyle(Neon.cyan)
                             .contentTransition(.numericText())
@@ -146,16 +149,27 @@ struct TouchSurface: View {
         if abs(dx) > threshold || abs(dy) > threshold {
             let key: TVKey
             let label: String
+            let steps: Int
+            var next = a
             if abs(dx) > abs(dy) {
                 key = dx > 0 ? .dpadRight : .dpadLeft
                 label = dx > 0 ? L("→ Вправо") : L("← Влево")
+                steps = Int(abs(dx) / threshold)
+                next.x += CGFloat(steps) * threshold * (dx > 0 ? 1 : -1)
+                next.y = p.y
             } else {
                 key = dy > 0 ? .dpadDown : .dpadUp
                 label = dy > 0 ? L("↓ Вниз") : L("↑ Вверх")
+                steps = Int(abs(dy) / threshold)
+                next.y += CGFloat(steps) * threshold * (dy > 0 ? 1 : -1)
+                next.x = p.x
             }
-            model.press(key)
+            // A fast swipe can cover several steps between two touch events.
+            for i in 0..<min(steps, 25) {
+                model.press(key, haptic: i == 0)
+            }
             show(label)
-            anchor = p
+            anchor = next
         }
     }
 

@@ -2341,6 +2341,71 @@
         }
       }
     },
+    "Откройте поиск на ТВ, напишите текст и отправьте его. Кнопка ⏎ подтверждает поиск.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open search on the TV, type your text and send it. The ⏎ button confirms the search."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la búsqueda en el TV, escribe el texto y envíalo. El botón ⏎ confirma la búsqueda."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abra a busca na TV, digite o texto e envie. O botão ⏎ confirma a busca."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez la recherche sur le TV, tapez le texte et envoyez-le. Le bouton ⏎ valide la recherche."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne die Suche am Fernseher, gib den Text ein und sende ihn. Die Taste ⏎ bestätigt die Suche."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri la ricerca sulla TV, scrivi il testo e invialo. Il tasto ⏎ conferma la ricerca."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відкрийте пошук на ТВ, напишіть текст і надішліть його. Кнопка ⏎ підтверджує пошук."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV'de aramayı açın, metni yazın ve gönderin. ⏎ düğmesi aramayı onaylar."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テレビで検索を開き、文字を入力して送信してください。⏎ボタンで検索を確定します。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Откройте поиск на ТВ, напишите текст и отправьте его. Кнопка ⏎ подтверждает поиск."
+          }
+        }
+      }
+    },
     "Оценить": {
       "extractionState": "manual",
       "localizations": {
@@ -5197,6 +5262,71 @@
           "stringUnit": {
             "state": "translated",
             "value": "Цифры"
+          }
+        }
+      }
+    },
+    "Чтобы печатать не латиницей, сначала откройте поле поиска на телевизоре.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To type non-Latin text, first open the search field on the TV."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para escribir sin alfabeto latino, abre primero el campo de búsqueda en el TV."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para digitar sem alfabeto latino, abra primeiro o campo de busca na TV."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour taper en caractères non latins, ouvrez d'abord le champ de recherche sur le TV."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um nicht-lateinische Zeichen zu tippen, öffne zuerst das Suchfeld am Fernseher."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per scrivere caratteri non latini, apri prima il campo di ricerca sulla TV."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Щоб друкувати не латиницею, спершу відкрийте поле пошуку на телевізорі."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Latin dışı karakterler yazmak için önce TV'de arama alanını açın."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ラテン文字以外を入力するには、まずテレビの検索欄を開いてください。"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чтобы печатать не латиницей, сначала откройте поле поиска на телевизоре."
           }
         }
       }
