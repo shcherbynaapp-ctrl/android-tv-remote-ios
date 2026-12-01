@@ -178,8 +178,8 @@ final class AppModel: ObservableObject {
 
     // MARK: Commands
 
-    func press(_ key: TVKey) {
-        Haptics.tap(enabled: hapticsOn)
+    func press(_ key: TVKey, haptic: Bool = true) {
+        if haptic { Haptics.tap(enabled: hapticsOn) }
         remote?.send(key)
         if key == .power { withAnimation(.spring()) { isOn.toggle() } }
     }
@@ -189,8 +189,15 @@ final class AppModel: ObservableObject {
         remote?.send(key, direction: began ? .startLong : .endLong)
     }
 
-    func sendText(_ text: String) {
-        remote?.sendText(text)
+    /// Returns false when the text can't be typed right now (non-Latin text and no open text field on the TV).
+    @discardableResult
+    func sendText(_ text: String) -> Bool {
+        guard let remote else { return false }
+        if !remote.textFieldActive && !RemoteSession.canTypeWithKeys(text) { return false }
+        Haptics.tap(enabled: hapticsOn)
+        remote.sendText(text)
+        AppAnalytics.log("text_sent")
+        return true
     }
 
     func open(_ app: TVApp) {

@@ -5,7 +5,7 @@ struct MoreTabView: View {
     @AppStorage("onboardingDone") private var onboardingDone = false
     @State private var text = ""
     @State private var sentPulse = false
-    @State private var clearing = false
+    @State private var hint: String?
     @State private var appeared = false
     @FocusState private var typing: Bool
 
@@ -16,6 +16,7 @@ struct MoreTabView: View {
             VStack(spacing: 14) {
                 SectionLabel(text: L("Клавиатура"))
                 keyboard.stagger(0, appeared)
+                keyboardHint
 
                 SectionLabel(text: L("Приложения"))
                 LazyVGrid(columns: columns, spacing: 10) {
@@ -82,9 +83,6 @@ struct MoreTabView: View {
                 .focused($typing)
                 .submitLabel(.send)
                 .onSubmit(send)
-                .onChange(of: text) { value in
-                    if clearing { clearing = false } else { model.sendText(value) }
-                }
                 .padding(.horizontal, 14)
                 .frame(height: 50)
                 .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.black.opacity(0.35)))
@@ -96,26 +94,40 @@ struct MoreTabView: View {
                 .animation(.easeInOut(duration: 0.25), value: typing)
             Button { model.press(.delete) } label: { Image(systemName: "delete.left") }
                 .buttonStyle(GlassKeyStyle(glow: Neon.magenta, cornerRadius: 16, height: 50))
-                .frame(width: 52)
+                .frame(width: 48)
+            Button { model.press(.enter) } label: { Image(systemName: "return") }
+                .buttonStyle(GlassKeyStyle(cornerRadius: 16, height: 50))
+                .frame(width: 48)
             Button(action: send) {
                 Image(systemName: "paperplane.fill")
                     .rotationEffect(.degrees(sentPulse ? 45 : 0))
                     .offset(x: sentPulse ? 6 : 0, y: sentPulse ? -6 : 0)
             }
             .buttonStyle(GlassKeyStyle(cornerRadius: 16, height: 50))
-            .frame(width: 52)
+            .frame(width: 48)
         }
     }
 
+    private var keyboardHint: some View {
+        Text(hint ?? L("Откройте поиск на ТВ, напишите текст и отправьте его. Кнопка ⏎ подтверждает поиск."))
+            .font(.system(size: 12))
+            .foregroundStyle(hint == nil ? Neon.muted : Neon.magenta)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .animation(.easeInOut, value: hint)
+    }
+
     private func send() {
-        model.press(.enter)
+        guard !text.isEmpty else { return }
+        guard model.sendText(text) else {
+            withAnimation { hint = L("Чтобы печатать не латиницей, сначала откройте поле поиска на телевизоре.") }
+            Haptics.error(enabled: model.hapticsOn)
+            return
+        }
+        hint = nil
         withAnimation(.spring(response: 0.25, dampingFraction: 0.4)) { sentPulse = true }
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {
             withAnimation(.spring()) { sentPulse = false }
-            if !text.isEmpty {
-                clearing = true
-                text = ""
-            }
+            text = ""
         }
     }
 
