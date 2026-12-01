@@ -21,7 +21,7 @@ struct TouchpadTabView: View {
                             .foregroundStyle(Neon.muted)
                     }
                     HStack {
-                        Text("Чувствительность")
+                        Text(L("Чувствительность"))
                         Spacer()
                         Text(String(format: "%.1f×", sensitivity))
                             .monospacedDigit()
@@ -104,7 +104,7 @@ struct TouchSurface: View {
             VStack(spacing: 6) {
                 Image(systemName: "hand.point.up.left")
                     .font(.system(size: 26))
-                Text("Свайп — стрелки · Тап — OK · Удержание — долгое OK")
+                Text(L("Свайп — стрелки · Тап — OK · Удержание — долгое OK"))
                     .font(.system(size: 12))
                     .multilineTextAlignment(.center)
             }
@@ -134,7 +134,7 @@ struct TouchSurface: View {
                 guard !moved else { return }
                 longActive = true
                 model.longPress(.dpadCenter, began: true)
-                show("● Долгое OK")
+                show(L("● Долгое OK"))
             }
             longTask = task
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.6, execute: task)
@@ -148,10 +148,10 @@ struct TouchSurface: View {
             let label: String
             if abs(dx) > abs(dy) {
                 key = dx > 0 ? .dpadRight : .dpadLeft
-                label = dx > 0 ? "→ Вправо" : "← Влево"
+                label = dx > 0 ? L("→ Вправо") : L("← Влево")
             } else {
                 key = dy > 0 ? .dpadDown : .dpadUp
-                label = dy > 0 ? "↓ Вниз" : "↑ Вверх"
+                label = dy > 0 ? L("↓ Вниз") : L("↑ Вверх")
             }
             model.press(key)
             show(label)

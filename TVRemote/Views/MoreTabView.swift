@@ -14,17 +14,17 @@ struct MoreTabView: View {
     var body: some View {
         ScrollView(showsIndicators: false) {
             VStack(spacing: 14) {
-                SectionLabel(text: "Клавиатура")
+                SectionLabel(text: L("Клавиатура"))
                 keyboard.stagger(0, appeared)
 
-                SectionLabel(text: "Приложения")
+                SectionLabel(text: L("Приложения"))
                 LazyVGrid(columns: columns, spacing: 10) {
                     ForEach(Array(TVApp.all.enumerated()), id: \.element.id) { index, app in
                         AppTile(app: app).stagger(index + 1, appeared)
                     }
                 }
 
-                SectionLabel(text: "Цифры")
+                SectionLabel(text: L("Цифры"))
                 LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 5), spacing: 8) {
                     ForEach([TVKey.num1, .num2, .num3, .num4, .num5, .num6, .num7, .num8, .num9, .num0], id: \.rawValue) { key in
                         Button { model.press(key) } label: {
@@ -36,30 +36,30 @@ struct MoreTabView: View {
                 }
                 .stagger(9, appeared)
 
-                SectionLabel(text: "Кнопки")
+                SectionLabel(text: L("Кнопки"))
                 LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 10), count: 4), spacing: 10) {
-                    extra(.settings, "gearshape", "Настройки")
-                    extra(.assistant, "mic", "Ассистент")
-                    extra(.guide, "list.bullet.rectangle", "Гид")
-                    extra(.info, "info.circle", "Инфо")
-                    extra(.captions, "captions.bubble", "Субтитры")
-                    extra(.search, "magnifyingglass", "Поиск")
-                    extra(.previous, "backward.end.fill", "Пред.")
-                    extra(.next, "forward.end.fill", "След.")
+                    extra(.settings, "gearshape", L("Настройки"))
+                    extra(.assistant, "mic", L("Ассистент"))
+                    extra(.guide, "list.bullet.rectangle", L("Гид"))
+                    extra(.info, "info.circle", L("Инфо"))
+                    extra(.captions, "captions.bubble", L("Субтитры"))
+                    extra(.search, "magnifyingglass", L("Поиск"))
+                    extra(.previous, "backward.end.fill", L("Пред."))
+                    extra(.next, "forward.end.fill", L("След."))
                 }
                 .stagger(10, appeared)
 
-                SectionLabel(text: "Приложение")
+                SectionLabel(text: L("Приложение"))
                 GlassCard {
                     VStack(spacing: 12) {
                         Toggle(isOn: $model.hapticsOn) {
-                            Label("Вибро-отклик", systemImage: "iphone.radiowaves.left.and.right")
+                            Label(L("Вибро-отклик"), systemImage: "iphone.radiowaves.left.and.right")
                         }
                         .tint(Neon.cyan)
                         Divider().overlay(Neon.line)
-                        row("Телевизоры", "tv") { model.showDevices = true }
+                        row(L("Телевизоры"), "tv") { model.showDevices = true }
                         Divider().overlay(Neon.line)
-                        row("Показать обучение", "sparkles") {
+                        row(L("Показать обучение"), "sparkles") {
                             withAnimation(.spring()) { onboardingDone = false }
                         }
                     }
@@ -76,7 +76,7 @@ struct MoreTabView: View {
 
     private var keyboard: some View {
         HStack(spacing: 8) {
-            TextField("", text: $text, prompt: Text("Текст для поиска на ТВ").foregroundColor(Neon.muted))
+            TextField("", text: $text, prompt: Text(L("Текст для поиска на ТВ")).foregroundColor(Neon.muted))
                 .font(.system(size: 16))
                 .foregroundStyle(Neon.ink)
                 .focused($typing)

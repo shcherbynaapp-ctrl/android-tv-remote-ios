@@ -36,7 +36,7 @@ final class PairingSession {
 
     func start() {
         guard let id = ClientIdentity.shared else {
-            report(.failed("Не найден сертификат приложения"))
+            report(.failed(L("Не найден сертификат приложения")))
             return
         }
         report(.connecting)
@@ -52,9 +52,9 @@ final class PairingSession {
                     }
                 }
             case .failed(let error):
-                self.report(.failed("Не удалось подключиться к ТВ (\(error.localizedDescription))"))
+                self.report(.failed(String(format: L("Не удалось подключиться к ТВ (%@)"), error.localizedDescription)))
             case .closed:
-                self.report(.failed("Телевизор закрыл соединение"))
+                self.report(.failed(L("Телевизор закрыл соединение")))
             }
         }
         conn.onMessage = { [weak self] data in self?.handle(data) }
@@ -66,7 +66,7 @@ final class PairingSession {
         guard let conn = connection,
               let client = ClientIdentity.shared?.certificate,
               let server = conn.serverCertificate else {
-            report(.failed("Нет соединения с ТВ"))
+            report(.failed(L("Нет соединения с ТВ")))
             return
         }
         guard let secret = PairingCrypto.secret(code: code, client: client, server: server) else {
@@ -89,7 +89,7 @@ final class PairingSession {
         guard let msg = try? ProtoMessage(data) else { return }
         let status = msg.int(F.status) ?? 200
         guard status == 200 else {
-            report(.failed(status == 402 ? "Неверный код" : "Телевизор отклонил сопряжение (код \(status))"))
+            report(.failed(status == 402 ? L("Неверный код") : String(format: L("Телевизор отклонил сопряжение (код %d)"), status)))
             return
         }
         if msg.has(F.pairingRequestAck) {

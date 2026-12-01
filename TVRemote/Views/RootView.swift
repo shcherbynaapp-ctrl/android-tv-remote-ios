@@ -1,4 +1,5 @@
 import SwiftUI
+import StoreKit
 
 enum RemoteTab: String, CaseIterable, Identifiable {
     case remote, touchpad, more
@@ -6,9 +7,9 @@ enum RemoteTab: String, CaseIterable, Identifiable {
 
     var title: String {
         switch self {
-        case .remote: return "Пульт"
-        case .touchpad: return "Тачпад"
-        case .more: return "Ещё"
+        case .remote: return L("Пульт")
+        case .touchpad: return L("Тачпад")
+        case .more: return L("Ещё")
         }
     }
 
@@ -25,6 +26,8 @@ struct RootView: View {
     @EnvironmentObject var model: AppModel
     @State private var tab: RemoteTab = .remote
     @AppStorage("onboardingDone") private var onboardingDone = false
+    @State private var showReview = false
+    @Environment(\.requestReview) private var requestReview
 
     var body: some View {
         ZStack {
@@ -57,6 +60,24 @@ struct RootView: View {
                     .transition(.scale(scale: 0.9).combined(with: .opacity))
             }
 
+            if showReview {
+                ReviewPromptView(
+                    onRate: {
+                        ReviewPolicy.finish()
+                        AppAnalytics.log("review_prompt_rate")
+                        withAnimation(.easeOut(duration: 0.25)) { showReview = false }
+                        DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { requestReview() }
+                    },
+                    onLater: {
+                        ReviewPolicy.postpone()
+                        AppAnalytics.log("review_prompt_later")
+                        withAnimation(.easeOut(duration: 0.25)) { showReview = false }
+                    }
+                )
+                .transition(.opacity)
+                .zIndex(9)
+            }
+
             if !onboardingDone {
                 OnboardingView {
                     withAnimation(.spring(response: 0.6, dampingFraction: 0.85)) { onboardingDone = true }
@@ -75,6 +96,15 @@ struct RootView: View {
             PairingView().environmentObject(model)
         }
         .onAppear { model.reconnectIfNeeded() }
+        .onChange(of: model.connection) { state in
+            // Ask for a rating once the remote is actually working on the 2nd launch.
+            guard state == .connected, onboardingDone, !showReview, ReviewPolicy.shouldPrompt else { return }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) {
+                guard model.isConnected, !model.showDevices, !model.showPairing else { return }
+                AppAnalytics.log("review_prompt_shown")
+                withAnimation { showReview = true }
+            }
+        }
     }
 }
 
@@ -90,7 +120,7 @@ struct HeaderView: View {
                     PulseDot(color: statusColor)
                     VStack(alignment: .leading, spacing: 1) {
                         HStack(spacing: 4) {
-                            Text(model.current?.name ?? "Выберите ТВ")
+                            Text(model.current?.name ?? L("Выберите ТВ"))
                                 .font(.system(size: 17, weight: .semibold, design: .rounded))
                                 .foregroundStyle(Neon.ink)
                                 .lineLimit(1)
@@ -131,11 +161,11 @@ struct HeaderView: View {
 
     private var statusText: String {
         switch model.connection {
-        case .connected: return model.isOn ? "Подключено" : "Подключено · экран выключен"
-        case .connecting: return "Подключение…"
-        case .pairing: return "Сопряжение…"
-        case .failed: return "Нет связи"
-        case .idle: return "Не подключено"
+        case .connected: return model.isOn ? L("Подключено") : L("Подключено · экран выключен")
+        case .connecting: return L("Подключение…")
+        case .pairing: return L("Сопряжение…")
+        case .failed: return L("Нет связи")
+        case .idle: return L("Не подключено")
         }
     }
 }
@@ -171,14 +201,14 @@ struct ConnectionOverlay: View {
                 .multilineTextAlignment(.center)
             if !isBusy {
                 HStack(spacing: 10) {
-                    Button("Повторить") { model.connect() }
+                    Button(L("Повторить")) { model.connect() }
                         .buttonStyle(GlassKeyStyle(height: 46))
-                    Button("Выбрать ТВ") { model.showDevices = true }
+                    Button(L("Выбрать ТВ")) { model.showDevices = true }
                         .buttonStyle(GlassKeyStyle(glow: Neon.magenta, height: 46))
                 }
                 .font(.system(size: 16, weight: .semibold))
                 if model.current != nil {
-                    Button("Сопрячь заново") { model.startPairing() }
+                    Button(L("Сопрячь заново")) { model.startPairing() }
                         .font(.system(size: 14))
                         .foregroundStyle(Neon.cyan)
                 }
@@ -197,9 +227,9 @@ struct ConnectionOverlay: View {
 
     private var title: String {
         switch model.connection {
-        case .connecting, .pairing: return "Подключаюсь"
-        case .failed: return "Нет связи с ТВ"
-        default: return model.current == nil ? "Телевизор не выбран" : "Не подключено"
+        case .connecting, .pairing: return L("Подключаюсь")
+        case .failed: return L("Нет связи с ТВ")
+        default: return model.current == nil ? L("Телевизор не выбран") : L("Не подключено")
         }
     }
 
@@ -207,7 +237,7 @@ struct ConnectionOverlay: View {
         switch model.connection {
         case .connecting, .pairing: return model.current?.name ?? ""
         case .failed(let message): return message
-        default: return "Телефон и телевизор должны быть в одной Wi-Fi сети"
+        default: return L("Телефон и телевизор должны быть в одной Wi-Fi сети")
         }
     }
 }

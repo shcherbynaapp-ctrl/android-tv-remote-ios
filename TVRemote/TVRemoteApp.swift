@@ -3,6 +3,11 @@ import SwiftUI
 @main
 struct TVRemoteApp: App {
     @StateObject private var model = AppModel()
+
+    init() {
+        AppAnalytics.start()
+        ReviewPolicy.registerLaunch()
+    }
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some Scene {

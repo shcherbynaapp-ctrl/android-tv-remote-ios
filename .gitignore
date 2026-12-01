@@ -4,3 +4,4 @@ DerivedData/
 xcuserdata/
 *.xcuserstate
 *.xcscmblueprint
+TVRemote/GoogleService-Info.plist

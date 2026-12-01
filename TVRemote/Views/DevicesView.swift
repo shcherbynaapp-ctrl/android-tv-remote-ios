@@ -16,10 +16,10 @@ struct DevicesView: View {
                 VStack(alignment: .leading, spacing: 16) {
                     HStack {
                         VStack(alignment: .leading, spacing: 4) {
-                            Text("Телевизоры")
+                            Text(L("Телевизоры"))
                                 .font(.system(size: 30, weight: .bold, design: .rounded))
                                 .foregroundStyle(Neon.ink)
-                            Text("Ищу Android TV в вашей Wi-Fi сети")
+                            Text(L("Ищу Android TV в вашей Wi-Fi сети"))
                                 .font(.system(size: 14))
                                 .foregroundStyle(Neon.muted)
                         }
@@ -46,7 +46,7 @@ struct DevicesView: View {
                     }
 
                     if !discovery.devices.isEmpty {
-                        SectionLabel(text: "Найдены рядом")
+                        SectionLabel(text: L("Найдены рядом"))
                         ForEach(Array(discovery.devices.enumerated()), id: \.element.id) { index, tv in
                             DeviceRow(name: tv.name, detail: "Android TV", busy: resolving == tv.id) {
                                 connect(tv)
@@ -55,28 +55,28 @@ struct DevicesView: View {
                             .animation(.spring(response: 0.5, dampingFraction: 0.8).delay(Double(index) * 0.08), value: discovery.devices)
                         }
                     } else if discovery.isSearching {
-                        Text("Пока никого не нашёл. Убедитесь, что телевизор включён и подключён к той же сети.")
+                        Text(L("Пока никого не нашёл. Убедитесь, что телевизор включён и подключён к той же сети."))
                             .font(.system(size: 14))
                             .foregroundStyle(Neon.muted)
                     }
 
                     if !model.savedTVs.isEmpty {
-                        SectionLabel(text: "Сохранённые")
+                        SectionLabel(text: L("Сохранённые"))
                         ForEach(model.savedTVs) { tv in
                             DeviceRow(name: tv.name, detail: tv.host, busy: false, selected: tv.host == model.current?.host) {
                                 model.select(name: tv.name, host: tv.host)
                             }
                             .contextMenu {
                                 Button(role: .destructive) { model.forget(tv) } label: {
-                                    Label("Забыть", systemImage: "trash")
+                                    Label(L("Забыть"), systemImage: "trash")
                                 }
                             }
                         }
                     }
 
-                    SectionLabel(text: "Ввести IP вручную")
+                    SectionLabel(text: L("Ввести IP вручную"))
                     HStack(spacing: 8) {
-                        TextField("", text: $manualIP, prompt: Text("Например 192.168.1.34").foregroundColor(Neon.muted))
+                        TextField("", text: $manualIP, prompt: Text(L("Например 192.168.1.34")).foregroundColor(Neon.muted))
                             .keyboardType(.decimalPad)
                             .focused($ipFocused)
                             .font(.system(size: 16))
@@ -89,13 +89,13 @@ struct DevicesView: View {
                         Button("OK") {
                             let ip = manualIP.trimmingCharacters(in: .whitespaces)
                             guard !ip.isEmpty else { return }
-                            model.select(name: "Телевизор \(ip)", host: ip)
+                            model.select(name: String(format: L("Телевизор %@"), ip), host: ip)
                         }
                         .font(.system(size: 16, weight: .bold))
                         .buttonStyle(GlassKeyStyle(cornerRadius: 16, height: 50))
                         .frame(width: 64)
                     }
-                    Text("IP-адрес телевизора: Настройки → Сеть и Интернет → ваша Wi-Fi сеть.")
+                    Text(L("IP-адрес телевизора: Настройки → Сеть и Интернет → ваша Wi-Fi сеть."))
                         .font(.system(size: 12))
                         .foregroundStyle(Neon.muted)
                 }
@@ -118,7 +118,7 @@ struct DevicesView: View {
             if let host {
                 model.select(name: tv.name, host: host)
             } else {
-                withAnimation { errorText = "Не удалось получить адрес «\(tv.name)». Попробуйте ещё раз или введите IP." }
+                withAnimation { errorText = String(format: L("Не удалось получить адрес «%@». Попробуйте ещё раз или введите IP."), tv.name) }
             }
         }
     }

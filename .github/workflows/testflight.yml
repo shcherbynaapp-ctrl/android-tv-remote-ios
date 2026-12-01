@@ -8,6 +8,7 @@ name: TestFlight
 #   ASC_KEY_ID      - App Store Connect API key ID
 #   ASC_ISSUER_ID   - App Store Connect API issuer ID
 #   ASC_KEY_P8      - full text of the downloaded AuthKey_XXXX.p8 file (key with Admin access)
+#   GOOGLE_SERVICE_INFO_PLIST - optional, full text of GoogleService-Info.plist from Firebase
 
 on:
   workflow_dispatch:
@@ -21,6 +22,7 @@ jobs:
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
       ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
       ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      GOOGLE_SERVICE_INFO_PLIST: ${{ secrets.GOOGLE_SERVICE_INFO_PLIST }}
     steps:
       - uses: actions/checkout@v4
 
@@ -40,6 +42,20 @@ jobs:
           latest=$(ls -d /Applications/Xcode_*.app | grep -v beta | sort -V | tail -1)
           sudo xcode-select -s "$latest"
           xcodebuild -version
+
+      - name: Add Firebase config
+        run: |
+          if [ -n "$GOOGLE_SERVICE_INFO_PLIST" ]; then
+            if printf '%s' "$GOOGLE_SERVICE_INFO_PLIST" | grep -q "<plist"; then
+              printf '%s\n' "$GOOGLE_SERVICE_INFO_PLIST" > TVRemote/GoogleService-Info.plist
+            else
+              printf '%s' "$GOOGLE_SERVICE_INFO_PLIST" | base64 --decode > TVRemote/GoogleService-Info.plist
+            fi
+            plutil -lint TVRemote/GoogleService-Info.plist
+            echo "Firebase: on"
+          else
+            echo "Firebase: off (secret GOOGLE_SERVICE_INFO_PLIST is not set)"
+          fi
 
       - name: Write API key
         run: |

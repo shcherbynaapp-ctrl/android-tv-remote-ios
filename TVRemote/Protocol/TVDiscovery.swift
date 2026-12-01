@@ -36,7 +36,7 @@ final class TVDiscovery: ObservableObject {
                 case .ready: self?.isSearching = true
                 case .failed, .cancelled: self?.isSearching = false
                 case .waiting:
-                    self?.errorText = "Разрешите доступ к локальной сети: Настройки → Конфиденциальность → Локальная сеть"
+                    self?.errorText = L("Разрешите доступ к локальной сети: Настройки → Конфиденциальность → Локальная сеть")
                 default: break
                 }
             }

@@ -22,7 +22,7 @@ struct PairingView: View {
                     .frame(width: 40)
                 }
 
-                Text("Сопряжение")
+                Text(L("Сопряжение"))
                     .font(.system(size: 30, weight: .bold, design: .rounded))
                     .foregroundStyle(Neon.ink)
                 Text(subtitle)
@@ -65,7 +65,7 @@ struct PairingView: View {
                     .opacity(canType ? 1 : 0.4)
 
                     if case .failed = model.pairingStatus {
-                        Button("Попробовать снова") {
+                        Button(L("Попробовать снова")) {
                             code = ""
                             model.startPairing()
                         }
@@ -99,11 +99,11 @@ struct PairingView: View {
 
     private var subtitle: String {
         switch model.pairingStatus {
-        case .connecting: return "Связываюсь с телевизором…"
-        case .waitingForCode: return "Введите 6 символов, которые появились на экране телевизора"
-        case .verifying: return "Проверяю код…"
-        case .wrongCode: return "Код не подошёл. Проверьте символы и введите снова"
-        case .paired: return "Готово! Телефон запомнен телевизором"
+        case .connecting: return L("Связываюсь с телевизором…")
+        case .waitingForCode: return L("Введите 6 символов, которые появились на экране телевизора")
+        case .verifying: return L("Проверяю код…")
+        case .wrongCode: return L("Код не подошёл. Проверьте символы и введите снова")
+        case .paired: return L("Готово! Телефон запомнен телевизором")
         case .failed(let message): return message
         }
     }
@@ -176,7 +176,7 @@ struct TVGlyph: View {
             RoundedRectangle(cornerRadius: 12, style: .continuous)
                 .fill(LinearGradient(colors: [Color(red: 0.06, green: 0.06, blue: 0.13), Neon.base], startPoint: .top, endPoint: .bottom))
                 .overlay(
-                    Text(waiting ? "• • •" : "КОД")
+                    Text(waiting ? "• • •" : L("КОД"))
                         .font(.system(size: 24, weight: .bold, design: .rounded))
                         .tracking(4)
                         .foregroundStyle(.white)

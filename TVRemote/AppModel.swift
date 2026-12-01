@@ -117,6 +117,7 @@ final class AppModel: ObservableObject {
         case .connected:
             retryCount = 0
             withAnimation(.spring()) { connection = .connected }
+            AppAnalytics.log("tv_connected")
             Haptics.success(enabled: hapticsOn)
         case .needsPairing:
             startPairing()
@@ -145,6 +146,7 @@ final class AppModel: ObservableObject {
             withAnimation(.spring()) { self.pairingStatus = status }
             switch status {
             case .paired:
+                AppAnalytics.log("tv_paired")
                 Haptics.success(enabled: self.hapticsOn)
                 DispatchQueue.main.asyncAfter(deadline: .now() + 1.1) {
                     self.showPairing = false

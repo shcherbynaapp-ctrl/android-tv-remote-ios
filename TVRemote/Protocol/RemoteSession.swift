@@ -56,7 +56,7 @@ final class RemoteSession {
 
     func start() {
         guard let id = ClientIdentity.shared else {
-            onStatus?(.disconnected("Не найден сертификат приложения"))
+            onStatus?(.disconnected(L("Не найден сертификат приложения")))
             return
         }
         stopped = false
@@ -167,12 +167,12 @@ final class RemoteSession {
         if !configured {
             // The TV refuses unknown certificates during/right after the TLS handshake.
             if let nwError = error as? NWError, case .posix = nwError {
-                onStatus?(.disconnected("Телевизор недоступен. Он включён и в той же Wi-Fi сети?"))
+                onStatus?(.disconnected(L("Телевизор недоступен. Он включён и в той же Wi-Fi сети?")))
             } else {
                 onStatus?(.needsPairing)
             }
         } else {
-            onStatus?(.disconnected("Соединение потеряно"))
+            onStatus?(.disconnected(L("Соединение потеряно")))
         }
     }
 
