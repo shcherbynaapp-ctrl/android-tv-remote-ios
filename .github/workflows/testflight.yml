@@ -79,6 +79,19 @@ jobs:
             CURRENT_PROJECT_VERSION="${{ github.run_number }}" \
             | grep -vE "^\s*$" | tail -n 120
 
+      - name: Ad-hoc sign archive contents (export re-signs them for distribution)
+        run: |
+          app=$(ls -d "$RUNNER_TEMP"/TVRemote.xcarchive/Products/Applications/*.app)
+          if [ -d "$app/Frameworks" ]; then
+            find "$app/Frameworks" -maxdepth 1 \( -name "*.framework" -o -name "*.dylib" \) -print0 |
+              while IFS= read -r -d '' fw; do
+                echo "signing $(basename "$fw")"
+                codesign --force --sign - --timestamp=none "$fw"
+              done
+          fi
+          codesign --force --sign - --timestamp=none "$app"
+          codesign --verify --deep --strict "$app" && echo "archive signature OK"
+
       - name: Show app names
         run: |
           plist=$(ls -d "$RUNNER_TEMP"/TVRemote.xcarchive/Products/Applications/*.app)/Info.plist
