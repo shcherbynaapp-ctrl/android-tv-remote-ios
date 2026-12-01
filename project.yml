@@ -15,7 +15,6 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.mi.tvremote
         INFOPLIST_FILE: Config/Info.plist
         GENERATE_INFOPLIST_FILE: YES
-        INFOPLIST_KEY_CFBundleDisplayName: "Neon Remote"
         DEVELOPMENT_TEAM: K2D223J9QH
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES

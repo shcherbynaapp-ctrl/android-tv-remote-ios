@@ -2,6 +2,10 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>CFBundleName</key>
+	<string>Mi Remote: Smart TV Control</string>
+	<key>CFBundleDisplayName</key>
+	<string>Mi Remote: Smart TV Control</string>
 	<key>NSLocalNetworkUsageDescription</key>
 	<string>Приложению нужен доступ к локальной сети, чтобы найти ваш телевизор и управлять им.</string>
 	<key>NSBonjourServices</key>
