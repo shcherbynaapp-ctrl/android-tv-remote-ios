@@ -11,8 +11,6 @@ name: Firebase app
 #   FIREBASE_PROJECT_ID      - defaults to the project of the service account
 
 on:
-  push:
-    branches: [feature/firebase-auto-config]  # temporary: verify before merge
   workflow_dispatch:
     inputs:
       bundle_id:
