@@ -1,0 +1,38 @@
+name: App Store texts
+
+# Uploads the store texts from appstore/locales.json to App Store Connect for
+# every language at once: Promotional Text, Description, Keywords, Support URL,
+# Marketing URL, and (in App Information) Name, Subtitle, Privacy Policy URL.
+# Existing languages are updated, nothing is deleted. Screenshots are not
+# touched: languages without their own screenshots show the primary ones.
+#
+# Uses the same secrets as TestFlight: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8.
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Only these languages (comma-separated, e.g. Dutch,pl). Empty = all"
+        required: false
+        default: ""
+      skip_app_info:
+        description: "Do not touch Name / Subtitle"
+        type: boolean
+        default: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      BUNDLE_ID: com.mi.tvremote
+      ONLY: ${{ inputs.only }}
+      SKIP_APP_INFO: ${{ inputs.skip_app_info && '1' || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet "pyjwt[crypto]"
+      - name: Upload texts
+        run: python3 .github/scripts/asc_localize.py

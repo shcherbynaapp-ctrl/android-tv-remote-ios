@@ -1,0 +1,412 @@
+{
+ "name": "Mi Remote: Smart TV Control",
+ "supportUrl": "https://shcherbynaapp-ctrl.github.io/xiaomi-tv-remote-ios/support/",
+ "marketingUrl": "https://shcherbynaapp-ctrl.github.io/xiaomi-tv-remote-ios/",
+ "privacyPolicyUrl": "https://shcherbynaapp-ctrl.github.io/xiaomi-tv-remote-ios/privacy/",
+ "locales": [
+  {
+   "language": "English (U.K.)",
+   "codes": [
+    "en-GB"
+   ],
+   "subtitle": "Wi-Fi Clicker for Android TV",
+   "keywords": "telly,television,google,universal,trackpad,mouse,zapper,dpad,volume,channel,mibox,stick,free,app",
+   "promotionalText": "Control your Android TV from iPhone: neon D-pad, touchpad, keyboard and one-tap apps. Free, no ads, no subscriptions. Just pair once with the code on your telly.",
+   "description": "Turn your iPhone into a beautiful remote for your telly: Xiaomi and other Android TV / Google TV devices.\n\n• Finds your telly automatically on your Wi-Fi\n• One-time pairing with the code shown on the TV\n• D-pad, OK, Back, Home, Menu, Power, Volume, Mute, Channels\n• Touchpad with adjustable sensitivity: swipe to navigate, tap for OK\n• Keyboard: type searches in YouTube and other apps from your phone\n• Launch YouTube, Netflix, Prime Video and more in one tap\n• Media keys, number pad, haptic feedback\n• Multiple TVs, dark neon design with smooth animations\n• Free: no ads, no subscriptions\n\nWorks over your local Wi-Fi. Your iPhone and TV must be on the same network.\nThis app is not affiliated with Xiaomi or Google."
+  },
+  {
+   "language": "English (Australia)",
+   "codes": [
+    "en-AU"
+   ],
+   "subtitle": "Free Android TV Controller",
+   "keywords": "telly,television,google,touchpad,keyboard,wifi,universal,mouse,dpad,volume,mute,mibox,stick,box",
+   "promotionalText": "Control your Android TV from iPhone: neon D-pad, touchpad, keyboard and one-tap apps. Free with no ads or subscriptions. Pair once with the code on your TV.",
+   "description": "Turn your iPhone into a beautiful remote for Xiaomi and other Android TV / Google TV devices.\n\n• Automatic TV discovery on your Wi-Fi\n• One-time pairing with the code shown on the TV\n• D-pad, OK, Back, Home, Menu, Power, Volume, Mute, Channels\n• Touchpad with adjustable sensitivity: swipe to navigate, tap for OK\n• Keyboard: type searches in YouTube and other apps from your phone\n• Launch YouTube, Netflix, Prime Video and more in one tap\n• Media keys, number pad, haptic feedback\n• Multiple TVs, dark neon design with smooth animations\n• Free: no ads, no subscriptions\n\nWorks over your local Wi-Fi. Your iPhone and TV must be on the same network.\nThis app is not affiliated with Xiaomi or Google."
+  },
+  {
+   "language": "English (Canada)",
+   "codes": [
+    "en-CA"
+   ],
+   "subtitle": "Android & Google TV Controller",
+   "keywords": "television,touchpad,keyboard,trackpad,wifi,universal,mouse,dpad,volume,mibox,stick,box,free,app",
+   "promotionalText": "Control your Android TV from iPhone: neon D-pad, touchpad, keyboard and one-tap apps. Free, no ads, no subscriptions. Pair once with the code on your TV.",
+   "description": "Turn your iPhone into a beautiful remote for Xiaomi and other Android TV / Google TV devices.\n\n• Automatic TV discovery on your Wi-Fi\n• One-time pairing with the code shown on the TV\n• D-pad, OK, Back, Home, Menu, Power, Volume, Mute, Channels\n• Touchpad with adjustable sensitivity: swipe to navigate, tap for OK\n• Keyboard: type searches in YouTube and other apps from your phone\n• Launch YouTube, Netflix, Prime Video and more in one tap\n• Media keys, number pad, haptic feedback\n• Multiple TVs, dark neon design with smooth animations\n• Free: no ads, no subscriptions\n\nWorks over your local Wi-Fi. Your iPhone and TV must be on the same network.\nThis app is not affiliated with Xiaomi or Google."
+  },
+  {
+   "language": "French (Canada)",
+   "codes": [
+    "fr-CA"
+   ],
+   "subtitle": "Télécommande Android/Google TV",
+   "keywords": "télé,téléviseur,pavé,tactile,clavier,manette,boîtier,gratuit,universelle,souris,chaîne,décodeur",
+   "promotionalText": "Contrôlez votre Android TV depuis l'iPhone : croix néon, pavé tactile, clavier et applis en un geste. Gratuit, sans pub ni abonnement. Appairage unique avec le code.",
+   "description": "Transformez votre iPhone en une superbe télécommande pour Xiaomi et les autres téléviseurs Android TV / Google TV.\n\n• Détection automatique du téléviseur sur votre Wi-Fi\n• Appairage unique avec le code affiché sur la télé\n• Croix directionnelle, OK, Retour, Accueil, Menu, Marche, Volume, Sourdine, Chaînes\n• Pavé tactile à sensibilité réglable : glissez pour naviguer, touchez pour OK\n• Clavier : tapez vos recherches YouTube et autres depuis le téléphone\n• Ouvrez YouTube, Netflix, Prime Video et plus d'un geste\n• Touches multimédia, pavé numérique, retour haptique\n• Plusieurs téléviseurs, design néon sombre et animations fluides\n• Gratuit : sans publicité ni abonnement\n\nFonctionne via votre Wi-Fi local. L'iPhone et la télé doivent être sur le même réseau.\nCette app n'est pas affiliée à Xiaomi ni à Google."
+  },
+  {
+   "language": "Portuguese (Portugal)",
+   "codes": [
+    "pt-PT"
+   ],
+   "subtitle": "Comando para Android/Google TV",
+   "keywords": "televisão,televisor,touchpad,teclado,box,gratuito,wifi,universal,rato,canais,volume,mibox,stick",
+   "promotionalText": "Controle a sua Android TV a partir do iPhone: direcional néon, touchpad, teclado e apps com um toque. Grátis, sem anúncios nem subscrições. Emparelhe uma vez.",
+   "description": "Transforme o seu iPhone num comando bonito para Xiaomi e outras TVs Android TV / Google TV.\n\n• Deteção automática da TV na sua rede Wi-Fi\n• Emparelhamento único com o código mostrado na TV\n• Direcional, OK, Voltar, Início, Menu, Ligar, Volume, Sem som, Canais\n• Touchpad com sensibilidade ajustável: deslize para navegar, toque para OK\n• Teclado: escreva pesquisas no YouTube e noutras apps a partir do telemóvel\n• Abra YouTube, Netflix, Prime Video e mais com um toque\n• Teclas multimédia, teclado numérico, resposta háptica\n• Várias TVs, design néon escuro com animações suaves\n• Grátis: sem anúncios nem subscrições\n\nFunciona através da sua rede Wi-Fi local. O iPhone e a TV têm de estar na mesma rede.\nEsta app não está associada à Xiaomi nem à Google."
+  },
+  {
+   "language": "Dutch",
+   "codes": [
+    "nl-NL"
+   ],
+   "subtitle": "Afstandsbediening Android TV",
+   "keywords": "televisie,google,touchpad,toetsenbord,wifi,universeel,muis,zender,volume,gratis,mibox,box,stick",
+   "promotionalText": "Bedien je Android TV met je iPhone: neon D-pad, touchpad, toetsenbord en apps met één tik. Gratis, zonder advertenties of abonnement. Eén keer koppelen met de code.",
+   "description": "Maak van je iPhone een prachtige afstandsbediening voor Xiaomi en andere Android TV / Google TV-apparaten.\n\n• Vindt je tv automatisch op je wifi\n• Eenmalig koppelen met de code op de tv\n• D-pad, OK, Terug, Home, Menu, Aan/uit, Volume, Dempen, Zenders\n• Touchpad met instelbare gevoeligheid: veeg om te navigeren, tik voor OK\n• Toetsenbord: typ zoekopdrachten in YouTube en andere apps vanaf je telefoon\n• Open YouTube, Netflix, Prime Video en meer met één tik\n• Mediatoetsen, numeriek toetsenblok, haptische feedback\n• Meerdere tv's, donker neon-ontwerp met vloeiende animaties\n• Gratis: geen advertenties, geen abonnementen\n\nWerkt via je lokale wifi. Je iPhone en tv moeten op hetzelfde netwerk zitten.\nDeze app is niet verbonden aan Xiaomi of Google."
+  },
+  {
+   "language": "Polish",
+   "codes": [
+    "pl"
+   ],
+   "subtitle": "Pilot do Android i Google TV",
+   "keywords": "telewizor,telewizja,touchpad,klawiatura,wifi,uniwersalny,mysz,kanały,głośność,darmowy,mibox,box",
+   "promotionalText": "Steruj Android TV z iPhone'a: neonowy D-pad, touchpad, klawiatura i aplikacje jednym dotknięciem. Za darmo, bez reklam i subskrypcji. Sparuj raz kodem z TV.",
+   "description": "Zamień iPhone'a w piękny pilot do telewizorów Xiaomi i innych urządzeń z Android TV / Google TV.\n\n• Automatyczne wyszukiwanie telewizora w sieci Wi-Fi\n• Jednorazowe parowanie kodem wyświetlonym na TV\n• D-pad, OK, Wstecz, Home, Menu, Zasilanie, Głośność, Wycisz, Kanały\n• Touchpad z regulowaną czułością: przesuń, by nawigować, stuknij, by zatwierdzić\n• Klawiatura: wpisuj wyszukiwania w YouTube i innych aplikacjach z telefonu\n• Otwieraj YouTube, Netflix, Prime Video i inne jednym dotknięciem\n• Przyciski multimediów, klawiatura numeryczna, wibracje\n• Wiele telewizorów, ciemny neonowy design i płynne animacje\n• Za darmo: bez reklam i subskrypcji\n\nDziała przez lokalną sieć Wi-Fi. iPhone i telewizor muszą być w tej samej sieci.\nTa aplikacja nie jest powiązana z Xiaomi ani Google."
+  },
+  {
+   "language": "Swedish",
+   "codes": [
+    "sv"
+   ],
+   "subtitle": "Fjärrkontroll för Android TV",
+   "keywords": "fjärr,teve,google,pekplatta,tangentbord,wifi,universal,mus,kanal,volym,gratis,mibox,box,iphone",
+   "promotionalText": "Styr din Android TV med iPhone: neon-styrkors, pekplatta, tangentbord och appar med ett tryck. Gratis, utan annonser och prenumeration. Parkoppla en gång med koden.",
+   "description": "Gör din iPhone till en snygg fjärrkontroll för Xiaomi och andra Android TV / Google TV-enheter.\n\n• Hittar tv:n automatiskt på ditt wifi\n• Parkoppling en gång med koden som visas på tv:n\n• Styrkors, OK, Tillbaka, Hem, Meny, Av/på, Volym, Ljud av, Kanaler\n• Pekplatta med justerbar känslighet: svep för att navigera, tryck för OK\n• Tangentbord: skriv sökningar i YouTube och andra appar från telefonen\n• Öppna YouTube, Netflix, Prime Video med mera med ett tryck\n• Medieknappar, sifferknappar, haptisk feedback\n• Flera tv-apparater, mörk neondesign med mjuka animationer\n• Gratis: inga annonser, inga prenumerationer\n\nFungerar via ditt lokala wifi. iPhone och tv måste vara i samma nätverk.\nAppen är inte ansluten till Xiaomi eller Google."
+  },
+  {
+   "language": "Danish",
+   "codes": [
+    "da"
+   ],
+   "subtitle": "Fjernbetjening til Android TV",
+   "keywords": "fjernsyn,google,touchpad,tastatur,wifi,universal,mus,kanal,lydstyrke,gratis,mibox,box,iphone,styring",
+   "promotionalText": "Styr dit Android TV med iPhone: neon-retningsknapper, touchpad, tastatur og apps med ét tryk. Gratis uden reklamer og abonnement. Par én gang med koden på tv'et.",
+   "description": "Gør din iPhone til en flot fjernbetjening til Xiaomi og andre Android TV / Google TV-enheder.\n\n• Finder automatisk tv'et på dit wifi\n• Parring én gang med koden, der vises på tv'et\n• Retningsknapper, OK, Tilbage, Hjem, Menu, Tænd/sluk, Lydstyrke, Lyd fra, Kanaler\n• Touchpad med justerbar følsomhed: swipe for at navigere, tryk for OK\n• Tastatur: skriv søgninger i YouTube og andre apps fra telefonen\n• Åbn YouTube, Netflix, Prime Video og mere med ét tryk\n• Medieknapper, taltastatur, haptisk feedback\n• Flere tv, mørkt neondesign med glidende animationer\n• Gratis: ingen reklamer, ingen abonnementer\n\nVirker via dit lokale wifi. iPhone og tv skal være på samme netværk.\nDenne app er ikke tilknyttet Xiaomi eller Google."
+  },
+  {
+   "language": "Norwegian",
+   "codes": [
+    "no"
+   ],
+   "subtitle": "Fjernkontroll for Android TV",
+   "keywords": "fjernsyn,google,styreflate,tastatur,wifi,universal,mus,kanal,volum,gratis,mibox,box,iphone,styring",
+   "promotionalText": "Styr Android TV med iPhone: neon-styrekors, styreflate, tastatur og apper med ett trykk. Gratis, uten reklame og abonnement. Koble til én gang med koden på TV-en.",
+   "description": "Gjør iPhone om til en flott fjernkontroll for Xiaomi og andre Android TV / Google TV-enheter.\n\n• Finner TV-en automatisk på Wi-Fi-nettet ditt\n• Sammenkobling én gang med koden som vises på TV-en\n• Styrekors, OK, Tilbake, Hjem, Meny, Av/på, Volum, Lyd av, Kanaler\n• Styreflate med justerbar følsomhet: sveip for å navigere, trykk for OK\n• Tastatur: skriv søk i YouTube og andre apper fra telefonen\n• Åpne YouTube, Netflix, Prime Video og mer med ett trykk\n• Medieknapper, talltastatur, haptisk tilbakemelding\n• Flere TV-er, mørkt neondesign med myke animasjoner\n• Gratis: ingen reklame, ingen abonnement\n\nFungerer via ditt lokale Wi-Fi. iPhone og TV må være på samme nettverk.\nDenne appen er ikke tilknyttet Xiaomi eller Google."
+  },
+  {
+   "language": "Finnish",
+   "codes": [
+    "fi"
+   ],
+   "subtitle": "Kaukosäädin Android TV:lle",
+   "keywords": "kauko,televisio,telkkari,google,kosketuslevy,näppäimistö,wifi,hiiri,kanava,ilmainen,mibox,box,iphone",
+   "promotionalText": "Ohjaa Android TV:tä iPhonella: neon-suuntanäppäimet, kosketuslevy, näppäimistö ja sovellukset yhdellä napautuksella. Ilmainen, ei mainoksia eikä tilausta.",
+   "description": "Muuta iPhone tyylikkääksi kaukosäätimeksi Xiaomi- ja muille Android TV / Google TV -laitteille.\n\n• Löytää television automaattisesti Wi-Fi-verkosta\n• Yhdistäminen kerran television näyttämällä koodilla\n• Suuntanäppäimet, OK, Takaisin, Koti, Valikko, Virta, Äänenvoimakkuus, Mykistys, Kanavat\n• Kosketuslevy säädettävällä herkkyydellä: pyyhkäise liikkuaksesi, napauta OK\n• Näppäimistö: kirjoita haut YouTubeen ja muihin sovelluksiin puhelimella\n• Avaa YouTube, Netflix, Prime Video ja muita yhdellä napautuksella\n• Medianäppäimet, numeronäppäimistö, haptinen palaute\n• Useita televisioita, tumma neon-ulkoasu ja sulavat animaatiot\n• Ilmainen: ei mainoksia, ei tilauksia\n\nToimii paikallisen Wi-Fi-verkon kautta. iPhonen ja television on oltava samassa verkossa.\nTämä sovellus ei ole yhteydessä Xiaomiin tai Googleen."
+  },
+  {
+   "language": "Czech",
+   "codes": [
+    "cs"
+   ],
+   "subtitle": "Dálkový ovladač Android TV",
+   "keywords": "google,televize,televizor,touchpad,klávesnice,wifi,univerzální,myš,kanály,hlasitost,zdarma,mibox",
+   "promotionalText": "Ovládejte Android TV z iPhonu: neonový D-pad, touchpad, klávesnice a aplikace jedním klepnutím. Zdarma, bez reklam a předplatného. Spárujte jednou kódem z TV.",
+   "description": "Proměňte iPhone v krásný dálkový ovladač pro Xiaomi a další zařízení s Android TV / Google TV.\n\n• Automatické vyhledání televize ve vaší Wi-Fi\n• Jednorázové spárování kódem zobrazeným na TV\n• D-pad, OK, Zpět, Domů, Menu, Napájení, Hlasitost, Ztlumit, Kanály\n• Touchpad s nastavitelnou citlivostí: přejetím se pohybujete, klepnutím potvrdíte\n• Klávesnice: pište vyhledávání v YouTube a dalších aplikacích z telefonu\n• Otevřete YouTube, Netflix, Prime Video a další jedním klepnutím\n• Multimediální tlačítka, číselník, haptická odezva\n• Více televizí, tmavý neonový design s plynulými animacemi\n• Zdarma: žádné reklamy, žádné předplatné\n\nFunguje přes vaši místní Wi-Fi. iPhone a televize musí být ve stejné síti.\nTato aplikace není spojena se společnostmi Xiaomi ani Google."
+  },
+  {
+   "language": "Romanian",
+   "codes": [
+    "ro"
+   ],
+   "subtitle": "Telecomandă pentru Android TV",
+   "keywords": "televizor,google,touchpad,tastatură,wifi,universală,mouse,canale,volum,gratuit,mibox,box,iphone",
+   "promotionalText": "Controlează Android TV de pe iPhone: D-pad neon, touchpad, tastatură și aplicații dintr-o atingere. Gratuit, fără reclame sau abonamente. Asociezi o dată cu codul.",
+   "description": "Transformă iPhone-ul într-o telecomandă elegantă pentru Xiaomi și alte dispozitive Android TV / Google TV.\n\n• Găsește automat televizorul în rețeaua Wi-Fi\n• Asociere o singură dată cu codul afișat pe TV\n• D-pad, OK, Înapoi, Acasă, Meniu, Pornire, Volum, Fără sunet, Canale\n• Touchpad cu sensibilitate reglabilă: glisează pentru navigare, atinge pentru OK\n• Tastatură: scrie căutări în YouTube și alte aplicații de pe telefon\n• Deschide YouTube, Netflix, Prime Video și altele dintr-o atingere\n• Butoane media, tastatură numerică, feedback haptic\n• Mai multe televizoare, design neon întunecat cu animații fluide\n• Gratuit: fără reclame, fără abonamente\n\nFuncționează prin rețeaua Wi-Fi locală. iPhone-ul și televizorul trebuie să fie în aceeași rețea.\nAceastă aplicație nu este afiliată cu Xiaomi sau Google."
+  },
+  {
+   "language": "Hungarian",
+   "codes": [
+    "hu"
+   ],
+   "subtitle": "Távirányító Android TV-hez",
+   "keywords": "tévé,televízió,google,touchpad,billentyűzet,wifi,univerzális,egér,csatorna,hangerő,ingyenes,mibox",
+   "promotionalText": "Irányítsd Android TV-det iPhone-ról: neon D-pad, touchpad, billentyűzet és appok egy érintéssel. Ingyenes, reklám és előfizetés nélkül. Egyszer párosítsd kóddal.",
+   "description": "Varázsold iPhone-odat gyönyörű távirányítóvá Xiaomi és más Android TV / Google TV eszközökhöz.\n\n• Automatikusan megtalálja a tévét a Wi-Fi hálózaton\n• Egyszeri párosítás a tévén megjelenő kóddal\n• D-pad, OK, Vissza, Főoldal, Menü, Be/Ki, Hangerő, Némítás, Csatornák\n• Állítható érzékenységű touchpad: csúsztass a navigáláshoz, koppints az OK-hoz\n• Billentyűzet: írd be a kereséseket a YouTube-ba és más appokba a telefonról\n• YouTube, Netflix, Prime Video és más appok egy érintéssel\n• Médiagombok, számbillentyűzet, haptikus visszajelzés\n• Több tévé, sötét neon dizájn sima animációkkal\n• Ingyenes: nincs reklám, nincs előfizetés\n\nA helyi Wi-Fi hálózaton keresztül működik. Az iPhone-nak és a tévének ugyanazon a hálózaton kell lennie.\nAz alkalmazás nem áll kapcsolatban a Xiaomival vagy a Google-lel."
+  },
+  {
+   "language": "Greek",
+   "codes": [
+    "el"
+   ],
+   "subtitle": "Τηλεχειριστήριο για Android TV",
+   "keywords": "τηλεόραση,google,touchpad,πληκτρολόγιο,wifi,universal,ποντίκι,κανάλια,ένταση,δωρεάν,mibox,box",
+   "promotionalText": "Ελέγξτε το Android TV από το iPhone: νέον D-pad, touchpad, πληκτρολόγιο και εφαρμογές με ένα άγγιγμα. Δωρεάν, χωρίς διαφημίσεις και συνδρομές.",
+   "description": "Μετατρέψτε το iPhone σας σε ένα όμορφο τηλεχειριστήριο για Xiaomi και άλλες συσκευές Android TV / Google TV.\n\n• Αυτόματος εντοπισμός της τηλεόρασης στο Wi-Fi σας\n• Σύζευξη μία φορά με τον κωδικό που εμφανίζεται στην τηλεόραση\n• D-pad, OK, Πίσω, Αρχική, Μενού, Ενεργοποίηση, Ένταση, Σίγαση, Κανάλια\n• Touchpad με ρυθμιζόμενη ευαισθησία: σύρετε για πλοήγηση, πατήστε για OK\n• Πληκτρολόγιο: γράψτε αναζητήσεις στο YouTube και σε άλλες εφαρμογές από το κινητό\n• Ανοίξτε YouTube, Netflix, Prime Video και άλλα με ένα άγγιγμα\n• Πλήκτρα πολυμέσων, αριθμητικό πληκτρολόγιο, απτική απόκριση\n• Πολλές τηλεοράσεις, σκούρο νέον design με ομαλά animations\n• Δωρεάν: χωρίς διαφημίσεις, χωρίς συνδρομές\n\nΛειτουργεί μέσω του τοπικού σας Wi-Fi. Το iPhone και η τηλεόραση πρέπει να είναι στο ίδιο δίκτυο.\nΗ εφαρμογή δεν σχετίζεται με τη Xiaomi ή την Google."
+  },
+  {
+   "language": "Korean",
+   "codes": [
+    "ko"
+   ],
+   "subtitle": "안드로이드·구글 TV 리모컨",
+   "keywords": "티비,텔레비전,터치패드,키보드,와이파이,무료,셋톱박스,미박스,채널,볼륨,스마트티비,티비리모컨,만능리모컨",
+   "promotionalText": "iPhone으로 Android TV를 조작하세요: 네온 방향키, 터치패드, 키보드, 원탭 앱 실행. 광고와 구독 없이 무료. TV에 표시된 코드로 한 번만 페어링하면 끝.",
+   "description": "iPhone을 Xiaomi 및 기타 Android TV / Google TV 기기를 위한 멋진 리모컨으로 바꿔 보세요.\n\n• Wi-Fi에서 TV를 자동으로 찾기\n• TV에 표시된 코드로 한 번만 페어링\n• 방향키, OK, 뒤로, 홈, 메뉴, 전원, 볼륨, 음소거, 채널\n• 감도 조절 터치패드: 스와이프로 이동, 탭으로 OK\n• 키보드: YouTube 등 앱의 검색어를 휴대폰으로 입력\n• YouTube, Netflix, Prime Video 등을 원탭으로 실행\n• 미디어 키, 숫자 패드, 햅틱 피드백\n• 여러 대의 TV 지원, 부드러운 애니메이션의 다크 네온 디자인\n• 무료: 광고 없음, 구독 없음\n\n로컬 Wi-Fi로 작동합니다. iPhone과 TV가 같은 네트워크에 연결되어 있어야 합니다.\n이 앱은 Xiaomi 또는 Google과 관련이 없습니다."
+  },
+  {
+   "language": "Chinese (Simplified)",
+   "codes": [
+    "zh-Hans"
+   ],
+   "subtitle": "安卓电视和谷歌TV遥控器",
+   "keywords": "遥控,电视,安卓电视,谷歌,触控板,键盘,机顶盒,盒子,免费,无线,手机遥控,万能遥控器,电视盒子,频道,音量",
+   "promotionalText": "用 iPhone 控制 Android TV：霓虹方向键、触控板、键盘，一键打开应用。免费，无广告，无订阅。只需用电视上的代码配对一次。",
+   "description": "把你的 iPhone 变成小米及其他 Android TV / Google TV 设备的精美遥控器。\n\n• 自动发现同一 Wi-Fi 下的电视\n• 使用电视上显示的代码，只需配对一次\n• 方向键、确定、返回、主页、菜单、电源、音量、静音、频道\n• 灵敏度可调的触控板：滑动导航，轻点确定\n• 键盘：用手机在 YouTube 等应用中输入搜索\n• 一键打开 YouTube、Netflix、Prime Video 等\n• 媒体键、数字键盘、触感反馈\n• 支持多台电视，深色霓虹设计，动画流畅\n• 免费：无广告，无订阅\n\n通过本地 Wi-Fi 工作。iPhone 和电视必须连接同一网络。\n本应用与小米 (Xiaomi) 或 Google 无关联。"
+  },
+  {
+   "language": "Chinese (Traditional)",
+   "codes": [
+    "zh-Hant"
+   ],
+   "subtitle": "Android 與 Google TV 遙控器",
+   "keywords": "遙控,電視,安卓,谷歌,觸控板,鍵盤,機上盒,盒子,免費,無線,手機遙控,萬用遙控器,電視盒,頻道,音量",
+   "promotionalText": "用 iPhone 控制 Android TV：霓虹方向鍵、觸控板、鍵盤，一鍵開啟 App。免費，無廣告，無訂閱。只需用電視上的代碼配對一次。",
+   "description": "將你的 iPhone 變成小米及其他 Android TV / Google TV 裝置的精美遙控器。\n\n• 自動偵測同一 Wi-Fi 下的電視\n• 使用電視上顯示的代碼，只需配對一次\n• 方向鍵、確定、返回、主畫面、選單、電源、音量、靜音、頻道\n• 靈敏度可調的觸控板：滑動導覽，輕點確定\n• 鍵盤：用手機在 YouTube 等 App 中輸入搜尋\n• 一鍵開啟 YouTube、Netflix、Prime Video 等\n• 媒體鍵、數字鍵盤、觸覺回饋\n• 支援多台電視，深色霓虹設計，動畫流暢\n• 免費：無廣告，無訂閱\n\n透過本地 Wi-Fi 運作。iPhone 與電視必須連接同一網路。\n本 App 與小米 (Xiaomi) 或 Google 無關聯。"
+  },
+  {
+   "language": "Vietnamese",
+   "codes": [
+    "vi"
+   ],
+   "subtitle": "Điều khiển Android & Google TV",
+   "keywords": "tivi,truyền hình,touchpad,bàn phím,wifi,miễn phí,mibox,box,đầu thu,kênh,âm lượng,iphone,google",
+   "promotionalText": "Điều khiển Android TV bằng iPhone: D-pad neon, bàn di chuột, bàn phím và mở ứng dụng chỉ một chạm. Miễn phí, không quảng cáo, không đăng ký. Ghép đôi một lần.",
+   "description": "Biến iPhone thành chiếc điều khiển đẹp mắt cho Xiaomi và các thiết bị Android TV / Google TV khác.\n\n• Tự động tìm tivi trong mạng Wi-Fi của bạn\n• Ghép đôi một lần bằng mã hiển thị trên tivi\n• D-pad, OK, Quay lại, Trang chủ, Menu, Nguồn, Âm lượng, Tắt tiếng, Kênh\n• Bàn di chuột chỉnh được độ nhạy: vuốt để di chuyển, chạm để OK\n• Bàn phím: gõ tìm kiếm trên YouTube và ứng dụng khác từ điện thoại\n• Mở YouTube, Netflix, Prime Video và hơn thế chỉ với một chạm\n• Phím media, bàn phím số, phản hồi rung\n• Nhiều tivi, thiết kế neon tối với hiệu ứng mượt mà\n• Miễn phí: không quảng cáo, không đăng ký\n\nHoạt động qua Wi-Fi nội bộ. iPhone và tivi phải cùng một mạng.\nỨng dụng này không liên kết với Xiaomi hay Google."
+  },
+  {
+   "language": "Thai",
+   "codes": [
+    "th"
+   ],
+   "subtitle": "รีโมทสำหรับ Android TV",
+   "keywords": "ทีวี,โทรทัศน์,แอนดรอยด์,กูเกิล,ทัชแพด,คีย์บอร์ด,ไวไฟ,ฟรี,กล่องทีวี,mibox,รีโมททีวี,ช่อง,เสียง",
+   "promotionalText": "ควบคุม Android TV ด้วย iPhone: ปุ่มทิศทางนีออน ทัชแพด คีย์บอร์ด และเปิดแอปได้ในแตะเดียว ใช้ฟรี ไม่มีโฆษณาและไม่ต้องสมัครสมาชิก จับคู่ครั้งเดียวด้วยรหัสบนทีวี",
+   "description": "เปลี่ยน iPhone ให้เป็นรีโมทสวยงามสำหรับ Xiaomi และอุปกรณ์ Android TV / Google TV อื่น ๆ\n\n• ค้นหาทีวีในเครือข่าย Wi-Fi ให้อัตโนมัติ\n• จับคู่เพียงครั้งเดียวด้วยรหัสที่แสดงบนทีวี\n• ปุ่มทิศทาง, OK, ย้อนกลับ, หน้าหลัก, เมนู, เปิด/ปิด, เสียง, ปิดเสียง, ช่อง\n• ทัชแพดปรับความไวได้: ปัดเพื่อเลื่อน แตะเพื่อ OK\n• คีย์บอร์ด: พิมพ์ค้นหาใน YouTube และแอปอื่นจากโทรศัพท์\n• เปิด YouTube, Netflix, Prime Video และอื่น ๆ ได้ในแตะเดียว\n• ปุ่มมีเดีย แป้นตัวเลข การสั่นตอบสนอง\n• รองรับหลายทีวี ดีไซน์นีออนโทนมืดพร้อมแอนิเมชันลื่นไหล\n• ฟรี: ไม่มีโฆษณา ไม่มีการสมัครสมาชิก\n\nทำงานผ่าน Wi-Fi ในบ้าน iPhone และทีวีต้องอยู่ในเครือข่ายเดียวกัน\nแอปนี้ไม่มีส่วนเกี่ยวข้องกับ Xiaomi หรือ Google"
+  },
+  {
+   "language": "Indonesian",
+   "codes": [
+    "id"
+   ],
+   "subtitle": "Remot Android TV & Google TV",
+   "keywords": "remot,televisi,tivi,touchpad,keyboard,wifi,gratis,universal,mibox,box,stb,saluran,volume,iphone",
+   "promotionalText": "Kendalikan Android TV dari iPhone: D-pad neon, touchpad, keyboard, dan aplikasi sekali ketuk. Gratis, tanpa iklan dan langganan. Pasangkan sekali dengan kode di TV.",
+   "description": "Ubah iPhone menjadi remot cantik untuk Xiaomi dan perangkat Android TV / Google TV lainnya.\n\n• Menemukan TV secara otomatis di Wi-Fi Anda\n• Pemasangan sekali saja dengan kode yang tampil di TV\n• D-pad, OK, Kembali, Beranda, Menu, Daya, Volume, Bisu, Saluran\n• Touchpad dengan sensitivitas yang bisa diatur: geser untuk navigasi, ketuk untuk OK\n• Keyboard: ketik pencarian di YouTube dan aplikasi lain dari ponsel\n• Buka YouTube, Netflix, Prime Video, dan lainnya sekali ketuk\n• Tombol media, tombol angka, umpan balik haptik\n• Banyak TV, desain neon gelap dengan animasi halus\n• Gratis: tanpa iklan, tanpa langganan\n\nBekerja melalui Wi-Fi lokal. iPhone dan TV harus berada di jaringan yang sama.\nAplikasi ini tidak berafiliasi dengan Xiaomi atau Google."
+  },
+  {
+   "language": "Malay",
+   "codes": [
+    "ms"
+   ],
+   "subtitle": "Alat Kawalan Jauh Android TV",
+   "keywords": "televisyen,pintar,google,pad sentuh,papan kekunci,wifi,percuma,mibox,box,saluran,kelantangan,iphone",
+   "promotionalText": "Kawal Android TV dari iPhone: D-pad neon, pad sentuh, papan kekunci dan apl dengan satu ketikan. Percuma, tiada iklan atau langganan. Pasangkan sekali dengan kod TV.",
+   "description": "Jadikan iPhone anda alat kawalan jauh yang cantik untuk Xiaomi dan peranti Android TV / Google TV lain.\n\n• Mengesan TV secara automatik dalam Wi-Fi anda\n• Berpasangan sekali sahaja dengan kod yang dipaparkan pada TV\n• D-pad, OK, Kembali, Utama, Menu, Kuasa, Kelantangan, Senyap, Saluran\n• Pad sentuh dengan kepekaan boleh laras: leret untuk navigasi, ketik untuk OK\n• Papan kekunci: taip carian dalam YouTube dan apl lain dari telefon\n• Buka YouTube, Netflix, Prime Video dan banyak lagi dengan satu ketikan\n• Butang media, pad nombor, maklum balas haptik\n• Berbilang TV, reka bentuk neon gelap dengan animasi lancar\n• Percuma: tiada iklan, tiada langganan\n\nBerfungsi melalui Wi-Fi tempatan anda. iPhone dan TV mesti berada dalam rangkaian yang sama.\nApl ini tidak bergabung dengan Xiaomi atau Google."
+  },
+  {
+   "language": "Hindi",
+   "codes": [
+    "hi"
+   ],
+   "subtitle": "Android और Google TV रिमोट",
+   "keywords": "टीवी,टेलीविजन,एंड्रॉइड,गूगल,टचपैड,कीबोर्ड,वाईफाई,मुफ्त,सेट टॉप बॉक्स,mibox,चैनल,रिमोट कंट्रोल",
+   "promotionalText": "iPhone से अपना Android TV कंट्रोल करें: नियॉन D-pad, टचपैड, कीबोर्ड और एक टैप में ऐप्स। टीवी के कोड से एक बार जोड़ें। कोई विज्ञापन या सब्सक्रिप्शन नहीं।",
+   "description": "अपने iPhone को Xiaomi और दूसरे Android TV / Google TV डिवाइस के लिए एक सुंदर रिमोट में बदलें।\n\n• आपके Wi-Fi पर टीवी अपने-आप ढूंढता है\n• टीवी पर दिखे कोड से सिर्फ़ एक बार पेयरिंग\n• D-pad, OK, Back, Home, Menu, Power, वॉल्यूम, म्यूट, चैनल\n• संवेदनशीलता बदलने वाला टचपैड: चलाने के लिए स्वाइप, OK के लिए टैप\n• कीबोर्ड: YouTube और दूसरे ऐप्स में फ़ोन से सर्च टाइप करें\n• YouTube, Netflix, Prime Video और बहुत कुछ एक टैप में खोलें\n• मीडिया बटन, नंबर पैड, हैप्टिक फ़ीडबैक\n• कई टीवी, स्मूद एनिमेशन के साथ डार्क नियॉन डिज़ाइन\n• मुफ़्त: कोई विज्ञापन या सब्सक्रिप्शन नहीं\n\nआपके लोकल Wi-Fi से काम करता है। iPhone और टीवी एक ही नेटवर्क पर होने चाहिए।\nयह ऐप Xiaomi या Google से संबद्ध नहीं है।"
+  },
+  {
+   "language": "Arabic",
+   "codes": [
+    "ar-SA",
+    "ar"
+   ],
+   "subtitle": "ريموت لأجهزة Android TV",
+   "keywords": "تلفزيون,شاشة,جهاز تحكم,أندرويد,جوجل,لوحة لمس,كيبورد,واي فاي,مجاني,mibox,رسيفر,قنوات,صوت",
+   "promotionalText": "تحكّم في Android TV من iPhone: أزرار اتجاه نيون، لوحة لمس، لوحة مفاتيح وتطبيقات بلمسة واحدة. مجاني بلا إعلانات أو اشتراكات. اقترن مرة واحدة برمز التلفاز.",
+   "description": "حوّل iPhone إلى جهاز تحكم أنيق لأجهزة Xiaomi وغيرها من أجهزة Android TV / Google TV.\n\n• العثور على التلفاز تلقائيًا في شبكة Wi-Fi\n• اقتران لمرة واحدة بالرمز الظاهر على التلفاز\n• أزرار الاتجاه، OK، رجوع، الرئيسية، القائمة، التشغيل، الصوت، كتم، القنوات\n• لوحة لمس بحساسية قابلة للضبط: اسحب للتنقل، والمس لـ OK\n• لوحة مفاتيح: اكتب عمليات البحث في YouTube والتطبيقات الأخرى من هاتفك\n• افتح YouTube وNetflix وPrime Video وغيرها بلمسة واحدة\n• أزرار الوسائط، لوحة الأرقام، استجابة لمسية\n• عدة أجهزة تلفاز، تصميم نيون داكن مع حركات سلسة\n• مجاني: بلا إعلانات وبلا اشتراكات\n\nيعمل عبر شبكة Wi-Fi المحلية. يجب أن يكون iPhone والتلفاز على الشبكة نفسها.\nهذا التطبيق غير تابع لشركة Xiaomi أو Google."
+  },
+  {
+   "language": "Hebrew",
+   "codes": [
+    "he"
+   ],
+   "subtitle": "שלט ל-Android TV ו-Google TV",
+   "keywords": "טלוויזיה,אנדרואיד,גוגל,משטח מגע,מקלדת,וויפיי,חינם,mibox,סטרימר,ממיר,שלט רחוק,ערוצים,עוצמה",
+   "promotionalText": "שלטו ב-Android TV מה-iPhone: מקשי כיוון ניאון, משטח מגע, מקלדת ואפליקציות בהקשה אחת. חינם, בלי פרסומות ובלי מנויים. צימוד חד-פעמי עם הקוד בטלוויזיה.",
+   "description": "הפכו את ה-iPhone לשלט מעוצב עבור Xiaomi ומכשירי Android TV / Google TV אחרים.\n\n• איתור אוטומטי של הטלוויזיה ברשת ה-Wi-Fi\n• צימוד חד-פעמי עם הקוד שמוצג בטלוויזיה\n• מקשי כיוון, OK, חזרה, בית, תפריט, הפעלה, עוצמת שמע, השתקה, ערוצים\n• משטח מגע עם רגישות מתכווננת: החליקו לניווט, הקישו ל-OK\n• מקלדת: הקלידו חיפושים ב-YouTube ובאפליקציות אחרות מהטלפון\n• פתחו את YouTube, Netflix, Prime Video ועוד בהקשה אחת\n• מקשי מדיה, מקלדת מספרים, משוב רטט\n• כמה טלוויזיות, עיצוב ניאון כהה עם אנימציות חלקות\n• חינם: בלי פרסומות, בלי מנויים\n\nפועל דרך רשת ה-Wi-Fi המקומית. ה-iPhone והטלוויזיה חייבים להיות באותה רשת.\nאפליקציה זו אינה קשורה ל-Xiaomi או ל-Google."
+  },
+  {
+   "language": "Slovak",
+   "codes": [
+    "sk"
+   ],
+   "subtitle": "Diaľkový ovládač Android TV",
+   "keywords": "google,televízor,televízia,touchpad,klávesnica,wifi,univerzálny,myš,kanály,zadarmo,mibox,box",
+   "promotionalText": "Ovládajte Android TV z iPhonu: neónový D-pad, touchpad, klávesnica a aplikácie jedným ťuknutím. Zadarmo, bez reklám a predplatného. Spárujte raz kódom z TV.",
+   "description": "Premeňte iPhone na krásny diaľkový ovládač pre Xiaomi a ďalšie zariadenia s Android TV / Google TV.\n\n• Automatické vyhľadanie televízora vo vašej Wi-Fi\n• Jednorazové spárovanie kódom zobrazeným na TV\n• D-pad, OK, Späť, Domov, Menu, Napájanie, Hlasitosť, Stlmiť, Kanály\n• Touchpad s nastaviteľnou citlivosťou: potiahnutím sa pohybujete, ťuknutím potvrdíte\n• Klávesnica: píšte vyhľadávanie v YouTube a ďalších aplikáciách z telefónu\n• Otvorte YouTube, Netflix, Prime Video a ďalšie jedným ťuknutím\n• Multimediálne tlačidlá, číselník, haptická odozva\n• Viac televízorov, tmavý neónový dizajn s plynulými animáciami\n• Zadarmo: žiadne reklamy, žiadne predplatné\n\nFunguje cez vašu miestnu Wi-Fi. iPhone a televízor musia byť v rovnakej sieti.\nTáto aplikácia nie je spojená so spoločnosťami Xiaomi ani Google."
+  },
+  {
+   "language": "Croatian",
+   "codes": [
+    "hr"
+   ],
+   "subtitle": "Daljinski upravljač Android TV",
+   "keywords": "televizor,televizija,google,touchpad,tipkovnica,wifi,univerzalni,miš,kanali,glasnoća,besplatno,mibox",
+   "promotionalText": "Upravljajte Android TV-om s iPhonea: neonski D-pad, touchpad, tipkovnica i aplikacije jednim dodirom. Besplatno, bez oglasa i pretplate. Uparite jednom kodom.",
+   "description": "Pretvorite iPhone u lijep daljinski upravljač za Xiaomi i druge Android TV / Google TV uređaje.\n\n• Automatski pronalazi televizor na vašoj Wi-Fi mreži\n• Jednokratno uparivanje kodom prikazanim na TV-u\n• D-pad, OK, Natrag, Početna, Izbornik, Uključi, Glasnoća, Bez zvuka, Kanali\n• Touchpad s podesivom osjetljivošću: povucite za kretanje, dodirnite za OK\n• Tipkovnica: upisujte pretrage u YouTube i druge aplikacije s mobitela\n• Otvorite YouTube, Netflix, Prime Video i više jednim dodirom\n• Medijske tipke, numerička tipkovnica, haptička povratna informacija\n• Više televizora, tamni neonski dizajn s glatkim animacijama\n• Besplatno: bez oglasa, bez pretplate\n\nRadi preko vaše lokalne Wi-Fi mreže. iPhone i televizor moraju biti na istoj mreži.\nOva aplikacija nije povezana s tvrtkama Xiaomi ili Google."
+  },
+  {
+   "language": "Catalan",
+   "codes": [
+    "ca"
+   ],
+   "subtitle": "Comandament per a Android TV",
+   "keywords": "televisor,televisió,google,touchpad,teclat,wifi,universal,ratolí,canals,volum,gratuït,mibox,box",
+   "promotionalText": "Controla l'Android TV des de l'iPhone: creu neó, touchpad, teclat i apps amb un toc. Gratuït, sense anuncis ni subscripcions. Aparella una vegada amb el codi del TV.",
+   "description": "Converteix l'iPhone en un comandament preciós per a Xiaomi i altres dispositius Android TV / Google TV.\n\n• Detecció automàtica del televisor a la teva Wi-Fi\n• Aparellament únic amb el codi que apareix al TV\n• Creu direccional, OK, Enrere, Inici, Menú, Encesa, Volum, Silenci, Canals\n• Touchpad amb sensibilitat ajustable: llisca per navegar, toca per a OK\n• Teclat: escriu cerques a YouTube i altres apps des del telèfon\n• Obre YouTube, Netflix, Prime Video i més amb un toc\n• Tecles multimèdia, teclat numèric, resposta hàptica\n• Diversos televisors, disseny neó fosc amb animacions fluides\n• Gratuït: sense anuncis ni subscripcions\n\nFunciona a través de la teva Wi-Fi local. L'iPhone i el TV han d'estar a la mateixa xarxa.\nAquesta app no està afiliada a Xiaomi ni a Google."
+  },
+  {
+   "language": "Slovenian",
+   "codes": [
+    "sl-SI",
+    "sl"
+   ],
+   "subtitle": "Daljinec za Android TV",
+   "keywords": "daljinski,upravljalnik,televizor,televizija,google,tipkovnica,wifi,brezplačno,mibox,box,kanali",
+   "promotionalText": "Upravljajte Android TV z iPhonom: neonski D-pad, sledilna ploščica, tipkovnica in aplikacije z enim dotikom. Brezplačno, brez oglasov in naročnin.",
+   "description": "Spremenite iPhone v lep daljinec za Xiaomi in druge naprave Android TV / Google TV.\n\n• Samodejno poišče televizor v vašem Wi-Fi omrežju\n• Enkratno seznanjanje s kodo, prikazano na TV\n• D-pad, OK, Nazaj, Domov, Meni, Vklop, Glasnost, Izklop zvoka, Kanali\n• Sledilna ploščica z nastavljivo občutljivostjo: podrsajte za premikanje, tapnite za OK\n• Tipkovnica: iskanje v YouTubu in drugih aplikacijah vtipkajte s telefona\n• Odprite YouTube, Netflix, Prime Video in več z enim dotikom\n• Medijske tipke, številčnica, haptični odziv\n• Več televizorjev, temen neonski dizajn z gladkimi animacijami\n• Brezplačno: brez oglasov, brez naročnin\n\nDeluje prek lokalnega Wi-Fi omrežja. iPhone in televizor morata biti v istem omrežju.\nTa aplikacija ni povezana z Xiaomi ali Google."
+  },
+  {
+   "language": "Bangla",
+   "codes": [
+    "bn-BD",
+    "bn",
+    "bn-IN"
+   ],
+   "subtitle": "Android ও Google TV রিমোট",
+   "keywords": "টিভি,টেলিভিশন,অ্যান্ড্রয়েড,গুগল,টাচপ্যাড,কীবোর্ড,ওয়াইফাই,ফ্রি,সেট টপ বক্স,mibox,চ্যানেল",
+   "promotionalText": "iPhone থেকে আপনার Android TV নিয়ন্ত্রণ করুন: নিয়ন D-pad, টাচপ্যাড, কীবোর্ড আর এক ট্যাপে অ্যাপ। টিভির কোড দিয়ে একবার পেয়ার করুন। বিজ্ঞাপন ও সাবস্ক্রিপশন নেই।",
+   "description": "আপনার iPhone-কে Xiaomi ও অন্যান্য Android TV / Google TV ডিভাইসের জন্য সুন্দর একটি রিমোটে পরিণত করুন।\n\n• আপনার Wi-Fi-তে টিভি স্বয়ংক্রিয়ভাবে খুঁজে পায়\n• টিভিতে দেখানো কোড দিয়ে একবারই পেয়ারিং\n• D-pad, OK, Back, Home, Menu, Power, ভলিউম, মিউট, চ্যানেল\n• সংবেদনশীলতা বদলানো যায় এমন টাচপ্যাড: সোয়াইপ করে চলুন, ট্যাপ করলে OK\n• কীবোর্ড: YouTube ও অন্যান্য অ্যাপে ফোন থেকে সার্চ লিখুন\n• এক ট্যাপে YouTube, Netflix, Prime Video ও আরও অনেক কিছু খুলুন\n• মিডিয়া বোতাম, নম্বর প্যাড, হ্যাপটিক ফিডব্যাক\n• একাধিক টিভি, মসৃণ অ্যানিমেশনসহ ডার্ক নিয়ন ডিজাইন\n• ফ্রি: কোনো বিজ্ঞাপন বা সাবস্ক্রিপশন নেই\n\nআপনার লোকাল Wi-Fi-এর মাধ্যমে কাজ করে। iPhone ও টিভি একই নেটওয়ার্কে থাকতে হবে।\nএই অ্যাপটি Xiaomi বা Google-এর সাথে যুক্ত নয়।"
+  },
+  {
+   "language": "Gujarati",
+   "codes": [
+    "gu-IN",
+    "gu"
+   ],
+   "subtitle": "Android અને Google TV રિમોટ",
+   "keywords": "ટીવી,ટેલિવિઝન,એન્ડ્રોઇડ,ગૂગલ,ટચપેડ,કીબોર્ડ,વાઇફાઇ,મફત,સેટ ટોપ બોક્સ,mibox,ચેનલ",
+   "promotionalText": "iPhone થી તમારા Android TV ને નિયંત્રિત કરો: નિયોન D-pad, ટચપેડ, કીબોર્ડ અને એક ટૅપમાં એપ્સ. ટીવી પરના કોડથી એક જ વાર જોડો. કોઈ જાહેરાત કે સબ્સ્ક્રિપ્શન નહીં.",
+   "description": "તમારા iPhone ને Xiaomi અને અન્ય Android TV / Google TV ઉપકરણો માટે સુંદર રિમોટમાં ફેરવો.\n\n• તમારા Wi-Fi પર ટીવી આપમેળે શોધે છે\n• ટીવી પર દેખાતા કોડથી એક જ વાર જોડાણ\n• D-pad, OK, Back, Home, Menu, Power, વોલ્યુમ, મ્યૂટ, ચેનલ\n• સંવેદનશીલતા બદલી શકાય તેવું ટચપેડ: નેવિગેટ કરવા સ્વાઇપ કરો, OK માટે ટૅપ કરો\n• કીબોર્ડ: YouTube અને અન્ય એપ્સમાં ફોનથી શોધ લખો\n• YouTube, Netflix, Prime Video અને વધુ એક ટૅપમાં ખોલો\n• મીડિયા બટનો, નંબર પેડ, હૅપ્ટિક ફીડબેક\n• અનેક ટીવી, સરળ એનિમેશન સાથે ડાર્ક નિયોન ડિઝાઇન\n• મફત: કોઈ જાહેરાત કે સબ્સ્ક્રિપ્શન નથી\n\nતમારા સ્થાનિક Wi-Fi દ્વારા કામ કરે છે. iPhone અને ટીવી એક જ નેટવર્ક પર હોવા જોઈએ.\nઆ એપ Xiaomi કે Google સાથે સંકળાયેલી નથી."
+  },
+  {
+   "language": "Kannada",
+   "codes": [
+    "kn-IN",
+    "kn"
+   ],
+   "subtitle": "Android ಮತ್ತು Google TV ರಿಮೋಟ್",
+   "keywords": "ಟಿವಿ,ಟೆಲಿವಿಷನ್,ಆಂಡ್ರಾಯ್ಡ್,ಗೂಗಲ್,ಟಚ್‌ಪ್ಯಾಡ್,ಕೀಬೋರ್ಡ್,ವೈಫೈ,ಉಚಿತ,ಸೆಟ್ ಟಾಪ್ ಬಾಕ್ಸ್,mibox",
+   "promotionalText": "iPhone ನಿಂದ ನಿಮ್ಮ Android TV ನಿಯಂತ್ರಿಸಿ: ನಿಯಾನ್ D-pad, ಟಚ್‌ಪ್ಯಾಡ್, ಕೀಬೋರ್ಡ್ ಮತ್ತು ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ ಆ್ಯಪ್‌ಗಳು. ಟಿವಿಯ ಕೋಡ್‌ನಿಂದ ಒಮ್ಮೆ ಜೋಡಿಸಿ. ಜಾಹೀರಾತು, ಚಂದಾದಾರಿಕೆ ಇಲ್ಲ.",
+   "description": "ನಿಮ್ಮ iPhone ಅನ್ನು Xiaomi ಮತ್ತು ಇತರ Android TV / Google TV ಸಾಧನಗಳಿಗೆ ಸುಂದರ ರಿಮೋಟ್ ಆಗಿ ಬದಲಾಯಿಸಿ.\n\n• ನಿಮ್ಮ Wi-Fi ನಲ್ಲಿ ಟಿವಿಯನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಹುಡುಕುತ್ತದೆ\n• ಟಿವಿಯಲ್ಲಿ ಕಾಣುವ ಕೋಡ್‌ನಿಂದ ಒಮ್ಮೆ ಮಾತ್ರ ಜೋಡಣೆ\n• D-pad, OK, Back, Home, Menu, Power, ವಾಲ್ಯೂಮ್, ಮ್ಯೂಟ್, ಚಾನೆಲ್‌ಗಳು\n• ಸಂವೇದನೆ ಹೊಂದಿಸಬಹುದಾದ ಟಚ್‌ಪ್ಯಾಡ್: ಸ್ವೈಪ್ ಮಾಡಿ ಸಂಚರಿಸಿ, OK ಗಾಗಿ ಟ್ಯಾಪ್ ಮಾಡಿ\n• ಕೀಬೋರ್ಡ್: YouTube ಮತ್ತು ಇತರ ಆ್ಯಪ್‌ಗಳಲ್ಲಿ ಫೋನ್‌ನಿಂದ ಹುಡುಕಾಟ ಟೈಪ್ ಮಾಡಿ\n• YouTube, Netflix, Prime Video ಮತ್ತು ಇನ್ನಷ್ಟು ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ\n• ಮೀಡಿಯಾ ಬಟನ್‌ಗಳು, ಸಂಖ್ಯೆ ಪ್ಯಾಡ್, ಹ್ಯಾಪ್ಟಿಕ್ ಪ್ರತಿಕ್ರಿಯೆ\n• ಹಲವು ಟಿವಿಗಳು, ಸುಗಮ ಅನಿಮೇಶನ್‌ಗಳೊಂದಿಗೆ ಡಾರ್ಕ್ ನಿಯಾನ್ ವಿನ್ಯಾಸ\n• ಉಚಿತ: ಜಾಹೀರಾತು ಅಥವಾ ಚಂದಾದಾರಿಕೆ ಇಲ್ಲ\n\nನಿಮ್ಮ ಸ್ಥಳೀಯ Wi-Fi ಮೂಲಕ ಕೆಲಸ ಮಾಡುತ್ತದೆ. iPhone ಮತ್ತು ಟಿವಿ ಒಂದೇ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿರಬೇಕು.\nಈ ಆ್ಯಪ್ Xiaomi ಅಥವಾ Google ಜೊತೆ ಸಂಬಂಧ ಹೊಂದಿಲ್ಲ."
+  },
+  {
+   "language": "Malayalam",
+   "codes": [
+    "ml-IN",
+    "ml"
+   ],
+   "subtitle": "Android, Google TV റിമോട്ട്",
+   "keywords": "ടിവി,ടെലിവിഷൻ,ആൻഡ്രോയിഡ്,ഗൂഗിൾ,ടച്ച്പാഡ്,കീബോർഡ്,വൈഫൈ,സൗജന്യം,സെറ്റ് ടോപ്പ് ബോക്സ്,mibox",
+   "promotionalText": "iPhone-ൽ നിന്ന് Android TV നിയന്ത്രിക്കുക: നിയോൺ D-pad, ടച്ച്പാഡ്, കീബോർഡ്, ഒറ്റ ടാപ്പിൽ ആപ്പുകൾ. ടിവിയിലെ കോഡ് വഴി ഒരിക്കൽ ജോടിയാക്കുക. പരസ്യമോ സബ്സ്ക്രിപ്ഷനോ ഇല്ല.",
+   "description": "നിങ്ങളുടെ iPhone-നെ Xiaomi-ക്കും മറ്റ് Android TV / Google TV ഉപകരണങ്ങൾക്കുമുള്ള മനോഹരമായ റിമോട്ടാക്കി മാറ്റുക.\n\n• നിങ്ങളുടെ Wi-Fi-ൽ ടിവി സ്വയം കണ്ടെത്തുന്നു\n• ടിവിയിൽ കാണിക്കുന്ന കോഡ് ഉപയോഗിച്ച് ഒറ്റത്തവണ ജോടിയാക്കൽ\n• D-pad, OK, Back, Home, Menu, Power, വോളിയം, മ്യൂട്ട്, ചാനലുകൾ\n• സെൻസിറ്റിവിറ്റി ക്രമീകരിക്കാവുന്ന ടച്ച്പാഡ്: നീങ്ങാൻ സ്വൈപ്പ് ചെയ്യുക, OK-ക്ക് ടാപ്പ് ചെയ്യുക\n• കീബോർഡ്: YouTube-ലും മറ്റ് ആപ്പുകളിലും ഫോണിൽ നിന്ന് തിരയൽ ടൈപ്പ് ചെയ്യുക\n• YouTube, Netflix, Prime Video എന്നിവയും മറ്റും ഒറ്റ ടാപ്പിൽ തുറക്കുക\n• മീഡിയ ബട്ടണുകൾ, നമ്പർ പാഡ്, ഹാപ്റ്റിക് ഫീഡ്ബാക്ക്\n• ഒന്നിലധികം ടിവികൾ, സുഗമമായ ആനിമേഷനുകളോടെ ഡാർക്ക് നിയോൺ ഡിസൈൻ\n• സൗജന്യം: പരസ്യങ്ങളോ സബ്സ്ക്രിപ്ഷനുകളോ ഇല്ല\n\nനിങ്ങളുടെ ലോക്കൽ Wi-Fi വഴി പ്രവർത്തിക്കുന്നു. iPhone-ഉം ടിവിയും ഒരേ നെറ്റ്‌വർക്കിൽ ആയിരിക്കണം.\nഈ ആപ്പിന് Xiaomi-യുമായോ Google-മായോ ബന്ധമില്ല."
+  },
+  {
+   "language": "Marathi",
+   "codes": [
+    "mr-IN",
+    "mr"
+   ],
+   "subtitle": "Android व Google TV रिमोट",
+   "keywords": "टीव्ही,टेलिव्हिजन,अँड्रॉइड,गूगल,टचपॅड,कीबोर्ड,वायफाय,मोफत,सेट टॉप बॉक्स,mibox,चॅनेल",
+   "promotionalText": "iPhone वरून तुमचा Android TV नियंत्रित करा: निऑन D-pad, टचपॅड, कीबोर्ड आणि एका टॅपमध्ये अ‍ॅप्स. टीव्हीवरील कोडने एकदाच जोडा. जाहिराती किंवा सबस्क्रिप्शन नाही.",
+   "description": "तुमच्या iPhone ला Xiaomi आणि इतर Android TV / Google TV डिव्हाइससाठी सुंदर रिमोटमध्ये बदला.\n\n• तुमच्या Wi-Fi वर टीव्ही आपोआप शोधते\n• टीव्हीवर दिसणाऱ्या कोडने एकदाच जोडणी\n• D-pad, OK, Back, Home, Menu, Power, आवाज, म्यूट, चॅनेल\n• संवेदनशीलता बदलता येणारे टचपॅड: फिरण्यासाठी स्वाइप करा, OK साठी टॅप करा\n• कीबोर्ड: YouTube आणि इतर अ‍ॅप्समध्ये फोनवरून शोध टाइप करा\n• YouTube, Netflix, Prime Video आणि बरेच काही एका टॅपमध्ये उघडा\n• मीडिया बटणे, नंबर पॅड, हॅप्टिक फीडबॅक\n• अनेक टीव्ही, सहज अ‍ॅनिमेशनसह डार्क निऑन डिझाइन\n• मोफत: जाहिराती किंवा सबस्क्रिप्शन नाही\n\nतुमच्या स्थानिक Wi-Fi द्वारे काम करते. iPhone आणि टीव्ही एकाच नेटवर्कवर असणे आवश्यक आहे.\nहे अ‍ॅप Xiaomi किंवा Google शी संलग्न नाही."
+  },
+  {
+   "language": "Odia",
+   "codes": [
+    "or-IN",
+    "or"
+   ],
+   "subtitle": "Android ଓ Google TV ରିମୋଟ",
+   "keywords": "ଟିଭି,ଟେଲିଭିଜନ,ଆଣ୍ଡ୍ରଏଡ,ଗୁଗଲ,ଟଚପ୍ୟାଡ,କୀବୋର୍ଡ,ୱାଇଫାଇ,ମାଗଣା,ସେଟ ଟପ ବକ୍ସ,mibox,ଚ୍ୟାନେଲ",
+   "promotionalText": "iPhone ରୁ ଆପଣଙ୍କ Android TV ନିୟନ୍ତ୍ରଣ କରନ୍ତୁ: ନିଅନ D-pad, ଟଚପ୍ୟାଡ, କୀବୋର୍ଡ ଓ ଗୋଟିଏ ଟାପରେ ଆପ। ଟିଭିର କୋଡ ଦ୍ୱାରା ଥରେ ଯୋଡନ୍ତୁ। ବିଜ୍ଞାପନ ବା ସବସ୍କ୍ରିପସନ ନାହିଁ।",
+   "description": "ଆପଣଙ୍କ iPhone କୁ Xiaomi ଓ ଅନ୍ୟ Android TV / Google TV ଡିଭାଇସ ପାଇଁ ଏକ ସୁନ୍ଦର ରିମୋଟରେ ପରିଣତ କରନ୍ତୁ।\n\n• ଆପଣଙ୍କ Wi-Fi ରେ ଟିଭିକୁ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଖୋଜେ\n• ଟିଭିରେ ଦେଖାଯାଉଥିବା କୋଡ ଦ୍ୱାରା ଥରେ ମାତ୍ର ଯୋଡିବା\n• D-pad, OK, Back, Home, Menu, Power, ଭଲ୍ୟୁମ, ମ୍ୟୁଟ, ଚ୍ୟାନେଲ\n• ସମ୍ବେଦନଶୀଳତା ବଦଳାଯାଇପାରୁଥିବା ଟଚପ୍ୟାଡ: ସ୍ୱାଇପ କରି ଘୁଞ୍ଚନ୍ତୁ, OK ପାଇଁ ଟାପ କରନ୍ତୁ\n• କୀବୋର୍ଡ: YouTube ଓ ଅନ୍ୟ ଆପରେ ଫୋନରୁ ସନ୍ଧାନ ଟାଇପ କରନ୍ତୁ\n• YouTube, Netflix, Prime Video ଓ ଅଧିକ ଗୋଟିଏ ଟାପରେ ଖୋଲନ୍ତୁ\n• ମିଡିଆ ବଟନ, ନମ୍ବର ପ୍ୟାଡ, ହାପ୍ଟିକ ଫିଡବ୍ୟାକ\n• ଏକାଧିକ ଟିଭି, ମସୃଣ ଆନିମେସନ ସହ ଡାର୍କ ନିଅନ ଡିଜାଇନ\n• ମାଗଣା: କୌଣସି ବିଜ୍ଞାପନ ବା ସବସ୍କ୍ରିପସନ ନାହିଁ\n\nଆପଣଙ୍କ ସ୍ଥାନୀୟ Wi-Fi ମାଧ୍ୟମରେ କାମ କରେ। iPhone ଓ ଟିଭି ଏକା ନେଟୱର୍କରେ ରହିବା ଆବଶ୍ୟକ।\nଏହି ଆପ Xiaomi କିମ୍ବା Google ସହ ସମ୍ପୃକ୍ତ ନୁହେଁ।"
+  },
+  {
+   "language": "Punjabi",
+   "codes": [
+    "pa-IN",
+    "pa"
+   ],
+   "subtitle": "Android ਤੇ Google TV ਰਿਮੋਟ",
+   "keywords": "ਟੀਵੀ,ਟੈਲੀਵਿਜ਼ਨ,ਐਂਡਰਾਇਡ,ਗੂਗਲ,ਟੱਚਪੈਡ,ਕੀਬੋਰਡ,ਵਾਈਫਾਈ,ਮੁਫ਼ਤ,ਸੈੱਟ ਟਾਪ ਬਾਕਸ,mibox,ਚੈਨਲ",
+   "promotionalText": "iPhone ਤੋਂ ਆਪਣਾ Android TV ਕੰਟਰੋਲ ਕਰੋ: ਨਿਓਨ D-pad, ਟੱਚਪੈਡ, ਕੀਬੋਰਡ ਅਤੇ ਇੱਕ ਟੈਪ ਵਿੱਚ ਐਪਸ। ਟੀਵੀ ਦੇ ਕੋਡ ਨਾਲ ਇੱਕ ਵਾਰ ਜੋੜੋ। ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਜਾਂ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਨਹੀਂ।",
+   "description": "ਆਪਣੇ iPhone ਨੂੰ Xiaomi ਅਤੇ ਹੋਰ Android TV / Google TV ਡਿਵਾਈਸਾਂ ਲਈ ਇੱਕ ਸੋਹਣੇ ਰਿਮੋਟ ਵਿੱਚ ਬਦਲੋ।\n\n• ਤੁਹਾਡੇ Wi-Fi 'ਤੇ ਟੀਵੀ ਆਪਣੇ-ਆਪ ਲੱਭਦਾ ਹੈ\n• ਟੀਵੀ 'ਤੇ ਦਿਖਾਏ ਕੋਡ ਨਾਲ ਸਿਰਫ਼ ਇੱਕ ਵਾਰ ਜੋੜਨਾ\n• D-pad, OK, Back, Home, Menu, Power, ਆਵਾਜ਼, ਮਿਊਟ, ਚੈਨਲ\n• ਸੰਵੇਦਨਸ਼ੀਲਤਾ ਬਦਲਣਯੋਗ ਟੱਚਪੈਡ: ਘੁੰਮਣ ਲਈ ਸਵਾਈਪ ਕਰੋ, OK ਲਈ ਟੈਪ ਕਰੋ\n• ਕੀਬੋਰਡ: YouTube ਅਤੇ ਹੋਰ ਐਪਸ ਵਿੱਚ ਫ਼ੋਨ ਤੋਂ ਖੋਜ ਟਾਈਪ ਕਰੋ\n• YouTube, Netflix, Prime Video ਅਤੇ ਹੋਰ ਇੱਕ ਟੈਪ ਵਿੱਚ ਖੋਲ੍ਹੋ\n• ਮੀਡੀਆ ਬਟਨ, ਨੰਬਰ ਪੈਡ, ਹੈਪਟਿਕ ਫੀਡਬੈਕ\n• ਕਈ ਟੀਵੀ, ਸਮੂਥ ਐਨੀਮੇਸ਼ਨ ਨਾਲ ਡਾਰਕ ਨਿਓਨ ਡਿਜ਼ਾਈਨ\n• ਮੁਫ਼ਤ: ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਜਾਂ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਨਹੀਂ\n\nਤੁਹਾਡੇ ਲੋਕਲ Wi-Fi ਰਾਹੀਂ ਕੰਮ ਕਰਦਾ ਹੈ। iPhone ਅਤੇ ਟੀਵੀ ਇੱਕੋ ਨੈੱਟਵਰਕ 'ਤੇ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ।\nਇਹ ਐਪ Xiaomi ਜਾਂ Google ਨਾਲ ਸੰਬੰਧਿਤ ਨਹੀਂ ਹੈ।"
+  },
+  {
+   "language": "Tamil",
+   "codes": [
+    "ta-IN",
+    "ta"
+   ],
+   "subtitle": "Android, Google TV ரிமோட்",
+   "keywords": "டிவி,தொலைக்காட்சி,ஆண்ட்ராய்டு,கூகுள்,டச்பேட்,கீபோர்டு,வைஃபை,இலவசம்,செட் டாப் பாக்ஸ்,mibox",
+   "promotionalText": "iPhone-இலிருந்து Android TV-ஐ கட்டுப்படுத்துங்கள்: நியான் D-pad, டச்பேட், கீபோர்டு, ஒரே தட்டலில் ஆப்ஸ். டிவி குறியீட்டால் ஒருமுறை இணைக்கவும். விளம்பரம், சந்தா இல்லை.",
+   "description": "உங்கள் iPhone-ஐ Xiaomi மற்றும் பிற Android TV / Google TV சாதனங்களுக்கான அழகான ரிமோட்டாக மாற்றுங்கள்.\n\n• உங்கள் Wi-Fi-இல் டிவியை தானாகக் கண்டறியும்\n• டிவியில் காட்டப்படும் குறியீட்டுடன் ஒருமுறை மட்டும் இணைப்பு\n• D-pad, OK, Back, Home, Menu, Power, ஒலியளவு, மியூட், சேனல்கள்\n• உணர்திறனை மாற்றக்கூடிய டச்பேட்: நகர ஸ்வைப் செய்யுங்கள், OK-க்கு தட்டுங்கள்\n• கீபோர்டு: YouTube மற்றும் பிற ஆப்ஸில் போனிலிருந்து தேடலை தட்டச்சு செய்யுங்கள்\n• YouTube, Netflix, Prime Video மற்றும் பலவற்றை ஒரே தட்டலில் திறக்கவும்\n• மீடியா பொத்தான்கள், எண் பேட், ஹாப்டிக் பின்னூட்டம்\n• பல டிவிகள், மென்மையான அனிமேஷன்களுடன் டார்க் நியான் வடிவமைப்பு\n• இலவசம்: விளம்பரங்களோ சந்தாக்களோ இல்லை\n\nஉங்கள் உள்ளூர் Wi-Fi மூலம் செயல்படுகிறது. iPhone மற்றும் டிவி ஒரே நெட்வொர்க்கில் இருக்க வேண்டும்.\nஇந்த ஆப் Xiaomi அல்லது Google உடன் தொடர்புடையது அல்ல."
+  },
+  {
+   "language": "Telugu",
+   "codes": [
+    "te-IN",
+    "te"
+   ],
+   "subtitle": "Android, Google TV రిమోట్",
+   "keywords": "టీవీ,టెలివిజన్,ఆండ్రాయిడ్,గూగుల్,టచ్‌ప్యాడ్,కీబోర్డ్,వైఫై,ఉచితం,సెట్ టాప్ బాక్స్,mibox",
+   "promotionalText": "iPhone నుండి Android TV ని నియంత్రించండి: నియాన్ D-pad, టచ్‌ప్యాడ్, కీబోర్డ్, ఒక్క ట్యాప్‌లో యాప్‌లు. టీవీ కోడ్‌తో ఒక్కసారి జత చేయండి. ప్రకటనలు, సబ్‌స్క్రిప్షన్‌లు లేవు.",
+   "description": "మీ iPhone ని Xiaomi మరియు ఇతర Android TV / Google TV పరికరాల కోసం అందమైన రిమోట్‌గా మార్చండి.\n\n• మీ Wi-Fi లో టీవీని ఆటోమేటిక్‌గా కనుగొంటుంది\n• టీవీలో కనిపించే కోడ్‌తో ఒక్కసారి మాత్రమే జత చేయడం\n• D-pad, OK, Back, Home, Menu, Power, వాల్యూమ్, మ్యూట్, ఛానెల్‌లు\n• సెన్సిటివిటీ మార్చగల టచ్‌ప్యాడ్: నావిగేట్ చేయడానికి స్వైప్ చేయండి, OK కోసం ట్యాప్ చేయండి\n• కీబోర్డ్: YouTube మరియు ఇతర యాప్‌లలో ఫోన్ నుండి సెర్చ్ టైప్ చేయండి\n• YouTube, Netflix, Prime Video మరియు మరిన్ని ఒక్క ట్యాప్‌లో తెరవండి\n• మీడియా బటన్‌లు, నంబర్ ప్యాడ్, హాప్టిక్ ఫీడ్‌బ్యాక్\n• అనేక టీవీలు, సున్నితమైన యానిమేషన్‌లతో డార్క్ నియాన్ డిజైన్\n• ఉచితం: ప్రకటనలు లేదా సబ్‌స్క్రిప్షన్‌లు లేవు\n\nమీ లోకల్ Wi-Fi ద్వారా పనిచేస్తుంది. iPhone మరియు టీవీ ఒకే నెట్‌వర్క్‌లో ఉండాలి.\nఈ యాప్‌కు Xiaomi లేదా Google తో సంబంధం లేదు."
+  },
+  {
+   "language": "Urdu",
+   "codes": [
+    "ur-PK",
+    "ur",
+    "ur-IN"
+   ],
+   "subtitle": "Android اور Google TV ریموٹ",
+   "keywords": "ٹی وی,ٹیلی ویژن,اینڈرائیڈ,گوگل,ٹچ پیڈ,کی بورڈ,وائی فائی,مفت,سیٹ ٹاپ باکس,mibox,چینلز",
+   "promotionalText": "iPhone سے اپنا Android TV کنٹرول کریں: نیون D-pad، ٹچ پیڈ، کی بورڈ اور ایک ٹیپ میں ایپس۔ ٹی وی کے کوڈ سے ایک بار جوڑیں۔ کوئی اشتہار یا سبسکرپشن نہیں۔",
+   "description": "اپنے iPhone کو Xiaomi اور دیگر Android TV / Google TV ڈیوائسز کے لیے ایک خوبصورت ریموٹ میں بدلیں۔\n\n• آپ کے Wi-Fi پر ٹی وی خود بخود تلاش کرتا ہے\n• ٹی وی پر دکھائے گئے کوڈ سے صرف ایک بار جوڑنا\n• D-pad، OK، Back، Home، Menu، Power، والیوم، میوٹ، چینلز\n• قابلِ تبدیل حساسیت والا ٹچ پیڈ: حرکت کے لیے سوائپ کریں، OK کے لیے ٹیپ کریں\n• کی بورڈ: YouTube اور دیگر ایپس میں فون سے تلاش ٹائپ کریں\n• YouTube، Netflix، Prime Video اور مزید ایک ٹیپ میں کھولیں\n• میڈیا بٹن، نمبر پیڈ، ہیپٹک فیڈبیک\n• متعدد ٹی وی، ہموار اینیمیشن کے ساتھ ڈارک نیون ڈیزائن\n• مفت: کوئی اشتہار یا سبسکرپشن نہیں\n\nآپ کے مقامی Wi-Fi کے ذریعے کام کرتا ہے۔ iPhone اور ٹی وی کا ایک ہی نیٹ ورک پر ہونا ضروری ہے۔\nیہ ایپ Xiaomi یا Google سے وابستہ نہیں ہے۔"
+  }
+ ]
+}
