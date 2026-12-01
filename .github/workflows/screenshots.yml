@@ -11,6 +11,10 @@ on:
         description: "Languages (space separated): en ru es pt-BR fr de it uk tr ja"
         required: false
         default: "en ru"
+      device:
+        description: "Simulator: 'Pro Max' gives 1320x2868 (+6.5in copy), 'Pro' gives 1206x2622"
+        required: false
+        default: "Pro Max"
 
 permissions:
   contents: write
@@ -21,6 +25,7 @@ jobs:
     timeout-minutes: 60
     env:
       LANGS: ${{ inputs.languages || 'en ru' }}
+      DEVICE: ${{ inputs.device || 'Pro Max' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -33,7 +38,7 @@ jobs:
       - name: Create simulator
         run: |
           runtime=$(xcrun simctl list runtimes -j | python3 -c "import json,sys; r=[x for x in json.load(sys.stdin)['runtimes'] if x['isAvailable'] and x['platform']=='iOS']; print(sorted(r,key=lambda x:[int(p) for p in x['version'].split('.')])[-1]['identifier'])")
-          devtype=$(xcrun simctl list devicetypes -j | python3 -c "import json,sys,re; d=[x for x in json.load(sys.stdin)['devicetypes'] if re.fullmatch(r'iPhone \d+ Pro Max', x['name'])]; print(sorted(d,key=lambda x:int(re.findall(r'\d+',x['name'])[0]))[-1]['identifier'])")
+          devtype=$(xcrun simctl list devicetypes -j | python3 -c "import json,sys,re; d=[x for x in json.load(sys.stdin)['devicetypes'] if re.fullmatch(r'iPhone \d+ '+re.escape(sys.argv[1]), x['name'])]; print(sorted(d,key=lambda x:int(re.findall(r'\d+',x['name'])[0]))[-1]['identifier'])" "$DEVICE")
           echo "runtime=$runtime devtype=$devtype"
           udid=$(xcrun simctl create Shots "$devtype" "$runtime")
           echo "UDID=$udid" >> "$GITHUB_ENV"
@@ -60,7 +65,9 @@ jobs:
           n=0
           for lang in $LANGS; do
             locale=$(echo "$lang" | tr '-' '_'); [ "$lang" = "en" ] && locale=en_US
-            mkdir -p "$out/6.9/$lang" "$out/6.5/$lang"
+            if [ "$DEVICE" = "Pro Max" ]; then big=6.9; else big=6.3; fi
+            mkdir -p "$out/$big/$lang"
+            if [ "$big" = 6.9 ]; then mkdir -p "$out/6.5/$lang"; fi
             n=0
             for scene in remote touchpad more pairing devices; do
               n=$((n+1))
@@ -68,14 +75,16 @@ jobs:
               xcrun simctl launch "$UDID" "$BUNDLE" -AppleLanguages "($lang)" -AppleLocale "$locale" \
                 -onboardingDone YES -screenshotScene "$scene" >/dev/null
               sleep 6
-              file="$out/6.9/$lang/${n}_${scene}.png"
+              file="$out/$big/$lang/${n}_${scene}.png"
               xcrun simctl io "$UDID" screenshot "$file"
-              cp "$file" "$out/6.5/$lang/${n}_${scene}.png"
-              sips -z 2790 1284 "$out/6.5/$lang/${n}_${scene}.png" >/dev/null
-              sips -c 2778 1284 "$out/6.5/$lang/${n}_${scene}.png" >/dev/null
+              if [ "$big" = 6.9 ]; then
+                cp "$file" "$out/6.5/$lang/${n}_${scene}.png"
+                sips -z 2790 1284 "$out/6.5/$lang/${n}_${scene}.png" >/dev/null
+                sips -c 2778 1284 "$out/6.5/$lang/${n}_${scene}.png" >/dev/null
+              fi
             done
           done
-          sips -g pixelWidth -g pixelHeight "$out"/6.9/*/1_remote.png "$out"/6.5/*/1_remote.png | grep -E "pixel|png"
+          sips -g pixelWidth -g pixelHeight "$out"/*/*/1_remote.png | grep -E "pixel|png"
           echo "OUT=$out" >> "$GITHUB_ENV"
 
       - uses: actions/upload-artifact@v4
@@ -92,6 +101,6 @@ jobs:
           git init -q -b app-store-screenshots
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A && git commit -q -m "Screenshots from run ${{ github.run_number }}"
+          git add -A && git commit -q -m "Screenshots ($DEVICE) from run ${{ github.run_number }}"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" app-store-screenshots
           echo "### Скриншоты: https://github.com/${{ github.repository }}/tree/app-store-screenshots" >> "$GITHUB_STEP_SUMMARY"
