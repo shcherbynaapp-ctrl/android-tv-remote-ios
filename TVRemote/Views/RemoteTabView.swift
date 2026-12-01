@@ -2,9 +2,18 @@ import SwiftUI
 
 struct RemoteTabView: View {
     @EnvironmentObject var model: AppModel
+    @Environment(\.compactLayout) private var compact
 
     var body: some View {
-        VStack(spacing: 18) {
+        ScrollView(showsIndicators: false) {
+            content
+        }
+        .scrollDisabled(!compact)
+        .scrollBounceBehavior(.basedOnSize)
+    }
+
+    private var content: some View {
+        VStack(spacing: compact ? 12 : 18) {
             DPadView()
                 .padding(.top, 4)
 
@@ -19,7 +28,7 @@ struct RemoteTabView: View {
                 VolumeMeter()
                 Rocker(title: "CH", up: .channelUp, down: .channelDown, upIcon: "chevron.up", downIcon: "chevron.down")
             }
-            .frame(height: 132)
+            .frame(height: compact ? 112 : 132)
         }
     }
 
@@ -31,6 +40,7 @@ struct RemoteTabView: View {
 
 struct DPadView: View {
     @EnvironmentObject var model: AppModel
+    @Environment(\.compactLayout) private var compact
     @State private var hue = 0.0
     @State private var ripples: [UUID] = []
     @State private var lit: TVKey?
@@ -82,7 +92,7 @@ struct DPadView: View {
             .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
         .aspectRatio(1, contentMode: .fit)
-        .frame(maxWidth: 290)
+        .frame(maxWidth: compact ? 220 : 290)
         .onAppear {
             guard !Motion.reduced else { return }
             withAnimation(.linear(duration: 12).repeatForever(autoreverses: false)) { hue = 360 }
@@ -96,7 +106,7 @@ struct DPadView: View {
                 .foregroundStyle(lit == key ? Neon.cyan : Neon.ink.opacity(0.8))
                 .shadow(color: lit == key ? Neon.cyan : .clear, radius: 8)
                 .scaleEffect(lit == key ? 1.3 : 1)
-                .frame(width: 70, height: 70)
+                .frame(width: compact ? 56 : 70, height: compact ? 56 : 70)
                 .contentShape(Circle())
         }
         .buttonStyle(.plain)

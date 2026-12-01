@@ -83,7 +83,21 @@ struct GlassKeyStyle: ButtonStyle {
     var height: CGFloat = 52
 
     func makeBody(configuration: Configuration) -> some View {
+        GlassKey(configuration: configuration, glow: glow, cornerRadius: cornerRadius, height: height)
+    }
+}
+
+private struct GlassKey: View {
+    let configuration: ButtonStyleConfiguration
+    let glow: Color
+    let cornerRadius: CGFloat
+    let height: CGFloat
+    @Environment(\.compactLayout) private var compact
+
+    var body: some View {
         let pressed = configuration.isPressed
+        // Never below Apple's 44 pt minimum touch target.
+        let height = compact ? max(44, self.height - 8) : self.height
         return configuration.label
             .font(.system(size: 20, weight: .medium))
             .foregroundStyle(pressed ? glow : Neon.ink)
@@ -145,5 +159,18 @@ struct GlassCard<Content: View>: View {
                     .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(Neon.glass))
             )
             .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).stroke(Neon.line))
+    }
+}
+
+/// True on small windows: the outer screen of a foldable phone, iPhone SE,
+/// Slide Over on iPad. Views use it to tighten their layout.
+private struct CompactLayoutKey: EnvironmentKey {
+    static let defaultValue = false
+}
+
+extension EnvironmentValues {
+    var compactLayout: Bool {
+        get { self[CompactLayoutKey.self] }
+        set { self[CompactLayoutKey.self] = newValue }
     }
 }

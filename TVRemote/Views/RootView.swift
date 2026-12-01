@@ -41,6 +41,7 @@ struct RootView: View {
             NeonBackground()
             GeometryReader { geo in
                 let wide = geo.size.width >= 700
+                let compact = geo.size.width < 360 || geo.size.height < 640
                 VStack(spacing: 16) {
                     HeaderView()
                     Group {
@@ -82,9 +83,12 @@ struct RootView: View {
                 }
                 .frame(maxWidth: wide ? 1100 : .infinity)
                 .frame(maxWidth: .infinity)
-                .padding(.horizontal, wide ? 32 : 18)
+                .padding(.horizontal, wide ? 32 : (compact ? 12 : 18))
                 .padding(.top, 8)
                 .padding(.bottom, 6)
+                .environment(\.compactLayout, compact)
+                .animation(.spring(response: 0.5, dampingFraction: 0.85), value: wide)
+                .animation(.spring(response: 0.5, dampingFraction: 0.85), value: compact)
                 .onAppear { if wide && tab == .remote { tab = .touchpad } }
                 .onChange(of: wide) { isWide in if isWide && tab == .remote { tab = .touchpad } }
             }
@@ -365,6 +369,7 @@ struct TabBar: View {
     @Binding var selection: RemoteTab
     @Binding var forward: Bool
     var tabs: [RemoteTab] = RemoteTab.allCases
+    @Environment(\.compactLayout) private var compact
     @EnvironmentObject var model: AppModel
     @Namespace private var ns
 
@@ -385,11 +390,14 @@ struct TabBar: View {
                         Image(systemName: item.icon)
                             .font(.system(size: 19, weight: .medium))
                             .symbolEffect(.bounce, value: selection == item)
-                        Text(item.title).font(.system(size: 11, weight: .medium))
+                        if !compact {
+                            Text(item.title).font(.system(size: 11, weight: .medium))
+                        }
                     }
                     .foregroundStyle(selection == item ? Neon.cyan : Neon.muted)
                     .shadow(color: selection == item ? Neon.cyan.opacity(0.8) : .clear, radius: 6)
-                    .frame(maxWidth: .infinity, minHeight: 50)
+                    .frame(maxWidth: .infinity, minHeight: compact ? 44 : 50)
+                    .accessibilityLabel(item.title)
                     .background {
                         if selection == item {
                             RoundedRectangle(cornerRadius: 18, style: .continuous)
