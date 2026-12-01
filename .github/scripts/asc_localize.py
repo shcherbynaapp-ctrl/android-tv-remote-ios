@@ -104,19 +104,12 @@ def main():
     ver_loc = {l["attributes"]["locale"]: l["id"] for l in
                all_items(f"/appStoreVersions/{version['id']}/appStoreVersionLocalizations?limit=200")}
 
-    infos = all_items(f"/apps/{app_id}/appInfos")
-    live = {"READY_FOR_SALE", "READY_FOR_DISTRIBUTION", "ACCEPTED"}
-    info = next((i for i in infos if state(i) not in live), infos[0])
-    print(f"App Information — {state(info)}")
-    info_loc = {l["attributes"]["locale"]: l["id"] for l in
-                all_items(f"/appInfos/{info['id']}/appInfoLocalizations?limit=200")}
+    selected = [loc for loc in cfg["locales"] if not only or loc["language"].lower() in only
+                or only & {c.lower() for c in loc["codes"]}]
 
-    ok, failed = [], []
-    for loc in cfg["locales"]:
+    ok, failed, notes = [], [], {}
+    for loc in selected:
         lang = loc["language"]
-        if only and lang.lower() not in only and not (only & {c.lower() for c in loc["codes"]}):
-            continue
-        line = []
         try:
             r = upsert("appStoreVersionLocalizations", "appStoreVersion", "appStoreVersions",
                        version["id"], ver_loc, loc["codes"], {
@@ -126,22 +119,36 @@ def main():
                            "supportUrl": cfg["supportUrl"],
                            "marketingUrl": cfg["marketingUrl"],
                        })
-            line.append(f"texts {r}")
+            notes[lang] = [f"texts {r}"]
+            ok.append(lang)
         except RuntimeError as e:
             failed.append(f"{lang}: texts — {e}")
             print(f"✗ {lang}: texts — {e}")
-            continue
-        if os.environ.get("SKIP_APP_INFO") != "1":
+
+    if os.environ.get("SKIP_APP_INFO") != "1":
+        # Adding a version language makes Apple create its App Information
+        # language too, so read the list only after the texts are saved.
+        infos = all_items(f"/apps/{app_id}/appInfos")
+        live = {"READY_FOR_SALE", "READY_FOR_DISTRIBUTION", "ACCEPTED"}
+        info = next((i for i in infos if state(i) not in live), infos[0])
+        print(f"App Information — {state(info)}")
+        info_loc = {l["attributes"]["locale"]: l["id"] for l in
+                    all_items(f"/appInfos/{info['id']}/appInfoLocalizations?limit=200")}
+        for loc in selected:
+            lang = loc["language"]
+            if lang not in notes:
+                continue
             try:
                 r = upsert("appInfoLocalizations", "appInfo", "appInfos", info["id"], info_loc,
                            loc["codes"], {"name": cfg["name"], "subtitle": loc["subtitle"],
                                           "privacyPolicyUrl": cfg["privacyPolicyUrl"]})
-                line.append(f"name/subtitle {r}")
+                notes[lang].append(f"name/subtitle {r}")
             except RuntimeError as e:
                 failed.append(f"{lang}: name/subtitle — {e}")
-                line.append(f"name/subtitle NOT saved: {e}")
-        ok.append(lang)
-        print(f"✓ {lang}: " + ", ".join(line))
+                notes[lang].append(f"name/subtitle NOT saved: {e}")
+
+    for lang in ok:
+        print(f"✓ {lang}: " + ", ".join(notes[lang]))
 
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     report = [f"## App Store localizations", f"Saved: **{len(ok)}**", ""]
