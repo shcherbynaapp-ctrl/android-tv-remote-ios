@@ -42,14 +42,16 @@ struct RootView: View {
             GeometryReader { geo in
                 let wide = geo.size.width >= 700
                 let compact = geo.size.width < 360 || geo.size.height < 640
+                // Tall iPad window (portrait iPad mini and larger): bigger controls that fill the height.
+                let large = wide && geo.size.height >= 1050
                 VStack(spacing: 16) {
                     HeaderView()
                     Group {
                         if wide {
                             // iPad and unfolded phones: remote on the left, touchpad or "More" on the right.
-                            HStack(alignment: .top, spacing: 28) {
+                            HStack(alignment: .top, spacing: large ? 32 : 28) {
                                 RemoteTabView()
-                                    .frame(maxWidth: 420)
+                                    .frame(maxWidth: large ? 460 : 420)
                                 ZStack {
                                     if tab == .more {
                                         MoreTabView().transition(.tabSlide(forward))
@@ -57,7 +59,7 @@ struct RootView: View {
                                         TouchpadTabView().transition(.tabSlide(forward))
                                     }
                                 }
-                                .frame(maxWidth: 520)
+                                .frame(maxWidth: large ? 600 : 520)
                             }
                             .frame(maxWidth: .infinity)
                         } else {
@@ -87,6 +89,7 @@ struct RootView: View {
                 .padding(.top, 8)
                 .padding(.bottom, 6)
                 .environment(\.compactLayout, compact)
+                .environment(\.largeLayout, large)
                 .animation(.spring(response: 0.5, dampingFraction: 0.85), value: wide)
                 .animation(.spring(response: 0.5, dampingFraction: 0.85), value: compact)
                 .onAppear { if wide && tab == .remote { tab = .touchpad } }
