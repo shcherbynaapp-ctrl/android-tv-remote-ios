@@ -123,10 +123,15 @@ jobs:
           path: ${{ runner.temp }}/ui
           retention-days: 14
 
-      - name: Keep raw screens in the app-store-screenshots branch
+      - name: Keep raw screens (JPEG previews) in the app-store-screenshots branch
+        continue-on-error: true
         run: |
           dir="$RUNNER_TEMP/branch"
-          mkdir -p "$dir/ui" && cp -R "$RUNNER_TEMP"/ui/. "$dir/ui/"
+          cd "$RUNNER_TEMP/ui"
+          find . -name '*.png' | while read -r f; do
+            mkdir -p "$dir/ui/$(dirname "$f")"
+            sips -s format jpeg -s formatOptions 85 "$f" --out "$dir/ui/${f%.png}.jpg" >/dev/null
+          done
           cd "$dir"
           git init -q -b app-store-screenshots
           git config user.name "github-actions[bot]"
