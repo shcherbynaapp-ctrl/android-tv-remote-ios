@@ -107,7 +107,7 @@ jobs:
       - name: Fonts and tools
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-inter fonts-noto-core fonts-noto-cjk libraqm0 >/dev/null
+          sudo apt-get install -y -qq fonts-inter fonts-noto-core fonts-noto-cjk fonts-lohit-orya libraqm0 >/dev/null
           pip install --quiet pillow numpy fonttools "pyjwt[crypto]"
           python3 -c "from PIL import features; assert features.check('raqm'), 'Pillow has no raqm text shaping'"
 

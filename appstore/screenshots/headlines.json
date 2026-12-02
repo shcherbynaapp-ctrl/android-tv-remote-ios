@@ -302,7 +302,7 @@
    "ui": "en",
    "font": "latin",
    "titles": [
-    "Android TV|-kaukosäädin.|Ei mainoksia.",
+    "Kaukosäädin|Android TV:lle.|Ei mainoksia.",
     "Pyyhkäise ja|navigoi",
     "Kirjoita TV:hen|heti",
     "Yhteys|10 sekunnissa",
@@ -677,11 +677,11 @@
    "ui": "en",
    "font": "tamil",
    "titles": [
-    "Android TV ரிமோட்.|விளம்பரங்கள் இல்லை.",
+    "Android TV ரிமோட்.|விளம்பரம் இல்லை.",
     "ஸ்வைப் செய்து|நகர்த்துங்கள்",
     "TV-யில் உடனே|டைப் செய்யுங்கள்",
     "10 விநாடிகளில்|இணைக்கவும்",
-    "உங்கள் எல்லா TV-களும்|ஒரே ஆப்பில்"
+    "எல்லா TV-களும்|ஒரே ஆப்பில்"
    ]
   },
   {

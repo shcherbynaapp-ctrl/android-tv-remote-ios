@@ -34,11 +34,14 @@ FONTS = {  # script -> (file, ttc index, right-to-left)
     "thai": (NOTO.format("Thai"), 0, False), "devanagari": (NOTO.format("Devanagari"), 0, False),
     "bengali": (NOTO.format("Bengali"), 0, False), "gujarati": (NOTO.format("Gujarati"), 0, False),
     "kannada": (NOTO.format("Kannada"), 0, False), "malayalam": (NOTO.format("Malayalam"), 0, False),
-    "oriya": (NOTO.format("Oriya"), 0, False), "gurmukhi": (NOTO.format("Gurmukhi"), 0, False),
+    # Noto Sans Oriya from Ubuntu breaks vowel signs, Lohit Odia shapes them right.
+    "oriya": ("/usr/share/fonts/truetype/lohit-oriya/Lohit-Odia.ttf", 0, False), "gurmukhi": (NOTO.format("Gurmukhi"), 0, False),
     "tamil": (NOTO.format("Tamil"), 0, False), "telugu": (NOTO.format("Telugu"), 0, False),
 }
 # Scripts with tall marks above/below the letters need more space between lines.
 LINE_GAP = {"latin": 1.16, "cjk-jp": 1.22, "cjk-kr": 1.22, "cjk-sc": 1.22, "cjk-tc": 1.22}
+# Regular-weight fonts get a thin outline so they look as bold as the others.
+STROKE = {"oriya": 0.03}
 NEUTRAL = set(" .,!?'’-:;‌‍")
 
 _cmaps = {}
@@ -115,6 +118,8 @@ def measure_line(text, script, size):
         direction = "rtl" if (rtl and own) else "ltr"
         kw = {"direction": direction} if features.check("raqm") else {}
         width = font.getlength(piece, **kw)
+        if own and script in STROKE:
+            kw = dict(kw, stroke_width=max(1, round(size * STROKE[script])))
         parts.append((font, piece, kw, width))
     if rtl:
         parts.reverse()  # right-to-left line: first piece goes on the right
@@ -125,7 +130,7 @@ def draw_title(img, title, script, top_limit):
     W = img.width
     lines = title.split("|")
     gap = LINE_GAP.get(script, 1.42)
-    max_w = W - 2 * round(W * 0.06)
+    max_w = W - 2 * round(W * 0.075)
     size = round(110 * W / 1206)
     while True:
         laid = [measure_line(l, script, size) for l in lines]
@@ -146,7 +151,9 @@ def draw_title(img, title, script, top_limit):
             x = (W - width) / 2
             y = offset + i * size * gap
             for font, piece, kw, w in parts:
-                drawer.text((x, y), piece, font=font, fill=255 if drawer is td else "white", anchor="ls", **kw)
+                fill = 255 if drawer is td else "white"
+                drawer.text((x, y), piece, font=font, fill=fill, anchor="ls",
+                            stroke_fill=fill if "stroke_width" in kw else None, **kw)
                 x += w
 
     render(td, first_base)
