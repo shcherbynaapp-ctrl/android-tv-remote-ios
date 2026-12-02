@@ -1,6 +1,6 @@
 name: Duo probe
 
-# Temporary: builds with Xcode 27 and looks at the app on the iPhone Duo simulator.
+# Temporary: builds with Xcode 27 and looks at the app on the iPhone Duo simulator (rev 2).
 on:
   push:
     branches: [claude/project-thread-2318te]
