@@ -2,9 +2,9 @@
 """Uploads the framed screenshots to App Store Connect for every language.
 
 For each language of the editable app version it replaces the iPhone 6.9"
-screenshots (APP_IPHONE_67, 1320x2868) and the iPhone 6.3" ones
-(APP_IPHONE_61, 1206x2622) with the 5 images made by compose_screenshots.py.
-Other sizes and iPad screenshots are not touched. Languages are matched by the
+screenshots (APP_IPHONE_67, 1320x2868), the iPhone 6.3" ones (APP_IPHONE_61,
+1206x2622) and the iPad 13" ones (APP_IPAD_PRO_3GEN_129, 2064x2752) with the
+5 images made by compose_screenshots.py. Other sizes are not touched. Languages are matched by the
 codes in appstore/screenshots/headlines.json.
 
 Usage: asc_screenshots.py SHOTS_DIR   (SHOTS_DIR/<locale>/<6.9|6.3>/<n>.png)
@@ -22,7 +22,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from asc_localize import EDITABLE, all_items, call, state  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
-DISPLAY = {"6.9": "APP_IPHONE_67", "6.3": "APP_IPHONE_61"}
+DISPLAY = {"6.9": "APP_IPHONE_67", "6.3": "APP_IPHONE_61", "ipad13": "APP_IPAD_PRO_3GEN_129"}
+OPTIONAL = {"ipad13"}  # a failure here is reported but does not fail the run
 
 
 def put(op, data):
@@ -56,12 +57,20 @@ def upload_one(set_id, path):
 
 
 def replace_set(loc_id, sets, display, files):
+    names = [display]
     set_id = sets.get(display)
+    last = None
+    for name in ([] if set_id else names):
+        try:
+            set_id = call("POST", "/appScreenshotSets", {"data": {
+                "type": "appScreenshotSets", "attributes": {"screenshotDisplayType": name},
+                "relationships": {"appStoreVersionLocalization": {
+                    "data": {"type": "appStoreVersionLocalizations", "id": loc_id}}}}})["data"]["id"]
+            break
+        except RuntimeError as e:
+            last = e
     if not set_id:
-        set_id = call("POST", "/appScreenshotSets", {"data": {
-            "type": "appScreenshotSets", "attributes": {"screenshotDisplayType": display},
-            "relationships": {"appStoreVersionLocalization": {
-                "data": {"type": "appStoreVersionLocalizations", "id": loc_id}}}}})["data"]["id"]
+        raise last
     for old in all_items(f"/appScreenshotSets/{set_id}/appScreenshots?limit=50"):
         call("DELETE", f"/appScreenshots/{old['id']}")
     ids = [upload_one(set_id, f) for f in files]
@@ -74,18 +83,23 @@ def do_locale(loc, folder):
     locale = loc["attributes"]["locale"]
     sets = {s["attributes"]["screenshotDisplayType"]: s["id"] for s in
             all_items(f"/appStoreVersionLocalizations/{loc['id']}/appScreenshotSets?limit=50")}
-    notes, errors = [], []
+    notes, errors, warnings = [], [], []
+    print(f"{locale}: existing sets {sorted(sets)}", flush=True)
+    sizes = os.environ.get("ONLY_SIZES", "").split() or list(DISPLAY)
     for size, display in DISPLAY.items():
+        if size not in sizes:
+            continue
         files = [os.path.join(folder, size, f"{n}.png") for n in range(1, 6)]
         if not all(os.path.exists(f) for f in files):
-            errors.append(f"{size}: no files")
+            if size not in OPTIONAL:
+                errors.append(f"{size}: no files")
             continue
         try:
             replace_set(loc["id"], sets, display, files)
-            notes.append(f'{size}"')
+            notes.append({"ipad13": 'iPad 13"'}.get(size, f'{size}"'))
         except RuntimeError as e:
-            errors.append(f'{size}": {e}')
-    return locale, notes, errors
+            (warnings if size in OPTIONAL else errors).append(f"{size}: {e}")
+    return locale, notes, errors, warnings
 
 
 def main():
@@ -116,27 +130,32 @@ def main():
             skipped.append(code)
             continue
         jobs.append((loc, os.path.join(shots, folder_code)))
-    print(f"Uploading {len(jobs)} languages × 5 screenshots × 2 sizes")
+    print(f"Uploading {len(jobs)} languages")
 
-    ok, failed = [], []
+    ok, failed, warned = [], [], []
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-        for locale, notes, errors in pool.map(lambda j: do_locale(*j), jobs):
+        for locale, notes, errors, warnings in pool.map(lambda j: do_locale(*j), jobs):
             if notes:
                 ok.append(f"{locale}: {', '.join(notes)}")
                 print(f"✓ {locale}: {', '.join(notes)}", flush=True)
             for e in errors:
                 failed.append(f"{locale} {e}")
                 print(f"✗ {locale} {e}", flush=True)
+            for w in warnings:
+                warned.append(f"{locale} {w}")
+                print(f"! {locale} {w}", flush=True)
 
     report = ["## App Store screenshots", f"Languages uploaded: **{len(ok)}**", ""]
     report += [f"- ✓ {x}" for x in ok]
     if skipped:
         report += ["", "Languages in App Store Connect without screenshots here: " + ", ".join(skipped)]
+    if warned:
+        report += ["", "### Not uploaded (iPad)"] + [f"- ! {x}" for x in warned]
     if failed:
         report += ["", "### Problems"] + [f"- ✗ {x}" for x in failed]
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         open(os.environ["GITHUB_STEP_SUMMARY"], "a").write("\n".join(report) + "\n")
-    print(f"\n{len(ok)} languages uploaded, {len(failed)} problems")
+    print(f"\n{len(ok)} languages uploaded, {len(failed)} problems, {len(warned)} iPad warnings")
     if not ok or failed:
         sys.exit(1)
 

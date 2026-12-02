@@ -10,7 +10,9 @@ a smaller font so that nothing is cut.
 
 Usage: compose_screenshots.py UI_DIR OUT_DIR [code ...]
   UI_DIR/<ui language>/<n>_<scene>.png  raw simulator screenshots
-  OUT_DIR/<locale>/<size>/<n>.png       result, size = 6.9 (1320x2868) and 6.3 (1206x2622)
+  UI_DIR/ipad/<ui language>/<n>_<scene>.png  raw iPad screens (optional)
+  OUT_DIR/<locale>/<size>/<n>.png       result, size = 6.9 (1320x2868), 6.3 (1206x2622)
+                                        and ipad13 (2064x2752)
 """
 import json
 import os
@@ -58,8 +60,9 @@ def cmap(path, index):
 class Frame:
     """Template scaled to one output size, with the green screen area found."""
 
-    def __init__(self, template, size):
+    def __init__(self, template, size, keep_aspect=False, title_base=None):
         W, H = size
+        self.keep_aspect, self.title_base = keep_aspect, title_base
         bg = template.resize((W, round(template.height * W / template.width)), Image.LANCZOS)
         if bg.height < H:
             canvas = Image.new("RGB", (W, H), bg.getpixel((W // 2, 2)))
@@ -73,14 +76,32 @@ class Frame:
         self.box = (xs.min(), ys.min(), xs.max(), ys.max())
         self.mask = Image.fromarray((green * 255).astype("uint8")) \
             .filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(1))
+        # A lighter band inside the green screen (the fold of an open foldable) is kept as a soft highlight.
+        band = green & (a[:, :, 0] > 30)
+        self.crease = Image.fromarray((band * 25).astype("uint8")).filter(ImageFilter.GaussianBlur(4)) \
+            if band.sum() > 0.01 * green.sum() else None
         self.bg, self.W, self.H = bg, W, H
+
+    def fit(self, ui):
+        """Scales the screen shot to the green area; iPad keeps proportions (cover + center crop)."""
+        x0, y0, x1, y1 = self.box
+        w, h = x1 - x0 + 1, y1 - y0 + 1
+        if not self.keep_aspect:
+            return ui.resize((w, h), Image.LANCZOS)
+        k = max(w / ui.width, h / ui.height)
+        big = ui.resize((round(ui.width * k), round(ui.height * k)), Image.LANCZOS)
+        left, top = (big.width - w) // 2, (big.height - h) // 2
+        return big.crop((left, top, left + w, top + h))
 
     def compose(self, ui, title, script):
         x0, y0, x1, y1 = self.box
         layer = Image.new("RGB", (self.W, self.H))
-        layer.paste(ui.resize((x1 - x0 + 1, y1 - y0 + 1), Image.LANCZOS), (x0, y0))
+        layer.paste(self.fit(ui), (x0, y0))
         out = Image.composite(layer, self.bg, self.mask)
-        draw_title(out, title, script, top_limit=y0)
+        if self.crease is not None:
+            out = Image.composite(Image.new("RGB", out.size, (255, 255, 255)), out, self.crease)
+        top = min(y0, int(np.argmax(np.asarray(self.bg.convert("L"))[:, self.W // 2] > 60)) or y0)
+        draw_title(out, title, script, top_limit=top - round(self.H * 0.01), base=self.title_base)
         return out
 
 
@@ -126,12 +147,12 @@ def measure_line(text, script, size):
     return parts, sum(p[3] for p in parts)
 
 
-def draw_title(img, title, script, top_limit):
+def draw_title(img, title, script, top_limit, base=None):
     W = img.width
     lines = title.split("|")
     gap = LINE_GAP.get(script, 1.42)
     max_w = W - 2 * round(W * 0.075)
-    size = round(110 * W / 1206)
+    size = base or round(110 * W / 1206)
     while True:
         laid = [measure_line(l, script, size) for l in lines]
         block = size * gap * (len(lines) - 1) + size
@@ -169,16 +190,35 @@ def main():
     template = Image.open(os.path.join(ROOT, "appstore", "screenshots", "template.png")).convert("RGB")
     frames = {name: Frame(template, size) for name, size in SIZES.items()}
     done = 0
+    shots = os.path.join(ROOT, "appstore", "screenshots")
+
+    def tpl(name):
+        return Image.open(os.path.join(shots, name)).convert("RGB")
+    # output folder -> (raw screens folder in UI_DIR, frame)
+    extra = {
+        "ipad13": ("ipad", Frame(tpl("template-ipad13.png"), (2064, 2752), keep_aspect=True, title_base=170)),
+    }
     for s in cfg["sets"]:
         code = s["codes"][0]
         if only and not only & set(s["codes"]):
             continue
         ui_lang = s["ui"] if os.path.isdir(os.path.join(ui_dir, s["ui"])) else "en"
         for n, scene in enumerate(SCENES, 1):
+            if not os.path.isdir(os.path.join(ui_dir, ui_lang)):
+                break  # iPad-only run: no iPhone screens
             ui = Image.open(os.path.join(ui_dir, ui_lang, f"{n}_{scene}.png")).convert("RGB")
             for name, frame in frames.items():
                 path = os.path.join(out_dir, code, name)
                 os.makedirs(path, exist_ok=True)
+                frame.compose(ui, s["titles"][n - 1], s["font"]).save(os.path.join(path, f"{n}.png"))
+        for name, (folder, frame) in extra.items():
+            lang = s["ui"] if os.path.isdir(os.path.join(ui_dir, folder, s["ui"])) else "en"
+            if not os.path.isdir(os.path.join(ui_dir, folder, lang)):
+                continue
+            path = os.path.join(out_dir, code, name)
+            os.makedirs(path, exist_ok=True)
+            for n, scene in enumerate(SCENES, 1):
+                ui = Image.open(os.path.join(ui_dir, folder, lang, f"{n}_{scene}.png")).convert("RGB")
                 frame.compose(ui, s["titles"][n - 1], s["font"]).save(os.path.join(path, f"{n}.png"))
         done += 1
         print(f"✓ {code} (UI: {ui_lang})")
