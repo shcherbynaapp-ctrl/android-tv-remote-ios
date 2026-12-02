@@ -3,42 +3,13 @@ import SwiftUI
 struct RemoteTabView: View {
     @EnvironmentObject var model: AppModel
     @Environment(\.compactLayout) private var compact
-    @Environment(\.largeLayout) private var large
 
     var body: some View {
-        if large {
-            largeContent
-        } else {
-            ScrollView(showsIndicators: false) {
-                content
-            }
-            .scrollDisabled(!compact)
-            .scrollBounceBehavior(.basedOnSize)
+        ScrollView(showsIndicators: false) {
+            content
         }
-    }
-
-    /// Tall iPad: bigger keys spread over the whole height, with the media keys at the bottom.
-    private var largeContent: some View {
-        VStack(spacing: 0) {
-            DPadView()
-                .padding(.top, 8)
-            Spacer(minLength: 20)
-            HStack(spacing: 14) {
-                key(.back, "arrow.uturn.backward")
-                key(.home, "house")
-                key(.menu, "line.3.horizontal")
-            }
-            Spacer(minLength: 20)
-            HStack(alignment: .center, spacing: 14) {
-                Rocker(title: "VOL", up: .volumeUp, down: .volumeDown, upIcon: "plus", downIcon: "minus")
-                VolumeMeter()
-                Rocker(title: "CH", up: .channelUp, down: .channelDown, upIcon: "chevron.up", downIcon: "chevron.down")
-            }
-            .frame(height: 260)
-            Spacer(minLength: 20)
-            MediaKeys()
-        }
-        .padding(.bottom, 4)
+        .scrollDisabled(!compact)
+        .scrollBounceBehavior(.basedOnSize)
     }
 
     private var content: some View {
@@ -62,17 +33,14 @@ struct RemoteTabView: View {
     }
 
     private func key(_ k: TVKey, _ icon: String) -> some View {
-        Button { model.press(k) } label: {
-            Image(systemName: icon).font(.system(size: large ? 26 : 20, weight: .medium))
-        }
-        .buttonStyle(GlassKeyStyle(height: large ? 72 : 52))
+        Button { model.press(k) } label: { Image(systemName: icon) }
+            .buttonStyle(GlassKeyStyle())
     }
 }
 
 struct DPadView: View {
     @EnvironmentObject var model: AppModel
     @Environment(\.compactLayout) private var compact
-    @Environment(\.largeLayout) private var large
     @State private var hue = 0.0
     @State private var ripples: [UUID] = []
     @State private var lit: TVKey?
@@ -108,7 +76,7 @@ struct DPadView: View {
                     fire(.dpadCenter)
                 } label: {
                     Text("OK")
-                        .font(.system(size: large ? 32 : 22, weight: .bold, design: .rounded))
+                        .font(.system(size: 22, weight: .bold, design: .rounded))
                         .foregroundStyle(Neon.cyan)
                         .frame(width: size * 0.42, height: size * 0.42)
                         .background(
@@ -124,7 +92,7 @@ struct DPadView: View {
             .frame(maxWidth: .infinity, maxHeight: .infinity)
         }
         .aspectRatio(1, contentMode: .fit)
-        .frame(maxWidth: large ? 460 : (compact ? 220 : 290))
+        .frame(maxWidth: compact ? 220 : 290)
         .onAppear {
             guard !Motion.reduced else { return }
             withAnimation(.linear(duration: 12).repeatForever(autoreverses: false)) { hue = 360 }
@@ -134,11 +102,11 @@ struct DPadView: View {
     private func arrow(_ key: TVKey, _ icon: String) -> some View {
         Button { fire(key) } label: {
             Image(systemName: icon)
-                .font(.system(size: large ? 32 : 24, weight: .bold))
+                .font(.system(size: 24, weight: .bold))
                 .foregroundStyle(lit == key ? Neon.cyan : Neon.ink.opacity(0.8))
                 .shadow(color: lit == key ? Neon.cyan : .clear, radius: 8)
                 .scaleEffect(lit == key ? 1.3 : 1)
-                .frame(width: large ? 92 : (compact ? 56 : 70), height: large ? 92 : (compact ? 56 : 70))
+                .frame(width: compact ? 56 : 70, height: compact ? 56 : 70)
                 .contentShape(Circle())
         }
         .buttonStyle(.plain)
@@ -186,13 +154,12 @@ struct Rocker: View {
     let down: TVKey
     let upIcon: String
     let downIcon: String
-    @Environment(\.largeLayout) private var large
 
     var body: some View {
         VStack(spacing: 0) {
             RepeatButton(icon: upIcon) { model.press(up) }
             Text(title)
-                .font(.system(size: large ? 14 : 10, weight: .semibold))
+                .font(.system(size: 10, weight: .semibold))
                 .foregroundStyle(Neon.muted)
             RepeatButton(icon: downIcon) { model.press(down) }
         }
@@ -206,13 +173,12 @@ struct Rocker: View {
 struct RepeatButton: View {
     let icon: String
     let action: () -> Void
-    @Environment(\.largeLayout) private var large
     @State private var pressed = false
     @State private var timer: Timer?
 
     var body: some View {
         Image(systemName: icon)
-            .font(.system(size: large ? 28 : 20, weight: .semibold))
+            .font(.system(size: 20, weight: .semibold))
             .foregroundStyle(pressed ? Neon.cyan : Neon.ink)
             .shadow(color: pressed ? Neon.cyan : .clear, radius: 8)
             .scaleEffect(pressed ? 0.82 : 1)
@@ -239,12 +205,11 @@ struct RepeatButton: View {
 
 struct VolumeMeter: View {
     @EnvironmentObject var model: AppModel
-    @Environment(\.largeLayout) private var large
 
     var body: some View {
         VStack(spacing: 10) {
             Text(model.muted ? "—" : "\(model.volume)")
-                .font(.system(size: large ? 44 : 30, weight: .semibold, design: .rounded))
+                .font(.system(size: 30, weight: .semibold, design: .rounded))
                 .foregroundStyle(Neon.ink)
                 .contentTransition(.numericText())
             GeometryReader { geo in
@@ -256,13 +221,13 @@ struct VolumeMeter: View {
                         .shadow(color: Neon.cyan.opacity(0.8), radius: 6)
                 }
             }
-            .frame(height: large ? 8 : 6)
+            .frame(height: 6)
             Button { model.press(.mute) } label: {
                 Image(systemName: model.muted ? "speaker.slash.fill" : "speaker.wave.2")
-                    .font(.system(size: large ? 20 : 15, weight: .semibold))
+                    .font(.system(size: 15, weight: .semibold))
                     .contentTransition(.symbolEffect(.replace))
             }
-            .buttonStyle(GlassKeyStyle(glow: Neon.magenta, cornerRadius: large ? 16 : 12, height: large ? 52 : 36))
+            .buttonStyle(GlassKeyStyle(glow: Neon.magenta, cornerRadius: 12, height: 36))
         }
         .padding(12)
         .frame(maxWidth: .infinity, maxHeight: .infinity)

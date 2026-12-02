@@ -4,7 +4,6 @@ struct TouchpadTabView: View {
     @EnvironmentObject var model: AppModel
     /// Slider position 0…1, mapped exponentially to 0.5×…50× speed.
     @AppStorage("touchSensitivityLevel") private var level = 0.5
-    @Environment(\.largeLayout) private var large
 
     private var sensitivity: Double { 0.5 * pow(100, level) }
 
@@ -38,33 +37,18 @@ struct TouchpadTabView: View {
                 }
             }
 
-            // On a tall iPad the media keys sit under the remote instead.
-            if !large {
-                MediaKeys()
+            HStack(spacing: 10) {
+                media(.rewind, "backward.fill")
+                media(.playPause, "playpause.fill", glow: Neon.magenta)
+                media(.fastForward, "forward.fill")
+                media(.tvInput, "rectangle.portrait.and.arrow.right")
             }
-        }
-    }
-}
-
-/// Rewind, play/pause, fast forward and input.
-struct MediaKeys: View {
-    @EnvironmentObject var model: AppModel
-    @Environment(\.largeLayout) private var large
-
-    var body: some View {
-        HStack(spacing: large ? 14 : 10) {
-            media(.rewind, "backward.fill")
-            media(.playPause, "playpause.fill", glow: Neon.magenta)
-            media(.fastForward, "forward.fill")
-            media(.tvInput, "rectangle.portrait.and.arrow.right")
         }
     }
 
     private func media(_ key: TVKey, _ icon: String, glow: Color = Neon.cyan) -> some View {
-        Button { model.press(key) } label: {
-            Image(systemName: icon).font(.system(size: large ? 24 : 20, weight: .medium))
-        }
-        .buttonStyle(GlassKeyStyle(glow: glow, height: large ? 72 : 52))
+        Button { model.press(key) } label: { Image(systemName: icon) }
+            .buttonStyle(GlassKeyStyle(glow: glow))
     }
 }
 
@@ -89,8 +73,6 @@ struct TouchSurface: View {
     @State private var glow = false
 
     private var threshold: CGFloat { CGFloat(70 / sensitivity) }
-    /// App Store screenshot of the touchpad: shows a swipe frozen on screen.
-    private var demo: Bool { ScreenshotMode.scene == "touchpad" }
 
     var body: some View {
         ZStack {
@@ -106,10 +88,6 @@ struct TouchSurface: View {
 
             ForEach(trail) { dot in
                 TrailView().position(dot.point)
-            }
-
-            if demo {
-                SwipeDemo()
             }
 
             if let hint {
@@ -134,7 +112,7 @@ struct TouchSurface: View {
                     .multilineTextAlignment(.center)
             }
             .foregroundStyle(Neon.muted.opacity(0.8))
-            .opacity(trail.isEmpty && !demo ? 1 : 0.2)
+            .opacity(trail.isEmpty ? 1 : 0.2)
             .animation(.easeInOut(duration: 0.3), value: trail.isEmpty)
             .padding()
             .allowsHitTesting(false)
@@ -238,44 +216,6 @@ private struct TrailView: View {
             .opacity(fade ? 0 : 0.9)
             .allowsHitTesting(false)
             .onAppear { withAnimation(.easeOut(duration: 0.55)) { fade = true } }
-    }
-}
-
-/// A swipe to the right drawn still, for the App Store screenshot of the touchpad.
-private struct SwipeDemo: View {
-    var body: some View {
-        GeometryReader { geo in
-            let w = geo.size.width, h = geo.size.height
-            let start = CGPoint(x: w * 0.2, y: h * 0.6)
-            let end = CGPoint(x: w * 0.78, y: h * 0.47)
-            ZStack {
-                Path { p in
-                    p.move(to: start)
-                    p.addQuadCurve(to: end, control: CGPoint(x: w * 0.5, y: h * 0.43))
-                }
-                .stroke(LinearGradient(colors: [Neon.violet.opacity(0), Neon.violet, Neon.magenta],
-                                       startPoint: .leading, endPoint: .trailing),
-                        style: StrokeStyle(lineWidth: 16, lineCap: .round))
-                .shadow(color: Neon.magenta.opacity(0.8), radius: 14)
-
-                Circle()
-                    .fill(RadialGradient(colors: [.white, Neon.magenta, Neon.violet.opacity(0)],
-                                         center: .center, startRadius: 0, endRadius: 40))
-                    .frame(width: 80, height: 80)
-                    .position(end)
-
-                Text(L("→ Вправо"))
-                    .font(.system(size: 15, weight: .semibold, design: .rounded))
-                    .foregroundStyle(Neon.cyan)
-                    .shadow(color: Neon.cyan, radius: 8)
-                    .padding(.horizontal, 14)
-                    .padding(.vertical, 6)
-                    .background(Capsule().fill(Color.black.opacity(0.4)))
-                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
-                    .padding(.top, 14)
-            }
-        }
-        .allowsHitTesting(false)
     }
 }
 

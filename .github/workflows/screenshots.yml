@@ -20,7 +20,7 @@ on:
         type: boolean
         default: true
       ipad_only:
-        description: "Only iPad 13-inch (English app, headlines in every language); iPhone screenshots stay as they are"
+        description: "Only iPad 13-inch (for when the app supports iPad again; English app, headlines in every language)"
         type: boolean
         default: false
       only:
@@ -96,6 +96,8 @@ jobs:
           sips -g pixelWidth -g pixelHeight "$out"/*/1_remote.png | grep -E "pixel|png"
 
       - name: Take iPad 13-inch screenshots
+        # The app is iPhone-only for now: iPad screens are taken only when asked for.
+        if: ${{ inputs.ipad_only }}
         env:
           # iPad-only runs show the English app; headlines are still in every language.
           IPAD_LANGS: ${{ inputs.ipad_only && 'en' || env.UI_LANGS }}

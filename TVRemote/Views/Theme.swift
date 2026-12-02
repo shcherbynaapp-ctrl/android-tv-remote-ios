@@ -179,16 +179,3 @@ extension EnvironmentValues {
         set { self[CompactLayoutKey.self] = newValue }
     }
 }
-
-/// True on a tall iPad window, where the remote and the touchpad sit side by side
-/// and the controls are made bigger to fill the screen.
-private struct LargeLayoutKey: EnvironmentKey {
-    static let defaultValue = false
-}
-
-extension EnvironmentValues {
-    var largeLayout: Bool {
-        get { self[LargeLayoutKey.self] }
-        set { self[LargeLayoutKey.self] = newValue }
-    }
-}
