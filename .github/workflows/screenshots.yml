@@ -20,7 +20,7 @@ on:
         type: boolean
         default: true
       ipad_only:
-        description: "Upload only iPad 13-inch screenshots (iPhone ones stay as they are)"
+        description: "Only iPad 13-inch (English app, headlines in every language); iPhone screenshots stay as they are"
         type: boolean
         default: false
       only:
@@ -70,6 +70,7 @@ jobs:
           echo "BUNDLE=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app/Info.plist")" >> "$GITHUB_ENV"
 
       - name: Take screenshots
+        if: ${{ !inputs.ipad_only }}
         run: |
           xcrun simctl status_bar "$UDID" override --time "9:41" --dataNetwork wifi --wifiMode active --wifiBars 3 \
             --cellularMode active --cellularBars 4 --batteryState charged --batteryLevel 100
@@ -91,6 +92,9 @@ jobs:
           sips -g pixelWidth -g pixelHeight "$out"/*/1_remote.png | grep -E "pixel|png"
 
       - name: Take iPad 13-inch screenshots
+        env:
+          # iPad-only runs show the English app; headlines are still in every language.
+          IPAD_LANGS: ${{ inputs.ipad_only && 'en' || env.UI_LANGS }}
         run: |
           runtime=$(xcrun simctl list runtimes -j | python3 -c "import json,sys; r=[x for x in json.load(sys.stdin)['runtimes'] if x['isAvailable'] and x['platform']=='iOS']; print(sorted(r,key=lambda x:[int(p) for p in x['version'].split('.')])[-1]['identifier'])")
           devtype=$(xcrun simctl list devicetypes -j | python3 -c "import json,sys; d=[x for x in json.load(sys.stdin)['devicetypes'] if x['name'].startswith('iPad Pro 13-inch')]; print(d[-1]['identifier'])")
@@ -103,7 +107,7 @@ jobs:
             --batteryState charged --batteryLevel 100
           xcrun simctl install "$ipad" "$APP"
           out="$RUNNER_TEMP/ui/ipad"
-          for lang in $UI_LANGS; do
+          for lang in $IPAD_LANGS; do
             locale=$(echo "$lang" | tr '-' '_'); [ "$lang" = "en" ] && locale=en_US
             mkdir -p "$out/$lang"
             n=0

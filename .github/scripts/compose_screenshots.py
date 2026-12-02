@@ -204,6 +204,8 @@ def main():
             continue
         ui_lang = s["ui"] if os.path.isdir(os.path.join(ui_dir, s["ui"])) else "en"
         for n, scene in enumerate(SCENES, 1):
+            if not os.path.isdir(os.path.join(ui_dir, ui_lang)):
+                break  # iPad-only run: no iPhone screens
             ui = Image.open(os.path.join(ui_dir, ui_lang, f"{n}_{scene}.png")).convert("RGB")
             for name, frame in frames.items():
                 path = os.path.join(out_dir, code, name)
