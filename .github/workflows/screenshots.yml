@@ -25,7 +25,7 @@ on:
         default: ""
 
 permissions:
-  contents: read
+  contents: write
 
 env:
   UI_LANGS: "en ru uk es pt-BR fr de it tr ja"
@@ -90,6 +90,17 @@ jobs:
           name: app-screens-raw
           path: ${{ runner.temp }}/ui
           retention-days: 14
+
+      - name: Keep raw screens in the app-store-screenshots branch
+        run: |
+          dir="$RUNNER_TEMP/branch"
+          mkdir -p "$dir/ui" && cp -R "$RUNNER_TEMP"/ui/. "$dir/ui/"
+          cd "$dir"
+          git init -q -b app-store-screenshots
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "Raw app screens from run ${{ github.run_number }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" app-store-screenshots
 
   compose:
     needs: capture
