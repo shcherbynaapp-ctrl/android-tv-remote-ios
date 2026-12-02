@@ -147,7 +147,7 @@ struct CodeCell: View {
             .font(.system(size: 26, weight: .semibold, design: .rounded))
             .foregroundStyle(Neon.ink)
             .frame(maxWidth: .infinity, minHeight: 58)
-            .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(.ultraThinMaterial))
+            .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(Neon.panel))
             .overlay(
                 RoundedRectangle(cornerRadius: 14, style: .continuous)
                     .stroke(borderColor, lineWidth: char.isEmpty && !active ? 1 : 1.5)
