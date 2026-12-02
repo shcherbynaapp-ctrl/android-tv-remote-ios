@@ -10,9 +10,10 @@ a smaller font so that nothing is cut.
 
 Usage: compose_screenshots.py UI_DIR OUT_DIR [code ...]
   UI_DIR/<ui language>/<n>_<scene>.png  raw simulator screenshots
-  UI_DIR/ipad/<ui language>/<n>_<scene>.png  raw iPad screenshots (optional)
+  UI_DIR/{ipad,duo-outer,duo-inner}/<ui language>/<n>_<scene>.png  raw iPad and
+                                        iPhone Duo screens (optional)
   OUT_DIR/<locale>/<size>/<n>.png       result, size = 6.9 (1320x2868), 6.3 (1206x2622)
-                                        ipad13 (2064x2752) and duo (2007x2853)
+                                        ipad13 (2064x2752), duo-closed (1398x2034), duo-open (2007x2853)
 """
 import json
 import os
@@ -60,8 +61,9 @@ def cmap(path, index):
 class Frame:
     """Template scaled to one output size, with the green screen area found."""
 
-    def __init__(self, template, size):
+    def __init__(self, template, size, keep_aspect=False, title_base=None):
         W, H = size
+        self.keep_aspect, self.title_base = keep_aspect, title_base
         bg = template.resize((W, round(template.height * W / template.width)), Image.LANCZOS)
         if bg.height < H:
             canvas = Image.new("RGB", (W, H), bg.getpixel((W // 2, 2)))
@@ -75,77 +77,32 @@ class Frame:
         self.box = (xs.min(), ys.min(), xs.max(), ys.max())
         self.mask = Image.fromarray((green * 255).astype("uint8")) \
             .filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(1))
+        # A lighter band inside the green screen (the fold of an open foldable) is kept as a soft highlight.
+        band = green & (a[:, :, 0] > 30)
+        self.crease = Image.fromarray((band * 25).astype("uint8")).filter(ImageFilter.GaussianBlur(4)) \
+            if band.sum() > 0.01 * green.sum() else None
         self.bg, self.W, self.H = bg, W, H
 
-    def compose(self, ui, title, script):
+    def fit(self, ui):
+        """Scales the screen shot to the green area; tablets and foldables keep proportions (cover + center crop)."""
         x0, y0, x1, y1 = self.box
-        layer = Image.new("RGB", (self.W, self.H))
-        layer.paste(ui.resize((x1 - x0 + 1, y1 - y0 + 1), Image.LANCZOS), (x0, y0))
-        out = Image.composite(layer, self.bg, self.mask)
-        draw_title(out, title, script, top_limit=y0)
-        return out
-
-
-class IPadFrame:
-    """Neon tablet drawn in code in the same style as the phone template.
-
-    iPad 13": 2064x2752. iPhone Duo (unfolded): 2007x2853 with a fold line."""
-
-    def __init__(self, size=(2064, 2752), sw=1520, fold=False):
-        W, H = size
-        self.W, self.H = W, H
-        sh = round(sw * 4 / 3)                      # iPad screen shots are 3:4
-        bez, rim = 44, 10
-        self.box = ((W - sw) // 2, H - sh - bez - 120, (W - sw) // 2 + sw - 1, H - bez - 120 - 1)
-        x0, y0, x1, y1 = self.box
-        ys, xs = np.mgrid[0:H, 0:W].astype(np.float32)
-        # Dark background with a magenta glow on the left and a cyan one on the right.
-        bg = np.zeros((H, W, 3), np.float32) + np.array([5, 4, 10], np.float32)
-        cy = (y0 + y1) / 2
-        for cx, col in ((x0 - 60, (190, 30, 200)), (x1 + 60, (20, 150, 220))):
-            d = np.exp(-(((xs - cx) / (W * 0.33)) ** 2 + ((ys - cy) / (H * 0.42)) ** 2))
-            bg += d[..., None] * np.array(col, np.float32) * 0.42
-        # Colour across the width: magenta on the left, cyan on the right.
-        t = np.clip((xs - x0) / max(1, x1 - x0), 0, 1)[..., None]
-        neon = (1 - t) * np.array([255, 50, 230], np.float32) + t * np.array([60, 200, 255], np.float32)
-
-        def rrect(box, r):
-            img = Image.new("L", (W, H), 0)
-            ImageDraw.Draw(img).rounded_rectangle(box, radius=r, fill=255)
-            return img
-
-        body_box = (x0 - bez, y0 - bez, x1 + bez, y1 + bez)
-        body = rrect(body_box, 120)
-        inner = rrect((body_box[0] + rim, body_box[1] + rim, body_box[2] - rim, body_box[3] - rim), 112)
-        ring = np.asarray(body, np.float32) / 255 - np.asarray(inner, np.float32) / 255
-        glow = np.zeros((H, W), np.float32)
-        ring_img = Image.fromarray((np.clip(ring, 0, 1) * 255).astype("uint8"))
-        for radius, k in ((18, 1.4), (60, 1.6), (140, 1.2)):
-            glow += np.asarray(ring_img.filter(ImageFilter.GaussianBlur(radius)), np.float32) / 255 * k
-        bg += np.clip(glow, 0, 1.2)[..., None] * neon * 0.85
-        b = np.asarray(body, np.float32)[..., None] / 255
-        bg = bg * (1 - b) + b * np.array([10, 10, 14], np.float32)          # black bezel
-        bg += np.clip(ring, 0, 1)[..., None] * (neon * 0.55 + 110)            # bright metal rim
-        bg = Image.fromarray(np.clip(bg, 0, 255).astype("uint8"))
-        self.fold = fold
-        cam = ImageDraw.Draw(bg)
-        cx = (x0 + x1) // 2
-        cam.ellipse((cx - 9, y0 - bez // 2 - 9, cx + 9, y0 - bez // 2 + 9), fill=(28, 30, 40))
-        self.bg = bg
-        self.mask = rrect(self.box, 52).filter(ImageFilter.GaussianBlur(1))
+        w, h = x1 - x0 + 1, y1 - y0 + 1
+        if not self.keep_aspect:
+            return ui.resize((w, h), Image.LANCZOS)
+        k = max(w / ui.width, h / ui.height)
+        big = ui.resize((round(ui.width * k), round(ui.height * k)), Image.LANCZOS)
+        left, top = (big.width - w) // 2, (big.height - h) // 2
+        return big.crop((left, top, left + w, top + h))
 
     def compose(self, ui, title, script):
         x0, y0, x1, y1 = self.box
         layer = Image.new("RGB", (self.W, self.H))
-        layer.paste(ui.resize((x1 - x0 + 1, y1 - y0 + 1), Image.LANCZOS), (x0, y0))
+        layer.paste(self.fit(ui), (x0, y0))
         out = Image.composite(layer, self.bg, self.mask)
-        if self.fold:  # soft crease in the middle of the unfolded screen
-            cx = (x0 + x1) // 2
-            crease = Image.new("L", (self.W, self.H), 0)
-            ImageDraw.Draw(crease).rectangle((cx - 3, y0, cx + 3, y1), fill=70)
-            crease = crease.filter(ImageFilter.GaussianBlur(6))
-            out = Image.composite(Image.new("RGB", out.size, (0, 0, 0)), out, crease)
-        draw_title(out, title, script, top_limit=y0 - 30, base=150)
+        if self.crease is not None:
+            out = Image.composite(Image.new("RGB", out.size, (255, 255, 255)), out, self.crease)
+        top = min(y0, int(np.argmax(np.asarray(self.bg.convert("L"))[:, self.W // 2] > 60)) or y0)
+        draw_title(out, title, script, top_limit=top - round(self.H * 0.01), base=self.title_base)
         return out
 
 
@@ -233,7 +190,17 @@ def main():
     cfg = json.load(open(os.path.join(ROOT, "appstore", "screenshots", "headlines.json")))
     template = Image.open(os.path.join(ROOT, "appstore", "screenshots", "template.png")).convert("RGB")
     frames = {name: Frame(template, size) for name, size in SIZES.items()}
-    done, tablets = 0, None
+    done = 0
+    shots = os.path.join(ROOT, "appstore", "screenshots")
+
+    def tpl(name):
+        return Image.open(os.path.join(shots, name)).convert("RGB")
+    # output folder -> (raw screens folder in UI_DIR, frame)
+    extra = {
+        "ipad13": ("ipad", Frame(tpl("template-ipad13.png"), (2064, 2752), keep_aspect=True, title_base=170)),
+        "duo-closed": ("duo-outer", Frame(tpl("template-duo-closed.png"), (1398, 2034), keep_aspect=True)),
+        "duo-open": ("duo-inner", Frame(tpl("template-duo-open.png"), (2007, 2853), keep_aspect=True)),
+    }
     for s in cfg["sets"]:
         code = s["codes"][0]
         if only and not only & set(s["codes"]):
@@ -245,18 +212,15 @@ def main():
                 path = os.path.join(out_dir, code, name)
                 os.makedirs(path, exist_ok=True)
                 frame.compose(ui, s["titles"][n - 1], s["font"]).save(os.path.join(path, f"{n}.png"))
-        ipad_lang = s["ui"] if os.path.isdir(os.path.join(ui_dir, "ipad", s["ui"])) else "en"
-        if os.path.isdir(os.path.join(ui_dir, "ipad", ipad_lang)):
-            # iPhone Duo unfolded shows the same two-column layout as the iPad.
-            tablets = tablets or {"ipad13": IPadFrame(), "duo": IPadFrame((2007, 2853), sw=1460, fold=True)}
-            for name, frame in tablets.items():
-                path = os.path.join(out_dir, code, name)
-                os.makedirs(path, exist_ok=True)
-                for n, scene in enumerate(SCENES, 1):
-                    ui = Image.open(os.path.join(ui_dir, "ipad", ipad_lang, f"{n}_{scene}.png")).convert("RGB")
-                    if ui.width > ui.height:
-                        ui = ui.rotate(90, expand=True)
-                    frame.compose(ui, s["titles"][n - 1], s["font"]).save(os.path.join(path, f"{n}.png"))
+        for name, (folder, frame) in extra.items():
+            lang = s["ui"] if os.path.isdir(os.path.join(ui_dir, folder, s["ui"])) else "en"
+            if not os.path.isdir(os.path.join(ui_dir, folder, lang)):
+                continue
+            path = os.path.join(out_dir, code, name)
+            os.makedirs(path, exist_ok=True)
+            for n, scene in enumerate(SCENES, 1):
+                ui = Image.open(os.path.join(ui_dir, folder, lang, f"{n}_{scene}.png")).convert("RGB")
+                frame.compose(ui, s["titles"][n - 1], s["font"]).save(os.path.join(path, f"{n}.png"))
         done += 1
         print(f"✓ {code} (UI: {ui_lang})")
     print(f"{done} languages")
