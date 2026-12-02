@@ -2,15 +2,17 @@ import SwiftUI
 
 struct OnboardingView: View {
     var onFinish: () -> Void
-    @State private var page = 0
+    @State private var page = ScreenshotMode.isOn ? UserDefaults.standard.integer(forKey: "onboardingPage") : 0
 
     private let pages: [(title: String, text: String)] = [
-        (L("Пульт для Xiaomi TV"), L("Управляйте телевизором с iPhone: кнопки, тачпад, клавиатура и любимые приложения.")),
+        (L("Пульт для вашего ТВ"), L("Управляйте телевизором с iPhone: кнопки, тачпад, клавиатура и любимые приложения.")),
         (L("Одна Wi-Fi сеть"), L("Телефон и телевизор должны быть подключены к одному роутеру. Разрешите доступ к локальной сети, когда iPhone спросит.")),
         (L("Сопряжение один раз"), L("На экране ТВ появится код из 6 символов. Введите его в приложении, и больше это не понадобится.")),
         (L("Неоновый пульт"), L("Стрелки, OK, назад, домой, громкость и каналы. Удерживайте громкость, чтобы менять её быстро.")),
         (L("Тачпад"), L("Свайпайте, чтобы двигаться по меню, тапните для OK. Ползунок чувствительности подстроит скорость под вас.")),
-        (L("Клавиатура и приложения"), L("Печатайте поиск прямо с телефона и открывайте YouTube, Netflix и другие одним касанием."))
+        (L("Клавиатура и приложения"), L("Откройте поиск на ТВ, напишите текст на телефоне и отправьте. Любимые приложения запускаются одним касанием.")),
+        (L("Громкость кнопками iPhone"), L("Боковые кнопки телефона меняют громкость телевизора, пока пульт открыт. Это можно выключить в настройках.")),
+        (L("Всё под себя"), L("Шестерёнка вверху открывает настройки: вибрация, тачпад, цвет неона и повтор этого обучения."))
     ]
 
     var body: some View {
@@ -18,6 +20,20 @@ struct OnboardingView: View {
             NeonBackground()
             VStack(spacing: 0) {
                 HStack {
+                    if page > 0 {
+                        Button {
+                            Haptics.tap(enabled: true)
+                            withAnimation(.spring(response: 0.5, dampingFraction: 0.85)) { page -= 1 }
+                        } label: {
+                            Image(systemName: "chevron.left")
+                                .font(.system(size: 16, weight: .semibold))
+                                .foregroundStyle(Neon.muted)
+                                .frame(width: 44, height: 44)
+                        }
+                        .padding(.leading, 8)
+                        .transition(.opacity)
+                        .accessibilityLabel(L("Назад"))
+                    }
                     Spacer()
                     if page < pages.count - 1 {
                         Button(L("Пропустить"), action: onFinish)
@@ -37,6 +53,13 @@ struct OnboardingView: View {
                 }
                 .tabViewStyle(.page(indexDisplayMode: .never))
 
+                Text("\(page + 1) / \(pages.count)")
+                    .font(.system(size: 12, weight: .semibold, design: .rounded))
+                    .monospacedDigit()
+                    .foregroundStyle(Neon.muted)
+                    .contentTransition(.numericText())
+                    .animation(.snappy, value: page)
+                    .padding(.bottom, 10)
                 HStack(spacing: 8) {
                     ForEach(pages.indices, id: \.self) { i in
                         Capsule()
@@ -87,9 +110,11 @@ private struct OnboardingPage: View {
             Spacer(minLength: 0)
             illustration
                 .frame(height: 280)
-                .scaleEffect(active ? 1 : 0.85)
+                .scaleEffect(active ? 1 : 0.8)
+                .rotation3DEffect(.degrees(active || Motion.reduced ? 0 : 18), axis: (x: 0, y: 1, z: 0), perspective: 0.6)
+                .blur(radius: active ? 0 : 6)
                 .opacity(active ? 1 : 0)
-                .animation(.spring(response: 0.6, dampingFraction: 0.75), value: active)
+                .animation(.spring(response: 0.65, dampingFraction: 0.78), value: active)
             VStack(spacing: 12) {
                 Text(title)
                     .font(.system(size: 30, weight: .bold, design: .rounded))
@@ -116,7 +141,9 @@ private struct OnboardingPage: View {
         case 2: CodeIllustration()
         case 3: PadIllustration()
         case 4: SwipeIllustration()
-        default: AppsIllustration()
+        case 5: AppsIllustration()
+        case 6: VolumeIllustration()
+        default: SettingsIllustration()
         }
     }
 }
@@ -203,7 +230,7 @@ private struct CodeIllustration: View {
                             .font(.system(size: 22, weight: .semibold, design: .rounded))
                             .foregroundStyle(Neon.ink)
                             .frame(width: 40, height: 50)
-                            .background(RoundedRectangle(cornerRadius: 12).fill(.ultraThinMaterial))
+                            .background(RoundedRectangle(cornerRadius: 12).fill(Neon.panel))
                             .overlay(RoundedRectangle(cornerRadius: 12).stroke(filled ? Neon.cyan : Neon.line, lineWidth: 1.5))
                             .shadow(color: filled ? Neon.cyan.opacity(0.6) : .clear, radius: 8)
                             .scaleEffect(filled ? 1 : 0.92)
@@ -263,7 +290,7 @@ private struct SwipeIllustration: View {
             VStack(spacing: 18) {
                 ZStack {
                     RoundedRectangle(cornerRadius: 26, style: .continuous)
-                        .fill(.ultraThinMaterial)
+                        .fill(Neon.panel)
                         .overlay(RoundedRectangle(cornerRadius: 26, style: .continuous)
                             .stroke(LinearGradient(colors: [Neon.cyan.opacity(0.5), Neon.magenta.opacity(0.5)], startPoint: .topLeading, endPoint: .bottomTrailing)))
                     ForEach(0..<8, id: \.self) { i in
@@ -325,6 +352,98 @@ private struct AppsIllustration: View {
                             .background(RoundedRectangle(cornerRadius: 16).fill(LinearGradient(colors: app.colors, startPoint: .topLeading, endPoint: .bottomTrailing)))
                             .shadow(color: app.colors[0].opacity(0.5), radius: 10)
                             .offset(y: -8 * max(0, sin(t * 3 - Double(i) * 0.6)))
+                    }
+                }
+            }
+        }
+    }
+}
+
+private struct VolumeIllustration: View {
+    var body: some View {
+        TimelineView(.animation) { ctx in
+            let t = ctx.date.timeIntervalSinceReferenceDate
+            let phase = (t / 2.4).truncatingRemainder(dividingBy: 1)
+            let upPressed = phase < 0.5 && phase.truncatingRemainder(dividingBy: 0.25) < 0.08
+            let downPressed = phase >= 0.5 && phase.truncatingRemainder(dividingBy: 0.25) < 0.08
+            let level = phase < 0.5 ? 0.35 + phase * 0.9 : 0.8 - (phase - 0.5) * 0.9
+            HStack(spacing: 34) {
+                ZStack(alignment: .leading) {
+                    RoundedRectangle(cornerRadius: 22, style: .continuous)
+                        .stroke(Neon.ink.opacity(0.8), lineWidth: 2)
+                        .frame(width: 92, height: 180)
+                    VStack(spacing: 10) {
+                        Capsule().fill(upPressed ? Neon.cyan : Neon.ink.opacity(0.7))
+                            .frame(width: 6, height: 34)
+                            .shadow(color: upPressed ? Neon.cyan : .clear, radius: 8)
+                            .offset(x: upPressed ? 2 : 0)
+                        Capsule().fill(downPressed ? Neon.magenta : Neon.ink.opacity(0.7))
+                            .frame(width: 6, height: 34)
+                            .shadow(color: downPressed ? Neon.magenta : .clear, radius: 8)
+                            .offset(x: downPressed ? 2 : 0)
+                    }
+                    .offset(x: -5, y: -30)
+                    Image(systemName: "av.remote")
+                        .font(.system(size: 30))
+                        .foregroundStyle(Neon.cyan.opacity(0.8))
+                        .frame(width: 92)
+                }
+                VStack(spacing: 14) {
+                    Image(systemName: "tv")
+                        .font(.system(size: 64, weight: .light))
+                        .foregroundStyle(Neon.ink)
+                    HStack(spacing: 8) {
+                        Image(systemName: "speaker.wave.2.fill").foregroundStyle(Neon.muted)
+                        ZStack(alignment: .leading) {
+                            Capsule().fill(Color.white.opacity(0.1)).frame(width: 100, height: 6)
+                            Capsule()
+                                .fill(LinearGradient(colors: [Neon.violet, Neon.cyan], startPoint: .leading, endPoint: .trailing))
+                                .frame(width: 100 * level, height: 6)
+                                .shadow(color: Neon.cyan, radius: 6)
+                        }
+                    }
+                    Text("\(Int(level * 100))")
+                        .font(.system(size: 28, weight: .semibold, design: .rounded))
+                        .monospacedDigit()
+                        .foregroundStyle(Neon.ink)
+                }
+            }
+        }
+    }
+}
+
+private struct SettingsIllustration: View {
+    var body: some View {
+        TimelineView(.animation) { ctx in
+            let t = ctx.date.timeIntervalSinceReferenceDate
+            let step = Int(t / 1.1) % 3
+            ZStack {
+                Image(systemName: "gearshape.fill")
+                    .font(.system(size: 150))
+                    .foregroundStyle(Neon.violet.opacity(0.18))
+                    .rotationEffect(.degrees(t * 12))
+                VStack(spacing: 12) {
+                    ForEach(0..<3, id: \.self) { i in
+                        let on = (i + step) % 3 != 0
+                        HStack(spacing: 12) {
+                            RoundedRectangle(cornerRadius: 8, style: .continuous)
+                                .fill([Neon.cyan, Neon.violet, Neon.magenta][i])
+                                .frame(width: 28, height: 28)
+                                .overlay(Image(systemName: ["speaker.wave.2.fill", "iphone.radiowaves.left.and.right", "paintpalette.fill"][i])
+                                    .font(.system(size: 13, weight: .semibold)).foregroundStyle(.white))
+                            Capsule().fill(Neon.ink.opacity(0.25)).frame(width: 90, height: 8)
+                            Spacer(minLength: 0)
+                            Capsule()
+                                .fill(on ? Neon.cyan : Color.white.opacity(0.15))
+                                .frame(width: 46, height: 28)
+                                .overlay(Circle().fill(.white).padding(3).offset(x: on ? 9 : -9))
+                                .shadow(color: on ? Neon.cyan.opacity(0.6) : .clear, radius: 8)
+                                .animation(.spring(response: 0.35, dampingFraction: 0.7), value: on)
+                        }
+                        .padding(.horizontal, 14)
+                        .frame(width: 250, height: 50)
+                        .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(Neon.panel))
+                        .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).stroke(Neon.line))
                     }
                 }
             }

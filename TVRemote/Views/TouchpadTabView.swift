@@ -77,7 +77,7 @@ struct TouchSurface: View {
     var body: some View {
         ZStack {
             RoundedRectangle(cornerRadius: 30, style: .continuous)
-                .fill(.ultraThinMaterial)
+                .fill(Neon.panel)
                 .overlay(GridPattern().stroke(Color.white.opacity(0.04), lineWidth: 1).clipShape(RoundedRectangle(cornerRadius: 30, style: .continuous)))
                 .overlay(
                     RoundedRectangle(cornerRadius: 30, style: .continuous)
