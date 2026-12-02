@@ -53,8 +53,8 @@ final class AppModel: ObservableObject {
     }
 
     private func setUpScreenshot(_ scene: String) {
-        let tv = SavedTV(name: "Xiaomi TV", host: "192.168.1.42")
-        savedTVs = [tv, SavedTV(name: "Mi Box S", host: "192.168.1.57")]
+        let tv = SavedTV(name: "Smart TV", host: "192.168.1.42")
+        savedTVs = [tv, SavedTV(name: "TV Box", host: "192.168.1.57")]
         current = tv
         connection = .connected
         volume = 24
