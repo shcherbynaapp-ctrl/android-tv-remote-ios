@@ -85,8 +85,12 @@ jobs:
               xcrun simctl terminate "$UDID" "$BUNDLE" 2>/dev/null || true
               xcrun simctl launch "$UDID" "$BUNDLE" -AppleLanguages "($lang)" -AppleLocale "$locale" \
                 -onboardingDone YES -screenshotScene "$scene" >/dev/null
-              sleep 6
-              xcrun simctl io "$UDID" screenshot "$out/$lang/${n}_${scene}.png"
+              # The simulator can take minutes to draw a screen on this runner: wait until it is not black.
+              for try in $(seq 1 18); do
+                sleep 6
+                xcrun simctl io "$UDID" screenshot "$out/$lang/${n}_${scene}.png" >/dev/null 2>&1
+                [ $(stat -f%z "$out/$lang/${n}_${scene}.png") -gt 400000 ] && break
+              done
             done
           done
           sips -g pixelWidth -g pixelHeight "$out"/*/1_remote.png | grep -E "pixel|png"
@@ -116,8 +120,12 @@ jobs:
               xcrun simctl terminate "$ipad" "$BUNDLE" 2>/dev/null || true
               xcrun simctl launch "$ipad" "$BUNDLE" -AppleLanguages "($lang)" -AppleLocale "$locale" \
                 -onboardingDone YES -screenshotScene "$scene" >/dev/null
-              sleep 6
-              xcrun simctl io "$ipad" screenshot "$out/$lang/${n}_${scene}.png"
+              # The simulator can take minutes to draw a screen on this runner: wait until it is not black.
+              for try in $(seq 1 18); do
+                sleep 6
+                xcrun simctl io "$ipad" screenshot "$out/$lang/${n}_${scene}.png" >/dev/null 2>&1
+                [ $(stat -f%z "$out/$lang/${n}_${scene}.png") -gt 400000 ] && break
+              done
             done
           done
           sips -g pixelWidth -g pixelHeight "$out"/*/1_remote.png | grep -E "pixel|png"

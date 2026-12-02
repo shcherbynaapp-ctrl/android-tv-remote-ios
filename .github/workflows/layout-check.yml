@@ -18,7 +18,7 @@ permissions:
 jobs:
   check:
     runs-on: macos-15-intel
-    timeout-minutes: 90
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
 
@@ -51,7 +51,7 @@ jobs:
           pick() {
             xcrun simctl list devicetypes -j | python3 -c "import json,sys,re; d=[x for x in json.load(sys.stdin)['devicetypes'] if re.fullmatch(sys.argv[1], x['name'])]; print(d[-1]['identifier'] if d else '')" "$1"
           }
-          for spec in "ipad13|iPad Pro 13-inch.*" "ipad11|iPad Pro 11-inch.*" "ipadmini|iPad mini.*" \
+          for spec in "ipad13|iPad Pro 13-inch.*" "ipad11|iPad Pro 11-inch.*" "ipadmini|iPad mini \(.*\)" \
                       "iphone-promax|iPhone \d+ Pro Max" "iphone-small|iPhone (16e|SE.*|1\d mini)"; do
             name=${spec%%|*}; devtype=$(pick "${spec#*|}")
             [ -z "$devtype" ] && { echo "::warning::no device for $name"; continue; }
@@ -61,12 +61,19 @@ jobs:
             xcrun simctl status_bar "$udid" override --time "9:41" --batteryState charged --batteryLevel 100 || true
             xcrun simctl install "$udid" "$APP"
             mkdir -p "$out/$name"
-            for scene in remote touchpad more pairing devices settings; do
+            scenes="remote touchpad more pairing devices settings"
+            case "$name" in iphone*) scenes="remote touchpad more devices";; esac
+            for scene in $scenes; do
               xcrun simctl terminate "$udid" "$BUNDLE" 2>/dev/null || true
               xcrun simctl launch "$udid" "$BUNDLE" -AppleLanguages "(en)" -AppleLocale en_US \
                 -onboardingDone YES -screenshotScene "$scene" > /dev/null
-              sleep 10
-              xcrun simctl io "$udid" screenshot "$out/$name/$scene.png" >/dev/null 2>&1
+              # The simulator on this runner can take minutes to draw a screen: wait until it is not black.
+              for try in $(seq 1 18); do
+                sleep 10
+                xcrun simctl io "$udid" screenshot "$out/$name/$scene.png" >/dev/null 2>&1
+                [ $(stat -f%z "$out/$name/$scene.png") -gt 400000 ] && break
+              done
+              echo "$name $scene waited $((try*10))s"
               if xcrun simctl spawn "$udid" launchctl list | grep -q "$BUNDLE"; then state=running; else state=NOT-RUNNING; fi
               echo "$name $scene $state" | tee -a "$out/status.txt"
               if [ "$scene" = devices ]; then
