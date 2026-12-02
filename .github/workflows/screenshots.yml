@@ -8,8 +8,8 @@ name: Screenshots
 # 2. compose (Linux): puts each screen into the neon phone template with the
 #    headline from appstore/screenshots/headlines.json. Languages without an
 #    app translation show the English app with a headline in their language.
-#    Sizes: 6.9" 1320x2868 and 6.3" 1206x2622.
-# 3. upload: replaces the iPhone 6.9" and 6.3" screenshots of the editable
+#    Sizes: iPhone 6.9" 1320x2868, 6.3" 1206x2622 and iPad 13" 2064x2752.
+# 3. upload: replaces the iPhone 6.9", 6.3" and iPad 13" screenshots of the editable
 #    version in every language. Uses ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8.
 
 on:
@@ -19,6 +19,10 @@ on:
         description: "Upload to App Store Connect"
         type: boolean
         default: true
+      ipad_only:
+        description: "Upload only iPad 13-inch screenshots (iPhone ones stay as they are)"
+        type: boolean
+        default: false
       only:
         description: "Only these App Store languages (comma-separated codes, e.g. de-DE,ja). Empty = all"
         required: false
@@ -33,7 +37,7 @@ env:
 jobs:
   capture:
     runs-on: macos-15-intel
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
@@ -85,6 +89,34 @@ jobs:
           done
           sips -g pixelWidth -g pixelHeight "$out"/*/1_remote.png | grep -E "pixel|png"
 
+      - name: Take iPad 13-inch screenshots
+        run: |
+          runtime=$(xcrun simctl list runtimes -j | python3 -c "import json,sys; r=[x for x in json.load(sys.stdin)['runtimes'] if x['isAvailable'] and x['platform']=='iOS']; print(sorted(r,key=lambda x:[int(p) for p in x['version'].split('.')])[-1]['identifier'])")
+          devtype=$(xcrun simctl list devicetypes -j | python3 -c "import json,sys; d=[x for x in json.load(sys.stdin)['devicetypes'] if x['name'].startswith('iPad Pro 13-inch')]; print(d[-1]['identifier'])")
+          echo "iPad: $devtype"
+          xcrun simctl shutdown "$UDID" || true
+          ipad=$(xcrun simctl create ShotsPad "$devtype" "$runtime")
+          xcrun simctl boot "$ipad"
+          xcrun simctl bootstatus "$ipad" -b
+          xcrun simctl status_bar "$ipad" override --time "9:41" --dataNetwork wifi --wifiMode active --wifiBars 3 \
+            --batteryState charged --batteryLevel 100
+          xcrun simctl install "$ipad" "$APP"
+          out="$RUNNER_TEMP/ui/ipad"
+          for lang in $UI_LANGS; do
+            locale=$(echo "$lang" | tr '-' '_'); [ "$lang" = "en" ] && locale=en_US
+            mkdir -p "$out/$lang"
+            n=0
+            for scene in remote touchpad more pairing devices; do
+              n=$((n+1))
+              xcrun simctl terminate "$ipad" "$BUNDLE" 2>/dev/null || true
+              xcrun simctl launch "$ipad" "$BUNDLE" -AppleLanguages "($lang)" -AppleLocale "$locale" \
+                -onboardingDone YES -screenshotScene "$scene" >/dev/null
+              sleep 6
+              xcrun simctl io "$ipad" screenshot "$out/$lang/${n}_${scene}.png"
+            done
+          done
+          sips -g pixelWidth -g pixelHeight "$out"/*/1_remote.png | grep -E "pixel|png"
+
       - uses: actions/upload-artifact@v4
         with:
           name: app-screens-raw
@@ -112,6 +144,7 @@ jobs:
       ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
       BUNDLE_ID: com.mi.tvremote
       ONLY: ${{ inputs.only }}
+      ONLY_SIZES: ${{ inputs.ipad_only && 'ipad13' || '' }}
     steps:
       - uses: actions/checkout@v4
 

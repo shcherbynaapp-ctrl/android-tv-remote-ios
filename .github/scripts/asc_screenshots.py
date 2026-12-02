@@ -2,9 +2,9 @@
 """Uploads the framed screenshots to App Store Connect for every language.
 
 For each language of the editable app version it replaces the iPhone 6.9"
-screenshots (APP_IPHONE_67, 1320x2868) and the iPhone 6.3" ones
-(APP_IPHONE_61, 1206x2622) with the 5 images made by compose_screenshots.py.
-Other sizes and iPad screenshots are not touched. Languages are matched by the
+screenshots (APP_IPHONE_67, 1320x2868), the iPhone 6.3" ones (APP_IPHONE_61,
+1206x2622) and the iPad 13" ones (APP_IPAD_PRO_3GEN_129, 2064x2752) with the
+5 images made by compose_screenshots.py. Other sizes are not touched. Languages are matched by the
 codes in appstore/screenshots/headlines.json.
 
 Usage: asc_screenshots.py SHOTS_DIR   (SHOTS_DIR/<locale>/<6.9|6.3>/<n>.png)
@@ -22,7 +22,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from asc_localize import EDITABLE, all_items, call, state  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
-DISPLAY = {"6.9": "APP_IPHONE_67", "6.3": "APP_IPHONE_61"}
+DISPLAY = {"6.9": "APP_IPHONE_67", "6.3": "APP_IPHONE_61", "ipad13": "APP_IPAD_PRO_3GEN_129"}
 
 
 def put(op, data):
@@ -75,14 +75,18 @@ def do_locale(loc, folder):
     sets = {s["attributes"]["screenshotDisplayType"]: s["id"] for s in
             all_items(f"/appStoreVersionLocalizations/{loc['id']}/appScreenshotSets?limit=50")}
     notes, errors = [], []
+    sizes = os.environ.get("ONLY_SIZES", "").split() or list(DISPLAY)
     for size, display in DISPLAY.items():
+        if size not in sizes:
+            continue
         files = [os.path.join(folder, size, f"{n}.png") for n in range(1, 6)]
         if not all(os.path.exists(f) for f in files):
-            errors.append(f"{size}: no files")
+            if size != "ipad13":
+                errors.append(f"{size}: no files")
             continue
         try:
             replace_set(loc["id"], sets, display, files)
-            notes.append(f'{size}"')
+            notes.append("iPad 13\"" if size == "ipad13" else f'{size}"')
         except RuntimeError as e:
             errors.append(f'{size}": {e}')
     return locale, notes, errors

@@ -10,7 +10,9 @@ a smaller font so that nothing is cut.
 
 Usage: compose_screenshots.py UI_DIR OUT_DIR [code ...]
   UI_DIR/<ui language>/<n>_<scene>.png  raw simulator screenshots
-  OUT_DIR/<locale>/<size>/<n>.png       result, size = 6.9 (1320x2868) and 6.3 (1206x2622)
+  UI_DIR/ipad/<ui language>/<n>_<scene>.png  raw iPad screenshots (optional)
+  OUT_DIR/<locale>/<size>/<n>.png       result, size = 6.9 (1320x2868), 6.3 (1206x2622)
+                                        and ipad13 (2064x2752)
 """
 import json
 import os
@@ -84,6 +86,61 @@ class Frame:
         return out
 
 
+class IPadFrame:
+    """Neon iPad drawn in code in the same style as the phone template (2064x2752)."""
+
+    def __init__(self, size=(2064, 2752)):
+        W, H = size
+        self.W, self.H = W, H
+        sw = 1520                                   # screen width; iPad 13" screen is 3:4
+        sh = round(sw * 4 / 3)
+        bez, rim = 44, 10
+        self.box = ((W - sw) // 2, H - sh - bez - 120, (W - sw) // 2 + sw - 1, H - bez - 120 - 1)
+        x0, y0, x1, y1 = self.box
+        ys, xs = np.mgrid[0:H, 0:W].astype(np.float32)
+        # Dark background with a magenta glow on the left and a cyan one on the right.
+        bg = np.zeros((H, W, 3), np.float32) + np.array([5, 4, 10], np.float32)
+        cy = (y0 + y1) / 2
+        for cx, col in ((x0 - 60, (190, 30, 200)), (x1 + 60, (20, 150, 220))):
+            d = np.exp(-(((xs - cx) / (W * 0.33)) ** 2 + ((ys - cy) / (H * 0.42)) ** 2))
+            bg += d[..., None] * np.array(col, np.float32) * 0.42
+        # Colour across the width: magenta on the left, cyan on the right.
+        t = np.clip((xs - x0) / max(1, x1 - x0), 0, 1)[..., None]
+        neon = (1 - t) * np.array([255, 50, 230], np.float32) + t * np.array([60, 200, 255], np.float32)
+
+        def rrect(box, r):
+            img = Image.new("L", (W, H), 0)
+            ImageDraw.Draw(img).rounded_rectangle(box, radius=r, fill=255)
+            return img
+
+        body_box = (x0 - bez, y0 - bez, x1 + bez, y1 + bez)
+        body = rrect(body_box, 120)
+        inner = rrect((body_box[0] + rim, body_box[1] + rim, body_box[2] - rim, body_box[3] - rim), 112)
+        ring = np.asarray(body, np.float32) / 255 - np.asarray(inner, np.float32) / 255
+        glow = np.zeros((H, W), np.float32)
+        ring_img = Image.fromarray((np.clip(ring, 0, 1) * 255).astype("uint8"))
+        for radius, k in ((18, 1.4), (60, 1.6), (140, 1.2)):
+            glow += np.asarray(ring_img.filter(ImageFilter.GaussianBlur(radius)), np.float32) / 255 * k
+        bg += np.clip(glow, 0, 1.2)[..., None] * neon * 0.85
+        b = np.asarray(body, np.float32)[..., None] / 255
+        bg = bg * (1 - b) + b * np.array([10, 10, 14], np.float32)          # black bezel
+        bg += np.clip(ring, 0, 1)[..., None] * (neon * 0.55 + 110)            # bright metal rim
+        bg = Image.fromarray(np.clip(bg, 0, 255).astype("uint8"))
+        cam = ImageDraw.Draw(bg)
+        cx = (x0 + x1) // 2
+        cam.ellipse((cx - 9, y0 - bez // 2 - 9, cx + 9, y0 - bez // 2 + 9), fill=(28, 30, 40))
+        self.bg = bg
+        self.mask = rrect(self.box, 52).filter(ImageFilter.GaussianBlur(1))
+
+    def compose(self, ui, title, script):
+        x0, y0, x1, y1 = self.box
+        layer = Image.new("RGB", (self.W, self.H))
+        layer.paste(ui.resize((x1 - x0 + 1, y1 - y0 + 1), Image.LANCZOS), (x0, y0))
+        out = Image.composite(layer, self.bg, self.mask)
+        draw_title(out, title, script, top_limit=y0 - 30, base=150)
+        return out
+
+
 def runs(text, script):
     """Splits a line into pieces drawn with the script font or with Inter."""
     path, index, _ = FONTS[script]
@@ -126,12 +183,12 @@ def measure_line(text, script, size):
     return parts, sum(p[3] for p in parts)
 
 
-def draw_title(img, title, script, top_limit):
+def draw_title(img, title, script, top_limit, base=None):
     W = img.width
     lines = title.split("|")
     gap = LINE_GAP.get(script, 1.42)
     max_w = W - 2 * round(W * 0.075)
-    size = round(110 * W / 1206)
+    size = base or round(110 * W / 1206)
     while True:
         laid = [measure_line(l, script, size) for l in lines]
         block = size * gap * (len(lines) - 1) + size
@@ -168,7 +225,7 @@ def main():
     cfg = json.load(open(os.path.join(ROOT, "appstore", "screenshots", "headlines.json")))
     template = Image.open(os.path.join(ROOT, "appstore", "screenshots", "template.png")).convert("RGB")
     frames = {name: Frame(template, size) for name, size in SIZES.items()}
-    done = 0
+    done, ipad = 0, None
     for s in cfg["sets"]:
         code = s["codes"][0]
         if only and not only & set(s["codes"]):
@@ -180,6 +237,16 @@ def main():
                 path = os.path.join(out_dir, code, name)
                 os.makedirs(path, exist_ok=True)
                 frame.compose(ui, s["titles"][n - 1], s["font"]).save(os.path.join(path, f"{n}.png"))
+        ipad_lang = s["ui"] if os.path.isdir(os.path.join(ui_dir, "ipad", s["ui"])) else "en"
+        if os.path.isdir(os.path.join(ui_dir, "ipad", ipad_lang)):
+            ipad = ipad or IPadFrame()
+            path = os.path.join(out_dir, code, "ipad13")
+            os.makedirs(path, exist_ok=True)
+            for n, scene in enumerate(SCENES, 1):
+                ui = Image.open(os.path.join(ui_dir, "ipad", ipad_lang, f"{n}_{scene}.png")).convert("RGB")
+                if ui.width > ui.height:
+                    ui = ui.rotate(90, expand=True)
+                ipad.compose(ui, s["titles"][n - 1], s["font"]).save(os.path.join(path, f"{n}.png"))
         done += 1
         print(f"✓ {code} (UI: {ui_lang})")
     print(f"{done} languages")
