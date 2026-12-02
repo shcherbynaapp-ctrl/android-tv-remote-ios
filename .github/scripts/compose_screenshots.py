@@ -12,7 +12,7 @@ Usage: compose_screenshots.py UI_DIR OUT_DIR [code ...]
   UI_DIR/<ui language>/<n>_<scene>.png  raw simulator screenshots
   UI_DIR/ipad/<ui language>/<n>_<scene>.png  raw iPad screenshots (optional)
   OUT_DIR/<locale>/<size>/<n>.png       result, size = 6.9 (1320x2868), 6.3 (1206x2622)
-                                        and ipad13 (2064x2752)
+                                        ipad13 (2064x2752) and duo (2007x2853)
 """
 import json
 import os
@@ -87,13 +87,14 @@ class Frame:
 
 
 class IPadFrame:
-    """Neon iPad drawn in code in the same style as the phone template (2064x2752)."""
+    """Neon tablet drawn in code in the same style as the phone template.
 
-    def __init__(self, size=(2064, 2752)):
+    iPad 13": 2064x2752. iPhone Duo (unfolded): 2007x2853 with a fold line."""
+
+    def __init__(self, size=(2064, 2752), sw=1520, fold=False):
         W, H = size
         self.W, self.H = W, H
-        sw = 1520                                   # screen width; iPad 13" screen is 3:4
-        sh = round(sw * 4 / 3)
+        sh = round(sw * 4 / 3)                      # iPad screen shots are 3:4
         bez, rim = 44, 10
         self.box = ((W - sw) // 2, H - sh - bez - 120, (W - sw) // 2 + sw - 1, H - bez - 120 - 1)
         x0, y0, x1, y1 = self.box
@@ -126,6 +127,7 @@ class IPadFrame:
         bg = bg * (1 - b) + b * np.array([10, 10, 14], np.float32)          # black bezel
         bg += np.clip(ring, 0, 1)[..., None] * (neon * 0.55 + 110)            # bright metal rim
         bg = Image.fromarray(np.clip(bg, 0, 255).astype("uint8"))
+        self.fold = fold
         cam = ImageDraw.Draw(bg)
         cx = (x0 + x1) // 2
         cam.ellipse((cx - 9, y0 - bez // 2 - 9, cx + 9, y0 - bez // 2 + 9), fill=(28, 30, 40))
@@ -137,6 +139,12 @@ class IPadFrame:
         layer = Image.new("RGB", (self.W, self.H))
         layer.paste(ui.resize((x1 - x0 + 1, y1 - y0 + 1), Image.LANCZOS), (x0, y0))
         out = Image.composite(layer, self.bg, self.mask)
+        if self.fold:  # soft crease in the middle of the unfolded screen
+            cx = (x0 + x1) // 2
+            crease = Image.new("L", (self.W, self.H), 0)
+            ImageDraw.Draw(crease).rectangle((cx - 3, y0, cx + 3, y1), fill=70)
+            crease = crease.filter(ImageFilter.GaussianBlur(6))
+            out = Image.composite(Image.new("RGB", out.size, (0, 0, 0)), out, crease)
         draw_title(out, title, script, top_limit=y0 - 30, base=150)
         return out
 
@@ -225,7 +233,7 @@ def main():
     cfg = json.load(open(os.path.join(ROOT, "appstore", "screenshots", "headlines.json")))
     template = Image.open(os.path.join(ROOT, "appstore", "screenshots", "template.png")).convert("RGB")
     frames = {name: Frame(template, size) for name, size in SIZES.items()}
-    done, ipad = 0, None
+    done, tablets = 0, None
     for s in cfg["sets"]:
         code = s["codes"][0]
         if only and not only & set(s["codes"]):
@@ -239,14 +247,16 @@ def main():
                 frame.compose(ui, s["titles"][n - 1], s["font"]).save(os.path.join(path, f"{n}.png"))
         ipad_lang = s["ui"] if os.path.isdir(os.path.join(ui_dir, "ipad", s["ui"])) else "en"
         if os.path.isdir(os.path.join(ui_dir, "ipad", ipad_lang)):
-            ipad = ipad or IPadFrame()
-            path = os.path.join(out_dir, code, "ipad13")
-            os.makedirs(path, exist_ok=True)
-            for n, scene in enumerate(SCENES, 1):
-                ui = Image.open(os.path.join(ui_dir, "ipad", ipad_lang, f"{n}_{scene}.png")).convert("RGB")
-                if ui.width > ui.height:
-                    ui = ui.rotate(90, expand=True)
-                ipad.compose(ui, s["titles"][n - 1], s["font"]).save(os.path.join(path, f"{n}.png"))
+            # iPhone Duo unfolded shows the same two-column layout as the iPad.
+            tablets = tablets or {"ipad13": IPadFrame(), "duo": IPadFrame((2007, 2853), sw=1460, fold=True)}
+            for name, frame in tablets.items():
+                path = os.path.join(out_dir, code, name)
+                os.makedirs(path, exist_ok=True)
+                for n, scene in enumerate(SCENES, 1):
+                    ui = Image.open(os.path.join(ui_dir, "ipad", ipad_lang, f"{n}_{scene}.png")).convert("RGB")
+                    if ui.width > ui.height:
+                        ui = ui.rotate(90, expand=True)
+                    frame.compose(ui, s["titles"][n - 1], s["font"]).save(os.path.join(path, f"{n}.png"))
         done += 1
         print(f"✓ {code} (UI: {ui_lang})")
     print(f"{done} languages")
