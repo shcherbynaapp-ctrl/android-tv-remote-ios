@@ -50,6 +50,10 @@
 
 Для новой версии просто снова нажмите **Run workflow**.
 
+## Тексты App Store на всех языках одной кнопкой
+
+Все тексты для страницы в App Store лежат в `appstore/locales.json` (39 языков). Actions → **App Store texts** → **Run workflow**: для каждого языка заполнятся Promotional Text, Description, Keywords, Support URL, Marketing URL, а в App Information — Name, Subtitle и Privacy Policy URL. Уже существующие языки обновляются, ничего не удаляется. Нужны те же секреты, что для TestFlight. Скриншоты не трогаются: где своих нет, App Store показывает скриншоты основного языка.
+
 ## Firebase без ручных шагов
 
 1. В [Google Cloud Console → Service accounts](https://console.cloud.google.com/iam-admin/serviceaccounts) выберите проект Firebase, создайте сервисный аккаунт с ролью **Firebase Admin** и скачайте ключ JSON (Keys → Add key → JSON).

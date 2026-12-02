@@ -1,0 +1,166 @@
+#!/usr/bin/env python3
+"""Uploads App Store texts for many languages through the App Store Connect API.
+
+For every language in appstore/locales.json it creates (or updates) the
+localization of the editable app version (Promotional Text, Description,
+Keywords, Support URL, Marketing URL) and of App Information (Name, Subtitle,
+Privacy Policy URL). Languages that already exist are updated, never deleted.
+
+Env: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, BUNDLE_ID, ONLY (optional,
+comma-separated language names or codes), SKIP_APP_INFO=1 to leave Name/Subtitle.
+"""
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.request
+
+import jwt  # PyJWT
+
+API = "https://api.appstoreconnect.apple.com/v1"
+EDITABLE = {
+    "PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED", "METADATA_REJECTED",
+    "WAITING_FOR_REVIEW", "INVALID_BINARY", "DEVELOPER_REMOVED_FROM_SALE",
+}
+
+
+def token():
+    now = int(time.time())
+    return jwt.encode(
+        {"iss": os.environ["ASC_ISSUER_ID"], "iat": now, "exp": now + 900, "aud": "appstoreconnect-v1"},
+        os.environ["ASC_KEY_P8"], algorithm="ES256",
+        headers={"kid": os.environ["ASC_KEY_ID"], "typ": "JWT"},
+    )
+
+
+def call(method, path, body=None):
+    url = path if path.startswith("http") else API + path
+    data = json.dumps(body).encode() if body is not None else None
+    req = urllib.request.Request(url, data=data, method=method, headers={
+        "Authorization": "Bearer " + token(), "Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            raw = r.read()
+            return json.loads(raw) if raw else {}
+    except urllib.error.HTTPError as e:
+        msg = e.read().decode(errors="replace")
+        try:
+            errs = json.loads(msg).get("errors", [])
+            msg = "; ".join(f"{x.get('title')}: {x.get('detail')}" for x in errs) or msg
+        except ValueError:
+            pass
+        raise RuntimeError(f"HTTP {e.code}: {msg}") from None
+
+
+def all_items(path):
+    items, url = [], path
+    while url:
+        res = call("GET", url)
+        items += res.get("data", [])
+        url = res.get("links", {}).get("next")
+    return items
+
+
+def state(obj):
+    a = obj["attributes"]
+    return a.get("appVersionState") or a.get("appStoreState") or a.get("state") or ""
+
+
+def upsert(kind, parent_rel, parent_type, parent_id, existing, codes, attrs):
+    """Creates the localization with the first accepted locale code, or updates it."""
+    for code in codes:
+        if code in existing:
+            call("PATCH", f"/{kind}/{existing[code]}",
+                 {"data": {"type": kind, "id": existing[code], "attributes": attrs}})
+            return f"updated ({code})"
+    last = None
+    for code in codes:
+        try:
+            res = call("POST", f"/{kind}", {"data": {
+                "type": kind, "attributes": dict(attrs, locale=code),
+                "relationships": {parent_rel: {"data": {"type": parent_type, "id": parent_id}}}}})
+            existing[code] = res["data"]["id"]
+            return f"added ({code})"
+        except RuntimeError as e:
+            last = e
+    raise last
+
+
+def main():
+    cfg = json.load(open(os.path.join(os.path.dirname(__file__), "..", "..", "appstore", "locales.json")))
+    only = {x.strip().lower() for x in os.environ.get("ONLY", "").split(",") if x.strip()}
+    bundle = os.environ.get("BUNDLE_ID") or "com.mi.tvremote"
+
+    apps = call("GET", f"/apps?filter[bundleId]={bundle}")["data"]
+    if not apps:
+        sys.exit(f"::error::App with bundle ID {bundle} not found in App Store Connect")
+    app_id = apps[0]["id"]
+
+    versions = all_items(f"/apps/{app_id}/appStoreVersions?filter[platform]=IOS&limit=50")
+    editable = [v for v in versions if state(v) in EDITABLE]
+    version = (editable or versions)[0]
+    print(f"Version {version['attributes']['versionString']} — {state(version)}")
+    ver_loc = {l["attributes"]["locale"]: l["id"] for l in
+               all_items(f"/appStoreVersions/{version['id']}/appStoreVersionLocalizations?limit=200")}
+
+    selected = [loc for loc in cfg["locales"] if not only or loc["language"].lower() in only
+                or only & {c.lower() for c in loc["codes"]}]
+
+    ok, failed, notes = [], [], {}
+    for loc in selected:
+        lang = loc["language"]
+        try:
+            r = upsert("appStoreVersionLocalizations", "appStoreVersion", "appStoreVersions",
+                       version["id"], ver_loc, loc["codes"], {
+                           "promotionalText": loc["promotionalText"],
+                           "description": loc["description"],
+                           "keywords": loc["keywords"],
+                           "supportUrl": cfg["supportUrl"],
+                           "marketingUrl": cfg["marketingUrl"],
+                       })
+            notes[lang] = [f"texts {r}"]
+            ok.append(lang)
+        except RuntimeError as e:
+            failed.append(f"{lang}: texts — {e}")
+            print(f"✗ {lang}: texts — {e}")
+
+    if os.environ.get("SKIP_APP_INFO") != "1":
+        # Adding a version language makes Apple create its App Information
+        # language too, so read the list only after the texts are saved.
+        infos = all_items(f"/apps/{app_id}/appInfos")
+        live = {"READY_FOR_SALE", "READY_FOR_DISTRIBUTION", "ACCEPTED"}
+        info = next((i for i in infos if state(i) not in live), infos[0])
+        print(f"App Information — {state(info)}")
+        info_loc = {l["attributes"]["locale"]: l["id"] for l in
+                    all_items(f"/appInfos/{info['id']}/appInfoLocalizations?limit=200")}
+        for loc in selected:
+            lang = loc["language"]
+            if lang not in notes:
+                continue
+            try:
+                r = upsert("appInfoLocalizations", "appInfo", "appInfos", info["id"], info_loc,
+                           loc["codes"], {"name": cfg["name"], "subtitle": loc["subtitle"],
+                                          "privacyPolicyUrl": cfg["privacyPolicyUrl"]})
+                notes[lang].append(f"name/subtitle {r}")
+            except RuntimeError as e:
+                failed.append(f"{lang}: name/subtitle — {e}")
+                notes[lang].append(f"name/subtitle NOT saved: {e}")
+
+    for lang in ok:
+        print(f"✓ {lang}: " + ", ".join(notes[lang]))
+
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    report = [f"## App Store localizations", f"Saved: **{len(ok)}**", ""]
+    report += [f"- ✓ {x}" for x in ok]
+    if failed:
+        report += ["", "### Problems"] + [f"- ✗ {x}" for x in failed]
+    if summary:
+        open(summary, "a").write("\n".join(report) + "\n")
+    print(f"\nSaved {len(ok)} languages, {len(failed)} problems")
+    if not ok:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
