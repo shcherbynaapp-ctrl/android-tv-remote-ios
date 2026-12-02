@@ -1,6 +1,6 @@
 name: Duo probe
 
-# Temporary: builds with Xcode 27 and looks at the app on the iPhone Duo simulator (rev 2).
+# Temporary: builds with Xcode 27 and looks at the app on the iPhone Duo simulator (rev 3).
 on:
   push:
     branches: [claude/project-thread-2318te]
@@ -11,12 +11,15 @@ permissions:
 
 jobs:
   probe:
-    runs-on: xcode-27
+    runs-on: macos-26
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - name: Tools
         run: |
+          ls -d /Applications/Xcode*.app
+          latest=$(ls -d /Applications/Xcode_*.app | grep -v -i beta | sort -V | tail -1)
+          echo "Using $latest"; sudo xcode-select -s "$latest"
           xcodebuild -version
           xcrun simctl list runtimes
           xcrun simctl list devicetypes | grep -iE "iphone|ipad"
