@@ -249,7 +249,12 @@ struct TVApp: Identifiable {
     let link: String
     let colors: [Color]
 
-    static let all: [TVApp] = [
+    /// Kinopoisk is a Russian service, so it is shown only when the app runs in Russian.
+    static let all: [TVApp] = everyApp.filter {
+        $0.short != "КП" || Bundle.main.preferredLocalizations.first == "ru"
+    }
+
+    private static let everyApp: [TVApp] = [
         TVApp(name: "YouTube", short: "YT", link: "https://www.youtube.com",
               colors: [Color(red: 1, green: 0.16, blue: 0.16), Color(red: 0.64, green: 0, blue: 0)]),
         TVApp(name: "Netflix", short: "N", link: "https://www.netflix.com/title",
