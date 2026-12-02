@@ -8,9 +8,8 @@ name: Screenshots
 # 2. compose (Linux): puts each screen into the neon phone template with the
 #    headline from appstore/screenshots/headlines.json. Languages without an
 #    app translation show the English app with a headline in their language.
-#    Sizes: iPhone 6.9" 1320x2868, 6.3" 1206x2622, iPad 13" 2064x2752 and
-#    iPhone Duo 2007x2853 (unfolded, made from the iPad screens).
-# 3. upload: replaces the iPhone 6.9", 6.3", iPad 13" and iPhone Duo screenshots of the editable
+#    Sizes: iPhone 6.9" 1320x2868, 6.3" 1206x2622 and iPad 13" 2064x2752.
+# 3. upload: replaces the iPhone 6.9", 6.3" and iPad 13" screenshots of the editable
 #    version in every language. Uses ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8.
 
 on:
@@ -21,7 +20,7 @@ on:
         type: boolean
         default: true
       ipad_only:
-        description: "Upload only iPad 13-inch and iPhone Duo screenshots (other iPhone ones stay as they are)"
+        description: "Upload only iPad 13-inch screenshots (iPhone ones stay as they are)"
         type: boolean
         default: false
       only:
@@ -151,7 +150,7 @@ jobs:
       ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
       BUNDLE_ID: com.mi.tvremote
       ONLY: ${{ inputs.only }}
-      ONLY_SIZES: ${{ inputs.ipad_only && 'ipad13 duo' || '' }}
+      ONLY_SIZES: ${{ inputs.ipad_only && 'ipad13' || '' }}
     steps:
       - uses: actions/checkout@v4
 

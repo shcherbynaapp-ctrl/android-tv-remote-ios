@@ -22,11 +22,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from asc_localize import EDITABLE, all_items, call, state  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
-DISPLAY = {"6.9": "APP_IPHONE_67", "6.3": "APP_IPHONE_61", "ipad13": "APP_IPAD_PRO_3GEN_129",
-           "duo": "APP_IPHONE_DUO"}
-# iPhone Duo is not in Apple's published API spec yet; these names are tried in order.
-DUO_NAMES = ["APP_IPHONE_DUO", "APP_IPHONE_FOLD", "APP_IPHONE_FOLDABLE", "APP_IPHONE_80", "APP_IPHONE_78"]
-OPTIONAL = {"ipad13", "duo"}  # a failure here is reported but does not fail the run
+DISPLAY = {"6.9": "APP_IPHONE_67", "6.3": "APP_IPHONE_61", "ipad13": "APP_IPAD_PRO_3GEN_129"}
+OPTIONAL = {"ipad13"}  # a failure here is reported but does not fail the run
 
 
 def put(op, data):
@@ -60,10 +57,8 @@ def upload_one(set_id, path):
 
 
 def replace_set(loc_id, sets, display, files):
-    names = DUO_NAMES if display == "APP_IPHONE_DUO" else [display]
-    set_id = next((sets[n] for n in names if n in sets), None)
-    if not set_id and display == "APP_IPHONE_DUO":
-        set_id = next((v for k, v in sets.items() if "DUO" in k or "FOLD" in k), None)
+    names = [display]
+    set_id = sets.get(display)
     last = None
     for name in ([] if set_id else names):
         try:
@@ -101,7 +96,7 @@ def do_locale(loc, folder):
             continue
         try:
             replace_set(loc["id"], sets, display, files)
-            notes.append({"ipad13": 'iPad 13"', "duo": "iPhone Duo"}.get(size, f'{size}"'))
+            notes.append({"ipad13": 'iPad 13"'}.get(size, f'{size}"'))
         except RuntimeError as e:
             (warnings if size in OPTIONAL else errors).append(f"{size}: {e}")
     return locale, notes, errors, warnings
@@ -155,12 +150,12 @@ def main():
     if skipped:
         report += ["", "Languages in App Store Connect without screenshots here: " + ", ".join(skipped)]
     if warned:
-        report += ["", "### Not uploaded (iPad / iPhone Duo)"] + [f"- ! {x}" for x in warned]
+        report += ["", "### Not uploaded (iPad)"] + [f"- ! {x}" for x in warned]
     if failed:
         report += ["", "### Problems"] + [f"- ✗ {x}" for x in failed]
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         open(os.environ["GITHUB_STEP_SUMMARY"], "a").write("\n".join(report) + "\n")
-    print(f"\n{len(ok)} languages uploaded, {len(failed)} problems, {len(warned)} iPad/Duo warnings")
+    print(f"\n{len(ok)} languages uploaded, {len(failed)} problems, {len(warned)} iPad warnings")
     if not ok or failed:
         sys.exit(1)
 

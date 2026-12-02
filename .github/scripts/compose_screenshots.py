@@ -10,10 +10,9 @@ a smaller font so that nothing is cut.
 
 Usage: compose_screenshots.py UI_DIR OUT_DIR [code ...]
   UI_DIR/<ui language>/<n>_<scene>.png  raw simulator screenshots
-  UI_DIR/{ipad,duo-outer,duo-inner}/<ui language>/<n>_<scene>.png  raw iPad and
-                                        iPhone Duo screens (optional)
+  UI_DIR/ipad/<ui language>/<n>_<scene>.png  raw iPad screens (optional)
   OUT_DIR/<locale>/<size>/<n>.png       result, size = 6.9 (1320x2868), 6.3 (1206x2622)
-                                        ipad13 (2064x2752), duo-closed (1398x2034), duo-open (2007x2853)
+                                        and ipad13 (2064x2752)
 """
 import json
 import os
@@ -84,7 +83,7 @@ class Frame:
         self.bg, self.W, self.H = bg, W, H
 
     def fit(self, ui):
-        """Scales the screen shot to the green area; tablets and foldables keep proportions (cover + center crop)."""
+        """Scales the screen shot to the green area; iPad keeps proportions (cover + center crop)."""
         x0, y0, x1, y1 = self.box
         w, h = x1 - x0 + 1, y1 - y0 + 1
         if not self.keep_aspect:
@@ -198,8 +197,6 @@ def main():
     # output folder -> (raw screens folder in UI_DIR, frame)
     extra = {
         "ipad13": ("ipad", Frame(tpl("template-ipad13.png"), (2064, 2752), keep_aspect=True, title_base=170)),
-        "duo-closed": ("duo-outer", Frame(tpl("template-duo-closed.png"), (1398, 2034), keep_aspect=True)),
-        "duo-open": ("duo-inner", Frame(tpl("template-duo-open.png"), (2007, 2853), keep_aspect=True)),
     }
     for s in cfg["sets"]:
         code = s["codes"][0]
