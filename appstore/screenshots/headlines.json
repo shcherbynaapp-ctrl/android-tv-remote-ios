@@ -1,0 +1,719 @@
+{
+ "_comment": "Headlines for App Store screenshots. One entry per App Store language: codes = App Store Connect locale codes (first accepted is used), ui = app language shown inside the phone, font = script, titles = 5 headlines, '|' = line break. Screens: remote, touchpad, more, pairing, devices.",
+ "sets": [
+  {
+   "codes": [
+    "en-US"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Android TV Remote.|No Ads.",
+    "Swipe to|Navigate",
+    "Type on TV|Instantly",
+    "Connect in|10 Seconds",
+    "All Your TVs|in One App"
+   ]
+  },
+  {
+   "codes": [
+    "ru"
+   ],
+   "ui": "ru",
+   "font": "latin",
+   "titles": [
+    "Пульт для|Android TV.|Без рекламы",
+    "Свайп для|навигации",
+    "Печатайте на ТВ|мгновенно",
+    "Подключение|за 10 секунд",
+    "Все ТВ|в одном приложении"
+   ]
+  },
+  {
+   "codes": [
+    "uk"
+   ],
+   "ui": "uk",
+   "font": "latin",
+   "titles": [
+    "Пульт для|Android TV.|Без реклами",
+    "Свайп для|навігації",
+    "Друкуйте на ТВ|миттєво",
+    "Підключення|за 10 секунд",
+    "Усі ТВ|в одному застосунку"
+   ]
+  },
+  {
+   "codes": [
+    "es-ES"
+   ],
+   "ui": "es",
+   "font": "latin",
+   "titles": [
+    "Control para|Android TV.|Sin anuncios.",
+    "Desliza para|navegar",
+    "Escribe en la TV|al instante",
+    "Conecta en|10 segundos",
+    "Todas tus TV|en una app"
+   ]
+  },
+  {
+   "codes": [
+    "es-MX"
+   ],
+   "ui": "es",
+   "font": "latin",
+   "titles": [
+    "Control para|Android TV.|Sin anuncios.",
+    "Desliza para|navegar",
+    "Escribe en la TV|al instante",
+    "Conecta en|10 segundos",
+    "Todas tus TV|en una app"
+   ]
+  },
+  {
+   "codes": [
+    "pt-BR"
+   ],
+   "ui": "pt-BR",
+   "font": "latin",
+   "titles": [
+    "Controle para|Android TV.|Sem anúncios.",
+    "Deslize para|navegar",
+    "Digite na TV|na hora",
+    "Conecte em|10 segundos",
+    "Todas as suas TVs|em um app"
+   ]
+  },
+  {
+   "codes": [
+    "fr-FR"
+   ],
+   "ui": "fr",
+   "font": "latin",
+   "titles": [
+    "Télécommande|Android TV.|Sans pub.",
+    "Glissez pour|naviguer",
+    "Tapez sur la TV|en un instant",
+    "Connexion en|10 secondes",
+    "Toutes vos TV|dans une app"
+   ]
+  },
+  {
+   "codes": [
+    "de-DE"
+   ],
+   "ui": "de",
+   "font": "latin",
+   "titles": [
+    "Fernbedienung|für Android TV.|Ohne Werbung.",
+    "Wischen zum|Navigieren",
+    "Sofort auf dem|TV tippen",
+    "Verbunden in|10 Sekunden",
+    "Alle TVs|in einer App"
+   ]
+  },
+  {
+   "codes": [
+    "it"
+   ],
+   "ui": "it",
+   "font": "latin",
+   "titles": [
+    "Telecomando|Android TV.|Senza pubblicità.",
+    "Scorri per|navigare",
+    "Scrivi sulla TV|all'istante",
+    "Connesso in|10 secondi",
+    "Tutte le tue TV|in un'unica app"
+   ]
+  },
+  {
+   "codes": [
+    "tr"
+   ],
+   "ui": "tr",
+   "font": "latin",
+   "titles": [
+    "Android TV|Kumandası.|Reklamsız.",
+    "Kaydırarak|gezinin",
+    "TV'ye anında|yazın",
+    "10 saniyede|bağlanın",
+    "Tüm TV'leriniz|tek uygulamada"
+   ]
+  },
+  {
+   "codes": [
+    "ja"
+   ],
+   "ui": "ja",
+   "font": "cjk-jp",
+   "titles": [
+    "Android TV|リモコン。|広告なし。",
+    "スワイプで|かんたん操作",
+    "テレビに|すぐ入力",
+    "10秒で|接続完了",
+    "すべてのテレビを|ひとつのアプリで"
+   ]
+  },
+  {
+   "codes": [
+    "en-GB"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Android TV Remote.|No Ads.",
+    "Swipe to|Navigate",
+    "Type on TV|Instantly",
+    "Connect in|10 Seconds",
+    "All Your TVs|in One App"
+   ]
+  },
+  {
+   "codes": [
+    "en-AU"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Android TV Remote.|No Ads.",
+    "Swipe to|Navigate",
+    "Type on TV|Instantly",
+    "Connect in|10 Seconds",
+    "All Your TVs|in One App"
+   ]
+  },
+  {
+   "codes": [
+    "en-CA"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Android TV Remote.|No Ads.",
+    "Swipe to|Navigate",
+    "Type on TV|Instantly",
+    "Connect in|10 Seconds",
+    "All Your TVs|in One App"
+   ]
+  },
+  {
+   "codes": [
+    "fr-CA"
+   ],
+   "ui": "fr",
+   "font": "latin",
+   "titles": [
+    "Télécommande|Android TV.|Sans pub.",
+    "Glissez pour|naviguer",
+    "Tapez sur la TV|en un instant",
+    "Connexion en|10 secondes",
+    "Toutes vos TV|dans une app"
+   ]
+  },
+  {
+   "codes": [
+    "pt-PT"
+   ],
+   "ui": "pt-BR",
+   "font": "latin",
+   "titles": [
+    "Comando para|Android TV.|Sem anúncios.",
+    "Deslize para|navegar",
+    "Escreva na TV|num instante",
+    "Ligue em|10 segundos",
+    "Todas as suas TVs|numa só app"
+   ]
+  },
+  {
+   "codes": [
+    "nl-NL"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Afstandsbediening|voor Android TV.|Zonder reclame.",
+    "Veeg om te|navigeren",
+    "Typ direct|op je tv",
+    "Verbonden in|10 seconden",
+    "Al je tv's|in één app"
+   ]
+  },
+  {
+   "codes": [
+    "pl"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Pilot do|Android TV.|Bez reklam.",
+    "Przesuń, by|nawigować",
+    "Pisz na TV|błyskawicznie",
+    "Połączenie|w 10 sekund",
+    "Wszystkie TV|w jednej aplikacji"
+   ]
+  },
+  {
+   "codes": [
+    "sv"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Fjärrkontroll för|Android TV.|Utan reklam.",
+    "Svep för att|navigera",
+    "Skriv på tv:n|direkt",
+    "Ansluten på|10 sekunder",
+    "Alla dina tv|i en app"
+   ]
+  },
+  {
+   "codes": [
+    "da"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Fjernbetjening til|Android TV.|Uden reklamer.",
+    "Swipe for at|navigere",
+    "Skriv på tv'et|med det samme",
+    "Forbundet på|10 sekunder",
+    "Alle dine tv|i én app"
+   ]
+  },
+  {
+   "codes": [
+    "no"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Fjernkontroll for|Android TV.|Uten reklame.",
+    "Sveip for å|navigere",
+    "Skriv på TV-en|med en gang",
+    "Tilkoblet på|10 sekunder",
+    "Alle TV-ene dine|i én app"
+   ]
+  },
+  {
+   "codes": [
+    "fi"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Android TV|-kaukosäädin.|Ei mainoksia.",
+    "Pyyhkäise ja|navigoi",
+    "Kirjoita TV:hen|heti",
+    "Yhteys|10 sekunnissa",
+    "Kaikki TV:t|yhdessä sovelluksessa"
+   ]
+  },
+  {
+   "codes": [
+    "cs"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Ovladač pro|Android TV.|Bez reklam.",
+    "Přejeďte prstem|a ovládejte",
+    "Pište na TV|okamžitě",
+    "Připojení|za 10 sekund",
+    "Všechny TV|v jedné aplikaci"
+   ]
+  },
+  {
+   "codes": [
+    "ro"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Telecomandă|Android TV.|Fără reclame.",
+    "Glisează pentru|navigare",
+    "Scrie pe TV|instantaneu",
+    "Conectare în|10 secunde",
+    "Toate TV-urile|într-o aplicație"
+   ]
+  },
+  {
+   "codes": [
+    "hu"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Android TV|távirányító.|Reklámok nélkül.",
+    "Csúsztass a|navigáláshoz",
+    "Gépelj a tévére|azonnal",
+    "Csatlakozás|10 másodperc alatt",
+    "Minden tévéd|egy appban"
+   ]
+  },
+  {
+   "codes": [
+    "el"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Τηλεχειριστήριο|Android TV.|Χωρίς διαφημίσεις.",
+    "Σύρε για|πλοήγηση",
+    "Γράψε στην TV|αμέσως",
+    "Σύνδεση σε|10 δευτερόλεπτα",
+    "Όλες οι TV σου|σε μία εφαρμογή"
+   ]
+  },
+  {
+   "codes": [
+    "ko"
+   ],
+   "ui": "en",
+   "font": "cjk-kr",
+   "titles": [
+    "Android TV 리모컨.|광고 없음.",
+    "스와이프로|간편하게 탐색",
+    "TV에 바로|입력하세요",
+    "10초 만에|연결 완료",
+    "모든 TV를|하나의 앱으로"
+   ]
+  },
+  {
+   "codes": [
+    "zh-Hans"
+   ],
+   "ui": "en",
+   "font": "cjk-sc",
+   "titles": [
+    "Android TV 遥控器|无广告",
+    "滑动即可|轻松导航",
+    "在电视上|即时输入",
+    "10 秒|快速连接",
+    "所有电视|一个应用搞定"
+   ]
+  },
+  {
+   "codes": [
+    "zh-Hant"
+   ],
+   "ui": "en",
+   "font": "cjk-tc",
+   "titles": [
+    "Android TV 遙控器|無廣告",
+    "滑動即可|輕鬆導覽",
+    "在電視上|即時輸入",
+    "10 秒|快速連線",
+    "所有電視|一個 App 搞定"
+   ]
+  },
+  {
+   "codes": [
+    "vi"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Điều khiển|Android TV.|Không quảng cáo.",
+    "Vuốt để|điều hướng",
+    "Gõ chữ lên TV|tức thì",
+    "Kết nối trong|10 giây",
+    "Mọi TV|trong một ứng dụng"
+   ]
+  },
+  {
+   "codes": [
+    "th"
+   ],
+   "ui": "en",
+   "font": "thai",
+   "titles": [
+    "รีโมท Android TV|ไม่มีโฆษณา",
+    "ปัดนิ้วเพื่อ|ควบคุม",
+    "พิมพ์บนทีวี|ได้ทันที",
+    "เชื่อมต่อ|ใน 10 วินาที",
+    "ทีวีทุกเครื่อง|ในแอปเดียว"
+   ]
+  },
+  {
+   "codes": [
+    "id"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Remote|Android TV.|Tanpa iklan.",
+    "Geser untuk|navigasi",
+    "Ketik di TV|seketika",
+    "Terhubung dalam|10 detik",
+    "Semua TV Anda|dalam satu aplikasi"
+   ]
+  },
+  {
+   "codes": [
+    "ms"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Alat kawalan|Android TV.|Tanpa iklan.",
+    "Leret untuk|navigasi",
+    "Taip di TV|serta-merta",
+    "Bersambung dalam|10 saat",
+    "Semua TV anda|dalam satu apl"
+   ]
+  },
+  {
+   "codes": [
+    "hi"
+   ],
+   "ui": "en",
+   "font": "devanagari",
+   "titles": [
+    "Android TV रिमोट।|कोई विज्ञापन नहीं।",
+    "स्वाइप करके|नेविगेट करें",
+    "TV पर तुरंत|टाइप करें",
+    "10 सेकंड में|कनेक्ट करें",
+    "आपके सभी TV|एक ही ऐप में"
+   ]
+  },
+  {
+   "codes": [
+    "ar-SA",
+    "ar"
+   ],
+   "ui": "en",
+   "font": "arabic",
+   "titles": [
+    "ريموت أندرويد تي في.|بدون إعلانات.",
+    "اسحب|للتنقل",
+    "اكتب على التلفاز|فورًا",
+    "اتصال خلال|10 ثوانٍ",
+    "كل أجهزة التلفاز|في تطبيق واحد"
+   ]
+  },
+  {
+   "codes": [
+    "he"
+   ],
+   "ui": "en",
+   "font": "hebrew",
+   "titles": [
+    "שלט לטלוויזיית|אנדרואיד|בלי פרסומות",
+    "החליקו|לניווט",
+    "הקלידו בטלוויזיה|מיד",
+    "חיבור|תוך 10 שניות",
+    "כל הטלוויזיות|באפליקציה אחת"
+   ]
+  },
+  {
+   "codes": [
+    "sk"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Ovládač pre|Android TV.|Bez reklám.",
+    "Potiahnite|a ovládajte",
+    "Píšte na TV|okamžite",
+    "Pripojenie|za 10 sekúnd",
+    "Všetky TV|v jednej aplikácii"
+   ]
+  },
+  {
+   "codes": [
+    "hr"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Daljinski za|Android TV.|Bez oglasa.",
+    "Povuci za|navigaciju",
+    "Tipkaj na TV-u|odmah",
+    "Povezivanje|za 10 sekundi",
+    "Svi tvoji TV-i|u jednoj aplikaciji"
+   ]
+  },
+  {
+   "codes": [
+    "ca"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Comandament per a|Android TV.|Sense anuncis.",
+    "Llisca per|navegar",
+    "Escriu a la TV|a l'instant",
+    "Connecta en|10 segons",
+    "Totes les teves TV|en una app"
+   ]
+  },
+  {
+   "codes": [
+    "sl-SI",
+    "sl"
+   ],
+   "ui": "en",
+   "font": "latin",
+   "titles": [
+    "Daljinec za|Android TV.|Brez oglasov.",
+    "Podrsaj za|navigacijo",
+    "Tipkaj na TV|takoj",
+    "Povezava v|10 sekundah",
+    "Vsi tvoji TV-ji|v eni aplikaciji"
+   ]
+  },
+  {
+   "codes": [
+    "bn-BD",
+    "bn",
+    "bn-IN"
+   ],
+   "ui": "en",
+   "font": "bengali",
+   "titles": [
+    "Android TV রিমোট।|কোনো বিজ্ঞাপন নেই।",
+    "সোয়াইপ করে|নেভিগেট করুন",
+    "টিভিতে সঙ্গে সঙ্গে|টাইপ করুন",
+    "১০ সেকেন্ডে|কানেক্ট করুন",
+    "আপনার সব টিভি|একটি অ্যাপে"
+   ]
+  },
+  {
+   "codes": [
+    "gu-IN",
+    "gu"
+   ],
+   "ui": "en",
+   "font": "gujarati",
+   "titles": [
+    "Android TV રિમોટ.|કોઈ જાહેરાત નહીં.",
+    "સ્વાઇપ કરીને|નેવિગેટ કરો",
+    "TV પર તરત|ટાઇપ કરો",
+    "10 સેકન્ડમાં|કનેક્ટ કરો",
+    "તમારા બધા TV|એક જ એપમાં"
+   ]
+  },
+  {
+   "codes": [
+    "kn-IN",
+    "kn"
+   ],
+   "ui": "en",
+   "font": "kannada",
+   "titles": [
+    "Android TV ರಿಮೋಟ್.|ಜಾಹೀರಾತುಗಳಿಲ್ಲ.",
+    "ಸ್ವೈಪ್ ಮಾಡಿ|ನ್ಯಾವಿಗೇಟ್ ಮಾಡಿ",
+    "TV ಯಲ್ಲಿ ತಕ್ಷಣ|ಟೈಪ್ ಮಾಡಿ",
+    "10 ಸೆಕೆಂಡುಗಳಲ್ಲಿ|ಸಂಪರ್ಕಿಸಿ",
+    "ನಿಮ್ಮ ಎಲ್ಲಾ TV|ಒಂದೇ ಆ್ಯಪ್‌ನಲ್ಲಿ"
+   ]
+  },
+  {
+   "codes": [
+    "ml-IN",
+    "ml"
+   ],
+   "ui": "en",
+   "font": "malayalam",
+   "titles": [
+    "Android TV റിമോട്ട്.|പരസ്യങ്ങളില്ല.",
+    "സ്വൈപ്പ് ചെയ്ത്|നാവിഗേറ്റ് ചെയ്യൂ",
+    "TV-യിൽ ഉടൻ|ടൈപ്പ് ചെയ്യൂ",
+    "10 സെക്കൻഡിൽ|കണക്റ്റ് ചെയ്യൂ",
+    "എല്ലാ TV-കളും|ഒരൊറ്റ ആപ്പിൽ"
+   ]
+  },
+  {
+   "codes": [
+    "mr-IN",
+    "mr"
+   ],
+   "ui": "en",
+   "font": "devanagari",
+   "titles": [
+    "Android TV रिमोट.|जाहिराती नाहीत.",
+    "स्वाइप करून|नेव्हिगेट करा",
+    "TV वर लगेच|टाइप करा",
+    "10 सेकंदांत|कनेक्ट करा",
+    "तुमचे सर्व TV|एकाच ॲपमध्ये"
+   ]
+  },
+  {
+   "codes": [
+    "or-IN",
+    "or"
+   ],
+   "ui": "en",
+   "font": "oriya",
+   "titles": [
+    "Android TV ରିମୋଟ୍।|ବିଜ୍ଞାପନ ନାହିଁ।",
+    "ସ୍ୱାଇପ୍ କରି|ନେଭିଗେଟ୍ କରନ୍ତୁ",
+    "TV ରେ ତୁରନ୍ତ|ଟାଇପ୍ କରନ୍ତୁ",
+    "10 ସେକେଣ୍ଡରେ|ସଂଯୋଗ କରନ୍ତୁ",
+    "ଆପଣଙ୍କ ସମସ୍ତ TV|ଗୋଟିଏ ଆପ୍‌ରେ"
+   ]
+  },
+  {
+   "codes": [
+    "pa-IN",
+    "pa"
+   ],
+   "ui": "en",
+   "font": "gurmukhi",
+   "titles": [
+    "Android TV ਰਿਮੋਟ।|ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ।",
+    "ਸਵਾਈਪ ਕਰਕੇ|ਨੈਵੀਗੇਟ ਕਰੋ",
+    "TV 'ਤੇ ਤੁਰੰਤ|ਟਾਈਪ ਕਰੋ",
+    "10 ਸਕਿੰਟਾਂ ਵਿੱਚ|ਕਨੈਕਟ ਕਰੋ",
+    "ਤੁਹਾਡੇ ਸਾਰੇ TV|ਇੱਕੋ ਐਪ ਵਿੱਚ"
+   ]
+  },
+  {
+   "codes": [
+    "ta-IN",
+    "ta"
+   ],
+   "ui": "en",
+   "font": "tamil",
+   "titles": [
+    "Android TV ரிமோட்.|விளம்பரங்கள் இல்லை.",
+    "ஸ்வைப் செய்து|நகர்த்துங்கள்",
+    "TV-யில் உடனே|டைப் செய்யுங்கள்",
+    "10 விநாடிகளில்|இணைக்கவும்",
+    "உங்கள் எல்லா TV-களும்|ஒரே ஆப்பில்"
+   ]
+  },
+  {
+   "codes": [
+    "te-IN",
+    "te"
+   ],
+   "ui": "en",
+   "font": "telugu",
+   "titles": [
+    "Android TV రిమోట్.|యాడ్‌లు లేవు.",
+    "స్వైప్ చేసి|నావిగేట్ చేయండి",
+    "TVలో వెంటనే|టైప్ చేయండి",
+    "10 సెకన్లలో|కనెక్ట్ అవ్వండి",
+    "మీ అన్ని TVలు|ఒకే యాప్‌లో"
+   ]
+  },
+  {
+   "codes": [
+    "ur-PK",
+    "ur",
+    "ur-IN"
+   ],
+   "ui": "en",
+   "font": "arabic",
+   "titles": [
+    "اینڈرائیڈ ٹی وی ریموٹ۔|کوئی اشتہار نہیں۔",
+    "سوائپ کریں اور|نیویگیٹ کریں",
+    "ٹی وی پر فوراً|ٹائپ کریں",
+    "10 سیکنڈ میں|کنیکٹ کریں",
+    "آپ کے تمام ٹی وی|ایک ہی ایپ میں"
+   ]
+  }
+ ]
+}
