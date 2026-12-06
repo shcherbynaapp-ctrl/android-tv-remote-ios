@@ -53,7 +53,7 @@ struct PairingView: View {
                             .buttonStyle(GlassKeyStyle(cornerRadius: 12, height: 46))
                         }
                         Button { if !code.isEmpty { code.removeLast() } } label: {
-                            Image(systemName: "delete.left")
+                            Image(systemName: "delete.backward")
                         }
                         .buttonStyle(GlassKeyStyle(glow: Neon.magenta, cornerRadius: 12, height: 46))
                         Button { code = "" } label: {

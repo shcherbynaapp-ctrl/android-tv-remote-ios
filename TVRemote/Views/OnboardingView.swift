@@ -25,7 +25,7 @@ struct OnboardingView: View {
                             Haptics.tap(enabled: true)
                             withAnimation(.spring(response: 0.5, dampingFraction: 0.85)) { page -= 1 }
                         } label: {
-                            Image(systemName: "chevron.left")
+                            Image(systemName: "chevron.backward")
                                 .font(.system(size: 16, weight: .semibold))
                                 .foregroundStyle(Neon.muted)
                                 .frame(width: 44, height: 44)
@@ -108,13 +108,22 @@ private struct OnboardingPage: View {
     var body: some View {
         VStack(spacing: 22) {
             Spacer(minLength: 0)
-            illustration
-                .frame(height: 280)
-                .scaleEffect(active ? 1 : 0.8)
-                .rotation3DEffect(.degrees(active || Motion.reduced ? 0 : 18), axis: (x: 0, y: 1, z: 0), perspective: 0.6)
-                .blur(radius: active ? 0 : 6)
-                .opacity(active ? 1 : 0)
-                .animation(.spring(response: 0.65, dampingFraction: 0.78), value: active)
+            // The illustration gives way to the text on small screens (iPhone SE) and in
+            // languages with long texts: it shrinks instead of pushing the text off screen.
+            GeometryReader { geo in
+                illustration
+                    .environment(\.layoutDirection, .leftToRight)
+                    .frame(width: geo.size.width, height: 280)
+                    .scaleEffect(min(1, geo.size.height / 280))
+                    .frame(width: geo.size.width, height: geo.size.height)
+            }
+            .frame(minHeight: 150, maxHeight: 280)
+            .scaleEffect(active ? 1 : 0.8)
+            .rotation3DEffect(.degrees(active || Motion.reduced ? 0 : 18), axis: (x: 0, y: 1, z: 0), perspective: 0.6)
+            .blur(radius: active ? 0 : 6)
+            .opacity(active ? 1 : 0)
+            .animation(.spring(response: 0.65, dampingFraction: 0.78), value: active)
+            .layoutPriority(1)
             VStack(spacing: 12) {
                 Text(title)
                     .font(.system(size: 30, weight: .bold, design: .rounded))
@@ -130,6 +139,7 @@ private struct OnboardingPage: View {
             .offset(y: active ? 0 : 24)
             .opacity(active ? 1 : 0)
             .animation(.spring(response: 0.6, dampingFraction: 0.8).delay(0.1), value: active)
+            .layoutPriority(2)
             Spacer(minLength: 0)
         }
     }

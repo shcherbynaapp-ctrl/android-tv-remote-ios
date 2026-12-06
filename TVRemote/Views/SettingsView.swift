@@ -203,7 +203,7 @@ private struct SettingsSection<Content: View>: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
-            SectionLabel(text: title.uppercased())
+            SectionLabel(text: title.uppercased(with: appLocale))
                 .padding(.leading, 6)
             VStack(alignment: .leading, spacing: 12) { content }
                 .padding(16)
@@ -285,7 +285,7 @@ private struct LinkRow: View {
             HStack {
                 RowTitle(icon: icon, tint: tint, title: title, subtitle: nil)
                 Spacer()
-                Image(systemName: external ? "arrow.up.right" : "chevron.right")
+                Image(systemName: external ? "arrow.up.right" : "chevron.forward")
                     .font(.system(size: 13, weight: .bold))
                     .foregroundStyle(Neon.muted)
             }

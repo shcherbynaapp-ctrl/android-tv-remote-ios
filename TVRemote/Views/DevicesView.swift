@@ -151,7 +151,7 @@ struct DeviceRow: View {
                 } else if selected {
                     Image(systemName: "checkmark.circle.fill").foregroundStyle(Neon.cyan).shadow(color: Neon.cyan, radius: 6)
                 } else {
-                    Image(systemName: "chevron.right").foregroundStyle(Neon.muted)
+                    Image(systemName: "chevron.forward").foregroundStyle(Neon.muted)
                 }
             }
             .padding(14)

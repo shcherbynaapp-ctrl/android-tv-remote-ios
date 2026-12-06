@@ -63,6 +63,216 @@
             "state": "translated",
             "value": "Приложению нужен доступ к локальной сети, чтобы найти ваш телевизор и управлять им."
           }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحتاج التطبيق إلى الوصول إلى الشبكة المحلية للعثور على تلفزيونك والتحكم فيه."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আপনার টিভি খুঁজে নিয়ন্ত্রণ করতে অ্যাপটির লোকাল নেটওয়ার্কের অনুমতি দরকার।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'app necessita accés a la xarxa local per trobar el televisor i controlar-lo."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikace potřebuje přístup k místní síti, aby našla vaši televizi a mohla ji ovládat."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appen skal have adgang til det lokale netværk for at finde og styre dit tv."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η εφαρμογή χρειάζεται πρόσβαση στο τοπικό δίκτυο για να βρει και να ελέγχει την τηλεόρασή σας."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appi tarvitsee paikallisverkon käyttöoikeuden löytääkseen ja ohjatakseen televisiotasi."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "તમારું ટીવી શોધવા અને ચલાવવા માટે ઍપને લોકલ નેટવર્કની પરવાનગી જોઈએ છે."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "האפליקציה צריכה גישה לרשת המקומית כדי למצוא את הטלוויזיה שלך ולשלוט בה."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आपका टीवी ढूँढने और चलाने के लिए ऐप को लोकल नेटवर्क की ज़रूरत है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikaciji je potreban pristup lokalnoj mreži kako bi pronašla televizor i upravljala njime."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az appnak hozzá kell férnie a helyi hálózathoz, hogy megtalálja és vezérelje a tévét."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikasi memerlukan akses jaringan lokal untuk menemukan dan mengendalikan TV Anda."
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ನಿಮ್ಮ ಟಿವಿ ಹುಡುಕಿ ನಿಯಂತ್ರಿಸಲು ಆ್ಯಪ್‌ಗೆ ಸ್ಥಳೀಯ ನೆಟ್‌ವರ್ಕ್ ಪ್ರವೇಶ ಬೇಕು."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TV를 찾고 조작하려면 로컬 네트워크 접근 권한이 필요합니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "നിങ്ങളുടെ ടിവി കണ്ടെത്താനും നിയന്ത്രിക്കാനും ആപ്പിന് ലോക്കൽ നെറ്റ്‌വർക്ക് ആക്‌സസ് വേണം."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तुमचा टीव्ही शोधण्यासाठी आणि नियंत्रित करण्यासाठी ॲपला लोकल नेटवर्कची परवानगी हवी."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App memerlukan akses rangkaian setempat untuk mencari dan mengawal TV anda."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appen trenger tilgang til det lokale nettverket for å finne og styre TV-en din."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De app heeft toegang tot het lokale netwerk nodig om je tv te vinden en te bedienen."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଆପଣଙ୍କ ଟିଭି ଖୋଜି ଚଳାଇବା ପାଇଁ ଆପକୁ ଲୋକାଲ ନେଟୱାର୍କ ଅନୁମତି ଦରକାର।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਤੁਹਾਡਾ ਟੀਵੀ ਲੱਭਣ ਅਤੇ ਚਲਾਉਣ ਲਈ ਐਪ ਨੂੰ ਲੋਕਲ ਨੈੱਟਵਰਕ ਦੀ ਇਜਾਜ਼ਤ ਚਾਹੀਦੀ ਹੈ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikacja potrzebuje dostępu do sieci lokalnej, aby znaleźć telewizor i nim sterować."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A app precisa de acesso à rede local para encontrar e controlar o seu televisor."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicația are nevoie de acces la rețeaua locală pentru a găsi și controla televizorul."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikácia potrebuje prístup k lokálnej sieti, aby našla váš televízor a mohla ho ovládať."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikacija potrebuje dostop do lokalnega omrežja, da najde in upravlja vaš televizor."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appen behöver åtkomst till det lokala nätverket för att hitta och styra din tv."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உங்கள் டிவியைக் கண்டறிந்து கட்டுப்படுத்த, ஆப்ஸுக்கு லோக்கல் நெட்வொர்க் அணுகல் தேவை."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "మీ టీవీని కనుగొని నియంత్రించడానికి యాప్‌కు లోకల్ నెట్‌వర్క్ యాక్సెస్ అవసరం."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แอปต้องเข้าถึงเครือข่ายเฉพาะที่เพื่อค้นหาและควบคุมทีวีของคุณ"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آپ کا ٹی وی تلاش کرنے اور چلانے کے لیے ایپ کو لوکل نیٹ ورک تک رسائی درکار ہے۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ứng dụng cần quyền truy cập mạng cục bộ để tìm và điều khiển TV của bạn."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App 需要访问本地网络，才能找到并控制你的电视。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App 需要存取區域網路，才能找到並操控你的電視。"
+          }
         }
       }
     }

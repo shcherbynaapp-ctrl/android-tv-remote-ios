@@ -9,7 +9,9 @@ struct TouchpadTabView: View {
 
     var body: some View {
         VStack(spacing: 14) {
+            // Swipes are physical directions on the TV: never mirror them in right-to-left languages.
             TouchSurface(sensitivity: sensitivity)
+                .environment(\.layoutDirection, .leftToRight)
 
             GlassCard {
                 VStack(spacing: 8) {
@@ -43,6 +45,8 @@ struct TouchpadTabView: View {
                 media(.fastForward, "forward.fill")
                 media(.tvInput, "rectangle.portrait.and.arrow.right")
             }
+            // Playback controls keep their order in every language (Apple HIG).
+            .environment(\.layoutDirection, .leftToRight)
         }
     }
 

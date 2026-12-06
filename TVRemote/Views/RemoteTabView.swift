@@ -93,6 +93,8 @@ struct DPadView: View {
         }
         .aspectRatio(1, contentMode: .fit)
         .frame(maxWidth: compact ? 220 : 290)
+        // The arrows are physical directions on the TV: keep them in place in Arabic, Hebrew and Urdu.
+        .environment(\.layoutDirection, .leftToRight)
         .onAppear {
             guard !Motion.reduced else { return }
             withAnimation(.linear(duration: 12).repeatForever(autoreverses: false)) { hue = 360 }

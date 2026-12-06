@@ -61,6 +61,9 @@ final class AppModel: ObservableObject {
         volumeMax = 100
         showDevices = scene == "devices"
         showSettings = scene == "settings"
+        if scene == "offline" {
+            connection = .failed(L("Телевизор недоступен. Он включён и в той же Wi-Fi сети?"))
+        }
         if scene == "pairing" {
             connection = .pairing
             pairingStatus = .waitingForCode
