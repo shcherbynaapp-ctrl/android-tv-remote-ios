@@ -5,6 +5,83 @@
  "privacyPolicyUrl": "https://shcherbynaapp-ctrl.github.io/xiaomi-tv-remote-ios/privacy/",
  "locales": [
   {
+   "language": "English (U.S.)",
+   "codes": [
+    "en-US"
+   ],
+   "keywords": "universal,controller,clicker,television,touchpad,keyboard,mouse,box,stick,wifi,free,volume,channel"
+  },
+  {
+   "language": "Spanish (Spain)",
+   "codes": [
+    "es-ES"
+   ],
+   "keywords": "remoto,televisor,tele,teclado,touchpad,ratón,universal,box,stick,wifi,gratis,mandos,canales,volumen"
+  },
+  {
+   "language": "Spanish (Mexico)",
+   "codes": [
+    "es-MX"
+   ],
+   "keywords": "remoto,televisión,tele,pantalla,teclado,touchpad,mouse,universal,box,wifi,gratis,canales,volumen"
+  },
+  {
+   "language": "Portuguese (Brazil)",
+   "codes": [
+    "pt-BR"
+   ],
+   "keywords": "remoto,televisão,televisor,teclado,touchpad,mouse,universal,box,stick,wifi,grátis,canais,volume,tela"
+  },
+  {
+   "language": "French",
+   "codes": [
+    "fr-FR"
+   ],
+   "keywords": "téléviseur,télé,clavier,pavé,tactile,souris,universelle,box,clé,wifi,gratuit,chaînes,volume,manette"
+  },
+  {
+   "language": "German",
+   "codes": [
+    "de-DE"
+   ],
+   "keywords": "google,fernseher,tastatur,touchpad,maus,universal,box,stick,wlan,kostenlos,steuerung,lautstärke"
+  },
+  {
+   "language": "Italian",
+   "codes": [
+    "it"
+   ],
+   "keywords": "google,televisore,tastiera,touchpad,mouse,universale,box,chiavetta,wifi,gratis,canali,volume"
+  },
+  {
+   "language": "Russian",
+   "codes": [
+    "ru"
+   ],
+   "keywords": "телевизор,тв,смарт,приставка,тачпад,клавиатура,мышь,универсальный,управление,wifi,бесплатно"
+  },
+  {
+   "language": "Ukrainian",
+   "codes": [
+    "uk"
+   ],
+   "keywords": "телевізор,тв,смарт,приставка,тачпад,клавіатура,миша,універсальний,керування,wifi,безкоштовно"
+  },
+  {
+   "language": "Turkish",
+   "codes": [
+    "tr"
+   ],
+   "keywords": "kumanda,televizyon,akıllı,klavye,dokunmatik,fare,evrensel,kutu,box,wifi,ücretsiz,kanal,ses,uzaktan"
+  },
+  {
+   "language": "Japanese",
+   "codes": [
+    "ja"
+   ],
+   "keywords": "テレビ,操作,スマートテレビ,タッチパッド,キーボード,マウス,無料,ボックス,スティック,チャンネル,音量,wifi,テレビリモコン,万能,スマホ"
+  },
+  {
    "language": "English (U.K.)",
    "codes": [
     "en-GB"
@@ -160,7 +237,7 @@
     "ko"
    ],
    "subtitle": "안드로이드·구글 TV 리모컨",
-   "keywords": "티비,텔레비전,터치패드,키보드,와이파이,무료,셋톱박스,미박스,채널,볼륨,스마트티비,티비리모컨,만능리모컨",
+   "keywords": "티비,텔레비전,리모콘,터치패드,키보드,마우스,와이파이,무료,셋톱박스,채널,볼륨,스마트티비,티비리모컨,만능리모컨,무선,컨트롤러",
    "promotionalText": "iPhone으로 Android TV를 조작하세요: 네온 방향키, 터치패드, 키보드, 원탭 앱 실행. 광고와 구독 없이 무료. TV에 표시된 코드로 한 번만 페어링하면 끝.",
    "description": "iPhone을 Xiaomi 및 기타 Android TV / Google TV 기기를 위한 멋진 리모컨으로 바꿔 보세요.\n\n• Wi-Fi에서 TV를 자동으로 찾기\n• TV에 표시된 코드로 한 번만 페어링\n• 방향키, OK, 뒤로, 홈, 메뉴, 전원, 볼륨, 음소거, 채널\n• 감도 조절 터치패드: 스와이프로 이동, 탭으로 OK\n• 키보드: YouTube 등 앱의 검색어를 휴대폰으로 입력\n• YouTube, Netflix, Prime Video 등을 원탭으로 실행\n• 미디어 키, 숫자 패드, 햅틱 피드백\n• 여러 대의 TV 지원, 부드러운 애니메이션의 다크 네온 디자인\n• 무료: 광고 없음, 구독 없음\n\n로컬 Wi-Fi로 작동합니다. iPhone과 TV가 같은 네트워크에 연결되어 있어야 합니다.\n이 앱은 Xiaomi 또는 Google과 관련이 없습니다."
   },
@@ -169,8 +246,8 @@
    "codes": [
     "zh-Hans"
    ],
-   "subtitle": "安卓电视和谷歌TV遥控器",
-   "keywords": "遥控,电视,安卓电视,谷歌,触控板,键盘,机顶盒,盒子,免费,无线,手机遥控,万能遥控器,电视盒子,频道,音量",
+   "subtitle": "安卓电视和谷歌TV手机遥控器",
+   "keywords": "遥控,电视,安卓电视,谷歌,触控板,键盘,鼠标,机顶盒,盒子,免费,无线,手机遥控,万能遥控器,电视盒子,频道,音量,智能电视,网络电视",
    "promotionalText": "用 iPhone 控制 Android TV：霓虹方向键、触控板、键盘，一键打开应用。免费，无广告，无订阅。只需用电视上的代码配对一次。",
    "description": "把你的 iPhone 变成小米及其他 Android TV / Google TV 设备的精美遥控器。\n\n• 自动发现同一 Wi-Fi 下的电视\n• 使用电视上显示的代码，只需配对一次\n• 方向键、确定、返回、主页、菜单、电源、音量、静音、频道\n• 灵敏度可调的触控板：滑动导航，轻点确定\n• 键盘：用手机在 YouTube 等应用中输入搜索\n• 一键打开 YouTube、Netflix、Prime Video 等\n• 媒体键、数字键盘、触感反馈\n• 支持多台电视，深色霓虹设计，动画流畅\n• 免费：无广告，无订阅\n\n通过本地 Wi-Fi 工作。iPhone 和电视必须连接同一网络。\n本应用与小米 (Xiaomi) 或 Google 无关联。"
   },
@@ -180,7 +257,7 @@
     "zh-Hant"
    ],
    "subtitle": "Android 與 Google TV 遙控器",
-   "keywords": "遙控,電視,安卓,谷歌,觸控板,鍵盤,機上盒,盒子,免費,無線,手機遙控,萬用遙控器,電視盒,頻道,音量",
+   "keywords": "遙控,電視,安卓,谷歌,觸控板,鍵盤,滑鼠,機上盒,盒子,免費,無線,手機遙控,萬用遙控器,電視盒,頻道,音量,智慧電視,電視棒",
    "promotionalText": "用 iPhone 控制 Android TV：霓虹方向鍵、觸控板、鍵盤，一鍵開啟 App。免費，無廣告，無訂閱。只需用電視上的代碼配對一次。",
    "description": "將你的 iPhone 變成小米及其他 Android TV / Google TV 裝置的精美遙控器。\n\n• 自動偵測同一 Wi-Fi 下的電視\n• 使用電視上顯示的代碼，只需配對一次\n• 方向鍵、確定、返回、主畫面、選單、電源、音量、靜音、頻道\n• 靈敏度可調的觸控板：滑動導覽，輕點確定\n• 鍵盤：用手機在 YouTube 等 App 中輸入搜尋\n• 一鍵開啟 YouTube、Netflix、Prime Video 等\n• 媒體鍵、數字鍵盤、觸覺回饋\n• 支援多台電視，深色霓虹設計，動畫流暢\n• 免費：無廣告，無訂閱\n\n透過本地 Wi-Fi 運作。iPhone 與電視必須連接同一網路。\n本 App 與小米 (Xiaomi) 或 Google 無關聯。"
   },
