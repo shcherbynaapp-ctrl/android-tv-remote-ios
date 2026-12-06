@@ -59,10 +59,16 @@ jobs:
         run: |
           out="$RUNNER_TEMP/out"
           runtime=$(xcrun simctl list runtimes -j | python3 -c "import json,sys; r=[x for x in json.load(sys.stdin)['runtimes'] if x['isAvailable'] and x['platform']=='iOS']; print(sorted(r,key=lambda x:[int(p) for p in x['version'].split('.')])[-1]['identifier'])")
-          devtype=$(xcrun simctl list devicetypes -j | python3 -c "import json,sys,re; d=[x for x in json.load(sys.stdin)['devicetypes'] if re.fullmatch(r'iPhone SE.*', x['name'])]; print(d[-1]['identifier'] if d else '')")
-          [ -z "$devtype" ] && devtype=$(xcrun simctl list devicetypes -j | python3 -c "import json,sys,re; d=[x for x in json.load(sys.stdin)['devicetypes'] if re.fullmatch(r'iPhone (16e|1\d mini)', x['name'])]; print(d[-1]['identifier'])")
-          echo "device: $devtype runtime: $runtime" | tee "$out/device.txt"
-          udid=$(xcrun simctl create small "$devtype" "$runtime")
+          # Smallest iPhone the newest runtime can run: SE (3rd/2nd generation), else 16e.
+          udid=""
+          for name in "iPhone SE (3rd generation)" "iPhone SE (2nd generation)" "iPhone 16e"; do
+            devtype=$(xcrun simctl list devicetypes -j | python3 -c "import json,sys; d=[x['identifier'] for x in json.load(sys.stdin)['devicetypes'] if x['name']==sys.argv[1]]; print(d[0] if d else '')" "$name")
+            [ -z "$devtype" ] && continue
+            udid=$(xcrun simctl create small "$devtype" "$runtime" 2>/dev/null) && break
+            udid=""
+          done
+          [ -z "$udid" ] && { echo "no small iPhone simulator"; exit 1; }
+          echo "device: $name runtime: $runtime" | tee "$out/device.txt"
           xcrun simctl boot "$udid"; xcrun simctl bootstatus "$udid" -b >/dev/null
           xcrun simctl status_bar "$udid" override --time "9:41" --batteryState charged --batteryLevel 100 || true
           xcrun simctl install "$udid" "$APP"
@@ -80,8 +86,8 @@ jobs:
             if xcrun simctl spawn "$udid" launchctl list | grep -q "$BUNDLE"; then state=running; else state=NOT-RUNNING; fi
             echo "$lang $name $state $((try*4))s" | tee -a "$out/status.txt"
           }
-          for lang in ar he ur ta ml el de ru en ja ko zh-Hans zh-Hant th vi hi bn mr gu pa or te kn \
-                      nl sv da nb fi pl cs sk sl hr hu ro ca pt-PT id ms uk es pt-BR fr it tr; do
+          # Only the risky languages: right-to-left and the longest texts. The others are checked by script.
+          for lang in ar he ur ta ml te kn bn hi th el de fi hu ru zh-Hans en; do
             mkdir -p "$out/$lang"
             for scene in remote touchpad more pairing devices settings offline review; do
               shot "$lang" "$scene" -onboardingDone YES -screenshotScene "$scene"
