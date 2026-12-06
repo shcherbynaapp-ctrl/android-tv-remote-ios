@@ -34,6 +34,8 @@ struct MoreTabView: View {
                         .buttonStyle(GlassKeyStyle(cornerRadius: 14, height: 44))
                     }
                 }
+                // Digits keep the 1…0 order like a phone keypad, also in right-to-left languages.
+                .environment(\.layoutDirection, .leftToRight)
                 .stagger(9, appeared)
 
                 SectionLabel(text: L("Кнопки"))
@@ -73,7 +75,7 @@ struct MoreTabView: View {
                 )
                 .shadow(color: Neon.cyan.opacity(typing ? 0.4 : 0), radius: 12)
                 .animation(.easeInOut(duration: 0.25), value: typing)
-            Button { model.press(.delete) } label: { Image(systemName: "delete.left") }
+            Button { model.press(.delete) } label: { Image(systemName: "delete.backward") }
                 .buttonStyle(GlassKeyStyle(glow: Neon.magenta, cornerRadius: 16, height: 50))
                 .frame(width: 48)
             Button { model.press(.enter) } label: { Image(systemName: "return") }

@@ -8,6 +8,8 @@ Privacy Policy URL). Languages that already exist are updated, never deleted.
 
 Env: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, BUNDLE_ID, ONLY (optional,
 comma-separated language names or codes), SKIP_APP_INFO=1 to leave Name/Subtitle.
+A language that lists only some fields (the ten first languages list only
+keywords) updates only those fields and leaves Name/Subtitle as they are.
 """
 import json
 import os
@@ -87,6 +89,17 @@ def upsert(kind, parent_rel, parent_type, parent_id, existing, codes, attrs):
     raise last
 
 
+def marketing_version():
+    root = os.path.join(os.path.dirname(__file__), "..", "..")
+    try:
+        text = open(os.path.join(root, "TVRemote.xcodeproj", "project.pbxproj")).read()
+    except OSError:
+        return None
+    import re
+    found = re.findall(r"MARKETING_VERSION = ([0-9.]+);", text)
+    return found[0] if found else None
+
+
 def main():
     cfg = json.load(open(os.path.join(os.path.dirname(__file__), "..", "..", "appstore", "locales.json")))
     only = {x.strip().lower() for x in os.environ.get("ONLY", "").split(",") if x.strip()}
@@ -99,7 +112,19 @@ def main():
 
     versions = all_items(f"/apps/{app_id}/appStoreVersions?filter[platform]=IOS&limit=50")
     editable = [v for v in versions if state(v) in EDITABLE]
-    version = (editable or versions)[0]
+    if not editable:
+        # No version being prepared: create the one the project builds (MARKETING_VERSION),
+        # so the texts go into the next update and never into the live version.
+        wanted = marketing_version()
+        if wanted and wanted not in {v["attributes"]["versionString"] for v in versions}:
+            res = call("POST", "/appStoreVersions", {"data": {
+                "type": "appStoreVersions", "attributes": {"platform": "IOS", "versionString": wanted},
+                "relationships": {"app": {"data": {"type": "apps", "id": app_id}}}}})
+            print(f"Created version {wanted}")
+            editable = [res["data"]]
+    if not editable:
+        sys.exit("::error::No version in preparation in App Store Connect: create one (+ Version) and run again")
+    version = editable[0]
     print(f"Version {version['attributes']['versionString']} — {state(version)}")
     ver_loc = {l["attributes"]["locale"]: l["id"] for l in
                all_items(f"/appStoreVersions/{version['id']}/appStoreVersionLocalizations?limit=200")}
@@ -111,14 +136,14 @@ def main():
     for loc in selected:
         lang = loc["language"]
         try:
+            # A language that only lists some fields (e.g. just keywords) updates only those,
+            # so texts written by hand in App Store Connect are kept.
+            full = "description" in loc
+            attrs = {k: loc[k] for k in ("promotionalText", "description", "keywords") if k in loc}
+            if full:
+                attrs.update(supportUrl=cfg["supportUrl"], marketingUrl=cfg["marketingUrl"])
             r = upsert("appStoreVersionLocalizations", "appStoreVersion", "appStoreVersions",
-                       version["id"], ver_loc, loc["codes"], {
-                           "promotionalText": loc["promotionalText"],
-                           "description": loc["description"],
-                           "keywords": loc["keywords"],
-                           "supportUrl": cfg["supportUrl"],
-                           "marketingUrl": cfg["marketingUrl"],
-                       })
+                       version["id"], ver_loc, loc["codes"], attrs)
             notes[lang] = [f"texts {r}"]
             ok.append(lang)
         except RuntimeError as e:
@@ -136,7 +161,7 @@ def main():
                     all_items(f"/appInfos/{info['id']}/appInfoLocalizations?limit=200")}
         for loc in selected:
             lang = loc["language"]
-            if lang not in notes:
+            if lang not in notes or "subtitle" not in loc:
                 continue
             try:
                 r = upsert("appInfoLocalizations", "appInfo", "appInfos", info["id"], info_loc,
