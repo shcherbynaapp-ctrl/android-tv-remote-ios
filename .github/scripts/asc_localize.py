@@ -3,7 +3,7 @@
 
 For every language in appstore/locales.json it creates (or updates) the
 localization of the editable app version (Promotional Text, Description,
-Keywords, Support URL, Marketing URL) and of App Information (Name, Subtitle,
+Keywords, What's New, Support URL, Marketing URL) and of App Information (Name, Subtitle,
 Privacy Policy URL). Languages that already exist are updated, never deleted.
 
 Env: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, BUNDLE_ID, ONLY (optional,
@@ -139,7 +139,7 @@ def main():
             # A language that only lists some fields (e.g. just keywords) updates only those,
             # so texts written by hand in App Store Connect are kept.
             full = "description" in loc
-            attrs = {k: loc[k] for k in ("promotionalText", "description", "keywords") if k in loc}
+            attrs = {k: loc[k] for k in ("promotionalText", "description", "keywords", "whatsNew") if k in loc}
             if full:
                 attrs.update(supportUrl=cfg["supportUrl"], marketingUrl=cfg["marketingUrl"])
             r = upsert("appStoreVersionLocalizations", "appStoreVersion", "appStoreVersions",
