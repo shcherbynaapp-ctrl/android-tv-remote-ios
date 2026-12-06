@@ -44,6 +44,8 @@ struct PairingView: View {
                         }
                     }
                     .modifier(ShakeEffect(amount: shake))
+                    // The code is Latin hex shown left to right on the TV: keep the cells in that order everywhere.
+                    .environment(\.layoutDirection, .leftToRight)
 
                     LazyVGrid(columns: columns, spacing: 8) {
                         ForEach(keys, id: \.self) { k in
@@ -61,6 +63,7 @@ struct PairingView: View {
                         }
                         .buttonStyle(GlassKeyStyle(glow: Neon.magenta, cornerRadius: 12, height: 46))
                     }
+                    .environment(\.layoutDirection, .leftToRight)
                     .disabled(!canType)
                     .opacity(canType ? 1 : 0.4)
 
@@ -169,6 +172,8 @@ struct CodeCell: View {
 /// A little TV whose screen glows while we wait for the code.
 struct TVGlyph: View {
     var waiting: Bool
+    static let spacedLetters = !["ar", "ur", "fa", "he", "hi", "mr", "bn", "gu", "pa", "or", "ta", "te", "kn", "ml", "th"]
+        .contains(appLocale.language.languageCode?.identifier ?? "")
     @State private var glow = false
 
     var body: some View {
@@ -178,7 +183,8 @@ struct TVGlyph: View {
                 .overlay(
                     Text(waiting ? "• • •" : L("КОД"))
                         .font(.system(size: 24, weight: .bold, design: .rounded))
-                        .tracking(4)
+                        // Letter spacing breaks joined scripts (Arabic, Urdu) and Indic or Thai clusters.
+                        .tracking(Self.spacedLetters ? 4 : 0)
                         .foregroundStyle(.white)
                         .shadow(color: Neon.violet, radius: glow ? 16 : 6)
                         .opacity(waiting ? (glow ? 1 : 0.3) : 0.9)
