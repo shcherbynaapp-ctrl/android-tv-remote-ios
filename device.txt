@@ -1,0 +1,1 @@
+device: iPhone SE (3rd generation) runtime: com.apple.CoreSimulator.SimRuntime.iOS-26-2

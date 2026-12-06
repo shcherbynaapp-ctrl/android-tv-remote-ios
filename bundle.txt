@@ -1,0 +1,45 @@
+ar.lproj strings=118 plist=يحتاج التطبيق إلى الوصول إلى الش�
+bn.lproj strings=118 plist=আপনার টিভি খুঁজে নিয়ন
+ca.lproj strings=118 plist=L'app necessita accés a la xarxa local per trobar el televi
+cs.lproj strings=118 plist=Aplikace potřebuje přístup k místní síti, aby našla v
+da.lproj strings=118 plist=Appen skal have adgang til det lokale netværk for at finde 
+de.lproj strings=123 plist=Die App benötigt Zugriff auf das lokale Netzwerk, um deinen
+el.lproj strings=118 plist=Η εφαρμογή χρειάζεται πρόσβαση σ
+en.lproj strings=123 plist=The app needs local network access to find and control your 
+es.lproj strings=123 plist=La app necesita acceso a la red local para encontrar y contr
+fi.lproj strings=118 plist=Appi tarvitsee paikallisverkon käyttöoikeuden löytääkse
+fr.lproj strings=123 plist=L'app a besoin d'accéder au réseau local pour trouver et c
+gu.lproj strings=118 plist=તમારું ટીવી શોધવા અને �
+he.lproj strings=118 plist=האפליקציה צריכה גישה לרשת המקומי
+hi.lproj strings=118 plist=आपका टीवी ढूँढने और चल�
+hr.lproj strings=118 plist=Aplikaciji je potreban pristup lokalnoj mreži kako bi prona
+hu.lproj strings=118 plist=Az appnak hozzá kell férnie a helyi hálózathoz, hogy meg
+id.lproj strings=118 plist=Aplikasi memerlukan akses jaringan lokal untuk menemukan dan
+it.lproj strings=123 plist=L'app ha bisogno dell'accesso alla rete locale per trovare e
+ja.lproj strings=123 plist=テレビを見つけて操作するために、ローカル
+kn.lproj strings=118 plist=ನಿಮ್ಮ ಟಿವಿ ಹುಡುಕಿ ನಿಯಂ
+ko.lproj strings=118 plist=TV를 찾고 조작하려면 로컬 네트워크 접근 권�
+ml.lproj strings=118 plist=നിങ്ങളുടെ ടിവി കണ്ടെത�
+mr.lproj strings=118 plist=तुमचा टीव्ही शोधण्यास�
+ms.lproj strings=118 plist=App memerlukan akses rangkaian setempat untuk mencari dan me
+nb.lproj strings=118 plist=Appen trenger tilgang til det lokale nettverket for å finne
+nl.lproj strings=118 plist=De app heeft toegang tot het lokale netwerk nodig om je tv t
+or.lproj strings=118 plist=ଆପଣଙ୍କ ଟିଭି ଖୋଜି ଚଳାଇବ
+pa.lproj strings=118 plist=ਤੁਹਾਡਾ ਟੀਵੀ ਲੱਭਣ ਅਤੇ ਚ�
+pl.lproj strings=118 plist=Aplikacja potrzebuje dostępu do sieci lokalnej, aby znaleź
+pt-BR.lproj strings=123 plist=O app precisa de acesso à rede local para encontrar e contr
+pt-PT.lproj strings=118 plist=A app precisa de acesso à rede local para encontrar e contr
+ro.lproj strings=118 plist=Aplicația are nevoie de acces la rețeaua locală pentru a 
+ru.lproj strings=123 plist=Приложению нужен доступ к локаль
+sk.lproj strings=118 plist=Aplikácia potrebuje prístup k lokálnej sieti, aby našla 
+sl.lproj strings=118 plist=Aplikacija potrebuje dostop do lokalnega omrežja, da najde 
+sv.lproj strings=118 plist=Appen behöver åtkomst till det lokala nätverket för att 
+ta.lproj strings=118 plist=உங்கள் டிவியைக் கண்டற�
+te.lproj strings=118 plist=మీ టీవీని కనుగొని నియం
+th.lproj strings=118 plist=แอปต้องเข้าถึงเครือข
+tr.lproj strings=123 plist=Uygulamanın TV'nizi bulup kontrol edebilmesi için yerel a�
+uk.lproj strings=123 plist=Застосунку потрібен доступ до ло
+ur.lproj strings=118 plist=آپ کا ٹی وی تلاش کرنے اور چلانے کے
+vi.lproj strings=118 plist=Ứng dụng cần quyền truy cập mạng cục bộ đ�
+zh-Hans.lproj strings=118 plist=App 需要访问本地网络，才能找到并控制你的�
+zh-Hant.lproj strings=118 plist=App 需要存取區域網路，才能找到並操控你的�
