@@ -11,9 +11,6 @@ on:
         description: "Only check, do not submit"
         type: boolean
         default: true
-  push:
-    branches: [claude/project-thread-wugome]
-    paths: [.github/submit-trigger]
 
 jobs:
   submit:
@@ -29,5 +26,4 @@ jobs:
       - run: pip install --quiet "pyjwt[crypto]"
       - name: Check and submit
         run: |
-          if [ "${{ github.event_name }}" = "push" ]; then DRY=$(cat .github/submit-trigger); else DRY=${{ inputs.dry_run && '1' || '0' }}; fi
-          DRY_RUN=$DRY python3 .github/scripts/asc_submit.py
+          DRY_RUN=${{ inputs.dry_run && '1' || '0' }} python3 .github/scripts/asc_submit.py
