@@ -1,0 +1,29 @@
+name: Submit for review
+
+# Checks the version from MARKETING_VERSION in App Store Connect (texts and
+# What's New in every language, screenshots, review contact), attaches its
+# newest valid build and submits it for App Review. With "dry_run" it only checks.
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only check, do not submit"
+        type: boolean
+        default: true
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      BUNDLE_ID: com.mi.tvremote
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet "pyjwt[crypto]"
+      - name: Check and submit
+        run: |
+          DRY_RUN=${{ inputs.dry_run && '1' || '0' }} python3 .github/scripts/asc_submit.py
