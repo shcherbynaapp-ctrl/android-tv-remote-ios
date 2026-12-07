@@ -179,8 +179,14 @@ build = {}
 
 def wait_build():
     for i in range(int(os.environ.get("WAIT_TRIES", "20"))):
-        bs = call("GET", f"/v1/builds?filter[app]={aid}&filter[processingState]=PROCESSING,FAILED,INVALID,VALID"
-                         f"&sort=-uploadedDate&limit=20&include=preReleaseVersion").get("data", [])
+        bs = call("GET", f"/v1/builds?filter[app]={aid}&sort=-uploadedDate&limit=20").get("data", [])
+        if i == 0:
+            pre = items(f"/v1/apps/{aid}/preReleaseVersions?limit=20")
+            print("Pre-release versions:", [p["attributes"].get("version") for p in pre])
+            ups = call("GET", f"/v1/apps/{aid}/buildUploads?limit=10", ok404=True).get("data", [])
+            for u in ups:
+                a = u["attributes"]
+                print("Upload:", a.get("cfBundleShortVersionString"), a.get("cfBundleVersion"), a.get("state"))
         if bs:
             b = bs[0]
             st = b["attributes"]["processingState"]
