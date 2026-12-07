@@ -1,7 +1,8 @@
-# Mi Remote: Smart TV Control — пульт для Xiaomi / Android TV (iPhone)
+# Universal TV Remote: Smart — пульт для любых Android TV / Google TV (iPhone)
 
-Приложение-пульт для телевизоров Xiaomi и любых Android TV / Google TV.
-Тёмный неоновый дизайн, анимации в стиле iOS.
+Приложение-пульт для телевизоров и приставок на Android TV / Google TV: Sony, TCL, Philips, Hisense, Xiaomi, Chromecast with Google TV, Nvidia Shield и др.
+Не работает с Samsung (Tizen), LG (webOS), Hisense VIDAA, Philips Saphi/Titan OS, Roku, Fire TV.
+Фиолетово-оранжевая палитра, анимации в стиле iOS. Название на экране iPhone: **TV Remote**.
 
 **Что умеет:** автопоиск ТВ в Wi-Fi, сопряжение по коду с экрана, D-pad и OK, назад / домой / меню,
 питание, громкость (удержание = быстро), без звука, каналы, тачпад со свайпами и ползунком чувствительности,
@@ -19,8 +20,8 @@
 4. **Выберите команду (Team).** Слева кликните синюю иконку **TVRemote** → в центре выберите цель
    **TVRemote** → вкладка **Signing & Capabilities** → в поле **Team** выберите своё имя.
    - Если аккаунт разработчика ещё на проверке, выберите вариант **«(Personal Team)»** — это бесплатно и работает.
-5. **Bundle Identifier.** Там же стоит `com.mi.tvremote`. Если Xcode пишет, что идентификатор занят,
-   допишите в конец что угодно, например `com.mi.tvremote2`.
+5. **Bundle Identifier.** Там же стоит `com.atv.universalremote`. Если Xcode пишет, что идентификатор занят,
+   допишите в конец что угодно, например `com.atv.universalremote2`.
 6. **Подключите iPhone** кабелем, разблокируйте его и нажмите «Доверять этому компьютеру».
 7. **Включите режим разработчика на iPhone** (один раз): **Настройки → Конфиденциальность и безопасность →
    Режим разработчика → Вкл**, телефон перезагрузится.
@@ -35,9 +36,9 @@
 
 Приложение собирается в облаке GitHub и приходит на iPhone через приложение TestFlight.
 
-1. **Bundle ID** `com.mi.tvremote` уже зарегистрирован, Team ID `K2D223J9QH` уже вписан в проект.
+1. **Bundle ID** `com.atv.universalremote` уже зарегистрирован, Team ID `K2D223J9QH` уже вписан в проект.
 2. **Приложение в App Store Connect:** [appstoreconnect.apple.com](https://appstoreconnect.apple.com/apps) → «+» → New App →
-   iOS, любое уникальное имя, язык русский, Bundle ID `com.mi.tvremote`, SKU `tvremote001` → Create.
+   iOS, любое уникальное имя, язык русский, Bundle ID `com.atv.universalremote`, SKU `atvremote001` → Create.
 3. **API-ключ:** App Store Connect → Users and Access → Integrations → App Store Connect API → Team Keys → «+»,
    доступ **Admin** → скачайте файл `.p8` (скачать можно только один раз), запишите **Key ID** и **Issuer ID**.
 5. **Секреты в GitHub:** репозиторий → Settings → Secrets and variables → Actions → New repository secret:
@@ -52,13 +53,13 @@
 
 ## Тексты App Store на всех языках одной кнопкой
 
-Все тексты для страницы в App Store лежат в `appstore/locales.json` (39 языков). Actions → **App Store texts** → **Run workflow**: для каждого языка заполнятся Promotional Text, Description, Keywords, Support URL, Marketing URL, а в App Information — Name, Subtitle и Privacy Policy URL. Уже существующие языки обновляются, ничего не удаляется. Нужны те же секреты, что для TestFlight. Скриншоты не трогаются: где своих нет, App Store показывает скриншоты основного языка.
+Все тексты для страницы в App Store лежат в `appstore/locales.json` (50 языков; проверка лимитов: `python3 .github/scripts/check_texts.py`). Actions → **App Store texts** → **Run workflow**: для каждого языка заполнятся Promotional Text, Description, Keywords, Support URL, Marketing URL, а в App Information — Name, Subtitle и Privacy Policy URL. Уже существующие языки обновляются, ничего не удаляется. Нужны те же секреты, что для TestFlight. Скриншоты не трогаются: где своих нет, App Store показывает скриншоты основного языка.
 
 ## Firebase без ручных шагов
 
 1. В [Google Cloud Console → Service accounts](https://console.cloud.google.com/iam-admin/serviceaccounts) выберите проект Firebase, создайте сервисный аккаунт с ролью **Firebase Admin** и скачайте ключ JSON (Keys → Add key → JSON).
 2. Вставьте весь текст JSON в секрет `FIREBASE_SERVICE_ACCOUNT` (Settings → Secrets and variables → Actions).
-3. Запустите Actions → **Firebase app** с нужным Bundle ID: приложение зарегистрируется в Firebase. Workflow **TestFlight** сам скачивает `GoogleService-Info.plist` при сборке, в репозиторий ничего не попадает.
+3. Запустите Actions → **Firebase app** с нужным Bundle ID: приложение зарегистрируется в общем Firebase-проекте, а в логе будет видно, сколько приложений из 30 уже занято. Workflow **TestFlight** сам скачивает `GoogleService-Info.plist` при сборке, в репозиторий ничего не попадает.
 
 ## Первый запуск
 
@@ -70,9 +71,9 @@
 ## Если что-то не работает
 
 - **Телевизор не находится:** iPhone и ТВ должны быть в одной Wi-Fi сети. Проверьте
-  **Настройки iPhone → Конфиденциальность → Локальная сеть → Mi Remote = вкл.** Или введите IP вручную.
+  **Настройки iPhone → Конфиденциальность → Локальная сеть → TV Remote = вкл.** Или введите IP вручную.
 - **Код не появляется на ТВ:** на телевизоре должны быть приложение/сервис «Android TV Remote Service»
-  (на Xiaomi с Android TV / Google TV есть по умолчанию). Перезагрузите ТВ.
+  (на большинстве Android TV / Google TV есть по умолчанию). Перезагрузите ТВ.
 - **Клавиатура:** сначала откройте поле поиска на телевизоре, потом печатайте в приложении.
 - **«Сопрячь заново»** есть на экране ошибки подключения.
 
@@ -82,5 +83,6 @@
   сопряжение на порту 6467, управление на 6466, поиск через Bonjour `_androidtvremote2._tcp`.
 - Клиентский сертификат создаётся на каждом iPhone при первом запуске и хранится в Keychain;
   телевизор запоминает его при сопряжении. Секретов в репозитории нет.
-- `TVRemote/Views` — интерфейс на SwiftUI.
+- `TVRemote/Views` — интерфейс на SwiftUI, палитра в `Views/Theme.swift`.
+- `.github/scripts/brand_assets.py` рисует иконку и шаблоны скриншотов.
 - Требуется iOS 17+, Xcode 16+.

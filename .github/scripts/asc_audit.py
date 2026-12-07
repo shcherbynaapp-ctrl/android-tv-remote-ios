@@ -53,7 +53,7 @@ def show(title, obj):
     print(json.dumps(obj, ensure_ascii=False, indent=1)[:6000])
 
 
-bundle = os.environ.get("BUNDLE_ID", "com.mi.tvremote")
+bundle = os.environ.get("BUNDLE_ID", "com.atv.universalremote")
 apps = get(f"/v1/apps?filter[bundleId]={bundle}")
 if not apps.get("data"):
     print("App not found", apps)
@@ -127,9 +127,9 @@ show("BETA REVIEW DETAIL", get(f"/v1/apps/{aid}/betaAppReviewDetail"))
 
 # Public URLs
 print("\n=== URLS ===")
-for u in ("https://shcherbynaapp-ctrl.github.io/xiaomi-tv-remote-ios/",
-          "https://shcherbynaapp-ctrl.github.io/xiaomi-tv-remote-ios/support/",
-          "https://shcherbynaapp-ctrl.github.io/xiaomi-tv-remote-ios/privacy/"):
+for u in ("https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/",
+          "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/support/",
+          "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/privacy/"):
     try:
         with urllib.request.urlopen(u, timeout=30) as r:
             print(r.status, u)

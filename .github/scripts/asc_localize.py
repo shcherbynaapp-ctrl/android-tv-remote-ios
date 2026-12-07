@@ -6,6 +6,8 @@ localization of the editable app version (Promotional Text, Description,
 Keywords, What's New, Support URL, Marketing URL) and of App Information (Name, Subtitle,
 Privacy Policy URL). Languages that already exist are updated, never deleted.
 
+A language may set its own "name"; otherwise the top-level name is used.
+
 Env: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, BUNDLE_ID, ONLY (optional,
 comma-separated language names or codes), SKIP_APP_INFO=1 to leave Name/Subtitle.
 A language that lists only some fields (the ten first languages list only
@@ -103,7 +105,7 @@ def marketing_version():
 def main():
     cfg = json.load(open(os.path.join(os.path.dirname(__file__), "..", "..", "appstore", "locales.json")))
     only = {x.strip().lower() for x in os.environ.get("ONLY", "").split(",") if x.strip()}
-    bundle = os.environ.get("BUNDLE_ID") or "com.mi.tvremote"
+    bundle = os.environ.get("BUNDLE_ID") or "com.atv.universalremote"
 
     apps = call("GET", f"/apps?filter[bundleId]={bundle}")["data"]
     if not apps:
@@ -165,7 +167,7 @@ def main():
                 continue
             try:
                 r = upsert("appInfoLocalizations", "appInfo", "appInfos", info["id"], info_loc,
-                           loc["codes"], {"name": cfg["name"], "subtitle": loc["subtitle"],
+                           loc["codes"], {"name": loc.get("name") or cfg["name"], "subtitle": loc["subtitle"],
                                           "privacyPolicyUrl": cfg["privacyPolicyUrl"]})
                 notes[lang].append(f"name/subtitle {r}")
             except RuntimeError as e:

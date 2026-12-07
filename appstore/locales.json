@@ -1,151 +1,170 @@
 {
- "name": "Mi Remote: Smart TV Control",
- "supportUrl": "https://shcherbynaapp-ctrl.github.io/xiaomi-tv-remote-ios/support/",
- "marketingUrl": "https://shcherbynaapp-ctrl.github.io/xiaomi-tv-remote-ios/",
- "privacyPolicyUrl": "https://shcherbynaapp-ctrl.github.io/xiaomi-tv-remote-ios/privacy/",
+ "name": "Universal TV Remote: Smart",
+ "supportUrl": "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/support/",
+ "marketingUrl": "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/",
+ "privacyPolicyUrl": "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/privacy/",
  "locales": [
   {
    "language": "English (U.S.)",
    "codes": [
     "en-US"
    ],
-   "keywords": "universal,controller,clicker,television,touchpad,keyboard,mouse,box,stick,wifi,free,volume,channel",
-   "whatsNew": "• The app is now available in 45 languages\n• New home screen name: Mi Remote\n• Stability improvements and bug fixes"
+   "subtitle": "for Android TV & Google TV",
+   "keywords": "controller,clicker,television,touchpad,keyboard,mouse,box,stick,wifi,free,volume,channel,app,phone",
+   "promotionalText": "One free remote for any Android TV or Google TV: buttons, touchpad, keyboard and quick app launch over Wi-Fi. No ads, no sign-up.",
+   "description": "One remote for every Android TV and Google TV. Control your TV or streaming box from iPhone over Wi-Fi, whatever the brand.\n\nWORKS WITH\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box and other TVs and boxes with Android TV or Google TV.\n\nFEATURES\n• Finds TVs on your Wi-Fi automatically\n• Secure pairing with a code from the TV screen\n• Arrows, OK, Back, Home, power, volume and channels\n• Touchpad: swipe to move, tap to select\n• Keyboard for quick search in TV apps\n• Open popular apps in one tap\n• Switch between several TVs\n• Free, no ads, no account\n\nHOW TO CONNECT\n1. Connect iPhone and TV to the same Wi-Fi network.\n2. Pick your TV from the list.\n3. Enter the code shown on the TV screen.\n\nNOT SUPPORTED\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: these TVs use other systems and will not work with this app.\n\nThis app is not affiliated with Google, Sony, TCL, Philips, Hisense or Xiaomi."
   },
   {
    "language": "Spanish (Spain)",
    "codes": [
     "es-ES"
    ],
-   "keywords": "remoto,televisor,tele,teclado,touchpad,ratón,universal,box,stick,wifi,gratis,mandos,canales,volumen",
-   "whatsNew": "• La app ya está disponible en 45 idiomas\n• Nuevo nombre en la pantalla de inicio: Mi Remote\n• Mejoras de estabilidad y corrección de errores"
+   "subtitle": "Mando para Android y Google TV",
+   "keywords": "televisor,tele,teclado,touchpad,ratón,box,stick,wifi,gratis,canales,volumen,inteligente,control",
+   "promotionalText": "Un mando gratis para cualquier Android TV o Google TV: botones, touchpad, teclado y apps en un toque por Wi-Fi. Sin anuncios ni registro.",
+   "description": "Un mando para cualquier Android TV y Google TV. Controla tu televisor o reproductor desde el iPhone por Wi-Fi, sea cual sea la marca.\n\nFUNCIONA CON\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box y otros televisores y reproductores con Android TV o Google TV.\n\nFUNCIONES\n• Encuentra los televisores de tu Wi-Fi automáticamente\n• Vinculación segura con un código de la pantalla\n• Flechas, OK, Atrás, Inicio, encendido, volumen y canales\n• Touchpad: desliza para moverte, toca para elegir\n• Teclado para buscar rápido en las apps de la TV\n• Abre apps populares con un toque\n• Cambia entre varios televisores\n• Gratis, sin anuncios y sin cuenta\n\nCÓMO CONECTAR\n1. Conecta el iPhone y la TV a la misma red Wi-Fi.\n2. Elige tu televisor en la lista.\n3. Introduce el código que aparece en la TV.\n\nNO COMPATIBLES\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: estos televisores usan otros sistemas y no funcionan con esta app.\n\nEsta app no está afiliada a Google, Sony, TCL, Philips, Hisense ni Xiaomi."
   },
   {
    "language": "Spanish (Mexico)",
    "codes": [
     "es-MX"
    ],
-   "keywords": "remoto,televisión,tele,pantalla,teclado,touchpad,mouse,universal,box,wifi,gratis,canales,volumen",
-   "whatsNew": "• La app ya está disponible en 45 idiomas\n• Nuevo nombre en la pantalla de inicio: Mi Remote\n• Mejoras de estabilidad y corrección de errores"
+   "subtitle": "Control de Android y Google TV",
+   "keywords": "pantalla,televisión,teclado,mouse,touchpad,streaming,caja,wifi,gratis,canal,volumen,celular,mando",
+   "promotionalText": "Un control gratis para cualquier Android TV o Google TV: botones, touchpad, teclado y apps en un toque por Wi-Fi. Sin anuncios ni registro.",
+   "description": "Un control para cualquier Android TV y Google TV. Maneja tu pantalla o dispositivo de streaming desde el iPhone por Wi-Fi, sin importar la marca.\n\nFUNCIONA CON\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box y otros televisores y reproductores con Android TV o Google TV.\n\nFUNCIONES\n• Encuentra los televisores de tu Wi-Fi automáticamente\n• Vinculación segura con un código de la pantalla\n• Flechas, OK, Atrás, Inicio, encendido, volumen y canales\n• Touchpad: desliza para moverte, toca para elegir\n• Teclado para buscar rápido en las apps de la TV\n• Abre apps populares con un toque\n• Cambia entre varios televisores\n• Gratis, sin anuncios y sin cuenta\n\nCÓMO CONECTAR\n1. Conecta el iPhone y la TV a la misma red Wi-Fi.\n2. Elige tu pantalla en la lista.\n3. Ingresa el código que aparece en la TV.\n\nNO COMPATIBLES\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: estos televisores usan otros sistemas y no funcionan con esta app.\n\nEsta app no está afiliada a Google, Sony, TCL, Philips, Hisense ni Xiaomi."
   },
   {
    "language": "Portuguese (Brazil)",
    "codes": [
     "pt-BR"
    ],
-   "keywords": "remoto,televisão,televisor,teclado,touchpad,mouse,universal,box,stick,wifi,grátis,canais,volume,tela",
-   "whatsNew": "• O app agora está disponível em 45 idiomas\n• Novo nome na tela de início: Mi Remote\n• Melhorias de estabilidade e correções de erros"
+   "subtitle": "Controle Android e Google TV",
+   "keywords": "televisão,televisor,teclado,touchpad,mouse,box,stick,wifi,grátis,canais,volume,celular,inteligente",
+   "promotionalText": "Um controle grátis para qualquer Android TV ou Google TV: botões, touchpad, teclado e apps com um toque via Wi-Fi. Sem anúncios e sem cadastro.",
+   "description": "Um controle para qualquer Android TV e Google TV. Comande sua TV ou aparelho de streaming pelo iPhone via Wi-Fi, seja qual for a marca.\n\nFUNCIONA COM\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box e outras TVs e aparelhos com Android TV ou Google TV.\n\nRECURSOS\n• Encontra as TVs no seu Wi-Fi automaticamente\n• Pareamento seguro com código da tela da TV\n• Setas, OK, Voltar, Início, ligar, volume e canais\n• Touchpad: deslize para mover, toque para selecionar\n• Teclado para buscar rápido nos apps da TV\n• Abra apps populares com um toque\n• Alterne entre várias TVs\n• Grátis, sem anúncios e sem cadastro\n\nCOMO CONECTAR\n1. Conecte o iPhone e a TV à mesma rede Wi-Fi.\n2. Escolha sua TV na lista.\n3. Digite o código exibido na tela da TV.\n\nNÃO COMPATÍVEIS\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: essas TVs usam outros sistemas e não funcionam com este app.\n\nEste app não é afiliado a Google, Sony, TCL, Philips, Hisense ou Xiaomi."
   },
   {
    "language": "French",
    "codes": [
     "fr-FR"
    ],
-   "keywords": "téléviseur,télé,clavier,pavé,tactile,souris,universelle,box,clé,wifi,gratuit,chaînes,volume,manette",
-   "whatsNew": "• L’app est désormais disponible en 45 langues\n• Nouveau nom sur l’écran d’accueil : Mi Remote\n• Amélioration de la stabilité et corrections de bugs"
+   "subtitle": "Télécommande Android/Google TV",
+   "keywords": "téléviseur,télé,clavier,pavé,tactile,souris,box,clé,wifi,gratuit,chaînes,volume,manette,intelligente",
+   "promotionalText": "Une télécommande gratuite pour tout Android TV ou Google TV : touches, pavé tactile, clavier et apps en un geste via Wi-Fi. Sans pub ni compte.",
+   "description": "Une télécommande pour tous les Android TV et Google TV. Pilotez votre téléviseur ou box depuis l'iPhone en Wi-Fi, quelle que soit la marque.\n\nCOMPATIBLE AVEC\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box et d'autres TV et box sous Android TV ou Google TV.\n\nFONCTIONS\n• Trouve automatiquement les TV de votre Wi-Fi\n• Association sécurisée avec un code affiché sur la TV\n• Flèches, OK, Retour, Accueil, marche, volume et chaînes\n• Pavé tactile : glissez pour bouger, touchez pour valider\n• Clavier pour chercher vite dans les apps de la TV\n• Ouvrez les apps populaires d'un geste\n• Passez d'une TV à l'autre\n• Gratuit, sans pub, sans compte\n\nCONNEXION\n1. Connectez l'iPhone et la TV au même réseau Wi-Fi.\n2. Choisissez votre TV dans la liste.\n3. Saisissez le code affiché sur l'écran de la TV.\n\nNON PRIS EN CHARGE\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: ces TV utilisent d'autres systèmes et ne fonctionnent pas avec cette app.\n\nCette app n'est pas affiliée à Google, Sony, TCL, Philips, Hisense ou Xiaomi."
   },
   {
    "language": "German",
    "codes": [
     "de-DE"
    ],
-   "keywords": "google,fernseher,tastatur,touchpad,maus,universal,box,stick,wlan,kostenlos,steuerung,lautstärke",
-   "whatsNew": "• Die App ist jetzt in 45 Sprachen verfügbar\n• Neuer Name auf dem Home-Bildschirm: Mi Remote\n• Verbesserte Stabilität und Fehlerbehebungen"
+   "subtitle": "Fernbedienung für Android TV",
+   "keywords": "fernseher,tastatur,touchpad,maus,box,stick,wlan,kostenlos,steuerung,lautstärke,sender,handy",
+   "promotionalText": "Eine kostenlose Fernbedienung für jedes Android TV oder Google TV: Tasten, Touchpad, Tastatur und Apps per Tipp über WLAN. Ohne Werbung, ohne Konto.",
+   "description": "Eine Fernbedienung für jedes Android TV und Google TV. Steuere deinen Fernseher oder deine Streaming-Box per WLAN vom iPhone aus, egal welche Marke.\n\nFUNKTIONIERT MIT\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box und weiteren Fernsehern und Boxen mit Android TV oder Google TV.\n\nFUNKTIONEN\n• Findet Fernseher im WLAN automatisch\n• Sichere Kopplung mit einem Code vom TV-Bildschirm\n• Pfeile, OK, Zurück, Home, Ein/Aus, Lautstärke und Sender\n• Touchpad: wischen zum Bewegen, tippen zum Auswählen\n• Tastatur für schnelle Suche in TV-Apps\n• Beliebte Apps mit einem Tipp öffnen\n• Zwischen mehreren Fernsehern wechseln\n• Kostenlos, ohne Werbung, ohne Konto\n\nSO VERBINDEST DU\n1. iPhone und TV mit demselben WLAN verbinden.\n2. Deinen Fernseher in der Liste wählen.\n3. Den Code vom TV-Bildschirm eingeben.\n\nNICHT UNTERSTÜTZT\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: diese Fernseher nutzen andere Systeme und funktionieren mit dieser App nicht.\n\nDiese App steht in keiner Verbindung zu Google, Sony, TCL, Philips, Hisense oder Xiaomi."
   },
   {
    "language": "Italian",
    "codes": [
     "it"
    ],
-   "keywords": "google,televisore,tastiera,touchpad,mouse,universale,box,chiavetta,wifi,gratis,canali,volume",
-   "whatsNew": "• L’app ora è disponibile in 45 lingue\n• Nuovo nome nella schermata Home: Mi Remote\n• Miglioramenti della stabilità e correzione di bug"
+   "subtitle": "Telecomando Android/Google TV",
+   "keywords": "televisore,tastiera,touchpad,mouse,box,chiavetta,wifi,gratis,canali,volume,controllo,telefono",
+   "promotionalText": "Un telecomando gratuito per ogni Android TV o Google TV: tasti, touchpad, tastiera e app con un tocco via Wi-Fi. Senza pubblicità né account.",
+   "description": "Un telecomando per ogni Android TV e Google TV. Controlla la TV o il box dall'iPhone via Wi-Fi, qualunque sia la marca.\n\nFUNZIONA CON\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box e altre TV e box con Android TV o Google TV.\n\nFUNZIONI\n• Trova da solo le TV sulla tua rete Wi-Fi\n• Abbinamento sicuro con un codice dallo schermo\n• Frecce, OK, Indietro, Home, accensione, volume e canali\n• Touchpad: scorri per muoverti, tocca per scegliere\n• Tastiera per cercare in fretta nelle app della TV\n• Apri le app più usate con un tocco\n• Passa da una TV all'altra\n• Gratis, senza pubblicità e senza account\n\nCOME COLLEGARSI\n1. Collega iPhone e TV alla stessa rete Wi-Fi.\n2. Scegli la tua TV dall'elenco.\n3. Inserisci il codice mostrato sulla TV.\n\nNON SUPPORTATI\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: queste TV usano altri sistemi e non funzionano con questa app.\n\nQuesta app non è affiliata a Google, Sony, TCL, Philips, Hisense o Xiaomi."
   },
   {
    "language": "Russian",
    "codes": [
     "ru"
    ],
-   "keywords": "телевизор,тв,смарт,приставка,тачпад,клавиатура,мышь,универсальный,управление,wifi,бесплатно",
-   "whatsNew": "• Приложение теперь доступно на 45 языках\n• Новое название на экране «Домой»: Mi Remote\n• Улучшена стабильность, исправлены ошибки"
+   "name": "Пульт для ТВ: Универсальный",
+   "subtitle": "для Android TV и Google TV",
+   "keywords": "телевизор,смарт,управление,тачпад,клавиатура,мышь,приставка,бокс,wifi,бесплатно,громкость,каналы",
+   "promotionalText": "Бесплатный пульт для любого Android TV или Google TV: кнопки, тачпад, клавиатура и запуск приложений по Wi-Fi. Без рекламы и регистрации.",
+   "description": "Один пульт для любого Android TV и Google TV. Управляйте телевизором или приставкой с iPhone по Wi-Fi, какой бы ни был бренд.\n\nРАБОТАЕТ С\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box и другими ТВ и приставками на Android TV или Google TV.\n\nВОЗМОЖНОСТИ\n• Сам находит телевизоры в вашей Wi-Fi сети\n• Безопасное подключение по коду с экрана ТВ\n• Стрелки, OK, Назад, Домой, питание, громкость и каналы\n• Тачпад: свайп для перемещения, касание для выбора\n• Клавиатура для быстрого поиска в приложениях ТВ\n• Запуск популярных приложений одним касанием\n• Переключение между несколькими ТВ\n• Бесплатно, без рекламы и регистрации\n\nКАК ПОДКЛЮЧИТЬ\n1. Подключите iPhone и ТВ к одной Wi-Fi сети.\n2. Выберите телевизор в списке.\n3. Введите код с экрана телевизора.\n\nНЕ ПОДДЕРЖИВАЮТСЯ\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: эти ТВ работают на других системах и с приложением не совместимы.\n\nПриложение не связано с Google, Sony, TCL, Philips, Hisense или Xiaomi."
   },
   {
    "language": "Ukrainian",
    "codes": [
     "uk"
    ],
-   "keywords": "телевізор,тв,смарт,приставка,тачпад,клавіатура,миша,універсальний,керування,wifi,безкоштовно",
-   "whatsNew": "• Застосунок тепер доступний 45 мовами\n• Нова назва на початковому екрані: Mi Remote\n• Покращено стабільність, виправлено помилки"
+   "name": "Пульт для ТВ: Універсальний",
+   "subtitle": "для Android TV і Google TV",
+   "keywords": "телевізор,смарт,керування,тачпад,клавіатура,миша,приставка,бокс,wifi,безкоштовно,гучність,канали",
+   "promotionalText": "Безкоштовний пульт для будь-якого Android TV чи Google TV: кнопки, тачпад, клавіатура і запуск застосунків через Wi-Fi. Без реклами й реєстрації.",
+   "description": "Один пульт для будь-якого Android TV і Google TV. Керуйте телевізором або приставкою з iPhone через Wi-Fi, хай який бренд.\n\nПРАЦЮЄ З\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box та іншими ТВ і приставками на Android TV або Google TV.\n\nМОЖЛИВОСТІ\n• Сам знаходить телевізори у вашій Wi-Fi мережі\n• Безпечне підключення за кодом з екрана ТВ\n• Стрілки, OK, Назад, Додому, живлення, гучність і канали\n• Тачпад: свайп для переміщення, дотик для вибору\n• Клавіатура для швидкого пошуку в застосунках ТВ\n• Запуск популярних застосунків одним дотиком\n• Перемикання між кількома ТВ\n• Безкоштовно, без реклами й реєстрації\n\nЯК ПІДКЛЮЧИТИ\n1. Підключіть iPhone і ТВ до однієї Wi-Fi мережі.\n2. Виберіть телевізор у списку.\n3. Введіть код з екрана телевізора.\n\nНЕ ПІДТРИМУЮТЬСЯ\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: ці ТВ працюють на інших системах і із застосунком не сумісні.\n\nЗастосунок не пов'язаний з Google, Sony, TCL, Philips, Hisense чи Xiaomi."
   },
   {
    "language": "Turkish",
    "codes": [
     "tr"
    ],
-   "keywords": "kumanda,televizyon,akıllı,klavye,dokunmatik,fare,evrensel,kutu,box,wifi,ücretsiz,kanal,ses,uzaktan",
-   "whatsNew": "• Uygulama artık 45 dilde kullanılabilir\n• Ana ekranda yeni ad: Mi Remote\n• Kararlılık iyileştirmeleri ve hata düzeltmeleri"
+   "subtitle": "Android TV ve Google TV için",
+   "keywords": "kumanda,televizyon,akıllı,klavye,dokunmatik,fare,kutu,wifi,ücretsiz,kanal,ses,uzaktan,kontrol",
+   "promotionalText": "Her Android TV ve Google TV için ücretsiz kumanda: tuşlar, dokunmatik yüzey, klavye ve Wi-Fi ile tek dokunuşta uygulamalar. Reklam ve kayıt yok.",
+   "description": "Her Android TV ve Google TV için tek kumanda. Marka fark etmeksizin televizyonunuzu veya yayın kutunuzu Wi-Fi üzerinden iPhone ile yönetin.\n\nUYUMLU CİHAZLAR\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box ve Android TV ya da Google TV kullanan diğer TV'ler ve kutular.\n\nÖZELLİKLER\n• Wi-Fi ağınızdaki TV'leri otomatik bulur\n• TV ekranındaki kodla güvenli eşleştirme\n• Yön tuşları, OK, Geri, Ana Sayfa, güç, ses ve kanallar\n• Dokunmatik yüzey: kaydırarak gezin, dokunarak seçin\n• TV uygulamalarında hızlı arama için klavye\n• Popüler uygulamaları tek dokunuşla açın\n• Birden fazla TV arasında geçiş\n• Ücretsiz, reklamsız, hesap gerekmez\n\nNASIL BAĞLANILIR\n1. iPhone'u ve TV'yi aynı Wi-Fi ağına bağlayın.\n2. Listeden TV'nizi seçin.\n3. TV ekranında görünen kodu girin.\n\nDESTEKLENMEYENLER\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: bu TV'ler farklı sistemler kullanır ve bu uygulamayla çalışmaz.\n\nBu uygulamanın Google, Sony, TCL, Philips, Hisense veya Xiaomi ile bir bağlantısı yoktur."
   },
   {
    "language": "Japanese",
    "codes": [
     "ja"
    ],
-   "keywords": "テレビ,操作,スマートテレビ,タッチパッド,キーボード,マウス,無料,ボックス,スティック,チャンネル,音量,wifi,テレビリモコン,万能,スマホ",
-   "whatsNew": "• 45の言語に対応しました\n• ホーム画面での名前を「Mi Remote」に変更しました\n• 安定性の向上と不具合の修正"
+   "subtitle": "Android TV・Google TV対応",
+   "keywords": "テレビ,リモコン,操作,スマートテレビ,タッチパッド,キーボード,マウス,無料,ボックス,スティック,チャンネル,音量,wifi,万能,スマホ",
+   "promotionalText": "どのAndroid TV・Google TVにも使える無料リモコン。ボタン、タッチパッド、キーボード、アプリ起動をWi-Fiで。広告なし・登録不要。",
+   "description": "すべてのAndroid TV・Google TVに使えるリモコン。メーカーを問わず、Wi-Fi経由でiPhoneからテレビやストリーミング端末を操作できます。\n\n対応機種\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Boxほか、Android TVまたはGoogle TV搭載のテレビ・端末。\n\n主な機能\n• Wi-Fi内のテレビを自動で検出\n• テレビ画面のコードで安全にペアリング\n• 十字キー、OK、戻る、ホーム、電源、音量、チャンネル\n• タッチパッド：スワイプで移動、タップで決定\n• テレビのアプリですばやく検索できるキーボード\n• 人気アプリをワンタップで起動\n• 複数のテレビを切り替え\n• 無料・広告なし・アカウント不要\n\n接続方法\n1. iPhoneとテレビを同じWi-Fiにつなぎます。\n2. 一覧からテレビを選びます。\n3. テレビ画面に表示されたコードを入力します。\n\n非対応\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV：これらのテレビは別のシステムを使っているため、このアプリでは操作できません。\n\nこのアプリはGoogle, Sony, TCL, Philips, Hisense、Xiaomiとは関係ありません。"
   },
   {
    "language": "English (U.K.)",
    "codes": [
     "en-GB"
    ],
-   "subtitle": "Wi-Fi Clicker for Android TV",
-   "keywords": "telly,television,google,universal,trackpad,mouse,zapper,dpad,volume,channel,mibox,stick,free,app",
-   "promotionalText": "Control your Android TV from iPhone: neon D-pad, touchpad, keyboard and one-tap apps. Free, no ads, no subscriptions. Just pair once with the code on your telly.",
-   "description": "Turn your iPhone into a beautiful remote for your telly: Xiaomi and other Android TV / Google TV devices.\n\n• Finds your telly automatically on your Wi-Fi\n• One-time pairing with the code shown on the TV\n• D-pad, OK, Back, Home, Menu, Power, Volume, Mute, Channels\n• Touchpad with adjustable sensitivity: swipe to navigate, tap for OK\n• Keyboard: type searches in YouTube and other apps from your phone\n• Launch YouTube, Netflix, Prime Video and more in one tap\n• Media keys, number pad, haptic feedback\n• Multiple TVs, dark neon design with smooth animations\n• Free: no ads, no subscriptions\n\nWorks over your local Wi-Fi. Your iPhone and TV must be on the same network.\nThis app is not affiliated with Xiaomi or Google.",
-   "whatsNew": "• The app is now available in 45 languages\n• New home screen name: Mi Remote\n• Stability improvements and bug fixes"
+   "subtitle": "Clicker: Android & Google TV",
+   "keywords": "telly,zapper,handset,trackpad,streamer,settop,dongle,media,player,wireless,mute,input,iphone,control",
+   "promotionalText": "Your telly and streaming box on one free remote: buttons, trackpad, keyboard and quick app launch over Wi-Fi. No ads, no sign-up.",
+   "description": "One remote for every Android TV and Google TV. Control your TV or streaming box from iPhone over Wi-Fi, whatever the brand.\n\nWORKS WITH\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box and other TVs and boxes with Android TV or Google TV.\n\nFEATURES\n• Finds TVs on your Wi-Fi automatically\n• Secure pairing with a code from the TV screen\n• Arrows, OK, Back, Home, power, volume and channels\n• Touchpad: swipe to move, tap to select\n• Keyboard for quick search in TV apps\n• Open popular apps in one tap\n• Switch between several TVs\n• Free, no ads, no account\n\nHOW TO CONNECT\n1. Connect iPhone and TV to the same Wi-Fi network.\n2. Pick your TV from the list.\n3. Enter the code shown on the TV screen.\n\nNOT SUPPORTED\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: these TVs use other systems and will not work with this app.\n\nThis app is not affiliated with Google, Sony, TCL, Philips, Hisense or Xiaomi."
   },
   {
    "language": "English (Australia)",
    "codes": [
     "en-AU"
    ],
-   "subtitle": "Free Android TV Controller",
-   "keywords": "telly,television,google,touchpad,keyboard,wifi,universal,mouse,dpad,volume,mute,mibox,stick,box",
-   "promotionalText": "Control your Android TV from iPhone: neon D-pad, touchpad, keyboard and one-tap apps. Free with no ads or subscriptions. Pair once with the code on your TV.",
-   "description": "Turn your iPhone into a beautiful remote for Xiaomi and other Android TV / Google TV devices.\n\n• Automatic TV discovery on your Wi-Fi\n• One-time pairing with the code shown on the TV\n• D-pad, OK, Back, Home, Menu, Power, Volume, Mute, Channels\n• Touchpad with adjustable sensitivity: swipe to navigate, tap for OK\n• Keyboard: type searches in YouTube and other apps from your phone\n• Launch YouTube, Netflix, Prime Video and more in one tap\n• Media keys, number pad, haptic feedback\n• Multiple TVs, dark neon design with smooth animations\n• Free: no ads, no subscriptions\n\nWorks over your local Wi-Fi. Your iPhone and TV must be on the same network.\nThis app is not affiliated with Xiaomi or Google.",
-   "whatsNew": "• The app is now available in 45 languages\n• New home screen name: Mi Remote\n• Stability improvements and bug fixes"
+   "subtitle": "Android & Google TV Controller",
+   "keywords": "telly,clicker,television,trackpad,keyboard,mouse,streamer,box,stick,wifi,free,volume,mute,input",
+   "promotionalText": "One free remote for any Android TV or Google TV: buttons, trackpad, keyboard and quick app launch over Wi-Fi. No ads, no sign-up.",
+   "description": "One remote for every Android TV and Google TV. Control your TV or streaming box from iPhone over Wi-Fi, whatever the brand.\n\nWORKS WITH\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box and other TVs and boxes with Android TV or Google TV.\n\nFEATURES\n• Finds TVs on your Wi-Fi automatically\n• Secure pairing with a code from the TV screen\n• Arrows, OK, Back, Home, power, volume and channels\n• Touchpad: swipe to move, tap to select\n• Keyboard for quick search in TV apps\n• Open popular apps in one tap\n• Switch between several TVs\n• Free, no ads, no account\n\nHOW TO CONNECT\n1. Connect iPhone and TV to the same Wi-Fi network.\n2. Pick your TV from the list.\n3. Enter the code shown on the TV screen.\n\nNOT SUPPORTED\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: these TVs use other systems and will not work with this app.\n\nThis app is not affiliated with Google, Sony, TCL, Philips, Hisense or Xiaomi."
   },
   {
    "language": "English (Canada)",
    "codes": [
     "en-CA"
    ],
-   "subtitle": "Android & Google TV Controller",
-   "keywords": "television,touchpad,keyboard,trackpad,wifi,universal,mouse,dpad,volume,mibox,stick,box,free,app",
-   "promotionalText": "Control your Android TV from iPhone: neon D-pad, touchpad, keyboard and one-tap apps. Free, no ads, no subscriptions. Pair once with the code on your TV.",
-   "description": "Turn your iPhone into a beautiful remote for Xiaomi and other Android TV / Google TV devices.\n\n• Automatic TV discovery on your Wi-Fi\n• One-time pairing with the code shown on the TV\n• D-pad, OK, Back, Home, Menu, Power, Volume, Mute, Channels\n• Touchpad with adjustable sensitivity: swipe to navigate, tap for OK\n• Keyboard: type searches in YouTube and other apps from your phone\n• Launch YouTube, Netflix, Prime Video and more in one tap\n• Media keys, number pad, haptic feedback\n• Multiple TVs, dark neon design with smooth animations\n• Free: no ads, no subscriptions\n\nWorks over your local Wi-Fi. Your iPhone and TV must be on the same network.\nThis app is not affiliated with Xiaomi or Google.",
-   "whatsNew": "• The app is now available in 45 languages\n• New home screen name: Mi Remote\n• Stability improvements and bug fixes"
+   "subtitle": "Free Android & Google TV App",
+   "keywords": "controller,clicker,television,touchpad,keyboard,mouse,streamer,box,stick,wifi,volume,channel,mute",
+   "promotionalText": "One free remote for any Android TV or Google TV: buttons, touchpad, keyboard and quick app launch over Wi-Fi. No ads, no sign-up.",
+   "description": "One remote for every Android TV and Google TV. Control your TV or streaming box from iPhone over Wi-Fi, whatever the brand.\n\nWORKS WITH\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box and other TVs and boxes with Android TV or Google TV.\n\nFEATURES\n• Finds TVs on your Wi-Fi automatically\n• Secure pairing with a code from the TV screen\n• Arrows, OK, Back, Home, power, volume and channels\n• Touchpad: swipe to move, tap to select\n• Keyboard for quick search in TV apps\n• Open popular apps in one tap\n• Switch between several TVs\n• Free, no ads, no account\n\nHOW TO CONNECT\n1. Connect iPhone and TV to the same Wi-Fi network.\n2. Pick your TV from the list.\n3. Enter the code shown on the TV screen.\n\nNOT SUPPORTED\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: these TVs use other systems and will not work with this app.\n\nThis app is not affiliated with Google, Sony, TCL, Philips, Hisense or Xiaomi."
   },
   {
    "language": "French (Canada)",
    "codes": [
     "fr-CA"
    ],
-   "subtitle": "Télécommande Android/Google TV",
-   "keywords": "télé,téléviseur,pavé,tactile,clavier,manette,boîtier,gratuit,universelle,souris,chaîne,décodeur",
-   "promotionalText": "Contrôlez votre Android TV depuis l'iPhone : croix néon, pavé tactile, clavier et applis en un geste. Gratuit, sans pub ni abonnement. Appairage unique avec le code.",
-   "description": "Transformez votre iPhone en une superbe télécommande pour Xiaomi et les autres téléviseurs Android TV / Google TV.\n\n• Détection automatique du téléviseur sur votre Wi-Fi\n• Appairage unique avec le code affiché sur la télé\n• Croix directionnelle, OK, Retour, Accueil, Menu, Marche, Volume, Sourdine, Chaînes\n• Pavé tactile à sensibilité réglable : glissez pour naviguer, touchez pour OK\n• Clavier : tapez vos recherches YouTube et autres depuis le téléphone\n• Ouvrez YouTube, Netflix, Prime Video et plus d'un geste\n• Touches multimédia, pavé numérique, retour haptique\n• Plusieurs téléviseurs, design néon sombre et animations fluides\n• Gratuit : sans publicité ni abonnement\n\nFonctionne via votre Wi-Fi local. L'iPhone et la télé doivent être sur le même réseau.\nCette app n'est pas affiliée à Xiaomi ni à Google.",
-   "whatsNew": "• L’app est désormais disponible en 45 langues\n• Nouveau nom sur l’écran d’accueil : Mi Remote\n• Amélioration de la stabilité et corrections de bugs"
+   "subtitle": "Manette pour Android/Google TV",
+   "keywords": "télécommande,téléviseur,télé,clavier,pavé,tactile,souris,boîtier,décodeur,gratuit,chaîne,volume",
+   "promotionalText": "Une télécommande gratuite pour tout Android TV ou Google TV : touches, pavé tactile, clavier et apps en un geste via Wi-Fi. Sans pub ni compte.",
+   "description": "Une télécommande pour tous les Android TV et Google TV. Pilotez votre téléviseur ou box depuis l'iPhone en Wi-Fi, quelle que soit la marque.\n\nCOMPATIBLE AVEC\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box et d'autres TV et box sous Android TV ou Google TV.\n\nFONCTIONS\n• Trouve automatiquement les TV de votre Wi-Fi\n• Association sécurisée avec un code affiché sur la TV\n• Flèches, OK, Retour, Accueil, marche, volume et chaînes\n• Pavé tactile : glissez pour bouger, touchez pour valider\n• Clavier pour chercher vite dans les apps de la TV\n• Ouvrez les apps populaires d'un geste\n• Passez d'une TV à l'autre\n• Gratuit, sans pub, sans compte\n\nCONNEXION\n1. Connectez l'iPhone et la TV au même réseau Wi-Fi.\n2. Choisissez votre TV dans la liste.\n3. Saisissez le code affiché sur l'écran de la TV.\n\nNON PRIS EN CHARGE\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: ces TV utilisent d'autres systèmes et ne fonctionnent pas avec cette app.\n\nCette app n'est pas affiliée à Google, Sony, TCL, Philips, Hisense ou Xiaomi."
   },
   {
    "language": "Portuguese (Portugal)",
    "codes": [
     "pt-PT"
    ],
-   "subtitle": "Comando para Android/Google TV",
-   "keywords": "televisão,televisor,touchpad,teclado,box,gratuito,wifi,universal,rato,canais,volume,mibox,stick",
-   "promotionalText": "Controle a sua Android TV a partir do iPhone: direcional néon, touchpad, teclado e apps com um toque. Grátis, sem anúncios nem subscrições. Emparelhe uma vez.",
-   "description": "Transforme o seu iPhone num comando bonito para Xiaomi e outras TVs Android TV / Google TV.\n\n• Deteção automática da TV na sua rede Wi-Fi\n• Emparelhamento único com o código mostrado na TV\n• Direcional, OK, Voltar, Início, Menu, Ligar, Volume, Sem som, Canais\n• Touchpad com sensibilidade ajustável: deslize para navegar, toque para OK\n• Teclado: escreva pesquisas no YouTube e noutras apps a partir do telemóvel\n• Abra YouTube, Netflix, Prime Video e mais com um toque\n• Teclas multimédia, teclado numérico, resposta háptica\n• Várias TVs, design néon escuro com animações suaves\n• Grátis: sem anúncios nem subscrições\n\nFunciona através da sua rede Wi-Fi local. O iPhone e a TV têm de estar na mesma rede.\nEsta app não está associada à Xiaomi nem à Google.",
-   "whatsNew": "• A app está agora disponível em 45 idiomas\n• Novo nome no ecrã principal: Mi Remote\n• Melhorias de estabilidade e correções de erros"
+   "subtitle": "Comando Android e Google TV",
+   "keywords": "televisão,televisor,teclado,touchpad,rato,box,stick,wifi,grátis,canais,volume,telemóvel,inteligente",
+   "promotionalText": "Um comando grátis para qualquer Android TV ou Google TV: botões, touchpad, teclado e apps num toque via Wi-Fi. Sem anúncios e sem conta.",
+   "description": "Um comando para qualquer Android TV e Google TV. Controle a sua TV ou box a partir do iPhone por Wi-Fi, seja qual for a marca.\n\nFUNCIONA COM\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box e outras TVs e boxes com Android TV ou Google TV.\n\nFUNCIONALIDADES\n• Encontra as TVs na sua rede Wi-Fi automaticamente\n• Emparelhamento seguro com código do ecrã da TV\n• Setas, OK, Voltar, Início, ligar, volume e canais\n• Touchpad: deslize para mover, toque para escolher\n• Teclado para pesquisar depressa nas apps da TV\n• Abra apps populares com um toque\n• Alterne entre várias TVs\n• Grátis, sem anúncios e sem conta\n\nCOMO LIGAR\n1. Ligue o iPhone e a TV à mesma rede Wi-Fi.\n2. Escolha a sua TV na lista.\n3. Introduza o código mostrado no ecrã da TV.\n\nNÃO SUPORTADOS\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: estas TVs usam outros sistemas e não funcionam com esta app.\n\nEsta app não está associada a Google, Sony, TCL, Philips, Hisense ou Xiaomi."
   },
   {
    "language": "Dutch",
@@ -153,10 +172,9 @@
     "nl-NL"
    ],
    "subtitle": "Afstandsbediening Android TV",
-   "keywords": "televisie,google,touchpad,toetsenbord,wifi,universeel,muis,zender,volume,gratis,mibox,box,stick",
-   "promotionalText": "Bedien je Android TV met je iPhone: neon D-pad, touchpad, toetsenbord en apps met één tik. Gratis, zonder advertenties of abonnement. Eén keer koppelen met de code.",
-   "description": "Maak van je iPhone een prachtige afstandsbediening voor Xiaomi en andere Android TV / Google TV-apparaten.\n\n• Vindt je tv automatisch op je wifi\n• Eenmalig koppelen met de code op de tv\n• D-pad, OK, Terug, Home, Menu, Aan/uit, Volume, Dempen, Zenders\n• Touchpad met instelbare gevoeligheid: veeg om te navigeren, tik voor OK\n• Toetsenbord: typ zoekopdrachten in YouTube en andere apps vanaf je telefoon\n• Open YouTube, Netflix, Prime Video en meer met één tik\n• Mediatoetsen, numeriek toetsenblok, haptische feedback\n• Meerdere tv's, donker neon-ontwerp met vloeiende animaties\n• Gratis: geen advertenties, geen abonnementen\n\nWerkt via je lokale wifi. Je iPhone en tv moeten op hetzelfde netwerk zitten.\nDeze app is niet verbonden aan Xiaomi of Google.",
-   "whatsNew": "• De app is nu beschikbaar in 45 talen\n• Nieuwe naam op het beginscherm: Mi Remote\n• Verbeterde stabiliteit en opgeloste fouten"
+   "keywords": "televisie,touchpad,toetsenbord,wifi,muis,zender,volume,gratis,box,stick,bediening,telefoon,slim",
+   "promotionalText": "Een gratis afstandsbediening voor elke Android TV of Google TV: knoppen, touchpad, toetsenbord en apps met één tik via wifi. Geen reclame, geen account.",
+   "description": "Eén afstandsbediening voor elke Android TV en Google TV. Bedien je tv of streamingbox via wifi met je iPhone, welk merk het ook is.\n\nWERKT MET\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box en andere tv's en boxen met Android TV of Google TV.\n\nFUNCTIES\n• Vindt tv's op je wifi automatisch\n• Veilig koppelen met een code op het tv-scherm\n• Pijlen, OK, Terug, Home, aan/uit, volume en zenders\n• Touchpad: veeg om te bewegen, tik om te kiezen\n• Toetsenbord om snel te zoeken in tv-apps\n• Open populaire apps met één tik\n• Wissel tussen meerdere tv's\n• Gratis, zonder reclame, zonder account\n\nZO VERBIND JE\n1. Verbind iPhone en tv met hetzelfde wifinetwerk.\n2. Kies je tv in de lijst.\n3. Voer de code in die op de tv staat.\n\nNIET ONDERSTEUND\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: deze tv's gebruiken andere systemen en werken niet met deze app.\n\nDeze app is niet gelieerd aan Google, Sony, TCL, Philips, Hisense of Xiaomi."
   },
   {
    "language": "Polish",
@@ -164,10 +182,9 @@
     "pl"
    ],
    "subtitle": "Pilot do Android i Google TV",
-   "keywords": "telewizor,telewizja,touchpad,klawiatura,wifi,uniwersalny,mysz,kanały,głośność,darmowy,mibox,box",
-   "promotionalText": "Steruj Android TV z iPhone'a: neonowy D-pad, touchpad, klawiatura i aplikacje jednym dotknięciem. Za darmo, bez reklam i subskrypcji. Sparuj raz kodem z TV.",
-   "description": "Zamień iPhone'a w piękny pilot do telewizorów Xiaomi i innych urządzeń z Android TV / Google TV.\n\n• Automatyczne wyszukiwanie telewizora w sieci Wi-Fi\n• Jednorazowe parowanie kodem wyświetlonym na TV\n• D-pad, OK, Wstecz, Home, Menu, Zasilanie, Głośność, Wycisz, Kanały\n• Touchpad z regulowaną czułością: przesuń, by nawigować, stuknij, by zatwierdzić\n• Klawiatura: wpisuj wyszukiwania w YouTube i innych aplikacjach z telefonu\n• Otwieraj YouTube, Netflix, Prime Video i inne jednym dotknięciem\n• Przyciski multimediów, klawiatura numeryczna, wibracje\n• Wiele telewizorów, ciemny neonowy design i płynne animacje\n• Za darmo: bez reklam i subskrypcji\n\nDziała przez lokalną sieć Wi-Fi. iPhone i telewizor muszą być w tej samej sieci.\nTa aplikacja nie jest powiązana z Xiaomi ani Google.",
-   "whatsNew": "• Aplikacja jest teraz dostępna w 45 językach\n• Nowa nazwa na ekranie początkowym: Mi Remote\n• Poprawa stabilności i usunięcie błędów"
+   "keywords": "telewizor,telewizja,touchpad,klawiatura,wifi,mysz,kanały,głośność,darmowy,box,przystawka,sterowanie",
+   "promotionalText": "Darmowy pilot do każdego Android TV i Google TV: przyciski, touchpad, klawiatura i aplikacje jednym dotknięciem przez Wi-Fi. Bez reklam i rejestracji.",
+   "description": "Jeden pilot do każdego Android TV i Google TV. Steruj telewizorem lub przystawką z iPhone'a przez Wi-Fi, bez względu na markę.\n\nDZIAŁA Z\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box oraz innymi telewizorami i przystawkami z Android TV lub Google TV.\n\nFUNKCJE\n• Sam znajduje telewizory w Twojej sieci Wi-Fi\n• Bezpieczne parowanie kodem z ekranu TV\n• Strzałki, OK, Wstecz, Home, zasilanie, głośność i kanały\n• Touchpad: przesuń, by się poruszać, stuknij, by wybrać\n• Klawiatura do szybkiego wyszukiwania w aplikacjach TV\n• Popularne aplikacje jednym dotknięciem\n• Przełączanie między kilkoma telewizorami\n• Za darmo, bez reklam i bez konta\n\nJAK POŁĄCZYĆ\n1. Połącz iPhone'a i TV z tą samą siecią Wi-Fi.\n2. Wybierz telewizor z listy.\n3. Wpisz kod widoczny na ekranie TV.\n\nNIEOBSŁUGIWANE\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: te telewizory działają na innych systemach i nie współpracują z aplikacją.\n\nTa aplikacja nie jest powiązana z Google, Sony, TCL, Philips, Hisense ani Xiaomi."
   },
   {
    "language": "Swedish",
@@ -175,10 +192,9 @@
     "sv"
    ],
    "subtitle": "Fjärrkontroll för Android TV",
-   "keywords": "fjärr,teve,google,pekplatta,tangentbord,wifi,universal,mus,kanal,volym,gratis,mibox,box,iphone",
-   "promotionalText": "Styr din Android TV med iPhone: neon-styrkors, pekplatta, tangentbord och appar med ett tryck. Gratis, utan annonser och prenumeration. Parkoppla en gång med koden.",
-   "description": "Gör din iPhone till en snygg fjärrkontroll för Xiaomi och andra Android TV / Google TV-enheter.\n\n• Hittar tv:n automatiskt på ditt wifi\n• Parkoppling en gång med koden som visas på tv:n\n• Styrkors, OK, Tillbaka, Hem, Meny, Av/på, Volym, Ljud av, Kanaler\n• Pekplatta med justerbar känslighet: svep för att navigera, tryck för OK\n• Tangentbord: skriv sökningar i YouTube och andra appar från telefonen\n• Öppna YouTube, Netflix, Prime Video med mera med ett tryck\n• Medieknappar, sifferknappar, haptisk feedback\n• Flera tv-apparater, mörk neondesign med mjuka animationer\n• Gratis: inga annonser, inga prenumerationer\n\nFungerar via ditt lokala wifi. iPhone och tv måste vara i samma nätverk.\nAppen är inte ansluten till Xiaomi eller Google.",
-   "whatsNew": "• Appen finns nu på 45 språk\n• Nytt namn på hemskärmen: Mi Remote\n• Förbättrad stabilitet och buggfixar"
+   "keywords": "fjärr,teve,pekplatta,tangentbord,wifi,mus,kanal,volym,gratis,box,stick,styrning,mobil,iphone",
+   "promotionalText": "En gratis fjärrkontroll för alla Android TV och Google TV: knappar, pekplatta, tangentbord och appar med ett tryck via wifi. Ingen reklam, inget konto.",
+   "description": "En fjärrkontroll för alla Android TV och Google TV. Styr din tv eller streamingbox från iPhone via wifi, oavsett märke.\n\nFUNGERAR MED\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box och andra tv-apparater och boxar med Android TV eller Google TV.\n\nFUNKTIONER\n• Hittar tv-apparater i ditt wifi automatiskt\n• Säker parkoppling med en kod från tv-skärmen\n• Pilar, OK, Tillbaka, Hem, ström, volym och kanaler\n• Pekplatta: svep för att flytta, tryck för att välja\n• Tangentbord för snabb sökning i tv-appar\n• Öppna populära appar med ett tryck\n• Växla mellan flera tv-apparater\n• Gratis, utan reklam och utan konto\n\nSÅ ANSLUTER DU\n1. Anslut iPhone och tv till samma wifi-nätverk.\n2. Välj din tv i listan.\n3. Ange koden som visas på tv:n.\n\nSTÖDS INTE\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: dessa tv-apparater använder andra system och fungerar inte med appen.\n\nAppen är inte ansluten till Google, Sony, TCL, Philips, Hisense eller Xiaomi."
   },
   {
    "language": "Danish",
@@ -186,10 +202,9 @@
     "da"
    ],
    "subtitle": "Fjernbetjening til Android TV",
-   "keywords": "fjernsyn,google,touchpad,tastatur,wifi,universal,mus,kanal,lydstyrke,gratis,mibox,box,iphone,styring",
-   "promotionalText": "Styr dit Android TV med iPhone: neon-retningsknapper, touchpad, tastatur og apps med ét tryk. Gratis uden reklamer og abonnement. Par én gang med koden på tv'et.",
-   "description": "Gør din iPhone til en flot fjernbetjening til Xiaomi og andre Android TV / Google TV-enheder.\n\n• Finder automatisk tv'et på dit wifi\n• Parring én gang med koden, der vises på tv'et\n• Retningsknapper, OK, Tilbage, Hjem, Menu, Tænd/sluk, Lydstyrke, Lyd fra, Kanaler\n• Touchpad med justerbar følsomhed: swipe for at navigere, tryk for OK\n• Tastatur: skriv søgninger i YouTube og andre apps fra telefonen\n• Åbn YouTube, Netflix, Prime Video og mere med ét tryk\n• Medieknapper, taltastatur, haptisk feedback\n• Flere tv, mørkt neondesign med glidende animationer\n• Gratis: ingen reklamer, ingen abonnementer\n\nVirker via dit lokale wifi. iPhone og tv skal være på samme netværk.\nDenne app er ikke tilknyttet Xiaomi eller Google.",
-   "whatsNew": "• Appen findes nu på 45 sprog\n• Nyt navn på hjemmeskærmen: Mi Remote\n• Forbedret stabilitet og fejlrettelser"
+   "keywords": "fjernsyn,touchpad,tastatur,wifi,mus,kanal,lydstyrke,gratis,boks,stick,styring,mobil,iphone",
+   "promotionalText": "En gratis fjernbetjening til alle Android TV og Google TV: knapper, touchpad, tastatur og apps med ét tryk via wi-fi. Ingen reklamer, ingen konto.",
+   "description": "Én fjernbetjening til alle Android TV og Google TV. Styr dit tv eller din streamingboks fra iPhone via wi-fi, uanset mærke.\n\nVIRKER MED\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box og andre tv og bokse med Android TV eller Google TV.\n\nFUNKTIONER\n• Finder automatisk tv på dit wi-fi\n• Sikker parring med en kode fra tv-skærmen\n• Pile, OK, Tilbage, Hjem, tænd/sluk, lydstyrke og kanaler\n• Touchpad: stryg for at flytte, tryk for at vælge\n• Tastatur til hurtig søgning i tv-apps\n• Åbn populære apps med ét tryk\n• Skift mellem flere tv\n• Gratis, uden reklamer og uden konto\n\nSÅDAN FORBINDER DU\n1. Forbind iPhone og tv til samme wi-fi-netværk.\n2. Vælg dit tv på listen.\n3. Indtast koden, der vises på tv'et.\n\nUNDERSTØTTES IKKE\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: disse tv bruger andre systemer og virker ikke med appen.\n\nAppen er ikke tilknyttet Google, Sony, TCL, Philips, Hisense eller Xiaomi."
   },
   {
    "language": "Norwegian",
@@ -197,10 +212,9 @@
     "no"
    ],
    "subtitle": "Fjernkontroll for Android TV",
-   "keywords": "fjernsyn,google,styreflate,tastatur,wifi,universal,mus,kanal,volum,gratis,mibox,box,iphone,styring",
-   "promotionalText": "Styr Android TV med iPhone: neon-styrekors, styreflate, tastatur og apper med ett trykk. Gratis, uten reklame og abonnement. Koble til én gang med koden på TV-en.",
-   "description": "Gjør iPhone om til en flott fjernkontroll for Xiaomi og andre Android TV / Google TV-enheter.\n\n• Finner TV-en automatisk på Wi-Fi-nettet ditt\n• Sammenkobling én gang med koden som vises på TV-en\n• Styrekors, OK, Tilbake, Hjem, Meny, Av/på, Volum, Lyd av, Kanaler\n• Styreflate med justerbar følsomhet: sveip for å navigere, trykk for OK\n• Tastatur: skriv søk i YouTube og andre apper fra telefonen\n• Åpne YouTube, Netflix, Prime Video og mer med ett trykk\n• Medieknapper, talltastatur, haptisk tilbakemelding\n• Flere TV-er, mørkt neondesign med myke animasjoner\n• Gratis: ingen reklame, ingen abonnement\n\nFungerer via ditt lokale Wi-Fi. iPhone og TV må være på samme nettverk.\nDenne appen er ikke tilknyttet Xiaomi eller Google.",
-   "whatsNew": "• Appen er nå tilgjengelig på 45 språk\n• Nytt navn på Hjem-skjermen: Mi Remote\n• Bedre stabilitet og feilrettinger"
+   "keywords": "fjernsyn,styreflate,tastatur,wifi,mus,kanal,volum,gratis,boks,stick,styring,mobil,iphone",
+   "promotionalText": "En gratis fjernkontroll for alle Android TV og Google TV: knapper, styreflate, tastatur og apper med ett trykk via wifi. Ingen reklame, ingen konto.",
+   "description": "Én fjernkontroll for alle Android TV og Google TV. Styr TV-en eller strømmeboksen fra iPhone via wifi, uansett merke.\n\nFUNGERER MED\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box og andre TV-er og bokser med Android TV eller Google TV.\n\nFUNKSJONER\n• Finner TV-er på wifi automatisk\n• Sikker sammenkobling med kode fra TV-skjermen\n• Piler, OK, Tilbake, Hjem, av/på, volum og kanaler\n• Styreflate: sveip for å flytte, trykk for å velge\n• Tastatur for raskt søk i TV-apper\n• Åpne populære apper med ett trykk\n• Bytt mellom flere TV-er\n• Gratis, uten reklame og uten konto\n\nSLIK KOBLER DU TIL\n1. Koble iPhone og TV til samme wifi-nettverk.\n2. Velg TV-en i listen.\n3. Skriv inn koden som vises på TV-en.\n\nSTØTTES IKKE\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: disse TV-ene bruker andre systemer og fungerer ikke med appen.\n\nAppen er ikke tilknyttet Google, Sony, TCL, Philips, Hisense eller Xiaomi."
   },
   {
    "language": "Finnish",
@@ -208,10 +222,9 @@
     "fi"
    ],
    "subtitle": "Kaukosäädin Android TV:lle",
-   "keywords": "kauko,televisio,telkkari,google,kosketuslevy,näppäimistö,wifi,hiiri,kanava,ilmainen,mibox,box,iphone",
-   "promotionalText": "Ohjaa Android TV:tä iPhonella: neon-suuntanäppäimet, kosketuslevy, näppäimistö ja sovellukset yhdellä napautuksella. Ilmainen, ei mainoksia eikä tilausta.",
-   "description": "Muuta iPhone tyylikkääksi kaukosäätimeksi Xiaomi- ja muille Android TV / Google TV -laitteille.\n\n• Löytää television automaattisesti Wi-Fi-verkosta\n• Yhdistäminen kerran television näyttämällä koodilla\n• Suuntanäppäimet, OK, Takaisin, Koti, Valikko, Virta, Äänenvoimakkuus, Mykistys, Kanavat\n• Kosketuslevy säädettävällä herkkyydellä: pyyhkäise liikkuaksesi, napauta OK\n• Näppäimistö: kirjoita haut YouTubeen ja muihin sovelluksiin puhelimella\n• Avaa YouTube, Netflix, Prime Video ja muita yhdellä napautuksella\n• Medianäppäimet, numeronäppäimistö, haptinen palaute\n• Useita televisioita, tumma neon-ulkoasu ja sulavat animaatiot\n• Ilmainen: ei mainoksia, ei tilauksia\n\nToimii paikallisen Wi-Fi-verkon kautta. iPhonen ja television on oltava samassa verkossa.\nTämä sovellus ei ole yhteydessä Xiaomiin tai Googleen.",
-   "whatsNew": "• Sovellus on nyt saatavilla 45 kielellä\n• Uusi nimi Koti-valikossa: Mi Remote\n• Vakauden parannuksia ja virheenkorjauksia"
+   "keywords": "kauko,televisio,telkkari,kosketuslevy,näppäimistö,wifi,hiiri,kanava,ilmainen,boksi,ohjain,puhelin",
+   "promotionalText": "Ilmainen kaukosäädin kaikille Android TV- ja Google TV -laitteille: painikkeet, kosketuslevy, näppäimistö ja sovellukset Wi-Fin kautta. Ei mainoksia.",
+   "description": "Yksi kaukosäädin kaikille Android TV- ja Google TV -laitteille. Ohjaa televisiota tai suoratoistolaitetta iPhonella Wi-Fin kautta merkistä riippumatta.\n\nTOIMII NÄIDEN KANSSA\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box sekä muut Android TV- tai Google TV -televisiot ja -laitteet.\n\nOMINAISUUDET\n• Löytää Wi-Fin televisiot automaattisesti\n• Turvallinen yhdistäminen TV:n näytön koodilla\n• Nuolet, OK, Takaisin, Koti, virta, äänenvoimakkuus ja kanavat\n• Kosketuslevy: pyyhkäise liikkuaksesi, napauta valitaksesi\n• Näppäimistö nopeaan hakuun TV:n sovelluksissa\n• Avaa suositut sovellukset yhdellä napautuksella\n• Vaihda useiden televisioiden välillä\n• Ilmainen, ei mainoksia eikä tiliä\n\nNÄIN YHDISTÄT\n1. Yhdistä iPhone ja TV samaan Wi-Fi-verkkoon.\n2. Valitse televisio listasta.\n3. Syötä TV:n näytössä näkyvä koodi.\n\nEI TUETTU\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: nämä televisiot käyttävät muita järjestelmiä eivätkä toimi sovelluksen kanssa.\n\nSovellus ei liity yhtiöihin Google, Sony, TCL, Philips, Hisense tai Xiaomi."
   },
   {
    "language": "Czech",
@@ -219,10 +232,9 @@
     "cs"
    ],
    "subtitle": "Dálkový ovladač Android TV",
-   "keywords": "google,televize,televizor,touchpad,klávesnice,wifi,univerzální,myš,kanály,hlasitost,zdarma,mibox",
-   "promotionalText": "Ovládejte Android TV z iPhonu: neonový D-pad, touchpad, klávesnice a aplikace jedním klepnutím. Zdarma, bez reklam a předplatného. Spárujte jednou kódem z TV.",
-   "description": "Proměňte iPhone v krásný dálkový ovladač pro Xiaomi a další zařízení s Android TV / Google TV.\n\n• Automatické vyhledání televize ve vaší Wi-Fi\n• Jednorázové spárování kódem zobrazeným na TV\n• D-pad, OK, Zpět, Domů, Menu, Napájení, Hlasitost, Ztlumit, Kanály\n• Touchpad s nastavitelnou citlivostí: přejetím se pohybujete, klepnutím potvrdíte\n• Klávesnice: pište vyhledávání v YouTube a dalších aplikacích z telefonu\n• Otevřete YouTube, Netflix, Prime Video a další jedním klepnutím\n• Multimediální tlačítka, číselník, haptická odezva\n• Více televizí, tmavý neonový design s plynulými animacemi\n• Zdarma: žádné reklamy, žádné předplatné\n\nFunguje přes vaši místní Wi-Fi. iPhone a televize musí být ve stejné síti.\nTato aplikace není spojena se společnostmi Xiaomi ani Google.",
-   "whatsNew": "• Aplikace je nyní dostupná ve 45 jazycích\n• Nový název na ploše: Mi Remote\n• Vylepšená stabilita a opravy chyb"
+   "keywords": "televize,televizor,touchpad,klávesnice,wifi,myš,kanály,hlasitost,zdarma,box,přehrávač,ovládání",
+   "promotionalText": "Ovladač zdarma pro každou Android TV a Google TV: tlačítka, touchpad, klávesnice a aplikace jedním klepnutím přes Wi-Fi. Bez reklam a registrace.",
+   "description": "Jeden ovladač pro každou Android TV a Google TV. Ovládejte televizor nebo přehrávač z iPhonu přes Wi-Fi bez ohledu na značku.\n\nFUNGUJE S\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box a dalšími televizory a přehrávači s Android TV nebo Google TV.\n\nFUNKCE\n• Sám najde televizory ve vaší Wi-Fi\n• Bezpečné spárování kódem z obrazovky TV\n• Šipky, OK, Zpět, Domů, napájení, hlasitost a kanály\n• Touchpad: přejetím se pohybujete, klepnutím vybíráte\n• Klávesnice pro rychlé hledání v aplikacích TV\n• Oblíbené aplikace jedním klepnutím\n• Přepínání mezi více televizory\n• Zdarma, bez reklam a bez účtu\n\nJAK PŘIPOJIT\n1. Připojte iPhone a TV ke stejné Wi-Fi síti.\n2. Vyberte televizor v seznamu.\n3. Zadejte kód zobrazený na obrazovce TV.\n\nNEPODPOROVANÉ\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: tyto televizory používají jiné systémy a s aplikací nefungují.\n\nTato aplikace není spojena se společnostmi Google, Sony, TCL, Philips, Hisense ani Xiaomi."
   },
   {
    "language": "Romanian",
@@ -230,10 +242,9 @@
     "ro"
    ],
    "subtitle": "Telecomandă pentru Android TV",
-   "keywords": "televizor,google,touchpad,tastatură,wifi,universală,mouse,canale,volum,gratuit,mibox,box,iphone",
-   "promotionalText": "Controlează Android TV de pe iPhone: D-pad neon, touchpad, tastatură și aplicații dintr-o atingere. Gratuit, fără reclame sau abonamente. Asociezi o dată cu codul.",
-   "description": "Transformă iPhone-ul într-o telecomandă elegantă pentru Xiaomi și alte dispozitive Android TV / Google TV.\n\n• Găsește automat televizorul în rețeaua Wi-Fi\n• Asociere o singură dată cu codul afișat pe TV\n• D-pad, OK, Înapoi, Acasă, Meniu, Pornire, Volum, Fără sunet, Canale\n• Touchpad cu sensibilitate reglabilă: glisează pentru navigare, atinge pentru OK\n• Tastatură: scrie căutări în YouTube și alte aplicații de pe telefon\n• Deschide YouTube, Netflix, Prime Video și altele dintr-o atingere\n• Butoane media, tastatură numerică, feedback haptic\n• Mai multe televizoare, design neon întunecat cu animații fluide\n• Gratuit: fără reclame, fără abonamente\n\nFuncționează prin rețeaua Wi-Fi locală. iPhone-ul și televizorul trebuie să fie în aceeași rețea.\nAceastă aplicație nu este afiliată cu Xiaomi sau Google.",
-   "whatsNew": "• Aplicația este acum disponibilă în 45 de limbi\n• Nume nou pe ecranul principal: Mi Remote\n• Stabilitate îmbunătățită și remedieri de erori"
+   "keywords": "televizor,touchpad,tastatură,wifi,mouse,canale,volum,gratuit,box,stick,control,telefon",
+   "promotionalText": "Telecomandă gratuită pentru orice Android TV sau Google TV: butoane, touchpad, tastatură și aplicații dintr-o atingere prin Wi-Fi. Fără reclame.",
+   "description": "O telecomandă pentru orice Android TV și Google TV. Controlează televizorul sau boxul de streaming de pe iPhone prin Wi-Fi, indiferent de marcă.\n\nFUNCȚIONEAZĂ CU\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box și alte televizoare și boxuri cu Android TV sau Google TV.\n\nFUNCȚII\n• Găsește automat televizoarele din rețeaua Wi-Fi\n• Asociere sigură cu un cod de pe ecranul TV\n• Săgeți, OK, Înapoi, Acasă, pornire, volum și canale\n• Touchpad: glisează pentru mișcare, atinge pentru selectare\n• Tastatură pentru căutare rapidă în aplicațiile TV\n• Deschide aplicațiile populare cu o atingere\n• Comută între mai multe televizoare\n• Gratuit, fără reclame și fără cont\n\nCUM TE CONECTEZI\n1. Conectează iPhone-ul și TV-ul la aceeași rețea Wi-Fi.\n2. Alege televizorul din listă.\n3. Introdu codul afișat pe ecranul TV.\n\nNU SUNT ACCEPTATE\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: aceste televizoare folosesc alte sisteme și nu funcționează cu aplicația.\n\nAceastă aplicație nu este afiliată cu Google, Sony, TCL, Philips, Hisense sau Xiaomi."
   },
   {
    "language": "Hungarian",
@@ -241,54 +252,49 @@
     "hu"
    ],
    "subtitle": "Távirányító Android TV-hez",
-   "keywords": "tévé,televízió,google,touchpad,billentyűzet,wifi,univerzális,egér,csatorna,hangerő,ingyenes,mibox",
-   "promotionalText": "Irányítsd Android TV-det iPhone-ról: neon D-pad, touchpad, billentyűzet és appok egy érintéssel. Ingyenes, reklám és előfizetés nélkül. Egyszer párosítsd kóddal.",
-   "description": "Varázsold iPhone-odat gyönyörű távirányítóvá Xiaomi és más Android TV / Google TV eszközökhöz.\n\n• Automatikusan megtalálja a tévét a Wi-Fi hálózaton\n• Egyszeri párosítás a tévén megjelenő kóddal\n• D-pad, OK, Vissza, Főoldal, Menü, Be/Ki, Hangerő, Némítás, Csatornák\n• Állítható érzékenységű touchpad: csúsztass a navigáláshoz, koppints az OK-hoz\n• Billentyűzet: írd be a kereséseket a YouTube-ba és más appokba a telefonról\n• YouTube, Netflix, Prime Video és más appok egy érintéssel\n• Médiagombok, számbillentyűzet, haptikus visszajelzés\n• Több tévé, sötét neon dizájn sima animációkkal\n• Ingyenes: nincs reklám, nincs előfizetés\n\nA helyi Wi-Fi hálózaton keresztül működik. Az iPhone-nak és a tévének ugyanazon a hálózaton kell lennie.\nAz alkalmazás nem áll kapcsolatban a Xiaomival vagy a Google-lel.",
-   "whatsNew": "• Az app mostantól 45 nyelven érhető el\n• Új név a Főképernyőn: Mi Remote\n• Stabilitási javítások és hibajavítások"
+   "keywords": "tévé,televízió,touchpad,billentyűzet,wifi,egér,csatorna,hangerő,ingyenes,box,okos,vezérlés",
+   "promotionalText": "Ingyenes távirányító minden Android TV-hez és Google TV-hez: gombok, érintőpad, billentyűzet és appok egy koppintással Wi-Fin. Reklám nélkül.",
+   "description": "Egy távirányító minden Android TV-hez és Google TV-hez. Irányítsd a tévét vagy a streaming eszközt iPhone-ról Wi-Fin keresztül, márkától függetlenül.\n\nEZEKKEL MŰKÖDIK\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box és más Android TV vagy Google TV rendszerű tévék és eszközök.\n\nFUNKCIÓK\n• Automatikusan megtalálja a tévéket a Wi-Fin\n• Biztonságos párosítás a tévé képernyőjén lévő kóddal\n• Nyilak, OK, Vissza, Kezdőlap, be/ki, hangerő és csatornák\n• Érintőpad: húzd a mozgatáshoz, koppints a választáshoz\n• Billentyűzet a gyors kereséshez a tévés appokban\n• Népszerű appok egy koppintással\n• Váltás több tévé között\n• Ingyenes, reklám és fiók nélkül\n\nCSATLAKOZÁS\n1. Csatlakoztasd az iPhone-t és a tévét ugyanarra a Wi-Fire.\n2. Válaszd ki a tévét a listából.\n3. Írd be a tévé képernyőjén látható kódot.\n\nNEM TÁMOGATOTT\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: ezek a tévék más rendszert használnak, és nem működnek az appal.\n\nAz alkalmazás nem áll kapcsolatban a következőkkel: Google, Sony, TCL, Philips, Hisense, Xiaomi."
   },
   {
    "language": "Greek",
    "codes": [
     "el"
    ],
-   "subtitle": "Τηλεχειριστήριο για Android TV",
-   "keywords": "τηλεόραση,google,touchpad,πληκτρολόγιο,wifi,universal,ποντίκι,κανάλια,ένταση,δωρεάν,mibox,box",
-   "promotionalText": "Ελέγξτε το Android TV από το iPhone: νέον D-pad, touchpad, πληκτρολόγιο και εφαρμογές με ένα άγγιγμα. Δωρεάν, χωρίς διαφημίσεις και συνδρομές.",
-   "description": "Μετατρέψτε το iPhone σας σε ένα όμορφο τηλεχειριστήριο για Xiaomi και άλλες συσκευές Android TV / Google TV.\n\n• Αυτόματος εντοπισμός της τηλεόρασης στο Wi-Fi σας\n• Σύζευξη μία φορά με τον κωδικό που εμφανίζεται στην τηλεόραση\n• D-pad, OK, Πίσω, Αρχική, Μενού, Ενεργοποίηση, Ένταση, Σίγαση, Κανάλια\n• Touchpad με ρυθμιζόμενη ευαισθησία: σύρετε για πλοήγηση, πατήστε για OK\n• Πληκτρολόγιο: γράψτε αναζητήσεις στο YouTube και σε άλλες εφαρμογές από το κινητό\n• Ανοίξτε YouTube, Netflix, Prime Video και άλλα με ένα άγγιγμα\n• Πλήκτρα πολυμέσων, αριθμητικό πληκτρολόγιο, απτική απόκριση\n• Πολλές τηλεοράσεις, σκούρο νέον design με ομαλά animations\n• Δωρεάν: χωρίς διαφημίσεις, χωρίς συνδρομές\n\nΛειτουργεί μέσω του τοπικού σας Wi-Fi. Το iPhone και η τηλεόραση πρέπει να είναι στο ίδιο δίκτυο.\nΗ εφαρμογή δεν σχετίζεται με τη Xiaomi ή την Google.",
-   "whatsNew": "• Η εφαρμογή είναι πλέον διαθέσιμη σε 45 γλώσσες\n• Νέο όνομα στην οθόνη Αφετηρίας: Mi Remote\n• Βελτιώσεις σταθερότητας και διορθώσεις σφαλμάτων"
+   "subtitle": "Τηλεχειριστήριο Android TV",
+   "keywords": "τηλεόραση,touchpad,πληκτρολόγιο,wifi,ποντίκι,κανάλια,ένταση,δωρεάν,box,έξυπνη,έλεγχος,κινητό",
+   "promotionalText": "Δωρεάν τηλεχειριστήριο για κάθε Android TV και Google TV: κουμπιά, touchpad, πληκτρολόγιο και εφαρμογές με ένα πάτημα μέσω Wi-Fi. Χωρίς διαφημίσεις.",
+   "description": "Ένα τηλεχειριστήριο για κάθε Android TV και Google TV. Ελέγξτε την τηλεόραση ή το media box από το iPhone μέσω Wi-Fi, όποια μάρκα κι αν είναι.\n\nΣΥΜΒΑΤΟ ΜΕ\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box και άλλες τηλεοράσεις και συσκευές με Android TV ή Google TV.\n\nΔΥΝΑΤΟΤΗΤΕΣ\n• Βρίσκει αυτόματα τις τηλεοράσεις στο Wi-Fi σας\n• Ασφαλής σύζευξη με κωδικό από την οθόνη\n• Βέλη, OK, Πίσω, Αρχική, ενεργοποίηση, ένταση και κανάλια\n• Touchpad: σύρετε για κίνηση, πατήστε για επιλογή\n• Πληκτρολόγιο για γρήγορη αναζήτηση στις εφαρμογές\n• Ανοίξτε δημοφιλείς εφαρμογές με ένα πάτημα\n• Εναλλαγή ανάμεσα σε πολλές τηλεοράσεις\n• Δωρεάν, χωρίς διαφημίσεις και λογαριασμό\n\nΠΩΣ ΣΥΝΔΕΕΤΑΙ\n1. Συνδέστε iPhone και τηλεόραση στο ίδιο Wi-Fi.\n2. Επιλέξτε την τηλεόρασή σας από τη λίστα.\n3. Πληκτρολογήστε τον κωδικό από την οθόνη της τηλεόρασης.\n\nΔΕΝ ΥΠΟΣΤΗΡΙΖΟΝΤΑΙ\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: αυτές οι τηλεοράσεις χρησιμοποιούν άλλα συστήματα και δεν λειτουργούν με την εφαρμογή.\n\nΗ εφαρμογή δεν συνδέεται με τις Google, Sony, TCL, Philips, Hisense ή Xiaomi."
   },
   {
    "language": "Korean",
    "codes": [
     "ko"
    ],
-   "subtitle": "안드로이드·구글 TV 리모컨",
-   "keywords": "티비,텔레비전,리모콘,터치패드,키보드,마우스,와이파이,무료,셋톱박스,채널,볼륨,스마트티비,티비리모컨,만능리모컨,무선,컨트롤러",
-   "promotionalText": "iPhone으로 Android TV를 조작하세요: 네온 방향키, 터치패드, 키보드, 원탭 앱 실행. 광고와 구독 없이 무료. TV에 표시된 코드로 한 번만 페어링하면 끝.",
-   "description": "iPhone을 Xiaomi 및 기타 Android TV / Google TV 기기를 위한 멋진 리모컨으로 바꿔 보세요.\n\n• Wi-Fi에서 TV를 자동으로 찾기\n• TV에 표시된 코드로 한 번만 페어링\n• 방향키, OK, 뒤로, 홈, 메뉴, 전원, 볼륨, 음소거, 채널\n• 감도 조절 터치패드: 스와이프로 이동, 탭으로 OK\n• 키보드: YouTube 등 앱의 검색어를 휴대폰으로 입력\n• YouTube, Netflix, Prime Video 등을 원탭으로 실행\n• 미디어 키, 숫자 패드, 햅틱 피드백\n• 여러 대의 TV 지원, 부드러운 애니메이션의 다크 네온 디자인\n• 무료: 광고 없음, 구독 없음\n\n로컬 Wi-Fi로 작동합니다. iPhone과 TV가 같은 네트워크에 연결되어 있어야 합니다.\n이 앱은 Xiaomi 또는 Google과 관련이 없습니다.",
-   "whatsNew": "• 이제 45개 언어를 지원합니다\n• 홈 화면 이름 변경: Mi Remote\n• 안정성 개선 및 버그 수정"
+   "subtitle": "Android TV·Google TV 리모컨",
+   "keywords": "티비,텔레비전,리모콘,터치패드,키보드,마우스,와이파이,무료,셋톱박스,채널,볼륨,스마트티비,만능리모컨,무선,컨트롤러",
+   "promotionalText": "모든 Android TV·Google TV를 위한 무료 리모컨. 버튼, 터치패드, 키보드, 앱 실행까지 Wi-Fi로. 광고 없음, 가입 불필요.",
+   "description": "모든 Android TV와 Google TV를 위한 하나의 리모컨. 브랜드에 상관없이 Wi-Fi로 iPhone에서 TV나 스트리밍 기기를 조작하세요.\n\n지원 기기\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box 및 Android TV 또는 Google TV를 쓰는 기타 TV와 기기.\n\n주요 기능\n• Wi-Fi에 있는 TV를 자동으로 찾기\n• TV 화면의 코드로 안전하게 연결\n• 방향키, 확인, 뒤로, 홈, 전원, 볼륨, 채널\n• 터치패드: 밀어서 이동, 탭해서 선택\n• TV 앱에서 빠르게 검색하는 키보드\n• 인기 앱을 한 번에 실행\n• 여러 대의 TV 전환\n• 무료, 광고 없음, 계정 불필요\n\n연결 방법\n1. iPhone과 TV를 같은 Wi-Fi에 연결하세요.\n2. 목록에서 TV를 선택하세요.\n3. TV 화면에 표시된 코드를 입력하세요.\n\n지원하지 않는 기기\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: 이 TV들은 다른 시스템을 사용하므로 이 앱과 호환되지 않습니다.\n\n이 앱은 Google, Sony, TCL, Philips, Hisense, Xiaomi와 관련이 없습니다."
   },
   {
    "language": "Chinese (Simplified)",
    "codes": [
     "zh-Hans"
    ],
-   "subtitle": "安卓电视和谷歌TV手机遥控器",
-   "keywords": "遥控,电视,安卓电视,谷歌,触控板,键盘,鼠标,机顶盒,盒子,免费,无线,手机遥控,万能遥控器,电视盒子,频道,音量,智能电视,网络电视",
-   "promotionalText": "用 iPhone 控制 Android TV：霓虹方向键、触控板、键盘，一键打开应用。免费，无广告，无订阅。只需用电视上的代码配对一次。",
-   "description": "把你的 iPhone 变成小米及其他 Android TV / Google TV 设备的精美遥控器。\n\n• 自动发现同一 Wi-Fi 下的电视\n• 使用电视上显示的代码，只需配对一次\n• 方向键、确定、返回、主页、菜单、电源、音量、静音、频道\n• 灵敏度可调的触控板：滑动导航，轻点确定\n• 键盘：用手机在 YouTube 等应用中输入搜索\n• 一键打开 YouTube、Netflix、Prime Video 等\n• 媒体键、数字键盘、触感反馈\n• 支持多台电视，深色霓虹设计，动画流畅\n• 免费：无广告，无订阅\n\n通过本地 Wi-Fi 工作。iPhone 和电视必须连接同一网络。\n本应用与小米 (Xiaomi) 或 Google 无关联。",
-   "whatsNew": "• 现已支持 45 种语言\n• 主屏幕上的新名称：Mi Remote\n• 提升稳定性并修复错误"
+   "subtitle": "Android TV 与 Google TV 遥控",
+   "keywords": "遥控器,电视,智能电视,触控板,键盘,鼠标,机顶盒,盒子,免费,无线,手机遥控,万能遥控器,电视盒子,频道,音量,网络电视",
+   "promotionalText": "适用于所有 Android TV 和 Google TV 的免费遥控器：按键、触控板、键盘和一键打开应用，通过 Wi-Fi 控制。无广告，无需注册。",
+   "description": "一个遥控器，适用于所有 Android TV 和 Google TV。无论什么品牌，都能通过 Wi-Fi 用 iPhone 控制电视或盒子。\n\n支持设备\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box，以及其他运行 Android TV 或 Google TV 的电视和盒子。\n\n功能\n• 自动发现 Wi-Fi 中的电视\n• 输入电视屏幕上的代码，安全配对\n• 方向键、确定、返回、主页、电源、音量和频道\n• 触控板：滑动移动，轻点选择\n• 键盘输入，在电视应用中快速搜索\n• 一键打开常用应用\n• 在多台电视之间切换\n• 免费、无广告、无需账号\n\n如何连接\n1. 将 iPhone 和电视连接到同一 Wi-Fi 网络。\n2. 在列表中选择你的电视。\n3. 输入电视屏幕上显示的代码。\n\n不支持\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV：这些电视使用其他系统，无法与本应用配合使用。\n\n本应用与 Google, Sony, TCL, Philips, Hisense 或 Xiaomi 无关。"
   },
   {
    "language": "Chinese (Traditional)",
    "codes": [
     "zh-Hant"
    ],
-   "subtitle": "Android 與 Google TV 遙控器",
-   "keywords": "遙控,電視,安卓,谷歌,觸控板,鍵盤,滑鼠,機上盒,盒子,免費,無線,手機遙控,萬用遙控器,電視盒,頻道,音量,智慧電視,電視棒",
-   "promotionalText": "用 iPhone 控制 Android TV：霓虹方向鍵、觸控板、鍵盤，一鍵開啟 App。免費，無廣告，無訂閱。只需用電視上的代碼配對一次。",
-   "description": "將你的 iPhone 變成小米及其他 Android TV / Google TV 裝置的精美遙控器。\n\n• 自動偵測同一 Wi-Fi 下的電視\n• 使用電視上顯示的代碼，只需配對一次\n• 方向鍵、確定、返回、主畫面、選單、電源、音量、靜音、頻道\n• 靈敏度可調的觸控板：滑動導覽，輕點確定\n• 鍵盤：用手機在 YouTube 等 App 中輸入搜尋\n• 一鍵開啟 YouTube、Netflix、Prime Video 等\n• 媒體鍵、數字鍵盤、觸覺回饋\n• 支援多台電視，深色霓虹設計，動畫流暢\n• 免費：無廣告，無訂閱\n\n透過本地 Wi-Fi 運作。iPhone 與電視必須連接同一網路。\n本 App 與小米 (Xiaomi) 或 Google 無關聯。",
-   "whatsNew": "• 現已支援 45 種語言\n• 主畫面上的新名稱：Mi Remote\n• 提升穩定性並修正錯誤"
+   "subtitle": "Android TV 與 Google TV 遙控",
+   "keywords": "遙控器,電視,智慧電視,觸控板,鍵盤,滑鼠,機上盒,盒子,免費,無線,手機遙控,萬用遙控器,電視盒,頻道,音量,電視棒",
+   "promotionalText": "適用於所有 Android TV 和 Google TV 的免費遙控器：按鍵、觸控板、鍵盤和一鍵開啟 App，透過 Wi-Fi 控制。無廣告，免註冊。",
+   "description": "一個遙控器，適用於所有 Android TV 和 Google TV。無論什麼品牌，都能透過 Wi-Fi 用 iPhone 控制電視或機上盒。\n\n支援裝置\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box，以及其他執行 Android TV 或 Google TV 的電視和機上盒。\n\n功能\n• 自動找到 Wi-Fi 中的電視\n• 輸入電視畫面上的代碼，安全配對\n• 方向鍵、確定、返回、主畫面、電源、音量和頻道\n• 觸控板：滑動移動，點一下選擇\n• 鍵盤輸入，在電視 App 中快速搜尋\n• 一鍵開啟常用 App\n• 在多台電視之間切換\n• 免費、無廣告、免帳號\n\n如何連線\n1. 將 iPhone 和電視連上同一個 Wi-Fi 網路。\n2. 在清單中選擇你的電視。\n3. 輸入電視畫面上顯示的代碼。\n\n不支援\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV：這些電視使用其他系統，無法與本 App 搭配使用。\n\n本 App 與 Google, Sony, TCL, Philips, Hisense 或 Xiaomi 無關。"
   },
   {
    "language": "Vietnamese",
@@ -296,10 +302,9 @@
     "vi"
    ],
    "subtitle": "Điều khiển Android & Google TV",
-   "keywords": "tivi,truyền hình,touchpad,bàn phím,wifi,miễn phí,mibox,box,đầu thu,kênh,âm lượng,iphone,google",
-   "promotionalText": "Điều khiển Android TV bằng iPhone: D-pad neon, bàn di chuột, bàn phím và mở ứng dụng chỉ một chạm. Miễn phí, không quảng cáo, không đăng ký. Ghép đôi một lần.",
-   "description": "Biến iPhone thành chiếc điều khiển đẹp mắt cho Xiaomi và các thiết bị Android TV / Google TV khác.\n\n• Tự động tìm tivi trong mạng Wi-Fi của bạn\n• Ghép đôi một lần bằng mã hiển thị trên tivi\n• D-pad, OK, Quay lại, Trang chủ, Menu, Nguồn, Âm lượng, Tắt tiếng, Kênh\n• Bàn di chuột chỉnh được độ nhạy: vuốt để di chuyển, chạm để OK\n• Bàn phím: gõ tìm kiếm trên YouTube và ứng dụng khác từ điện thoại\n• Mở YouTube, Netflix, Prime Video và hơn thế chỉ với một chạm\n• Phím media, bàn phím số, phản hồi rung\n• Nhiều tivi, thiết kế neon tối với hiệu ứng mượt mà\n• Miễn phí: không quảng cáo, không đăng ký\n\nHoạt động qua Wi-Fi nội bộ. iPhone và tivi phải cùng một mạng.\nỨng dụng này không liên kết với Xiaomi hay Google.",
-   "whatsNew": "• Ứng dụng hiện có 45 ngôn ngữ\n• Tên mới trên Màn hình chính: Mi Remote\n• Cải thiện độ ổn định và sửa lỗi"
+   "keywords": "tivi,truyền hình,touchpad,bàn phím,wifi,miễn phí,box,đầu thu,kênh,âm lượng,iphone,thông minh",
+   "promotionalText": "Điều khiển miễn phí cho mọi Android TV và Google TV: phím bấm, touchpad, bàn phím và mở ứng dụng một chạm qua Wi-Fi. Không quảng cáo.",
+   "description": "Một điều khiển cho mọi Android TV và Google TV. Điều khiển TV hoặc hộp phát từ iPhone qua Wi-Fi, bất kể thương hiệu nào.\n\nHOẠT ĐỘNG VỚI\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box và các TV, hộp phát khác chạy Android TV hoặc Google TV.\n\nTÍNH NĂNG\n• Tự tìm TV trong mạng Wi-Fi\n• Ghép nối an toàn bằng mã trên màn hình TV\n• Phím mũi tên, OK, Quay lại, Trang chủ, nguồn, âm lượng, kênh\n• Touchpad: vuốt để di chuyển, chạm để chọn\n• Bàn phím để tìm kiếm nhanh trong ứng dụng TV\n• Mở ứng dụng phổ biến chỉ với một chạm\n• Chuyển đổi giữa nhiều TV\n• Miễn phí, không quảng cáo, không cần tài khoản\n\nCÁCH KẾT NỐI\n1. Kết nối iPhone và TV vào cùng một mạng Wi-Fi.\n2. Chọn TV của bạn trong danh sách.\n3. Nhập mã hiển thị trên màn hình TV.\n\nKHÔNG HỖ TRỢ\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: các TV này dùng hệ điều hành khác và không hoạt động với ứng dụng.\n\nỨng dụng này không liên kết với Google, Sony, TCL, Philips, Hisense hay Xiaomi."
   },
   {
    "language": "Thai",
@@ -307,10 +312,9 @@
     "th"
    ],
    "subtitle": "รีโมทสำหรับ Android TV",
-   "keywords": "ทีวี,โทรทัศน์,แอนดรอยด์,กูเกิล,ทัชแพด,คีย์บอร์ด,ไวไฟ,ฟรี,กล่องทีวี,mibox,รีโมททีวี,ช่อง,เสียง",
-   "promotionalText": "ควบคุม Android TV ด้วย iPhone: ปุ่มทิศทางนีออน ทัชแพด คีย์บอร์ด และเปิดแอปได้ในแตะเดียว ใช้ฟรี ไม่มีโฆษณาและไม่ต้องสมัครสมาชิก จับคู่ครั้งเดียวด้วยรหัสบนทีวี",
-   "description": "เปลี่ยน iPhone ให้เป็นรีโมทสวยงามสำหรับ Xiaomi และอุปกรณ์ Android TV / Google TV อื่น ๆ\n\n• ค้นหาทีวีในเครือข่าย Wi-Fi ให้อัตโนมัติ\n• จับคู่เพียงครั้งเดียวด้วยรหัสที่แสดงบนทีวี\n• ปุ่มทิศทาง, OK, ย้อนกลับ, หน้าหลัก, เมนู, เปิด/ปิด, เสียง, ปิดเสียง, ช่อง\n• ทัชแพดปรับความไวได้: ปัดเพื่อเลื่อน แตะเพื่อ OK\n• คีย์บอร์ด: พิมพ์ค้นหาใน YouTube และแอปอื่นจากโทรศัพท์\n• เปิด YouTube, Netflix, Prime Video และอื่น ๆ ได้ในแตะเดียว\n• ปุ่มมีเดีย แป้นตัวเลข การสั่นตอบสนอง\n• รองรับหลายทีวี ดีไซน์นีออนโทนมืดพร้อมแอนิเมชันลื่นไหล\n• ฟรี: ไม่มีโฆษณา ไม่มีการสมัครสมาชิก\n\nทำงานผ่าน Wi-Fi ในบ้าน iPhone และทีวีต้องอยู่ในเครือข่ายเดียวกัน\nแอปนี้ไม่มีส่วนเกี่ยวข้องกับ Xiaomi หรือ Google",
-   "whatsNew": "• แอปรองรับ 45 ภาษาแล้ว\n• ชื่อใหม่บนหน้าจอโฮม: Mi Remote\n• ปรับปรุงความเสถียรและแก้ไขข้อบกพร่อง"
+   "keywords": "ทีวี,โทรทัศน์,ทัชแพด,คีย์บอร์ด,ไวไฟ,ฟรี,กล่องทีวี,รีโมททีวี,ช่อง,เสียง,สมาร์ททีวี,ควบคุม",
+   "promotionalText": "รีโมทฟรีสำหรับ Android TV และ Google TV ทุกรุ่น: ปุ่ม ทัชแพด คีย์บอร์ด และเปิดแอปได้ในแตะเดียวผ่าน Wi-Fi ไม่มีโฆษณา ไม่ต้องสมัคร",
+   "description": "รีโมทเดียวสำหรับ Android TV และ Google TV ทุกรุ่น ควบคุมทีวีหรือกล่องสตรีมมิงจาก iPhone ผ่าน Wi-Fi ได้ทุกยี่ห้อ\n\nใช้งานได้กับ\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box และทีวีหรือกล่องอื่นที่ใช้ Android TV หรือ Google TV\n\nฟีเจอร์\n• ค้นหาทีวีใน Wi-Fi ให้อัตโนมัติ\n• จับคู่อย่างปลอดภัยด้วยรหัสบนหน้าจอทีวี\n• ปุ่มลูกศร, OK, ย้อนกลับ, หน้าหลัก, เปิดปิด, เสียง และช่อง\n• ทัชแพด: ปัดเพื่อเลื่อน แตะเพื่อเลือก\n• คีย์บอร์ดสำหรับค้นหาในแอปทีวีอย่างรวดเร็ว\n• เปิดแอปยอดนิยมได้ในแตะเดียว\n• สลับระหว่างทีวีหลายเครื่อง\n• ฟรี ไม่มีโฆษณา ไม่ต้องมีบัญชี\n\nวิธีเชื่อมต่อ\n1. เชื่อมต่อ iPhone และทีวีกับ Wi-Fi เดียวกัน\n2. เลือกทีวีของคุณจากรายการ\n3. ใส่รหัสที่แสดงบนหน้าจอทีวี\n\nไม่รองรับ\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: ทีวีเหล่านี้ใช้ระบบอื่นและใช้งานกับแอปนี้ไม่ได้\n\nแอปนี้ไม่มีส่วนเกี่ยวข้องกับ Google, Sony, TCL, Philips, Hisense หรือ Xiaomi"
   },
   {
    "language": "Indonesian",
@@ -318,10 +322,9 @@
     "id"
    ],
    "subtitle": "Remot Android TV & Google TV",
-   "keywords": "remot,televisi,tivi,touchpad,keyboard,wifi,gratis,universal,mibox,box,stb,saluran,volume,iphone",
-   "promotionalText": "Kendalikan Android TV dari iPhone: D-pad neon, touchpad, keyboard, dan aplikasi sekali ketuk. Gratis, tanpa iklan dan langganan. Pasangkan sekali dengan kode di TV.",
-   "description": "Ubah iPhone menjadi remot cantik untuk Xiaomi dan perangkat Android TV / Google TV lainnya.\n\n• Menemukan TV secara otomatis di Wi-Fi Anda\n• Pemasangan sekali saja dengan kode yang tampil di TV\n• D-pad, OK, Kembali, Beranda, Menu, Daya, Volume, Bisu, Saluran\n• Touchpad dengan sensitivitas yang bisa diatur: geser untuk navigasi, ketuk untuk OK\n• Keyboard: ketik pencarian di YouTube dan aplikasi lain dari ponsel\n• Buka YouTube, Netflix, Prime Video, dan lainnya sekali ketuk\n• Tombol media, tombol angka, umpan balik haptik\n• Banyak TV, desain neon gelap dengan animasi halus\n• Gratis: tanpa iklan, tanpa langganan\n\nBekerja melalui Wi-Fi lokal. iPhone dan TV harus berada di jaringan yang sama.\nAplikasi ini tidak berafiliasi dengan Xiaomi atau Google.",
-   "whatsNew": "• Aplikasi kini tersedia dalam 45 bahasa\n• Nama baru di Layar Utama: Mi Remote\n• Peningkatan stabilitas dan perbaikan bug"
+   "keywords": "pengendali,televisi,tivi,touchpad,keyboard,wifi,gratis,box,stb,saluran,volume,iphone,kendali",
+   "promotionalText": "Remote gratis untuk semua Android TV dan Google TV: tombol, touchpad, keyboard, dan buka aplikasi sekali ketuk lewat Wi-Fi. Tanpa iklan dan daftar.",
+   "description": "Satu remote untuk semua Android TV dan Google TV. Kendalikan TV atau box streaming dari iPhone lewat Wi-Fi, apa pun mereknya.\n\nBEKERJA DENGAN\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box serta TV dan box lain dengan Android TV atau Google TV.\n\nFITUR\n• Menemukan TV di Wi-Fi Anda secara otomatis\n• Pemasangan aman dengan kode dari layar TV\n• Panah, OK, Kembali, Beranda, daya, volume, dan saluran\n• Touchpad: geser untuk bergerak, ketuk untuk memilih\n• Keyboard untuk mencari cepat di aplikasi TV\n• Buka aplikasi populer dengan satu ketukan\n• Beralih di antara beberapa TV\n• Gratis, tanpa iklan, tanpa akun\n\nCARA MENGHUBUNGKAN\n1. Hubungkan iPhone dan TV ke jaringan Wi-Fi yang sama.\n2. Pilih TV Anda dari daftar.\n3. Masukkan kode yang muncul di layar TV.\n\nTIDAK DIDUKUNG\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: TV ini memakai sistem lain dan tidak bekerja dengan aplikasi ini.\n\nAplikasi ini tidak berafiliasi dengan Google, Sony, TCL, Philips, Hisense, atau Xiaomi."
   },
   {
    "language": "Malay",
@@ -329,10 +332,9 @@
     "ms"
    ],
    "subtitle": "Alat Kawalan Jauh Android TV",
-   "keywords": "televisyen,pintar,google,pad sentuh,papan kekunci,wifi,percuma,mibox,box,saluran,kelantangan,iphone",
-   "promotionalText": "Kawal Android TV dari iPhone: D-pad neon, pad sentuh, papan kekunci dan apl dengan satu ketikan. Percuma, tiada iklan atau langganan. Pasangkan sekali dengan kod TV.",
-   "description": "Jadikan iPhone anda alat kawalan jauh yang cantik untuk Xiaomi dan peranti Android TV / Google TV lain.\n\n• Mengesan TV secara automatik dalam Wi-Fi anda\n• Berpasangan sekali sahaja dengan kod yang dipaparkan pada TV\n• D-pad, OK, Kembali, Utama, Menu, Kuasa, Kelantangan, Senyap, Saluran\n• Pad sentuh dengan kepekaan boleh laras: leret untuk navigasi, ketik untuk OK\n• Papan kekunci: taip carian dalam YouTube dan apl lain dari telefon\n• Buka YouTube, Netflix, Prime Video dan banyak lagi dengan satu ketikan\n• Butang media, pad nombor, maklum balas haptik\n• Berbilang TV, reka bentuk neon gelap dengan animasi lancar\n• Percuma: tiada iklan, tiada langganan\n\nBerfungsi melalui Wi-Fi tempatan anda. iPhone dan TV mesti berada dalam rangkaian yang sama.\nApl ini tidak bergabung dengan Xiaomi atau Google.",
-   "whatsNew": "• Apl kini tersedia dalam 45 bahasa\n• Nama baharu pada Skrin Utama: Mi Remote\n• Peningkatan kestabilan dan pembetulan pepijat"
+   "keywords": "televisyen,pintar,pad sentuh,papan kekunci,wifi,percuma,box,saluran,kelantangan,iphone,kawal",
+   "promotionalText": "Alat kawalan percuma untuk semua Android TV dan Google TV: butang, pad sentuh, papan kekunci dan apl satu ketikan melalui Wi-Fi. Tanpa iklan.",
+   "description": "Satu alat kawalan untuk semua Android TV dan Google TV. Kawal TV atau kotak penstriman dari iPhone melalui Wi-Fi, walau apa pun jenamanya.\n\nBERFUNGSI DENGAN\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box serta TV dan kotak lain dengan Android TV atau Google TV.\n\nCIRI\n• Mencari TV dalam Wi-Fi anda secara automatik\n• Pasangan selamat dengan kod dari skrin TV\n• Anak panah, OK, Kembali, Utama, kuasa, kelantangan dan saluran\n• Pad sentuh: leret untuk bergerak, ketik untuk memilih\n• Papan kekunci untuk carian pantas dalam apl TV\n• Buka apl popular dengan satu ketikan\n• Tukar antara beberapa TV\n• Percuma, tanpa iklan, tanpa akaun\n\nCARA MENYAMBUNG\n1. Sambungkan iPhone dan TV ke rangkaian Wi-Fi yang sama.\n2. Pilih TV anda dalam senarai.\n3. Masukkan kod yang dipaparkan pada skrin TV.\n\nTIDAK DISOKONG\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: TV ini menggunakan sistem lain dan tidak berfungsi dengan apl ini.\n\nApl ini tidak bergabung dengan Google, Sony, TCL, Philips, Hisense atau Xiaomi."
   },
   {
    "language": "Hindi",
@@ -340,10 +342,9 @@
     "hi"
    ],
    "subtitle": "Android और Google TV रिमोट",
-   "keywords": "टीवी,टेलीविजन,एंड्रॉइड,गूगल,टचपैड,कीबोर्ड,वाईफाई,मुफ्त,सेट टॉप बॉक्स,mibox,चैनल,रिमोट कंट्रोल",
-   "promotionalText": "iPhone से अपना Android TV कंट्रोल करें: नियॉन D-pad, टचपैड, कीबोर्ड और एक टैप में ऐप्स। टीवी के कोड से एक बार जोड़ें। कोई विज्ञापन या सब्सक्रिप्शन नहीं।",
-   "description": "अपने iPhone को Xiaomi और दूसरे Android TV / Google TV डिवाइस के लिए एक सुंदर रिमोट में बदलें।\n\n• आपके Wi-Fi पर टीवी अपने-आप ढूंढता है\n• टीवी पर दिखे कोड से सिर्फ़ एक बार पेयरिंग\n• D-pad, OK, Back, Home, Menu, Power, वॉल्यूम, म्यूट, चैनल\n• संवेदनशीलता बदलने वाला टचपैड: चलाने के लिए स्वाइप, OK के लिए टैप\n• कीबोर्ड: YouTube और दूसरे ऐप्स में फ़ोन से सर्च टाइप करें\n• YouTube, Netflix, Prime Video और बहुत कुछ एक टैप में खोलें\n• मीडिया बटन, नंबर पैड, हैप्टिक फ़ीडबैक\n• कई टीवी, स्मूद एनिमेशन के साथ डार्क नियॉन डिज़ाइन\n• मुफ़्त: कोई विज्ञापन या सब्सक्रिप्शन नहीं\n\nआपके लोकल Wi-Fi से काम करता है। iPhone और टीवी एक ही नेटवर्क पर होने चाहिए।\nयह ऐप Xiaomi या Google से संबद्ध नहीं है।",
-   "whatsNew": "• ऐप अब 45 भाषाओं में उपलब्ध है\n• होम स्क्रीन पर नया नाम: Mi Remote\n• बेहतर स्थिरता और बग फ़िक्स"
+   "keywords": "टीवी,टेलीविजन,टचपैड,कीबोर्ड,वाईफाई,मुफ्त,सेट टॉप बॉक्स,चैनल,कंट्रोल,स्मार्ट टीवी,आवाज़",
+   "promotionalText": "हर Android TV और Google TV के लिए मुफ्त रिमोट: बटन, टचपैड, कीबोर्ड और Wi-Fi पर एक टैप में ऐप्स। कोई विज्ञापन नहीं, साइन-अप नहीं।",
+   "description": "हर Android TV और Google TV के लिए एक रिमोट। ब्रांड कोई भी हो, Wi-Fi पर iPhone से अपना TV या स्ट्रीमिंग बॉक्स चलाएं।\n\nइनके साथ काम करता है\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box और Android TV या Google TV वाले अन्य TV और बॉक्स।\n\nसुविधाएं\n• आपके Wi-Fi में TV अपने आप ढूंढता है\n• TV स्क्रीन के कोड से सुरक्षित पेयरिंग\n• तीर, OK, पीछे, होम, पावर, वॉल्यूम और चैनल\n• टचपैड: स्वाइप करके चलाएं, टैप करके चुनें\n• TV ऐप्स में तेज़ सर्च के लिए कीबोर्ड\n• लोकप्रिय ऐप्स एक टैप में खोलें\n• कई TV के बीच स्विच करें\n• मुफ्त, बिना विज्ञापन, बिना अकाउंट\n\nकैसे कनेक्ट करें\n1. iPhone और TV को एक ही Wi-Fi से जोड़ें।\n2. सूची में अपना TV चुनें।\n3. TV स्क्रीन पर दिखा कोड डालें।\n\nसमर्थित नहीं\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: ये TV दूसरे सिस्टम पर चलते हैं और इस ऐप के साथ काम नहीं करते।\n\nयह ऐप Google, Sony, TCL, Philips, Hisense या Xiaomi से संबद्ध नहीं है।"
   },
   {
    "language": "Arabic",
@@ -352,10 +353,9 @@
     "ar"
    ],
    "subtitle": "ريموت لأجهزة Android TV",
-   "keywords": "تلفزيون,شاشة,جهاز تحكم,أندرويد,جوجل,لوحة لمس,كيبورد,واي فاي,مجاني,mibox,رسيفر,قنوات,صوت",
-   "promotionalText": "تحكّم في Android TV من iPhone: أزرار اتجاه نيون، لوحة لمس، لوحة مفاتيح وتطبيقات بلمسة واحدة. مجاني بلا إعلانات أو اشتراكات. اقترن مرة واحدة برمز التلفاز.",
-   "description": "حوّل iPhone إلى جهاز تحكم أنيق لأجهزة Xiaomi وغيرها من أجهزة Android TV / Google TV.\n\n• العثور على التلفاز تلقائيًا في شبكة Wi-Fi\n• اقتران لمرة واحدة بالرمز الظاهر على التلفاز\n• أزرار الاتجاه، OK، رجوع، الرئيسية، القائمة، التشغيل، الصوت، كتم، القنوات\n• لوحة لمس بحساسية قابلة للضبط: اسحب للتنقل، والمس لـ OK\n• لوحة مفاتيح: اكتب عمليات البحث في YouTube والتطبيقات الأخرى من هاتفك\n• افتح YouTube وNetflix وPrime Video وغيرها بلمسة واحدة\n• أزرار الوسائط، لوحة الأرقام، استجابة لمسية\n• عدة أجهزة تلفاز، تصميم نيون داكن مع حركات سلسة\n• مجاني: بلا إعلانات وبلا اشتراكات\n\nيعمل عبر شبكة Wi-Fi المحلية. يجب أن يكون iPhone والتلفاز على الشبكة نفسها.\nهذا التطبيق غير تابع لشركة Xiaomi أو Google.",
-   "whatsNew": "• التطبيق متوفر الآن بـ 45 لغة\n• اسم جديد على الشاشة الرئيسية: Mi Remote\n• تحسينات في الثبات وإصلاح الأخطاء"
+   "keywords": "تلفزيون,شاشة,جهاز تحكم,لوحة لمس,كيبورد,واي فاي,مجاني,رسيفر,قنوات,صوت,تلفاز ذكي",
+   "promotionalText": "ريموت مجاني لكل أجهزة Android TV وGoogle TV: أزرار ولوحة لمس ولوحة مفاتيح وفتح التطبيقات بلمسة عبر Wi-Fi. بدون إعلانات أو تسجيل.",
+   "description": "ريموت واحد لكل أجهزة Android TV وGoogle TV. تحكّم في التلفاز أو جهاز البث من iPhone عبر Wi-Fi مهما كانت العلامة التجارية.\n\nيعمل مع\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box وأجهزة التلفاز والبث الأخرى التي تعمل بنظام Android TV أو Google TV.\n\nالمزايا\n• يعثر على أجهزة التلفاز في شبكة Wi-Fi تلقائيًا\n• اقتران آمن برمز من شاشة التلفاز\n• الأسهم وموافق ورجوع والرئيسية والتشغيل والصوت والقنوات\n• لوحة لمس: اسحب للتحرك واضغط للاختيار\n• لوحة مفاتيح للبحث السريع في تطبيقات التلفاز\n• افتح التطبيقات الشائعة بلمسة واحدة\n• التبديل بين عدة أجهزة تلفاز\n• مجاني وبدون إعلانات وبدون حساب\n\nطريقة الاتصال\n1. وصّل iPhone والتلفاز بشبكة Wi-Fi نفسها.\n2. اختر التلفاز من القائمة.\n3. أدخل الرمز الظاهر على شاشة التلفاز.\n\nغير مدعوم\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: هذه الأجهزة تعمل بأنظمة أخرى ولا تعمل مع هذا التطبيق.\n\nهذا التطبيق غير تابع لـ Google, Sony, TCL, Philips, Hisense أو Xiaomi."
   },
   {
    "language": "Hebrew",
@@ -363,10 +363,9 @@
     "he"
    ],
    "subtitle": "שלט ל-Android TV ו-Google TV",
-   "keywords": "טלוויזיה,אנדרואיד,גוגל,משטח מגע,מקלדת,וויפיי,חינם,mibox,סטרימר,ממיר,שלט רחוק,ערוצים,עוצמה",
-   "promotionalText": "שלטו ב-Android TV מה-iPhone: מקשי כיוון ניאון, משטח מגע, מקלדת ואפליקציות בהקשה אחת. חינם, בלי פרסומות ובלי מנויים. צימוד חד-פעמי עם הקוד בטלוויזיה.",
-   "description": "הפכו את ה-iPhone לשלט מעוצב עבור Xiaomi ומכשירי Android TV / Google TV אחרים.\n\n• איתור אוטומטי של הטלוויזיה ברשת ה-Wi-Fi\n• צימוד חד-פעמי עם הקוד שמוצג בטלוויזיה\n• מקשי כיוון, OK, חזרה, בית, תפריט, הפעלה, עוצמת שמע, השתקה, ערוצים\n• משטח מגע עם רגישות מתכווננת: החליקו לניווט, הקישו ל-OK\n• מקלדת: הקלידו חיפושים ב-YouTube ובאפליקציות אחרות מהטלפון\n• פתחו את YouTube, Netflix, Prime Video ועוד בהקשה אחת\n• מקשי מדיה, מקלדת מספרים, משוב רטט\n• כמה טלוויזיות, עיצוב ניאון כהה עם אנימציות חלקות\n• חינם: בלי פרסומות, בלי מנויים\n\nפועל דרך רשת ה-Wi-Fi המקומית. ה-iPhone והטלוויזיה חייבים להיות באותה רשת.\nאפליקציה זו אינה קשורה ל-Xiaomi או ל-Google.",
-   "whatsNew": "• האפליקציה זמינה עכשיו ב־45 שפות\n• שם חדש במסך הבית: Mi Remote\n• שיפורי יציבות ותיקוני באגים"
+   "keywords": "טלוויזיה,משטח מגע,מקלדת,וויפיי,חינם,סטרימר,ממיר,שליטה,ערוצים,עוצמה,חכמה",
+   "promotionalText": "שלט חינמי לכל Android TV ו-Google TV: כפתורים, משטח מגע, מקלדת ופתיחת אפליקציות בהקשה דרך Wi-Fi. בלי פרסומות ובלי הרשמה.",
+   "description": "שלט אחד לכל Android TV ו-Google TV. שלטו בטלוויזיה או בסטרימר מה-iPhone דרך Wi-Fi, לא משנה מה המותג.\n\nעובד עם\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box וטלוויזיות וממירים נוספים עם Android TV או Google TV.\n\nתכונות\n• מוצא טלוויזיות ברשת ה-Wi-Fi באופן אוטומטי\n• צימוד מאובטח עם קוד ממסך הטלוויזיה\n• חיצים, OK, חזרה, בית, הפעלה, עוצמה וערוצים\n• משטח מגע: החליקו כדי לזוז, הקישו כדי לבחור\n• מקלדת לחיפוש מהיר באפליקציות הטלוויזיה\n• פתיחת אפליקציות פופולריות בהקשה אחת\n• מעבר בין כמה טלוויזיות\n• חינם, בלי פרסומות ובלי חשבון\n\nאיך מתחברים\n1. חברו את ה-iPhone והטלוויזיה לאותה רשת Wi-Fi.\n2. בחרו את הטלוויזיה מהרשימה.\n3. הזינו את הקוד שמופיע על מסך הטלוויזיה.\n\nלא נתמך\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: טלוויזיות אלה פועלות על מערכות אחרות ולא עובדות עם האפליקציה.\n\nהאפליקציה אינה קשורה ל-Google, Sony, TCL, Philips, Hisense או Xiaomi."
   },
   {
    "language": "Slovak",
@@ -374,32 +373,29 @@
     "sk"
    ],
    "subtitle": "Diaľkový ovládač Android TV",
-   "keywords": "google,televízor,televízia,touchpad,klávesnica,wifi,univerzálny,myš,kanály,zadarmo,mibox,box",
-   "promotionalText": "Ovládajte Android TV z iPhonu: neónový D-pad, touchpad, klávesnica a aplikácie jedným ťuknutím. Zadarmo, bez reklám a predplatného. Spárujte raz kódom z TV.",
-   "description": "Premeňte iPhone na krásny diaľkový ovládač pre Xiaomi a ďalšie zariadenia s Android TV / Google TV.\n\n• Automatické vyhľadanie televízora vo vašej Wi-Fi\n• Jednorazové spárovanie kódom zobrazeným na TV\n• D-pad, OK, Späť, Domov, Menu, Napájanie, Hlasitosť, Stlmiť, Kanály\n• Touchpad s nastaviteľnou citlivosťou: potiahnutím sa pohybujete, ťuknutím potvrdíte\n• Klávesnica: píšte vyhľadávanie v YouTube a ďalších aplikáciách z telefónu\n• Otvorte YouTube, Netflix, Prime Video a ďalšie jedným ťuknutím\n• Multimediálne tlačidlá, číselník, haptická odozva\n• Viac televízorov, tmavý neónový dizajn s plynulými animáciami\n• Zadarmo: žiadne reklamy, žiadne predplatné\n\nFunguje cez vašu miestnu Wi-Fi. iPhone a televízor musia byť v rovnakej sieti.\nTáto aplikácia nie je spojená so spoločnosťami Xiaomi ani Google.",
-   "whatsNew": "• Aplikácia je teraz dostupná v 45 jazykoch\n• Nový názov na ploche: Mi Remote\n• Vylepšená stabilita a opravy chýb"
+   "keywords": "televízor,televízia,touchpad,klávesnica,wifi,myš,kanály,zadarmo,box,prehrávač,ovládanie,hlasitosť",
+   "promotionalText": "Ovládač zadarmo pre každú Android TV a Google TV: tlačidlá, touchpad, klávesnica a aplikácie jedným ťuknutím cez Wi-Fi. Bez reklám a registrácie.",
+   "description": "Jeden ovládač pre každú Android TV a Google TV. Ovládajte televízor alebo prehrávač z iPhonu cez Wi-Fi bez ohľadu na značku.\n\nFUNGUJE S\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box a ďalšími televízormi a prehrávačmi s Android TV alebo Google TV.\n\nFUNKCIE\n• Sám nájde televízory vo vašej Wi-Fi\n• Bezpečné spárovanie kódom z obrazovky TV\n• Šípky, OK, Späť, Domov, napájanie, hlasitosť a kanály\n• Touchpad: potiahnutím sa pohybujete, ťuknutím vyberáte\n• Klávesnica na rýchle hľadanie v aplikáciách TV\n• Obľúbené aplikácie jedným ťuknutím\n• Prepínanie medzi viacerými televízormi\n• Zadarmo, bez reklám a bez účtu\n\nAKO PRIPOJIŤ\n1. Pripojte iPhone a TV k rovnakej sieti Wi-Fi.\n2. Vyberte televízor v zozname.\n3. Zadajte kód zobrazený na obrazovke TV.\n\nNEPODPOROVANÉ\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: tieto televízory používajú iné systémy a s aplikáciou nefungujú.\n\nTáto aplikácia nie je prepojená so spoločnosťami Google, Sony, TCL, Philips, Hisense ani Xiaomi."
   },
   {
    "language": "Croatian",
    "codes": [
     "hr"
    ],
-   "subtitle": "Daljinski upravljač Android TV",
-   "keywords": "televizor,televizija,google,touchpad,tipkovnica,wifi,univerzalni,miš,kanali,glasnoća,besplatno,mibox",
-   "promotionalText": "Upravljajte Android TV-om s iPhonea: neonski D-pad, touchpad, tipkovnica i aplikacije jednim dodirom. Besplatno, bez oglasa i pretplate. Uparite jednom kodom.",
-   "description": "Pretvorite iPhone u lijep daljinski upravljač za Xiaomi i druge Android TV / Google TV uređaje.\n\n• Automatski pronalazi televizor na vašoj Wi-Fi mreži\n• Jednokratno uparivanje kodom prikazanim na TV-u\n• D-pad, OK, Natrag, Početna, Izbornik, Uključi, Glasnoća, Bez zvuka, Kanali\n• Touchpad s podesivom osjetljivošću: povucite za kretanje, dodirnite za OK\n• Tipkovnica: upisujte pretrage u YouTube i druge aplikacije s mobitela\n• Otvorite YouTube, Netflix, Prime Video i više jednim dodirom\n• Medijske tipke, numerička tipkovnica, haptička povratna informacija\n• Više televizora, tamni neonski dizajn s glatkim animacijama\n• Besplatno: bez oglasa, bez pretplate\n\nRadi preko vaše lokalne Wi-Fi mreže. iPhone i televizor moraju biti na istoj mreži.\nOva aplikacija nije povezana s tvrtkama Xiaomi ili Google.",
-   "whatsNew": "• Aplikacija je sada dostupna na 45 jezika\n• Novi naziv na početnom zaslonu: Mi Remote\n• Poboljšana stabilnost i ispravci pogrešaka"
+   "subtitle": "Daljinski za Android TV",
+   "keywords": "televizor,televizija,touchpad,tipkovnica,wifi,miš,kanali,glasnoća,besplatno,box,upravljač,mobitel",
+   "promotionalText": "Besplatni daljinski za svaki Android TV i Google TV: tipke, touchpad, tipkovnica i aplikacije jednim dodirom preko Wi-Fi mreže. Bez oglasa.",
+   "description": "Jedan daljinski za svaki Android TV i Google TV. Upravljajte televizorom ili prijemnikom s iPhonea preko Wi-Fi mreže, bez obzira na marku.\n\nRADI S\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box te drugim televizorima i uređajima s Android TV ili Google TV.\n\nZNAČAJKE\n• Sam pronalazi televizore u vašoj Wi-Fi mreži\n• Sigurno uparivanje kodom sa zaslona TV-a\n• Strelice, OK, Natrag, Početna, uključivanje, glasnoća i kanali\n• Touchpad: povuci za pomicanje, dodirni za odabir\n• Tipkovnica za brzo pretraživanje u TV aplikacijama\n• Popularne aplikacije jednim dodirom\n• Prebacivanje između više televizora\n• Besplatno, bez oglasa i bez računa\n\nKAKO SE POVEZATI\n1. Povežite iPhone i TV na istu Wi-Fi mrežu.\n2. Odaberite televizor s popisa.\n3. Unesite kod prikazan na zaslonu TV-a.\n\nNIJE PODRŽANO\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: ti televizori koriste druge sustave i ne rade s aplikacijom.\n\nOva aplikacija nije povezana s tvrtkama Google, Sony, TCL, Philips, Hisense ni Xiaomi."
   },
   {
    "language": "Catalan",
    "codes": [
     "ca"
    ],
-   "subtitle": "Comandament per a Android TV",
-   "keywords": "televisor,televisió,google,touchpad,teclat,wifi,universal,ratolí,canals,volum,gratuït,mibox,box",
-   "promotionalText": "Controla l'Android TV des de l'iPhone: creu neó, touchpad, teclat i apps amb un toc. Gratuït, sense anuncis ni subscripcions. Aparella una vegada amb el codi del TV.",
-   "description": "Converteix l'iPhone en un comandament preciós per a Xiaomi i altres dispositius Android TV / Google TV.\n\n• Detecció automàtica del televisor a la teva Wi-Fi\n• Aparellament únic amb el codi que apareix al TV\n• Creu direccional, OK, Enrere, Inici, Menú, Encesa, Volum, Silenci, Canals\n• Touchpad amb sensibilitat ajustable: llisca per navegar, toca per a OK\n• Teclat: escriu cerques a YouTube i altres apps des del telèfon\n• Obre YouTube, Netflix, Prime Video i més amb un toc\n• Tecles multimèdia, teclat numèric, resposta hàptica\n• Diversos televisors, disseny neó fosc amb animacions fluides\n• Gratuït: sense anuncis ni subscripcions\n\nFunciona a través de la teva Wi-Fi local. L'iPhone i el TV han d'estar a la mateixa xarxa.\nAquesta app no està afiliada a Xiaomi ni a Google.",
-   "whatsNew": "• L’app ja està disponible en 45 idiomes\n• Nou nom a la pantalla d’inici: Mi Remote\n• Millores d’estabilitat i correcció d’errors"
+   "subtitle": "Comandament Android/Google TV",
+   "keywords": "televisor,televisió,touchpad,teclat,wifi,ratolí,canals,volum,gratuït,box,control,mòbil",
+   "promotionalText": "Un comandament gratuït per a qualsevol Android TV o Google TV: botons, touchpad, teclat i apps amb un toc per Wi-Fi. Sense anuncis ni registre.",
+   "description": "Un comandament per a qualsevol Android TV i Google TV. Controla el televisor o el reproductor des de l'iPhone per Wi-Fi, sigui quina sigui la marca.\n\nFUNCIONA AMB\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box i altres televisors i reproductors amb Android TV o Google TV.\n\nFUNCIONS\n• Troba automàticament els televisors de la teva Wi-Fi\n• Vinculació segura amb un codi de la pantalla\n• Fletxes, OK, Enrere, Inici, encesa, volum i canals\n• Touchpad: llisca per moure't, toca per triar\n• Teclat per cercar ràpid a les apps del televisor\n• Obre apps populars amb un toc\n• Canvia entre diversos televisors\n• Gratuït, sense anuncis i sense compte\n\nCOM CONNECTAR\n1. Connecta l'iPhone i el televisor a la mateixa xarxa Wi-Fi.\n2. Tria el televisor de la llista.\n3. Introdueix el codi que apareix a la pantalla.\n\nNO COMPATIBLES\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: aquests televisors fan servir altres sistemes i no funcionen amb l'app.\n\nAquesta app no està afiliada a Google, Sony, TCL, Philips, Hisense ni Xiaomi."
   },
   {
    "language": "Slovenian",
@@ -408,10 +404,9 @@
     "sl"
    ],
    "subtitle": "Daljinec za Android TV",
-   "keywords": "daljinski,upravljalnik,televizor,televizija,google,tipkovnica,wifi,brezplačno,mibox,box,kanali",
-   "promotionalText": "Upravljajte Android TV z iPhonom: neonski D-pad, sledilna ploščica, tipkovnica in aplikacije z enim dotikom. Brezplačno, brez oglasov in naročnin.",
-   "description": "Spremenite iPhone v lep daljinec za Xiaomi in druge naprave Android TV / Google TV.\n\n• Samodejno poišče televizor v vašem Wi-Fi omrežju\n• Enkratno seznanjanje s kodo, prikazano na TV\n• D-pad, OK, Nazaj, Domov, Meni, Vklop, Glasnost, Izklop zvoka, Kanali\n• Sledilna ploščica z nastavljivo občutljivostjo: podrsajte za premikanje, tapnite za OK\n• Tipkovnica: iskanje v YouTubu in drugih aplikacijah vtipkajte s telefona\n• Odprite YouTube, Netflix, Prime Video in več z enim dotikom\n• Medijske tipke, številčnica, haptični odziv\n• Več televizorjev, temen neonski dizajn z gladkimi animacijami\n• Brezplačno: brez oglasov, brez naročnin\n\nDeluje prek lokalnega Wi-Fi omrežja. iPhone in televizor morata biti v istem omrežju.\nTa aplikacija ni povezana z Xiaomi ali Google.",
-   "whatsNew": "• Aplikacija je zdaj na voljo v 45 jezikih\n• Novo ime na začetnem zaslonu: Mi Remote\n• Izboljšana stabilnost in odpravljene napake"
+   "keywords": "daljinski,upravljalnik,televizor,televizija,tipkovnica,wifi,brezplačno,box,kanali,glasnost,miška",
+   "promotionalText": "Brezplačen daljinec za vsak Android TV in Google TV: tipke, sledilna ploščica, tipkovnica in aplikacije z enim dotikom prek Wi-Fi. Brez oglasov.",
+   "description": "En daljinec za vsak Android TV in Google TV. Upravljajte televizor ali predvajalnik z iPhona prek Wi-Fi, ne glede na znamko.\n\nDELUJE Z\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box in drugimi televizorji ter predvajalniki z Android TV ali Google TV.\n\nFUNKCIJE\n• Samodejno najde televizorje v vašem Wi-Fi\n• Varno seznanjanje s kodo z zaslona TV\n• Puščice, OK, Nazaj, Domov, vklop, glasnost in kanali\n• Sledilna ploščica: podrsaj za premik, tapni za izbiro\n• Tipkovnica za hitro iskanje v aplikacijah TV\n• Priljubljene aplikacije z enim dotikom\n• Preklapljanje med več televizorji\n• Brezplačno, brez oglasov in brez računa\n\nKAKO POVEZATI\n1. Povežite iPhone in TV v isto omrežje Wi-Fi.\n2. Na seznamu izberite televizor.\n3. Vnesite kodo, ki je prikazana na zaslonu TV.\n\nNI PODPRTO\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: ti televizorji uporabljajo druge sisteme in z aplikacijo ne delujejo.\n\nAplikacija ni povezana s podjetji Google, Sony, TCL, Philips, Hisense ali Xiaomi."
   },
   {
    "language": "Bangla",
@@ -421,10 +416,9 @@
     "bn-IN"
    ],
    "subtitle": "Android ও Google TV রিমোট",
-   "keywords": "টিভি,টেলিভিশন,অ্যান্ড্রয়েড,গুগল,টাচপ্যাড,কীবোর্ড,ওয়াইফাই,ফ্রি,সেট টপ বক্স,mibox,চ্যানেল",
-   "promotionalText": "iPhone থেকে আপনার Android TV নিয়ন্ত্রণ করুন: নিয়ন D-pad, টাচপ্যাড, কীবোর্ড আর এক ট্যাপে অ্যাপ। টিভির কোড দিয়ে একবার পেয়ার করুন। বিজ্ঞাপন ও সাবস্ক্রিপশন নেই।",
-   "description": "আপনার iPhone-কে Xiaomi ও অন্যান্য Android TV / Google TV ডিভাইসের জন্য সুন্দর একটি রিমোটে পরিণত করুন।\n\n• আপনার Wi-Fi-তে টিভি স্বয়ংক্রিয়ভাবে খুঁজে পায়\n• টিভিতে দেখানো কোড দিয়ে একবারই পেয়ারিং\n• D-pad, OK, Back, Home, Menu, Power, ভলিউম, মিউট, চ্যানেল\n• সংবেদনশীলতা বদলানো যায় এমন টাচপ্যাড: সোয়াইপ করে চলুন, ট্যাপ করলে OK\n• কীবোর্ড: YouTube ও অন্যান্য অ্যাপে ফোন থেকে সার্চ লিখুন\n• এক ট্যাপে YouTube, Netflix, Prime Video ও আরও অনেক কিছু খুলুন\n• মিডিয়া বোতাম, নম্বর প্যাড, হ্যাপটিক ফিডব্যাক\n• একাধিক টিভি, মসৃণ অ্যানিমেশনসহ ডার্ক নিয়ন ডিজাইন\n• ফ্রি: কোনো বিজ্ঞাপন বা সাবস্ক্রিপশন নেই\n\nআপনার লোকাল Wi-Fi-এর মাধ্যমে কাজ করে। iPhone ও টিভি একই নেটওয়ার্কে থাকতে হবে।\nএই অ্যাপটি Xiaomi বা Google-এর সাথে যুক্ত নয়।",
-   "whatsNew": "• অ্যাপটি এখন ৪৫টি ভাষায় পাওয়া যাচ্ছে\n• হোম স্ক্রিনে নতুন নাম: Mi Remote\n• স্থিতিশীলতার উন্নতি ও ত্রুটি সংশোধন"
+   "keywords": "টিভি,টেলিভিশন,টাচপ্যাড,কীবোর্ড,ওয়াইফাই,ফ্রি,সেট টপ বক্স,চ্যানেল,স্মার্ট টিভি,কন্ট্রোল",
+   "promotionalText": "সব Android TV ও Google TV-র জন্য ফ্রি রিমোট: বোতাম, টাচপ্যাড, কীবোর্ড আর Wi-Fi দিয়ে এক ট্যাপে অ্যাপ। বিজ্ঞাপন নেই, সাইন-আপ নেই।",
+   "description": "সব Android TV ও Google TV-র জন্য একটি রিমোট। ব্র্যান্ড যা-ই হোক, Wi-Fi দিয়ে iPhone থেকে টিভি বা স্ট্রিমিং বক্স চালান।\n\nযেগুলোর সঙ্গে কাজ করে\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box এবং Android TV বা Google TV চালিত অন্যান্য টিভি ও বক্স।\n\nফিচার\n• আপনার Wi-Fi-তে টিভি নিজে থেকেই খুঁজে নেয়\n• টিভি স্ক্রিনের কোড দিয়ে নিরাপদ পেয়ারিং\n• তীর, OK, পেছনে, হোম, পাওয়ার, ভলিউম ও চ্যানেল\n• টাচপ্যাড: সোয়াইপ করে সরান, ট্যাপ করে বেছে নিন\n• টিভি অ্যাপে দ্রুত সার্চের জন্য কীবোর্ড\n• জনপ্রিয় অ্যাপ এক ট্যাপে খুলুন\n• একাধিক টিভির মধ্যে বদলান\n• ফ্রি, বিজ্ঞাপন নেই, অ্যাকাউন্ট লাগে না\n\nকীভাবে কানেক্ট করবেন\n1. iPhone ও টিভি একই Wi-Fi-তে যুক্ত করুন।\n2. তালিকা থেকে আপনার টিভি বেছে নিন।\n3. টিভি স্ক্রিনে দেখানো কোডটি লিখুন।\n\nসমর্থিত নয়\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: এই টিভিগুলো অন্য সিস্টেমে চলে, তাই এই অ্যাপের সঙ্গে কাজ করে না।\n\nএই অ্যাপটি Google, Sony, TCL, Philips, Hisense বা Xiaomi-এর সঙ্গে যুক্ত নয়।"
   },
   {
    "language": "Gujarati",
@@ -433,10 +427,9 @@
     "gu"
    ],
    "subtitle": "Android અને Google TV રિમોટ",
-   "keywords": "ટીવી,ટેલિવિઝન,એન્ડ્રોઇડ,ગૂગલ,ટચપેડ,કીબોર્ડ,વાઇફાઇ,મફત,સેટ ટોપ બોક્સ,mibox,ચેનલ",
-   "promotionalText": "iPhone થી તમારા Android TV ને નિયંત્રિત કરો: નિયોન D-pad, ટચપેડ, કીબોર્ડ અને એક ટૅપમાં એપ્સ. ટીવી પરના કોડથી એક જ વાર જોડો. કોઈ જાહેરાત કે સબ્સ્ક્રિપ્શન નહીં.",
-   "description": "તમારા iPhone ને Xiaomi અને અન્ય Android TV / Google TV ઉપકરણો માટે સુંદર રિમોટમાં ફેરવો.\n\n• તમારા Wi-Fi પર ટીવી આપમેળે શોધે છે\n• ટીવી પર દેખાતા કોડથી એક જ વાર જોડાણ\n• D-pad, OK, Back, Home, Menu, Power, વોલ્યુમ, મ્યૂટ, ચેનલ\n• સંવેદનશીલતા બદલી શકાય તેવું ટચપેડ: નેવિગેટ કરવા સ્વાઇપ કરો, OK માટે ટૅપ કરો\n• કીબોર્ડ: YouTube અને અન્ય એપ્સમાં ફોનથી શોધ લખો\n• YouTube, Netflix, Prime Video અને વધુ એક ટૅપમાં ખોલો\n• મીડિયા બટનો, નંબર પેડ, હૅપ્ટિક ફીડબેક\n• અનેક ટીવી, સરળ એનિમેશન સાથે ડાર્ક નિયોન ડિઝાઇન\n• મફત: કોઈ જાહેરાત કે સબ્સ્ક્રિપ્શન નથી\n\nતમારા સ્થાનિક Wi-Fi દ્વારા કામ કરે છે. iPhone અને ટીવી એક જ નેટવર્ક પર હોવા જોઈએ.\nઆ એપ Xiaomi કે Google સાથે સંકળાયેલી નથી.",
-   "whatsNew": "• ઍપ હવે 45 ભાષાઓમાં ઉપલબ્ધ છે\n• હોમ સ્ક્રીન પર નવું નામ: Mi Remote\n• સ્થિરતામાં સુધારા અને બગ ફિક્સ"
+   "keywords": "ટીવી,ટેલિવિઝન,ટચપેડ,કીબોર્ડ,વાઇફાઇ,મફત,સેટ ટોપ બોક્સ,ચેનલ,સ્માર્ટ ટીવી,કંટ્રોલ",
+   "promotionalText": "દરેક Android TV અને Google TV માટે મફત રિમોટ: બટન, ટચપેડ, કીબોર્ડ અને Wi-Fi પર એક ટેપમાં ઍપ્સ. જાહેરાત નહીં, સાઇન-અપ નહીં.",
+   "description": "દરેક Android TV અને Google TV માટે એક રિમોટ. બ્રાન્ડ ગમે તે હોય, Wi-Fi દ્વારા iPhone થી TV અથવા સ્ટ્રીમિંગ બોક્સ ચલાવો.\n\nઆની સાથે કામ કરે છે\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box અને Android TV અથવા Google TV વાળા અન્ય TV અને બોક્સ.\n\nસુવિધાઓ\n• તમારા Wi-Fi માં TV આપમેળે શોધે છે\n• TV સ્ક્રીનના કોડથી સુરક્ષિત જોડાણ\n• એરો, OK, પાછળ, હોમ, પાવર, વોલ્યુમ અને ચેનલ\n• ટચપેડ: સ્વાઇપ કરીને ખસેડો, ટેપ કરીને પસંદ કરો\n• TV ઍપ્સમાં ઝડપી શોધ માટે કીબોર્ડ\n• લોકપ્રિય ઍપ્સ એક ટેપમાં ખોલો\n• ઘણા TV વચ્ચે બદલો\n• મફત, જાહેરાત વિના, એકાઉન્ટ વિના\n\nકેવી રીતે કનેક્ટ કરવું\n1. iPhone અને TV ને એક જ Wi-Fi સાથે જોડો.\n2. યાદીમાંથી તમારું TV પસંદ કરો.\n3. TV સ્ક્રીન પર દેખાતો કોડ દાખલ કરો.\n\nસપોર્ટેડ નથી\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: આ TV બીજી સિસ્ટમ પર ચાલે છે અને આ ઍપ સાથે કામ કરતા નથી.\n\nઆ ઍપ Google, Sony, TCL, Philips, Hisense અથવા Xiaomi સાથે સંકળાયેલી નથી."
   },
   {
    "language": "Kannada",
@@ -445,10 +438,9 @@
     "kn"
    ],
    "subtitle": "Android ಮತ್ತು Google TV ರಿಮೋಟ್",
-   "keywords": "ಟಿವಿ,ಟೆಲಿವಿಷನ್,ಆಂಡ್ರಾಯ್ಡ್,ಗೂಗಲ್,ಟಚ್‌ಪ್ಯಾಡ್,ಕೀಬೋರ್ಡ್,ವೈಫೈ,ಉಚಿತ,ಸೆಟ್ ಟಾಪ್ ಬಾಕ್ಸ್,mibox",
-   "promotionalText": "iPhone ನಿಂದ ನಿಮ್ಮ Android TV ನಿಯಂತ್ರಿಸಿ: ನಿಯಾನ್ D-pad, ಟಚ್‌ಪ್ಯಾಡ್, ಕೀಬೋರ್ಡ್ ಮತ್ತು ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ ಆ್ಯಪ್‌ಗಳು. ಟಿವಿಯ ಕೋಡ್‌ನಿಂದ ಒಮ್ಮೆ ಜೋಡಿಸಿ. ಜಾಹೀರಾತು, ಚಂದಾದಾರಿಕೆ ಇಲ್ಲ.",
-   "description": "ನಿಮ್ಮ iPhone ಅನ್ನು Xiaomi ಮತ್ತು ಇತರ Android TV / Google TV ಸಾಧನಗಳಿಗೆ ಸುಂದರ ರಿಮೋಟ್ ಆಗಿ ಬದಲಾಯಿಸಿ.\n\n• ನಿಮ್ಮ Wi-Fi ನಲ್ಲಿ ಟಿವಿಯನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಹುಡುಕುತ್ತದೆ\n• ಟಿವಿಯಲ್ಲಿ ಕಾಣುವ ಕೋಡ್‌ನಿಂದ ಒಮ್ಮೆ ಮಾತ್ರ ಜೋಡಣೆ\n• D-pad, OK, Back, Home, Menu, Power, ವಾಲ್ಯೂಮ್, ಮ್ಯೂಟ್, ಚಾನೆಲ್‌ಗಳು\n• ಸಂವೇದನೆ ಹೊಂದಿಸಬಹುದಾದ ಟಚ್‌ಪ್ಯಾಡ್: ಸ್ವೈಪ್ ಮಾಡಿ ಸಂಚರಿಸಿ, OK ಗಾಗಿ ಟ್ಯಾಪ್ ಮಾಡಿ\n• ಕೀಬೋರ್ಡ್: YouTube ಮತ್ತು ಇತರ ಆ್ಯಪ್‌ಗಳಲ್ಲಿ ಫೋನ್‌ನಿಂದ ಹುಡುಕಾಟ ಟೈಪ್ ಮಾಡಿ\n• YouTube, Netflix, Prime Video ಮತ್ತು ಇನ್ನಷ್ಟು ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ\n• ಮೀಡಿಯಾ ಬಟನ್‌ಗಳು, ಸಂಖ್ಯೆ ಪ್ಯಾಡ್, ಹ್ಯಾಪ್ಟಿಕ್ ಪ್ರತಿಕ್ರಿಯೆ\n• ಹಲವು ಟಿವಿಗಳು, ಸುಗಮ ಅನಿಮೇಶನ್‌ಗಳೊಂದಿಗೆ ಡಾರ್ಕ್ ನಿಯಾನ್ ವಿನ್ಯಾಸ\n• ಉಚಿತ: ಜಾಹೀರಾತು ಅಥವಾ ಚಂದಾದಾರಿಕೆ ಇಲ್ಲ\n\nನಿಮ್ಮ ಸ್ಥಳೀಯ Wi-Fi ಮೂಲಕ ಕೆಲಸ ಮಾಡುತ್ತದೆ. iPhone ಮತ್ತು ಟಿವಿ ಒಂದೇ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿರಬೇಕು.\nಈ ಆ್ಯಪ್ Xiaomi ಅಥವಾ Google ಜೊತೆ ಸಂಬಂಧ ಹೊಂದಿಲ್ಲ.",
-   "whatsNew": "• ಆ್ಯಪ್ ಈಗ 45 ಭಾಷೆಗಳಲ್ಲಿ ಲಭ್ಯವಿದೆ\n• ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ ಹೊಸ ಹೆಸರು: Mi Remote\n• ಸ್ಥಿರತೆಯ ಸುಧಾರಣೆಗಳು ಮತ್ತು ದೋಷ ಪರಿಹಾರಗಳು"
+   "keywords": "ಟಿವಿ,ಟೆಲಿವಿಷನ್,ಟಚ್‌ಪ್ಯಾಡ್,ಕೀಬೋರ್ಡ್,ವೈಫೈ,ಉಚಿತ,ಸೆಟ್ ಟಾಪ್ ಬಾಕ್ಸ್,ಚಾನೆಲ್,ಸ್ಮಾರ್ಟ್ ಟಿವಿ",
+   "promotionalText": "ಪ್ರತಿ Android TV ಮತ್ತು Google TV ಗೆ ಉಚಿತ ರಿಮೋಟ್: ಬಟನ್‌ಗಳು, ಟಚ್‌ಪ್ಯಾಡ್, ಕೀಬೋರ್ಡ್ ಮತ್ತು Wi-Fi ಮೂಲಕ ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ ಆ್ಯಪ್‌ಗಳು. ಜಾಹೀರಾತುಗಳಿಲ್ಲ.",
+   "description": "ಪ್ರತಿ Android TV ಮತ್ತು Google TV ಗೆ ಒಂದೇ ರಿಮೋಟ್. ಯಾವುದೇ ಬ್ರ್ಯಾಂಡ್ ಆಗಿರಲಿ, Wi-Fi ಮೂಲಕ iPhone ನಿಂದ TV ಅಥವಾ ಸ್ಟ್ರೀಮಿಂಗ್ ಬಾಕ್ಸ್ ನಿಯಂತ್ರಿಸಿ.\n\nಇವುಗಳೊಂದಿಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box ಮತ್ತು Android TV ಅಥವಾ Google TV ಇರುವ ಇತರ TV ಮತ್ತು ಬಾಕ್ಸ್‌ಗಳು.\n\nವೈಶಿಷ್ಟ್ಯಗಳು\n• ನಿಮ್ಮ Wi-Fi ನಲ್ಲಿರುವ TV ಅನ್ನು ತಾನೇ ಹುಡುಕುತ್ತದೆ\n• TV ಪರದೆಯ ಕೋಡ್‌ನಿಂದ ಸುರಕ್ಷಿತ ಜೋಡಣೆ\n• ಬಾಣಗಳು, OK, ಹಿಂದೆ, ಹೋಮ್, ಪವರ್, ವಾಲ್ಯೂಮ್ ಮತ್ತು ಚಾನೆಲ್\n• ಟಚ್‌ಪ್ಯಾಡ್: ಸ್ವೈಪ್ ಮಾಡಿ ಸರಿಸಿ, ಟ್ಯಾಪ್ ಮಾಡಿ ಆಯ್ಕೆಮಾಡಿ\n• TV ಆ್ಯಪ್‌ಗಳಲ್ಲಿ ವೇಗದ ಹುಡುಕಾಟಕ್ಕೆ ಕೀಬೋರ್ಡ್\n• ಜನಪ್ರಿಯ ಆ್ಯಪ್‌ಗಳನ್ನು ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ\n• ಹಲವು TV ಗಳ ನಡುವೆ ಬದಲಿಸಿ\n• ಉಚಿತ, ಜಾಹೀರಾತುಗಳಿಲ್ಲ, ಖಾತೆ ಬೇಕಿಲ್ಲ\n\nಸಂಪರ್ಕಿಸುವುದು ಹೇಗೆ\n1. iPhone ಮತ್ತು TV ಅನ್ನು ಒಂದೇ Wi-Fi ಗೆ ಸಂಪರ್ಕಿಸಿ.\n2. ಪಟ್ಟಿಯಿಂದ ನಿಮ್ಮ TV ಆಯ್ಕೆಮಾಡಿ.\n3. TV ಪರದೆಯಲ್ಲಿ ಕಾಣುವ ಕೋಡ್ ನಮೂದಿಸಿ.\n\nಬೆಂಬಲವಿಲ್ಲ\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: ಈ TV ಗಳು ಬೇರೆ ಸಿಸ್ಟಮ್ ಬಳಸುತ್ತವೆ ಮತ್ತು ಈ ಆ್ಯಪ್‌ನೊಂದಿಗೆ ಕೆಲಸ ಮಾಡುವುದಿಲ್ಲ.\n\nಈ ಆ್ಯಪ್ Google, Sony, TCL, Philips, Hisense ಅಥವಾ Xiaomi ಜೊತೆ ಸಂಬಂಧ ಹೊಂದಿಲ್ಲ."
   },
   {
    "language": "Malayalam",
@@ -457,10 +449,9 @@
     "ml"
    ],
    "subtitle": "Android, Google TV റിമോട്ട്",
-   "keywords": "ടിവി,ടെലിവിഷൻ,ആൻഡ്രോയിഡ്,ഗൂഗിൾ,ടച്ച്പാഡ്,കീബോർഡ്,വൈഫൈ,സൗജന്യം,സെറ്റ് ടോപ്പ് ബോക്സ്,mibox",
-   "promotionalText": "iPhone-ൽ നിന്ന് Android TV നിയന്ത്രിക്കുക: നിയോൺ D-pad, ടച്ച്പാഡ്, കീബോർഡ്, ഒറ്റ ടാപ്പിൽ ആപ്പുകൾ. ടിവിയിലെ കോഡ് വഴി ഒരിക്കൽ ജോടിയാക്കുക. പരസ്യമോ സബ്സ്ക്രിപ്ഷനോ ഇല്ല.",
-   "description": "നിങ്ങളുടെ iPhone-നെ Xiaomi-ക്കും മറ്റ് Android TV / Google TV ഉപകരണങ്ങൾക്കുമുള്ള മനോഹരമായ റിമോട്ടാക്കി മാറ്റുക.\n\n• നിങ്ങളുടെ Wi-Fi-ൽ ടിവി സ്വയം കണ്ടെത്തുന്നു\n• ടിവിയിൽ കാണിക്കുന്ന കോഡ് ഉപയോഗിച്ച് ഒറ്റത്തവണ ജോടിയാക്കൽ\n• D-pad, OK, Back, Home, Menu, Power, വോളിയം, മ്യൂട്ട്, ചാനലുകൾ\n• സെൻസിറ്റിവിറ്റി ക്രമീകരിക്കാവുന്ന ടച്ച്പാഡ്: നീങ്ങാൻ സ്വൈപ്പ് ചെയ്യുക, OK-ക്ക് ടാപ്പ് ചെയ്യുക\n• കീബോർഡ്: YouTube-ലും മറ്റ് ആപ്പുകളിലും ഫോണിൽ നിന്ന് തിരയൽ ടൈപ്പ് ചെയ്യുക\n• YouTube, Netflix, Prime Video എന്നിവയും മറ്റും ഒറ്റ ടാപ്പിൽ തുറക്കുക\n• മീഡിയ ബട്ടണുകൾ, നമ്പർ പാഡ്, ഹാപ്റ്റിക് ഫീഡ്ബാക്ക്\n• ഒന്നിലധികം ടിവികൾ, സുഗമമായ ആനിമേഷനുകളോടെ ഡാർക്ക് നിയോൺ ഡിസൈൻ\n• സൗജന്യം: പരസ്യങ്ങളോ സബ്സ്ക്രിപ്ഷനുകളോ ഇല്ല\n\nനിങ്ങളുടെ ലോക്കൽ Wi-Fi വഴി പ്രവർത്തിക്കുന്നു. iPhone-ഉം ടിവിയും ഒരേ നെറ്റ്‌വർക്കിൽ ആയിരിക്കണം.\nഈ ആപ്പിന് Xiaomi-യുമായോ Google-മായോ ബന്ധമില്ല.",
-   "whatsNew": "• ആപ്പ് ഇപ്പോൾ 45 ഭാഷകളിൽ ലഭ്യമാണ്\n• ഹോം സ്ക്രീനിൽ പുതിയ പേര്: Mi Remote\n• സ്ഥിരതയിലെ മെച്ചപ്പെടുത്തലുകളും ബഗ് പരിഹാരങ്ങളും"
+   "keywords": "ടിവി,ടെലിവിഷൻ,ടച്ച്പാഡ്,കീബോർഡ്,വൈഫൈ,സൗജന്യം,സെറ്റ് ടോപ്പ് ബോക്സ്,ചാനൽ,സ്മാർട്ട് ടിവി",
+   "promotionalText": "എല്ലാ Android TV-ക്കും Google TV-ക്കും സൗജന്യ റിമോട്ട്: ബട്ടണുകൾ, ടച്ച്പാഡ്, കീബോർഡ്, Wi-Fi വഴി ഒറ്റ ടാപ്പിൽ ആപ്പുകൾ. പരസ്യമില്ല.",
+   "description": "എല്ലാ Android TV-ക്കും Google TV-ക്കും ഒരൊറ്റ റിമോട്ട്. ബ്രാൻഡ് ഏതായാലും Wi-Fi വഴി iPhone-ൽ നിന്ന് TV അല്ലെങ്കിൽ സ്ട്രീമിംഗ് ബോക്സ് നിയന്ത്രിക്കൂ.\n\nഇവയുമായി പ്രവർത്തിക്കുന്നു\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box കൂടാതെ Android TV അല്ലെങ്കിൽ Google TV ഉള്ള മറ്റ് TV-കളും ബോക്സുകളും.\n\nസവിശേഷതകൾ\n• നിങ്ങളുടെ Wi-Fi-ലെ TV സ്വയം കണ്ടെത്തുന്നു\n• TV സ്ക്രീനിലെ കോഡ് ഉപയോഗിച്ച് സുരക്ഷിതമായി ജോടിയാക്കൽ\n• ആരോ, OK, ബാക്ക്, ഹോം, പവർ, വോളിയം, ചാനലുകൾ\n• ടച്ച്പാഡ്: സ്വൈപ്പ് ചെയ്ത് നീക്കൂ, ടാപ്പ് ചെയ്ത് തിരഞ്ഞെടുക്കൂ\n• TV ആപ്പുകളിൽ വേഗത്തിൽ തിരയാൻ കീബോർഡ്\n• ജനപ്രിയ ആപ്പുകൾ ഒറ്റ ടാപ്പിൽ തുറക്കൂ\n• ഒന്നിലധികം TV-കൾക്കിടയിൽ മാറൂ\n• സൗജന്യം, പരസ്യമില്ല, അക്കൗണ്ട് വേണ്ട\n\nഎങ്ങനെ കണക്റ്റ് ചെയ്യാം\n1. iPhone-ഉം TV-യും ഒരേ Wi-Fi-ലേക്ക് കണക്റ്റ് ചെയ്യൂ.\n2. ലിസ്റ്റിൽ നിന്ന് നിങ്ങളുടെ TV തിരഞ്ഞെടുക്കൂ.\n3. TV സ്ക്രീനിൽ കാണുന്ന കോഡ് നൽകൂ.\n\nപിന്തുണയില്ല\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: ഈ TV-കൾ മറ്റ് സിസ്റ്റങ്ങൾ ഉപയോഗിക്കുന്നതിനാൽ ഈ ആപ്പുമായി പ്രവർത്തിക്കില്ല.\n\nഈ ആപ്പിന് Google, Sony, TCL, Philips, Hisense അല്ലെങ്കിൽ Xiaomi എന്നിവയുമായി ബന്ധമില്ല."
   },
   {
    "language": "Marathi",
@@ -469,10 +460,9 @@
     "mr"
    ],
    "subtitle": "Android व Google TV रिमोट",
-   "keywords": "टीव्ही,टेलिव्हिजन,अँड्रॉइड,गूगल,टचपॅड,कीबोर्ड,वायफाय,मोफत,सेट टॉप बॉक्स,mibox,चॅनेल",
-   "promotionalText": "iPhone वरून तुमचा Android TV नियंत्रित करा: निऑन D-pad, टचपॅड, कीबोर्ड आणि एका टॅपमध्ये अ‍ॅप्स. टीव्हीवरील कोडने एकदाच जोडा. जाहिराती किंवा सबस्क्रिप्शन नाही.",
-   "description": "तुमच्या iPhone ला Xiaomi आणि इतर Android TV / Google TV डिव्हाइससाठी सुंदर रिमोटमध्ये बदला.\n\n• तुमच्या Wi-Fi वर टीव्ही आपोआप शोधते\n• टीव्हीवर दिसणाऱ्या कोडने एकदाच जोडणी\n• D-pad, OK, Back, Home, Menu, Power, आवाज, म्यूट, चॅनेल\n• संवेदनशीलता बदलता येणारे टचपॅड: फिरण्यासाठी स्वाइप करा, OK साठी टॅप करा\n• कीबोर्ड: YouTube आणि इतर अ‍ॅप्समध्ये फोनवरून शोध टाइप करा\n• YouTube, Netflix, Prime Video आणि बरेच काही एका टॅपमध्ये उघडा\n• मीडिया बटणे, नंबर पॅड, हॅप्टिक फीडबॅक\n• अनेक टीव्ही, सहज अ‍ॅनिमेशनसह डार्क निऑन डिझाइन\n• मोफत: जाहिराती किंवा सबस्क्रिप्शन नाही\n\nतुमच्या स्थानिक Wi-Fi द्वारे काम करते. iPhone आणि टीव्ही एकाच नेटवर्कवर असणे आवश्यक आहे.\nहे अ‍ॅप Xiaomi किंवा Google शी संलग्न नाही.",
-   "whatsNew": "• ॲप आता 45 भाषांमध्ये उपलब्ध आहे\n• होम स्क्रीनवर नवीन नाव: Mi Remote\n• स्थिरतेत सुधारणा आणि बग दुरुस्ती"
+   "keywords": "टीव्ही,टेलिव्हिजन,टचपॅड,कीबोर्ड,वायफाय,मोफत,सेट टॉप बॉक्स,चॅनेल,स्मार्ट टीव्ही,नियंत्रण",
+   "promotionalText": "प्रत्येक Android TV आणि Google TV साठी मोफत रिमोट: बटणे, टचपॅड, कीबोर्ड आणि Wi-Fi वर एका टॅपमध्ये ॲप्स. जाहिराती नाहीत, नोंदणी नाही.",
+   "description": "प्रत्येक Android TV आणि Google TV साठी एक रिमोट. ब्रँड कोणताही असो, Wi-Fi वरून iPhone ने TV किंवा स्ट्रीमिंग बॉक्स चालवा.\n\nयांच्यासोबत चालते\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box आणि Android TV किंवा Google TV असलेले इतर TV व बॉक्स.\n\nवैशिष्ट्ये\n• तुमच्या Wi-Fi मधील TV आपोआप शोधते\n• TV स्क्रीनवरील कोडने सुरक्षित जोडणी\n• बाण, OK, मागे, होम, पॉवर, आवाज आणि चॅनेल\n• टचपॅड: स्वाइप करून हलवा, टॅप करून निवडा\n• TV ॲप्समध्ये जलद शोधासाठी कीबोर्ड\n• लोकप्रिय ॲप्स एका टॅपमध्ये उघडा\n• अनेक TV मध्ये बदल करा\n• मोफत, जाहिराती नाहीत, खाते नको\n\nकसे कनेक्ट करावे\n1. iPhone आणि TV एकाच Wi-Fi ला जोडा.\n2. यादीतून तुमचा TV निवडा.\n3. TV स्क्रीनवर दिसणारा कोड टाका.\n\nसमर्थित नाही\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: हे TV दुसऱ्या सिस्टमवर चालतात आणि या ॲपसोबत काम करत नाहीत.\n\nहे ॲप Google, Sony, TCL, Philips, Hisense किंवा Xiaomi शी संलग्न नाही."
   },
   {
    "language": "Odia",
@@ -481,10 +471,9 @@
     "or"
    ],
    "subtitle": "Android ଓ Google TV ରିମୋଟ",
-   "keywords": "ଟିଭି,ଟେଲିଭିଜନ,ଆଣ୍ଡ୍ରଏଡ,ଗୁଗଲ,ଟଚପ୍ୟାଡ,କୀବୋର୍ଡ,ୱାଇଫାଇ,ମାଗଣା,ସେଟ ଟପ ବକ୍ସ,mibox,ଚ୍ୟାନେଲ",
-   "promotionalText": "iPhone ରୁ ଆପଣଙ୍କ Android TV ନିୟନ୍ତ୍ରଣ କରନ୍ତୁ: ନିଅନ D-pad, ଟଚପ୍ୟାଡ, କୀବୋର୍ଡ ଓ ଗୋଟିଏ ଟାପରେ ଆପ। ଟିଭିର କୋଡ ଦ୍ୱାରା ଥରେ ଯୋଡନ୍ତୁ। ବିଜ୍ଞାପନ ବା ସବସ୍କ୍ରିପସନ ନାହିଁ।",
-   "description": "ଆପଣଙ୍କ iPhone କୁ Xiaomi ଓ ଅନ୍ୟ Android TV / Google TV ଡିଭାଇସ ପାଇଁ ଏକ ସୁନ୍ଦର ରିମୋଟରେ ପରିଣତ କରନ୍ତୁ।\n\n• ଆପଣଙ୍କ Wi-Fi ରେ ଟିଭିକୁ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଖୋଜେ\n• ଟିଭିରେ ଦେଖାଯାଉଥିବା କୋଡ ଦ୍ୱାରା ଥରେ ମାତ୍ର ଯୋଡିବା\n• D-pad, OK, Back, Home, Menu, Power, ଭଲ୍ୟୁମ, ମ୍ୟୁଟ, ଚ୍ୟାନେଲ\n• ସମ୍ବେଦନଶୀଳତା ବଦଳାଯାଇପାରୁଥିବା ଟଚପ୍ୟାଡ: ସ୍ୱାଇପ କରି ଘୁଞ୍ଚନ୍ତୁ, OK ପାଇଁ ଟାପ କରନ୍ତୁ\n• କୀବୋର୍ଡ: YouTube ଓ ଅନ୍ୟ ଆପରେ ଫୋନରୁ ସନ୍ଧାନ ଟାଇପ କରନ୍ତୁ\n• YouTube, Netflix, Prime Video ଓ ଅଧିକ ଗୋଟିଏ ଟାପରେ ଖୋଲନ୍ତୁ\n• ମିଡିଆ ବଟନ, ନମ୍ବର ପ୍ୟାଡ, ହାପ୍ଟିକ ଫିଡବ୍ୟାକ\n• ଏକାଧିକ ଟିଭି, ମସୃଣ ଆନିମେସନ ସହ ଡାର୍କ ନିଅନ ଡିଜାଇନ\n• ମାଗଣା: କୌଣସି ବିଜ୍ଞାପନ ବା ସବସ୍କ୍ରିପସନ ନାହିଁ\n\nଆପଣଙ୍କ ସ୍ଥାନୀୟ Wi-Fi ମାଧ୍ୟମରେ କାମ କରେ। iPhone ଓ ଟିଭି ଏକା ନେଟୱର୍କରେ ରହିବା ଆବଶ୍ୟକ।\nଏହି ଆପ Xiaomi କିମ୍ବା Google ସହ ସମ୍ପୃକ୍ତ ନୁହେଁ।",
-   "whatsNew": "• ଆପ୍ ଏବେ 45ଟି ଭାଷାରେ ଉପଲବ୍ଧ\n• ହୋମ୍ ସ୍କ୍ରିନ୍‌ରେ ନୂଆ ନାମ: Mi Remote\n• ସ୍ଥିରତାରେ ଉନ୍ନତି ଓ ତ୍ରୁଟି ସଂଶୋଧନ"
+   "keywords": "ଟିଭି,ଟେଲିଭିଜନ,ଟଚପ୍ୟାଡ,କୀବୋର୍ଡ,ୱାଇଫାଇ,ମାଗଣା,ସେଟ ଟପ ବକ୍ସ,ଚ୍ୟାନେଲ,ସ୍ମାର୍ଟ ଟିଭି",
+   "promotionalText": "ପ୍ରତ୍ୟେକ Android TV ଓ Google TV ପାଇଁ ମାଗଣା ରିମୋଟ୍: ବଟନ୍, ଟଚପ୍ୟାଡ୍, କୀବୋର୍ଡ ଓ Wi-Fi ରେ ଗୋଟିଏ ଟାପ୍‌ରେ ଆପ୍। ବିଜ୍ଞାପନ ନାହିଁ।",
+   "description": "ପ୍ରତ୍ୟେକ Android TV ଓ Google TV ପାଇଁ ଗୋଟିଏ ରିମୋଟ୍। ବ୍ରାଣ୍ଡ ଯାହା ହେଉ, Wi-Fi ମାଧ୍ୟମରେ iPhone ରୁ TV କିମ୍ବା ଷ୍ଟ୍ରିମିଂ ବକ୍ସ ଚଳାନ୍ତୁ।\n\nଏହି ସହ କାମ କରେ\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box ଏବଂ Android TV କିମ୍ବା Google TV ଥିବା ଅନ୍ୟ TV ଓ ବକ୍ସ।\n\nବୈଶିଷ୍ଟ୍ୟ\n• ଆପଣଙ୍କ Wi-Fi ରେ TV ନିଜେ ଖୋଜେ\n• TV ସ୍କ୍ରିନର କୋଡ୍ ଦ୍ୱାରା ସୁରକ୍ଷିତ ଯୋଡ଼ିବା\n• ତୀର, OK, ପଛକୁ, ହୋମ୍, ପାୱାର, ଭଲ୍ୟୁମ୍ ଓ ଚ୍ୟାନେଲ୍\n• ଟଚପ୍ୟାଡ୍: ସ୍ୱାଇପ୍ କରି ଘୁଞ୍ଚାନ୍ତୁ, ଟାପ୍ କରି ବାଛନ୍ତୁ\n• TV ଆପ୍‌ରେ ଶୀଘ୍ର ସନ୍ଧାନ ପାଇଁ କୀବୋର୍ଡ\n• ଲୋକପ୍ରିୟ ଆପ୍ ଗୋଟିଏ ଟାପ୍‌ରେ ଖୋଲନ୍ତୁ\n• ଅନେକ TV ମଧ୍ୟରେ ବଦଳାନ୍ତୁ\n• ମାଗଣା, ବିଜ୍ଞାପନ ନାହିଁ, ଆକାଉଣ୍ଟ ଦରକାର ନାହିଁ\n\nକିପରି ସଂଯୋଗ କରିବେ\n1. iPhone ଓ TV କୁ ଗୋଟିଏ Wi-Fi ରେ ଯୋଡନ୍ତୁ।\n2. ତାଲିକାରୁ ଆପଣଙ୍କ TV ବାଛନ୍ତୁ।\n3. TV ସ୍କ୍ରିନରେ ଦେଖାଯାଉଥିବା କୋଡ୍ ଲେଖନ୍ତୁ।\n\nସମର୍ଥିତ ନୁହେଁ\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: ଏହି TV ଅନ୍ୟ ସିଷ୍ଟମରେ ଚାଲେ ଏବଂ ଏହି ଆପ୍ ସହ କାମ କରେ ନାହିଁ।\n\nଏହି ଆପ୍ Google, Sony, TCL, Philips, Hisense କିମ୍ବା Xiaomi ସହ ସମ୍ପର୍କିତ ନୁହେଁ।"
   },
   {
    "language": "Punjabi",
@@ -493,10 +482,9 @@
     "pa"
    ],
    "subtitle": "Android ਤੇ Google TV ਰਿਮੋਟ",
-   "keywords": "ਟੀਵੀ,ਟੈਲੀਵਿਜ਼ਨ,ਐਂਡਰਾਇਡ,ਗੂਗਲ,ਟੱਚਪੈਡ,ਕੀਬੋਰਡ,ਵਾਈਫਾਈ,ਮੁਫ਼ਤ,ਸੈੱਟ ਟਾਪ ਬਾਕਸ,mibox,ਚੈਨਲ",
-   "promotionalText": "iPhone ਤੋਂ ਆਪਣਾ Android TV ਕੰਟਰੋਲ ਕਰੋ: ਨਿਓਨ D-pad, ਟੱਚਪੈਡ, ਕੀਬੋਰਡ ਅਤੇ ਇੱਕ ਟੈਪ ਵਿੱਚ ਐਪਸ। ਟੀਵੀ ਦੇ ਕੋਡ ਨਾਲ ਇੱਕ ਵਾਰ ਜੋੜੋ। ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਜਾਂ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਨਹੀਂ।",
-   "description": "ਆਪਣੇ iPhone ਨੂੰ Xiaomi ਅਤੇ ਹੋਰ Android TV / Google TV ਡਿਵਾਈਸਾਂ ਲਈ ਇੱਕ ਸੋਹਣੇ ਰਿਮੋਟ ਵਿੱਚ ਬਦਲੋ।\n\n• ਤੁਹਾਡੇ Wi-Fi 'ਤੇ ਟੀਵੀ ਆਪਣੇ-ਆਪ ਲੱਭਦਾ ਹੈ\n• ਟੀਵੀ 'ਤੇ ਦਿਖਾਏ ਕੋਡ ਨਾਲ ਸਿਰਫ਼ ਇੱਕ ਵਾਰ ਜੋੜਨਾ\n• D-pad, OK, Back, Home, Menu, Power, ਆਵਾਜ਼, ਮਿਊਟ, ਚੈਨਲ\n• ਸੰਵੇਦਨਸ਼ੀਲਤਾ ਬਦਲਣਯੋਗ ਟੱਚਪੈਡ: ਘੁੰਮਣ ਲਈ ਸਵਾਈਪ ਕਰੋ, OK ਲਈ ਟੈਪ ਕਰੋ\n• ਕੀਬੋਰਡ: YouTube ਅਤੇ ਹੋਰ ਐਪਸ ਵਿੱਚ ਫ਼ੋਨ ਤੋਂ ਖੋਜ ਟਾਈਪ ਕਰੋ\n• YouTube, Netflix, Prime Video ਅਤੇ ਹੋਰ ਇੱਕ ਟੈਪ ਵਿੱਚ ਖੋਲ੍ਹੋ\n• ਮੀਡੀਆ ਬਟਨ, ਨੰਬਰ ਪੈਡ, ਹੈਪਟਿਕ ਫੀਡਬੈਕ\n• ਕਈ ਟੀਵੀ, ਸਮੂਥ ਐਨੀਮੇਸ਼ਨ ਨਾਲ ਡਾਰਕ ਨਿਓਨ ਡਿਜ਼ਾਈਨ\n• ਮੁਫ਼ਤ: ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਜਾਂ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਨਹੀਂ\n\nਤੁਹਾਡੇ ਲੋਕਲ Wi-Fi ਰਾਹੀਂ ਕੰਮ ਕਰਦਾ ਹੈ। iPhone ਅਤੇ ਟੀਵੀ ਇੱਕੋ ਨੈੱਟਵਰਕ 'ਤੇ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ।\nਇਹ ਐਪ Xiaomi ਜਾਂ Google ਨਾਲ ਸੰਬੰਧਿਤ ਨਹੀਂ ਹੈ।",
-   "whatsNew": "• ਐਪ ਹੁਣ 45 ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਉਪਲਬਧ ਹੈ\n• ਹੋਮ ਸਕ੍ਰੀਨ 'ਤੇ ਨਵਾਂ ਨਾਮ: Mi Remote\n• ਸਥਿਰਤਾ ਵਿੱਚ ਸੁਧਾਰ ਅਤੇ ਬੱਗ ਠੀਕ ਕੀਤੇ"
+   "keywords": "ਟੀਵੀ,ਟੈਲੀਵਿਜ਼ਨ,ਟੱਚਪੈਡ,ਕੀਬੋਰਡ,ਵਾਈਫਾਈ,ਮੁਫ਼ਤ,ਸੈੱਟ ਟਾਪ ਬਾਕਸ,ਚੈਨਲ,ਸਮਾਰਟ ਟੀਵੀ,ਕੰਟਰੋਲ",
+   "promotionalText": "ਹਰ Android TV ਅਤੇ Google TV ਲਈ ਮੁਫ਼ਤ ਰਿਮੋਟ: ਬਟਨ, ਟੱਚਪੈਡ, ਕੀਬੋਰਡ ਅਤੇ Wi-Fi 'ਤੇ ਇੱਕ ਟੈਪ ਵਿੱਚ ਐਪਾਂ। ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ।",
+   "description": "ਹਰ Android TV ਅਤੇ Google TV ਲਈ ਇੱਕ ਰਿਮੋਟ। ਬ੍ਰਾਂਡ ਕੋਈ ਵੀ ਹੋਵੇ, Wi-Fi ਰਾਹੀਂ iPhone ਤੋਂ TV ਜਾਂ ਸਟ੍ਰੀਮਿੰਗ ਬਾਕਸ ਚਲਾਓ।\n\nਇਹਨਾਂ ਨਾਲ ਕੰਮ ਕਰਦਾ ਹੈ\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box ਅਤੇ Android TV ਜਾਂ Google TV ਵਾਲੇ ਹੋਰ TV ਤੇ ਬਾਕਸ।\n\nਵਿਸ਼ੇਸ਼ਤਾਵਾਂ\n• ਤੁਹਾਡੇ Wi-Fi ਵਿੱਚ TV ਆਪਣੇ ਆਪ ਲੱਭਦਾ ਹੈ\n• TV ਸਕ੍ਰੀਨ ਦੇ ਕੋਡ ਨਾਲ ਸੁਰੱਖਿਅਤ ਜੋੜ\n• ਤੀਰ, OK, ਪਿੱਛੇ, ਹੋਮ, ਪਾਵਰ, ਆਵਾਜ਼ ਅਤੇ ਚੈਨਲ\n• ਟੱਚਪੈਡ: ਸਵਾਈਪ ਕਰਕੇ ਹਿਲਾਓ, ਟੈਪ ਕਰਕੇ ਚੁਣੋ\n• TV ਐਪਾਂ ਵਿੱਚ ਤੇਜ਼ ਖੋਜ ਲਈ ਕੀਬੋਰਡ\n• ਮਸ਼ਹੂਰ ਐਪਾਂ ਇੱਕ ਟੈਪ ਵਿੱਚ ਖੋਲ੍ਹੋ\n• ਕਈ TV ਵਿਚਕਾਰ ਬਦਲੋ\n• ਮੁਫ਼ਤ, ਬਿਨਾਂ ਇਸ਼ਤਿਹਾਰ, ਬਿਨਾਂ ਖਾਤਾ\n\nਕਿਵੇਂ ਕਨੈਕਟ ਕਰੀਏ\n1. iPhone ਅਤੇ TV ਨੂੰ ਇੱਕੋ Wi-Fi ਨਾਲ ਜੋੜੋ।\n2. ਸੂਚੀ ਵਿੱਚੋਂ ਆਪਣਾ TV ਚੁਣੋ।\n3. TV ਸਕ੍ਰੀਨ 'ਤੇ ਦਿਖਿਆ ਕੋਡ ਦਰਜ ਕਰੋ।\n\nਸਮਰਥਿਤ ਨਹੀਂ\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: ਇਹ TV ਹੋਰ ਸਿਸਟਮ 'ਤੇ ਚੱਲਦੇ ਹਨ ਅਤੇ ਇਸ ਐਪ ਨਾਲ ਕੰਮ ਨਹੀਂ ਕਰਦੇ।\n\nਇਹ ਐਪ Google, Sony, TCL, Philips, Hisense ਜਾਂ Xiaomi ਨਾਲ ਸੰਬੰਧਿਤ ਨਹੀਂ ਹੈ।"
   },
   {
    "language": "Tamil",
@@ -505,10 +493,9 @@
     "ta"
    ],
    "subtitle": "Android, Google TV ரிமோட்",
-   "keywords": "டிவி,தொலைக்காட்சி,ஆண்ட்ராய்டு,கூகுள்,டச்பேட்,கீபோர்டு,வைஃபை,இலவசம்,செட் டாப் பாக்ஸ்,mibox",
-   "promotionalText": "iPhone-இலிருந்து Android TV-ஐ கட்டுப்படுத்துங்கள்: நியான் D-pad, டச்பேட், கீபோர்டு, ஒரே தட்டலில் ஆப்ஸ். டிவி குறியீட்டால் ஒருமுறை இணைக்கவும். விளம்பரம், சந்தா இல்லை.",
-   "description": "உங்கள் iPhone-ஐ Xiaomi மற்றும் பிற Android TV / Google TV சாதனங்களுக்கான அழகான ரிமோட்டாக மாற்றுங்கள்.\n\n• உங்கள் Wi-Fi-இல் டிவியை தானாகக் கண்டறியும்\n• டிவியில் காட்டப்படும் குறியீட்டுடன் ஒருமுறை மட்டும் இணைப்பு\n• D-pad, OK, Back, Home, Menu, Power, ஒலியளவு, மியூட், சேனல்கள்\n• உணர்திறனை மாற்றக்கூடிய டச்பேட்: நகர ஸ்வைப் செய்யுங்கள், OK-க்கு தட்டுங்கள்\n• கீபோர்டு: YouTube மற்றும் பிற ஆப்ஸில் போனிலிருந்து தேடலை தட்டச்சு செய்யுங்கள்\n• YouTube, Netflix, Prime Video மற்றும் பலவற்றை ஒரே தட்டலில் திறக்கவும்\n• மீடியா பொத்தான்கள், எண் பேட், ஹாப்டிக் பின்னூட்டம்\n• பல டிவிகள், மென்மையான அனிமேஷன்களுடன் டார்க் நியான் வடிவமைப்பு\n• இலவசம்: விளம்பரங்களோ சந்தாக்களோ இல்லை\n\nஉங்கள் உள்ளூர் Wi-Fi மூலம் செயல்படுகிறது. iPhone மற்றும் டிவி ஒரே நெட்வொர்க்கில் இருக்க வேண்டும்.\nஇந்த ஆப் Xiaomi அல்லது Google உடன் தொடர்புடையது அல்ல.",
-   "whatsNew": "• ஆப்ஸ் இப்போது 45 மொழிகளில் கிடைக்கிறது\n• முகப்புத் திரையில் புதிய பெயர்: Mi Remote\n• நிலைத்தன்மை மேம்பாடுகள் மற்றும் பிழைத் திருத்தங்கள்"
+   "keywords": "டிவி,தொலைக்காட்சி,டச்பேட்,கீபோர்டு,வைஃபை,இலவசம்,செட் டாப் பாக்ஸ்,சேனல்,ஸ்மார்ட் டிவி",
+   "promotionalText": "எல்லா Android TV, Google TV-க்கும் இலவச ரிமோட்: பட்டன்கள், டச்பேட், கீபோர்டு மற்றும் Wi-Fi மூலம் ஒரே தட்டலில் ஆப்கள். விளம்பரமில்லை.",
+   "description": "எல்லா Android TV மற்றும் Google TV-க்கும் ஒரே ரிமோட். பிராண்ட் எதுவாக இருந்தாலும், Wi-Fi மூலம் iPhone-இல் இருந்து TV அல்லது ஸ்ட்ரீமிங் பாக்ஸை இயக்குங்கள்.\n\nஇவற்றுடன் வேலை செய்யும்\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box மற்றும் Android TV அல்லது Google TV கொண்ட பிற TV-கள், பாக்ஸ்கள்.\n\nஅம்சங்கள்\n• உங்கள் Wi-Fi-இல் உள்ள TV-ஐ தானாகக் கண்டறியும்\n• TV திரையின் குறியீட்டால் பாதுகாப்பான இணைப்பு\n• அம்புகள், OK, பின், முகப்பு, பவர், ஒலி, சேனல்கள்\n• டச்பேட்: ஸ்வைப் செய்து நகர்த்தவும், தட்டித் தேர்ந்தெடுக்கவும்\n• TV ஆப்களில் விரைவாகத் தேட கீபோர்டு\n• பிரபல ஆப்களை ஒரே தட்டலில் திறக்கவும்\n• பல TV-களுக்கு இடையே மாறவும்\n• இலவசம், விளம்பரமில்லை, கணக்கு தேவையில்லை\n\nஇணைப்பது எப்படி\n1. iPhone மற்றும் TV-ஐ ஒரே Wi-Fi-இல் இணைக்கவும்.\n2. பட்டியலில் உங்கள் TV-ஐத் தேர்ந்தெடுக்கவும்.\n3. TV திரையில் தெரியும் குறியீட்டை உள்ளிடவும்.\n\nஆதரிக்கப்படாதவை\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: இந்த TV-கள் வேறு அமைப்புகளில் இயங்குவதால் இந்த ஆப்புடன் வேலை செய்யாது.\n\nஇந்த ஆப் Google, Sony, TCL, Philips, Hisense அல்லது Xiaomi உடன் தொடர்புடையது அல்ல."
   },
   {
    "language": "Telugu",
@@ -517,10 +504,9 @@
     "te"
    ],
    "subtitle": "Android, Google TV రిమోట్",
-   "keywords": "టీవీ,టెలివిజన్,ఆండ్రాయిడ్,గూగుల్,టచ్‌ప్యాడ్,కీబోర్డ్,వైఫై,ఉచితం,సెట్ టాప్ బాక్స్,mibox",
-   "promotionalText": "iPhone నుండి Android TV ని నియంత్రించండి: నియాన్ D-pad, టచ్‌ప్యాడ్, కీబోర్డ్, ఒక్క ట్యాప్‌లో యాప్‌లు. టీవీ కోడ్‌తో ఒక్కసారి జత చేయండి. ప్రకటనలు, సబ్‌స్క్రిప్షన్‌లు లేవు.",
-   "description": "మీ iPhone ని Xiaomi మరియు ఇతర Android TV / Google TV పరికరాల కోసం అందమైన రిమోట్‌గా మార్చండి.\n\n• మీ Wi-Fi లో టీవీని ఆటోమేటిక్‌గా కనుగొంటుంది\n• టీవీలో కనిపించే కోడ్‌తో ఒక్కసారి మాత్రమే జత చేయడం\n• D-pad, OK, Back, Home, Menu, Power, వాల్యూమ్, మ్యూట్, ఛానెల్‌లు\n• సెన్సిటివిటీ మార్చగల టచ్‌ప్యాడ్: నావిగేట్ చేయడానికి స్వైప్ చేయండి, OK కోసం ట్యాప్ చేయండి\n• కీబోర్డ్: YouTube మరియు ఇతర యాప్‌లలో ఫోన్ నుండి సెర్చ్ టైప్ చేయండి\n• YouTube, Netflix, Prime Video మరియు మరిన్ని ఒక్క ట్యాప్‌లో తెరవండి\n• మీడియా బటన్‌లు, నంబర్ ప్యాడ్, హాప్టిక్ ఫీడ్‌బ్యాక్\n• అనేక టీవీలు, సున్నితమైన యానిమేషన్‌లతో డార్క్ నియాన్ డిజైన్\n• ఉచితం: ప్రకటనలు లేదా సబ్‌స్క్రిప్షన్‌లు లేవు\n\nమీ లోకల్ Wi-Fi ద్వారా పనిచేస్తుంది. iPhone మరియు టీవీ ఒకే నెట్‌వర్క్‌లో ఉండాలి.\nఈ యాప్‌కు Xiaomi లేదా Google తో సంబంధం లేదు.",
-   "whatsNew": "• యాప్ ఇప్పుడు 45 భాషల్లో అందుబాటులో ఉంది\n• హోమ్ స్క్రీన్‌లో కొత్త పేరు: Mi Remote\n• స్థిరత్వ మెరుగుదలలు మరియు బగ్ పరిష్కారాలు"
+   "keywords": "టీవీ,టెలివిజన్,టచ్‌ప్యాడ్,కీబోర్డ్,వైఫై,ఉచితం,సెట్ టాప్ బాక్స్,ఛానెల్,స్మార్ట్ టీవీ,కంట్రోల్",
+   "promotionalText": "ప్రతి Android TV, Google TV కి ఉచిత రిమోట్: బటన్‌లు, టచ్‌ప్యాడ్, కీబోర్డ్, Wi-Fi ద్వారా ఒక్క ట్యాప్‌లో యాప్‌లు. యాడ్‌లు లేవు.",
+   "description": "ప్రతి Android TV, Google TV కి ఒకే రిమోట్. బ్రాండ్ ఏదైనా సరే, Wi-Fi ద్వారా iPhone నుండి TV లేదా స్ట్రీమింగ్ బాక్స్‌ను నియంత్రించండి.\n\nవీటితో పనిచేస్తుంది\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box మరియు Android TV లేదా Google TV ఉన్న ఇతర TVలు, బాక్స్‌లు.\n\nఫీచర్లు\n• మీ Wi-Fi లోని TVలను ఆటోమేటిక్‌గా కనుగొంటుంది\n• TV స్క్రీన్ కోడ్‌తో సురక్షిత జత\n• బాణాలు, OK, వెనుకకు, హోమ్, పవర్, వాల్యూమ్, ఛానెల్‌లు\n• టచ్‌ప్యాడ్: స్వైప్ చేసి కదిలించండి, ట్యాప్ చేసి ఎంచుకోండి\n• TV యాప్‌లలో వేగంగా వెతకడానికి కీబోర్డ్\n• ప్రముఖ యాప్‌లను ఒక్క ట్యాప్‌లో తెరవండి\n• అనేక TVల మధ్య మారండి\n• ఉచితం, యాడ్‌లు లేవు, ఖాతా అవసరం లేదు\n\nఎలా కనెక్ట్ చేయాలి\n1. iPhone, TV ని ఒకే Wi-Fi కి కనెక్ట్ చేయండి.\n2. జాబితాలో మీ TV ని ఎంచుకోండి.\n3. TV స్క్రీన్‌పై కనిపించే కోడ్‌ను నమోదు చేయండి.\n\nమద్దతు లేదు\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: ఈ TVలు వేరే సిస్టమ్‌లపై నడుస్తాయి, ఈ యాప్‌తో పనిచేయవు.\n\nఈ యాప్‌కు Google, Sony, TCL, Philips, Hisense లేదా Xiaomiతో సంబంధం లేదు."
   },
   {
    "language": "Urdu",
@@ -530,10 +516,9 @@
     "ur-IN"
    ],
    "subtitle": "Android اور Google TV ریموٹ",
-   "keywords": "ٹی وی,ٹیلی ویژن,اینڈرائیڈ,گوگل,ٹچ پیڈ,کی بورڈ,وائی فائی,مفت,سیٹ ٹاپ باکس,mibox,چینلز",
-   "promotionalText": "iPhone سے اپنا Android TV کنٹرول کریں: نیون D-pad، ٹچ پیڈ، کی بورڈ اور ایک ٹیپ میں ایپس۔ ٹی وی کے کوڈ سے ایک بار جوڑیں۔ کوئی اشتہار یا سبسکرپشن نہیں۔",
-   "description": "اپنے iPhone کو Xiaomi اور دیگر Android TV / Google TV ڈیوائسز کے لیے ایک خوبصورت ریموٹ میں بدلیں۔\n\n• آپ کے Wi-Fi پر ٹی وی خود بخود تلاش کرتا ہے\n• ٹی وی پر دکھائے گئے کوڈ سے صرف ایک بار جوڑنا\n• D-pad، OK، Back، Home، Menu، Power، والیوم، میوٹ، چینلز\n• قابلِ تبدیل حساسیت والا ٹچ پیڈ: حرکت کے لیے سوائپ کریں، OK کے لیے ٹیپ کریں\n• کی بورڈ: YouTube اور دیگر ایپس میں فون سے تلاش ٹائپ کریں\n• YouTube، Netflix، Prime Video اور مزید ایک ٹیپ میں کھولیں\n• میڈیا بٹن، نمبر پیڈ، ہیپٹک فیڈبیک\n• متعدد ٹی وی، ہموار اینیمیشن کے ساتھ ڈارک نیون ڈیزائن\n• مفت: کوئی اشتہار یا سبسکرپشن نہیں\n\nآپ کے مقامی Wi-Fi کے ذریعے کام کرتا ہے۔ iPhone اور ٹی وی کا ایک ہی نیٹ ورک پر ہونا ضروری ہے۔\nیہ ایپ Xiaomi یا Google سے وابستہ نہیں ہے۔",
-   "whatsNew": "• ایپ اب 45 زبانوں میں دستیاب ہے\n• ہوم اسکرین پر نیا نام: Mi Remote\n• استحکام میں بہتری اور خرابیوں کی درستگی"
+   "keywords": "ٹی وی,ٹیلی ویژن,ٹچ پیڈ,کی بورڈ,وائی فائی,مفت,سیٹ ٹاپ باکس,چینلز,اسمارٹ ٹی وی,کنٹرول",
+   "promotionalText": "ہر Android TV اور Google TV کے لیے مفت ریموٹ: بٹن، ٹچ پیڈ، کی بورڈ اور Wi-Fi پر ایک ٹیپ میں ایپس۔ کوئی اشتہار نہیں، سائن اپ نہیں۔",
+   "description": "ہر Android TV اور Google TV کے لیے ایک ریموٹ۔ برانڈ کوئی بھی ہو، Wi-Fi کے ذریعے iPhone سے اپنا ٹی وی یا اسٹریمنگ باکس چلائیں۔\n\nان کے ساتھ کام کرتا ہے\nSony, TCL, Philips (Android TV), Hisense (Google TV), Xiaomi, Chromecast with Google TV, Nvidia Shield, Mi Box اور Android TV یا Google TV والے دیگر ٹی وی اور باکس۔\n\nخصوصیات\n• آپ کے Wi-Fi میں ٹی وی خود تلاش کرتا ہے\n• ٹی وی اسکرین کے کوڈ سے محفوظ جوڑ\n• تیر، OK، واپس، ہوم، پاور، آواز اور چینلز\n• ٹچ پیڈ: سوائپ کر کے حرکت دیں، ٹیپ کر کے منتخب کریں\n• ٹی وی ایپس میں تیز تلاش کے لیے کی بورڈ\n• مقبول ایپس ایک ٹیپ میں کھولیں\n• کئی ٹی وی کے درمیان تبدیل کریں\n• مفت، بغیر اشتہار، بغیر اکاؤنٹ\n\nکنیکٹ کیسے کریں\n1. iPhone اور ٹی وی کو ایک ہی Wi-Fi سے جوڑیں۔\n2. فہرست میں سے اپنا ٹی وی منتخب کریں۔\n3. ٹی وی اسکرین پر دکھایا گیا کوڈ درج کریں۔\n\nمعاون نہیں\nSamsung (Tizen), LG (webOS), Hisense (VIDAA), Philips (Saphi, Titan OS), Roku, Fire TV: یہ ٹی وی دوسرے سسٹم پر چلتے ہیں اور اس ایپ کے ساتھ کام نہیں کرتے۔\n\nیہ ایپ Google, Sony, TCL, Philips, Hisense یا Xiaomi سے وابستہ نہیں ہے۔"
   }
  ]
 }

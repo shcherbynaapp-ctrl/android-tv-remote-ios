@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleDisplayName</key>
-	<string>Mi Remote</string>
+	<string>TV Remote</string>
 	<key>NSLocalNetworkUsageDescription</key>
 	<string>Приложению нужен доступ к локальной сети, чтобы найти ваш телевизор и управлять им.</string>
 	<key>NSBonjourServices</key>

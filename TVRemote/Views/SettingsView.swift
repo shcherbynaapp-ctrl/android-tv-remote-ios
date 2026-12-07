@@ -12,13 +12,13 @@ struct SettingsView: View {
     @AppStorage("keepAwake") private var keepAwake = true
     @AppStorage("startTab") private var startTab = RemoteTab.remote.rawValue
     @AppStorage("touchSensitivityLevel") private var touchLevel = 0.5
-    @AppStorage("accent") private var accent = Accent.cyan.rawValue
+    @AppStorage("accent") private var accent = Accent.violet.rawValue
     @AppStorage("reduceMotion") private var reduceMotion = false
     @AppStorage("onboardingDone") private var onboardingDone = true
 
     @State private var appeared = false
 
-    private static let site = "https://shcherbynaapp-ctrl.github.io/xiaomi-tv-remote-ios"
+    private static let site = "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios"
 
     var body: some View {
         ZStack {
@@ -171,17 +171,17 @@ struct SettingsView: View {
 
     private var about: some View {
         VStack(spacing: 6) {
-            Image(systemName: "av.remote")
+            Image(systemName: "tv.and.mediabox")
                 .font(.system(size: 26, weight: .medium))
                 .foregroundStyle(LinearGradient(colors: [Neon.cyan, Neon.magenta], startPoint: .top, endPoint: .bottom))
                 .shadow(color: Neon.cyan.opacity(0.6), radius: 8)
-            Text("Mi Remote: Smart TV Control")
+            Text("Universal TV Remote: Smart")
                 .font(.system(size: 14, weight: .semibold))
                 .foregroundStyle(Neon.ink)
             Text(String(format: L("Версия %@ (%@)"), version, build))
                 .font(.system(size: 12))
                 .foregroundStyle(Neon.muted)
-            Text(L("Приложение не связано с Xiaomi и Google."))
+            Text(L("Приложение не связано с Google, Sony, TCL, Philips, Hisense или Xiaomi."))
                 .font(.system(size: 11))
                 .foregroundStyle(Neon.muted.opacity(0.8))
                 .multilineTextAlignment(.center)

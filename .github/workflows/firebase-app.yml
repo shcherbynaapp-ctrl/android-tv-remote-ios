@@ -16,7 +16,7 @@ on:
       bundle_id:
         description: "Bundle ID of the iOS app"
         required: true
-        default: com.mi.tvremote
+        default: com.atv.universalremote
       display_name:
         description: "Name shown in Firebase (optional)"
         required: false
@@ -29,7 +29,7 @@ jobs:
     env:
       FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
       FIREBASE_PROJECT_ID: ${{ vars.FIREBASE_PROJECT_ID }}
-      BUNDLE_ID: ${{ inputs.bundle_id || 'com.mi.tvremote' }}
+      BUNDLE_ID: ${{ inputs.bundle_id || 'com.atv.universalremote' }}
       DISPLAY_NAME: ${{ inputs.display_name }}
     steps:
       - uses: actions/checkout@v4

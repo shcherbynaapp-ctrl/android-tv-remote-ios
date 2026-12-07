@@ -80,6 +80,37 @@ def find_app(token: str, project: str, bundle_id: str):
             return None
 
 
+APP_LIMIT = 30  # Firebase allows at most 30 apps (iOS + Android + Web) in one project
+
+
+def count_apps(token: str, project: str) -> int:
+    """Counts all apps in the project: the limit is shared by every platform."""
+    total = 0
+    for kind in ("iosApps", "androidApps", "webApps"):
+        page = ""
+        while True:
+            url = f"{API}/projects/{project}/{kind}?pageSize=100"
+            if page:
+                url += "&pageToken=" + urllib.parse.quote(page)
+            res = call(token, "GET", url)
+            total += len(res.get("apps", []))
+            page = res.get("nextPageToken")
+            if not page:
+                break
+    return total
+
+
+def report_count(n: int):
+    msg = f"Firebase: {n} of {APP_LIMIT} apps used in the shared project, {APP_LIMIT - n} left"
+    print(msg)
+    if n >= APP_LIMIT - 5:
+        print(f"::warning::{msg}")
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a") as f:
+            f.write(f"**{msg}**\n\n")
+
+
 def create_app(token: str, project: str, bundle_id: str, name: str) -> str:
     op = call(token, "POST", f"{API}/projects/{project}/iosApps",
               {"bundleId": bundle_id, "displayName": name})
@@ -115,9 +146,14 @@ def main():
 
     token = access_token(sa)
     app_id = find_app(token, project, args.bundle_id)
+    used = count_apps(token, project)
+    report_count(used)
     if app_id:
         print(f"Firebase: iOS app for {args.bundle_id} already exists")
     else:
+        if used >= APP_LIMIT:
+            fail(f"The shared Firebase project already has {used} apps (limit {APP_LIMIT}). "
+                 "Remove an unused app there before adding a new one.")
         app_id = create_app(token, project, args.bundle_id, args.display_name or args.bundle_id)
         print(f"Firebase: registered new iOS app for {args.bundle_id}")
 
