@@ -1,10 +1,8 @@
 import SwiftUI
-import StoreKit
 
 struct SettingsView: View {
     @EnvironmentObject var model: AppModel
     @Environment(\.dismiss) private var dismiss
-    @Environment(\.requestReview) private var requestReview
     @Environment(\.openURL) private var openURL
 
     @AppStorage("volumeButtons") private var volumeButtons = true
@@ -154,9 +152,11 @@ struct SettingsView: View {
                 DispatchQueue.main.asyncAfter(deadline: .now() + 0.35) { model.showDevices = true }
             }
             RowDivider()
-            LinkRow(icon: "star.fill", tint: Color.yellow, title: L("Оценить приложение")) {
+            LinkRow(icon: "star.fill", tint: Color.yellow, title: L("Оценить приложение"), external: true) {
+                // requestReview() is silently ignored by iOS after a rating or 3 prompts a year,
+                // so the button opens the App Store review page instead.
                 ReviewPolicy.finish()
-                requestReview()
+                openURL(ReviewPolicy.writeReviewURL)
             }
             RowDivider()
             LinkRow(icon: "questionmark.bubble.fill", tint: Color.green, title: L("Поддержка"), external: true) {

@@ -202,6 +202,9 @@ final class AppModel: ObservableObject {
 
     // MARK: Commands
 
+    /// A new visit (cold start or return from background): count key presses from zero again.
+    func startNewVisit() { sessionPresses = 0 }
+
     func press(_ key: TVKey, haptic: Bool = true) {
         if haptic { Haptics.tap(enabled: hapticsOn) }
         remote?.send(key)
