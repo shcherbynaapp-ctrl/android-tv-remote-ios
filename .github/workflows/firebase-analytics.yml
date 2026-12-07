@@ -1,0 +1,28 @@
+name: Firebase analytics streams
+
+# Lists which apps in the shared Firebase project send data to Google Analytics
+# (have a data stream). With "fix" it tries to create the missing stream.
+
+on:
+  workflow_dispatch:
+    inputs:
+      fix:
+        description: "Create missing data streams"
+        type: boolean
+        default: false
+  push:
+    branches: [claude/project-thread-mi63is]
+    paths: [.github/scripts/firebase_analytics.py, .github/workflows/firebase-analytics.yml]
+
+jobs:
+  streams:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+      FIREBASE_PROJECT_ID: ${{ vars.FIREBASE_PROJECT_ID }}
+      BUNDLE_ID: com.atv.universalremote
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet "pyjwt[crypto]" 2>/dev/null || true
+      - run: FIX=${{ (github.event_name == 'push' || inputs.fix) && '1' || '0' }} python3 .github/scripts/firebase_analytics.py
