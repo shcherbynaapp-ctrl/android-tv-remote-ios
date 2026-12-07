@@ -2,28 +2,28 @@ import SwiftUI
 
 /// Accent colour chosen in Settings. The whole UI is rebuilt when it changes.
 enum Accent: String, CaseIterable, Identifiable {
-    case cyan, mint, pink, gold
+    case violet, orange, cyan, mint
     var id: String { rawValue }
 
     static var current: Accent {
-        Accent(rawValue: UserDefaults.standard.string(forKey: "accent") ?? "") ?? .cyan
+        Accent(rawValue: UserDefaults.standard.string(forKey: "accent") ?? "") ?? .violet
     }
 
     var color: Color {
         switch self {
-        case .cyan: return Color(red: 0.18, green: 0.95, blue: 1.0)
-        case .mint: return Color(red: 0.25, green: 1.0, blue: 0.62)
-        case .pink: return Color(red: 1.0, green: 0.45, blue: 0.78)
-        case .gold: return Color(red: 1.0, green: 0.8, blue: 0.3)
+        case .violet: return Color(red: 0.545, green: 0.361, blue: 0.965) // #8B5CF6
+        case .orange: return Color(red: 1.0, green: 0.541, blue: 0.239)   // #FF8A3D
+        case .cyan: return Color(red: 0.13, green: 0.83, blue: 0.93)
+        case .mint: return Color(red: 0.2, green: 0.9, blue: 0.6)
         }
     }
 
     var title: String {
         switch self {
+        case .violet: return L("Фиолетовый")
+        case .orange: return L("Оранжевый")
         case .cyan: return L("Циан")
         case .mint: return L("Мята")
-        case .pink: return L("Розовый")
-        case .gold: return L("Золото")
         }
     }
 }
@@ -38,12 +38,14 @@ enum Motion {
 enum Neon {
     static var cyan: Color { Accent.current.color }
     /// Opaque-looking glass used instead of live blur, which is expensive with many keys.
-    static let panel = Color(red: 0.075, green: 0.085, blue: 0.14).opacity(0.78)
-    static let magenta = Color(red: 1.0, green: 0.24, blue: 0.85)
-    static let violet = Color(red: 0.54, green: 0.36, blue: 1.0)
+    static let panel = Color(red: 0.1, green: 0.075, blue: 0.16).opacity(0.78)
+    /// Warm second colour of the palette: orange #FF8A3D.
+    static let magenta = Color(red: 1.0, green: 0.541, blue: 0.239)
+    /// Deep indigo used for background glows and secondary icons.
+    static let violet = Color(red: 0.39, green: 0.27, blue: 0.9)
     static let ink = Color(red: 0.93, green: 0.95, blue: 1.0)
     static let muted = Color(red: 0.54, green: 0.58, blue: 0.68)
-    static let base = Color(red: 0.02, green: 0.024, blue: 0.043)
+    static let base = Color(red: 0.047, green: 0.027, blue: 0.075)
     static let glass = Color.white.opacity(0.055)
     static let line = Color.white.opacity(0.09)
 }
@@ -59,10 +61,10 @@ struct NeonBackground: View {
         Neon.base
             .overlay {
                 ZStack {
-                    glow(Neon.violet.opacity(0.42), size: 760)
-                        .offset(x: drift ? -120 : -60, y: drift ? -320 : -260)
-                    glow(Neon.cyan.opacity(0.24), size: 680)
-                        .offset(x: drift ? 150 : 90, y: drift ? 260 : 320)
+                    glow(Neon.cyan.opacity(0.36), size: 760)
+                        .offset(x: drift ? 120 : 60, y: drift ? -320 : -260)
+                    glow(Neon.magenta.opacity(0.22), size: 680)
+                        .offset(x: drift ? -150 : -90, y: drift ? 260 : 320)
                 }
             }
             .clipped()

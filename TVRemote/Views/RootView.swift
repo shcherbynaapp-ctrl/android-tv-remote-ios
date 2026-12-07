@@ -28,7 +28,7 @@ struct RootView: View {
     @State private var forward = true
     @AppStorage("onboardingDone") private var onboardingDone = false
     @AppStorage("settingsTipShown") private var settingsTipShown = false
-    @AppStorage("accent") private var accent = Accent.cyan.rawValue
+    @AppStorage("accent") private var accent = Accent.violet.rawValue
     @AppStorage("keepAwake") private var keepAwake = true
     @AppStorage("volumeButtons") private var volumeButtons = true
     @State private var showReview = false

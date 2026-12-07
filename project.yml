@@ -12,7 +12,7 @@ targets:
       - path: TVRemote
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.mi.tvremote
+        PRODUCT_BUNDLE_IDENTIFIER: com.atv.universalremote
         INFOPLIST_FILE: Config/Info.plist
         GENERATE_INFOPLIST_FILE: YES
         DEVELOPMENT_TEAM: K2D223J9QH

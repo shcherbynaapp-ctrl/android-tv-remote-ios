@@ -5776,277 +5776,277 @@
         }
       }
     },
-    "Золото": {
+    "Оранжевый": {
       "extractionState": "manual",
       "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gold"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Oro"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ouro"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Or"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gold"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Oro"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Золото"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Altın"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ゴールド"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Золото"
-          }
-        },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "ذهبي"
+            "value": "برتقالي"
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "সোনালি"
+            "value": "কমলা"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Or"
+            "value": "Taronja"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zlatá"
+            "value": "Oranžová"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guld"
+            "value": "Orange"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orange"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Χρυσό"
+            "value": "Πορτοκαλί"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orange"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Naranja"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kulta"
+            "value": "Oranssi"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orange"
           }
         },
         "gu": {
           "stringUnit": {
             "state": "translated",
-            "value": "સોનેરી"
+            "value": "નારંગી"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "זהב"
+            "value": "כתום"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "सुनहरा"
+            "value": "नारंगी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zlatna"
+            "value": "Narančasta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arany"
+            "value": "Narancs"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emas"
+            "value": "Oranye"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arancione"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オレンジ"
           }
         },
         "kn": {
           "stringUnit": {
             "state": "translated",
-            "value": "ಚಿನ್ನ"
+            "value": "ಕಿತ್ತಳೆ"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "골드"
+            "value": "오렌지"
           }
         },
         "ml": {
           "stringUnit": {
             "state": "translated",
-            "value": "സ്വർണം"
+            "value": "ഓറഞ്ച്"
           }
         },
         "mr": {
           "stringUnit": {
             "state": "translated",
-            "value": "सोनेरी"
+            "value": "नारिंगी"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Emas"
+            "value": "Oren"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gull"
+            "value": "Oransje"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Goud"
+            "value": "Oranje"
           }
         },
         "or": {
           "stringUnit": {
             "state": "translated",
-            "value": "ସୁନେଲି"
+            "value": "କମଳା"
           }
         },
         "pa": {
           "stringUnit": {
             "state": "translated",
-            "value": "ਸੁਨਹਿਰੀ"
+            "value": "ਸੰਤਰੀ"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Złoty"
+            "value": "Pomarańczowy"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laranja"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dourado"
+            "value": "Laranja"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Auriu"
+            "value": "Portocaliu"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оранжевый"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zlatá"
+            "value": "Oranžová"
           }
         },
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zlata"
+            "value": "Oranžna"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Guld"
+            "value": "Orange"
           }
         },
         "ta": {
           "stringUnit": {
             "state": "translated",
-            "value": "தங்கம்"
+            "value": "ஆரஞ்சு"
           }
         },
         "te": {
           "stringUnit": {
             "state": "translated",
-            "value": "బంగారం"
+            "value": "నారింజ"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ทอง"
+            "value": "ส้ม"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turuncu"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Помаранчевий"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "سنہرا"
+            "value": "نارنجی"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vàng"
+            "value": "Cam"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "金色"
+            "value": "橙色"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "金色"
+            "value": "橘色"
           }
         }
       }
@@ -19786,277 +19786,277 @@
         }
       }
     },
-    "Приложение не связано с Xiaomi и Google.": {
+    "Приложение не связано с Google, Sony, TCL, Philips, Hisense или Xiaomi.": {
       "extractionState": "manual",
       "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "This app is not affiliated with Xiaomi or Google."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Esta app no está afiliada a Xiaomi ni a Google."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Este app não é afiliado à Xiaomi nem ao Google."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cette app n'est pas affiliée à Xiaomi ni à Google."
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Diese App steht in keiner Verbindung zu Xiaomi oder Google."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Questa app non è affiliata a Xiaomi o Google."
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Застосунок не пов'язаний з Xiaomi та Google."
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bu uygulama Xiaomi veya Google ile bağlantılı değildir."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "このアプリはXiaomiおよびGoogleとは関係ありません。"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Приложение не связано с Xiaomi и Google."
-          }
-        },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "هذا التطبيق غير تابع لشركتي Xiaomi وGoogle."
+            "value": "هذا التطبيق غير تابع لـ Google, Sony, TCL, Philips, Hisense أو Xiaomi."
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "এই অ্যাপটি Xiaomi বা Google-এর সাথে যুক্ত নয়।"
+            "value": "এই অ্যাপটি Google, Sony, TCL, Philips, Hisense বা Xiaomi-এর সঙ্গে যুক্ত নয়।"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aquesta app no està afiliada a Xiaomi ni a Google."
+            "value": "Aquesta app no està afiliada a Google, Sony, TCL, Philips, Hisense ni Xiaomi."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikace není spojena se společnostmi Xiaomi ani Google."
+            "value": "Tato aplikace není spojena se společnostmi Google, Sony, TCL, Philips, Hisense ani Xiaomi."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Denne app er ikke tilknyttet Xiaomi eller Google."
+            "value": "Appen er ikke tilknyttet Google, Sony, TCL, Philips, Hisense eller Xiaomi."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese App steht in keiner Verbindung zu Google, Sony, TCL, Philips, Hisense oder Xiaomi."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Η εφαρμογή δεν συνδέεται με τις Xiaomi και Google."
+            "value": "Η εφαρμογή δεν συνδέεται με τις Google, Sony, TCL, Philips, Hisense ή Xiaomi."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This app is not affiliated with Google, Sony, TCL, Philips, Hisense or Xiaomi."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esta app no está afiliada a Google, Sony, TCL, Philips, Hisense ni Xiaomi."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tämä appi ei liity Xiaomiin tai Googleen."
+            "value": "Sovellus ei liity yhtiöihin Google, Sony, TCL, Philips, Hisense tai Xiaomi."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette app n'est pas affiliée à Google, Sony, TCL, Philips, Hisense ou Xiaomi."
           }
         },
         "gu": {
           "stringUnit": {
             "state": "translated",
-            "value": "આ ઍપ Xiaomi અથવા Google સાથે સંકળાયેલી નથી."
+            "value": "આ ઍપ Google, Sony, TCL, Philips, Hisense અથવા Xiaomi સાથે સંકળાયેલી નથી."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "אפליקציה זו אינה קשורה ל-Xiaomi או ל-Google."
+            "value": "האפליקציה אינה קשורה ל-Google, Sony, TCL, Philips, Hisense או Xiaomi."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "यह ऐप Xiaomi या Google से जुड़ा नहीं है।"
+            "value": "यह ऐप Google, Sony, TCL, Philips, Hisense या Xiaomi से संबद्ध नहीं है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ova aplikacija nije povezana s tvrtkama Xiaomi ni Google."
+            "value": "Ova aplikacija nije povezana s tvrtkama Google, Sony, TCL, Philips, Hisense ni Xiaomi."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ez az app nem áll kapcsolatban a Xiaomival és a Google-lel."
+            "value": "Az alkalmazás nem áll kapcsolatban a következőkkel: Google, Sony, TCL, Philips, Hisense, Xiaomi."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikasi ini tidak berafiliasi dengan Xiaomi atau Google."
+            "value": "Aplikasi ini tidak berafiliasi dengan Google, Sony, TCL, Philips, Hisense, atau Xiaomi."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questa app non è affiliata a Google, Sony, TCL, Philips, Hisense o Xiaomi."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このアプリはGoogle, Sony, TCL, Philips, Hisense、Xiaomiとは関係ありません。"
           }
         },
         "kn": {
           "stringUnit": {
             "state": "translated",
-            "value": "ಈ ಆ್ಯಪ್ Xiaomi ಅಥವಾ Google ಜೊತೆ ಸಂಬಂಧ ಹೊಂದಿಲ್ಲ."
+            "value": "ಈ ಆ್ಯಪ್ Google, Sony, TCL, Philips, Hisense ಅಥವಾ Xiaomi ಜೊತೆ ಸಂಬಂಧ ಹೊಂದಿಲ್ಲ."
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 앱은 Xiaomi 및 Google과 관련이 없습니다."
+            "value": "이 앱은 Google, Sony, TCL, Philips, Hisense, Xiaomi와 관련이 없습니다."
           }
         },
         "ml": {
           "stringUnit": {
             "state": "translated",
-            "value": "ഈ ആപ്പിന് Xiaomi-യുമായോ Google-മായോ ബന്ധമില്ല."
+            "value": "ഈ ആപ്പിന് Google, Sony, TCL, Philips, Hisense അല്ലെങ്കിൽ Xiaomi എന്നിവയുമായി ബന്ധമില്ല."
           }
         },
         "mr": {
           "stringUnit": {
             "state": "translated",
-            "value": "हे ॲप Xiaomi किंवा Google शी संलग्न नाही."
+            "value": "हे ॲप Google, Sony, TCL, Philips, Hisense किंवा Xiaomi शी संलग्न नाही."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "App ini tidak bergabung dengan Xiaomi atau Google."
+            "value": "Apl ini tidak bergabung dengan Google, Sony, TCL, Philips, Hisense atau Xiaomi."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Denne appen er ikke tilknyttet Xiaomi eller Google."
+            "value": "Appen er ikke tilknyttet Google, Sony, TCL, Philips, Hisense eller Xiaomi."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Deze app is niet verbonden aan Xiaomi of Google."
+            "value": "Deze app is niet gelieerd aan Google, Sony, TCL, Philips, Hisense of Xiaomi."
           }
         },
         "or": {
           "stringUnit": {
             "state": "translated",
-            "value": "ଏହି ଆପ Xiaomi କିମ୍ବା Google ସହ ସମ୍ପର୍କିତ ନୁହେଁ।"
+            "value": "ଏହି ଆପ୍ Google, Sony, TCL, Philips, Hisense କିମ୍ବା Xiaomi ସହ ସମ୍ପର୍କିତ ନୁହେଁ।"
           }
         },
         "pa": {
           "stringUnit": {
             "state": "translated",
-            "value": "ਇਹ ਐਪ Xiaomi ਜਾਂ Google ਨਾਲ ਸੰਬੰਧਿਤ ਨਹੀਂ ਹੈ।"
+            "value": "ਇਹ ਐਪ Google, Sony, TCL, Philips, Hisense ਜਾਂ Xiaomi ਨਾਲ ਸੰਬੰਧਿਤ ਨਹੀਂ ਹੈ।"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ta aplikacja nie jest powiązana z firmami Xiaomi ani Google."
+            "value": "Ta aplikacja nie jest powiązana z Google, Sony, TCL, Philips, Hisense ani Xiaomi."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este app não é afiliado a Google, Sony, TCL, Philips, Hisense ou Xiaomi."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esta app não está associada à Xiaomi nem à Google."
+            "value": "Esta app não está associada a Google, Sony, TCL, Philips, Hisense ou Xiaomi."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Această aplicație nu este afiliată cu Xiaomi sau Google."
+            "value": "Această aplicație nu este afiliată cu Google, Sony, TCL, Philips, Hisense sau Xiaomi."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Приложение не связано с Google, Sony, TCL, Philips, Hisense или Xiaomi."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aplikácia nie je spojená so spoločnosťami Xiaomi ani Google."
+            "value": "Táto aplikácia nie je prepojená so spoločnosťami Google, Sony, TCL, Philips, Hisense ani Xiaomi."
           }
         },
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ta aplikacija ni povezana s podjetjema Xiaomi in Google."
+            "value": "Aplikacija ni povezana s podjetji Google, Sony, TCL, Philips, Hisense ali Xiaomi."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Appen har ingen koppling till Xiaomi eller Google."
+            "value": "Appen är inte ansluten till Google, Sony, TCL, Philips, Hisense eller Xiaomi."
           }
         },
         "ta": {
           "stringUnit": {
             "state": "translated",
-            "value": "இந்த ஆப்ஸ் Xiaomi அல்லது Google உடன் தொடர்புடையது அல்ல."
+            "value": "இந்த ஆப் Google, Sony, TCL, Philips, Hisense அல்லது Xiaomi உடன் தொடர்புடையது அல்ல."
           }
         },
         "te": {
           "stringUnit": {
             "state": "translated",
-            "value": "ఈ యాప్‌కు Xiaomi లేదా Googleతో సంబంధం లేదు."
+            "value": "ఈ యాప్‌కు Google, Sony, TCL, Philips, Hisense లేదా Xiaomiతో సంబంధం లేదు."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "แอปนี้ไม่มีส่วนเกี่ยวข้องกับ Xiaomi หรือ Google"
+            "value": "แอปนี้ไม่มีส่วนเกี่ยวข้องกับ Google, Sony, TCL, Philips, Hisense หรือ Xiaomi"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu uygulamanın Google, Sony, TCL, Philips, Hisense veya Xiaomi ile bir bağlantısı yoktur."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Застосунок не пов'язаний з Google, Sony, TCL, Philips, Hisense чи Xiaomi."
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "یہ ایپ Xiaomi یا Google سے وابستہ نہیں ہے۔"
+            "value": "یہ ایپ Google, Sony, TCL, Philips, Hisense یا Xiaomi سے وابستہ نہیں ہے۔"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ứng dụng này không liên kết với Xiaomi hay Google."
+            "value": "Ứng dụng này không liên kết với Google, Sony, TCL, Philips, Hisense hay Xiaomi."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "本 App 与小米和 Google 无关联。"
+            "value": "本应用与 Google, Sony, TCL, Philips, Hisense 或 Xiaomi 无关。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "本 App 與小米和 Google 無關。"
+            "value": "本 App 與 Google, Sony, TCL, Philips, Hisense 或 Xiaomi 無關。"
           }
         }
       }
@@ -21436,71 +21436,6 @@
         }
       }
     },
-    "Пульт для Xiaomi TV": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Remote for Xiaomi TV"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mando para Xiaomi TV"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Controle para Xiaomi TV"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Télécommande pour Xiaomi TV"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fernbedienung für Xiaomi TV"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Telecomando per Xiaomi TV"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Пульт для Xiaomi TV"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Xiaomi TV kumandası"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Xiaomi TV用リモコン"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Пульт для Xiaomi TV"
-          }
-        }
-      }
-    },
     "Пульт для вашего ТВ": {
       "extractionState": "manual",
       "localizations": {
@@ -22051,277 +21986,277 @@
         }
       }
     },
-    "Розовый": {
+    "Фиолетовый": {
       "extractionState": "manual",
       "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pink"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rosa"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rosa"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rose"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pink"
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rosa"
-          }
-        },
-        "uk": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Рожевий"
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pembe"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ピンク"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Розовый"
-          }
-        },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "وردي"
+            "value": "بنفسجي"
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "গোলাপি"
+            "value": "বেগুনি"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rosa"
+            "value": "Violeta"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Růžová"
+            "value": "Fialová"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pink"
+            "value": "Violet"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Violett"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ροζ"
+            "value": "Μωβ"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Violet"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Violeta"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pinkki"
+            "value": "Violetti"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Violet"
           }
         },
         "gu": {
           "stringUnit": {
             "state": "translated",
-            "value": "ગુલાબી"
+            "value": "જાંબલી"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "ורוד"
+            "value": "סגול"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "गुलाबी"
+            "value": "बैंगनी"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ružičasta"
+            "value": "Ljubičasta"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rózsaszín"
+            "value": "Lila"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merah muda"
+            "value": "Ungu"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viola"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "バイオレット"
           }
         },
         "kn": {
           "stringUnit": {
             "state": "translated",
-            "value": "ಗುಲಾಬಿ"
+            "value": "ನೇರಳೆ"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "핑크"
+            "value": "바이올렛"
           }
         },
         "ml": {
           "stringUnit": {
             "state": "translated",
-            "value": "പിങ്ക്"
+            "value": "വയലറ്റ്"
           }
         },
         "mr": {
           "stringUnit": {
             "state": "translated",
-            "value": "गुलाबी"
+            "value": "जांभळा"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Merah jambu"
+            "value": "Ungu"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rosa"
+            "value": "Fiolett"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Roze"
+            "value": "Violet"
           }
         },
         "or": {
           "stringUnit": {
             "state": "translated",
-            "value": "ଗୋଲାପୀ"
+            "value": "ବାଇଗଣୀ"
           }
         },
         "pa": {
           "stringUnit": {
             "state": "translated",
-            "value": "ਗੁਲਾਬੀ"
+            "value": "ਜਾਮਨੀ"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Różowy"
+            "value": "Fioletowy"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Violeta"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rosa"
+            "value": "Violeta"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Roz"
+            "value": "Violet"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фиолетовый"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ružová"
+            "value": "Fialová"
           }
         },
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Roza"
+            "value": "Vijolična"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rosa"
+            "value": "Violett"
           }
         },
         "ta": {
           "stringUnit": {
             "state": "translated",
-            "value": "இளஞ்சிவப்பு"
+            "value": "ஊதா"
           }
         },
         "te": {
           "stringUnit": {
             "state": "translated",
-            "value": "గులాబీ"
+            "value": "ఊదా"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ชมพู"
+            "value": "ม่วง"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mor"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фіолетовий"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "گلابی"
+            "value": "بنفشی"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hồng"
+            "value": "Tím"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "粉色"
+            "value": "紫罗兰"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "粉紅色"
+            "value": "紫羅蘭"
           }
         }
       }

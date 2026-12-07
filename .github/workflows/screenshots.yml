@@ -5,7 +5,7 @@ name: Screenshots
 #
 # 1. capture (macOS): takes 5 screens of the app in the iOS Simulator (debug
 #    screenshot mode, no TV needed) in every language the app is translated to.
-# 2. compose (Linux): puts each screen into the neon phone template with the
+# 2. compose (Linux): puts each screen into the violet/orange phone template with the
 #    headline from appstore/screenshots/headlines.json. Languages without an
 #    app translation show the English app with a headline in their language.
 #    Sizes: iPhone 6.9" 1320x2868, 6.3" 1206x2622 and iPad 13" 2064x2752.
@@ -162,7 +162,7 @@ jobs:
       ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
       ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
       ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
-      BUNDLE_ID: com.mi.tvremote
+      BUNDLE_ID: com.atv.universalremote
       ONLY: ${{ inputs.only }}
       ONLY_SIZES: ${{ inputs.ipad_only && 'ipad13' || '' }}
     steps:

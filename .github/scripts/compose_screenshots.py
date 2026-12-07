@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Builds the framed App Store screenshots for every language.
 
-Puts each raw app screenshot into the green screen of the neon phone template
-(appstore/screenshots/template.png) and writes the headline above it, using
+Puts each raw app screenshot into the green screen of the violet/orange phone
+template (appstore/screenshots/template.png, drawn by brand_assets.py) and writes the headline above it, using
 appstore/screenshots/headlines.json. Fonts: Inter Display Bold for Latin,
 Cyrillic, Greek and Vietnamese; Noto Sans for CJK, Arabic, Hebrew, Thai and
 Indic scripts (Latin words inside them fall back to Inter). Long headlines get
@@ -60,7 +60,8 @@ def cmap(path, index):
 class Frame:
     """Template scaled to one output size, with the green screen area found."""
 
-    def __init__(self, template, size, keep_aspect=False, title_base=None):
+    def __init__(self, template, size, edge, keep_aspect=False, title_base=None):
+        """edge: height of the phone frame above the green screen, in template pixels."""
         W, H = size
         self.keep_aspect, self.title_base = keep_aspect, title_base
         bg = template.resize((W, round(template.height * W / template.width)), Image.LANCZOS)
@@ -81,6 +82,7 @@ class Frame:
         self.crease = Image.fromarray((band * 25).astype("uint8")).filter(ImageFilter.GaussianBlur(4)) \
             if band.sum() > 0.01 * green.sum() else None
         self.bg, self.W, self.H = bg, W, H
+        self.edge = round(edge * W / template.width)
 
     def fit(self, ui):
         """Scales the screen shot to the green area; iPad keeps proportions (cover + center crop)."""
@@ -100,7 +102,8 @@ class Frame:
         out = Image.composite(layer, self.bg, self.mask)
         if self.crease is not None:
             out = Image.composite(Image.new("RGB", out.size, (255, 255, 255)), out, self.crease)
-        top = min(y0, int(np.argmax(np.asarray(self.bg.convert("L"))[:, self.W // 2] > 60)) or y0)
+        # The background is bright, so the phone top comes from the known frame size.
+        top = y0 - self.edge
         draw_title(out, title, script, top_limit=top - round(self.H * 0.01), base=self.title_base)
         return out
 
@@ -188,7 +191,7 @@ def main():
     only = set(sys.argv[3:])
     cfg = json.load(open(os.path.join(ROOT, "appstore", "screenshots", "headlines.json")))
     template = Image.open(os.path.join(ROOT, "appstore", "screenshots", "template.png")).convert("RGB")
-    frames = {name: Frame(template, size) for name, size in SIZES.items()}
+    frames = {name: Frame(template, size, edge=30) for name, size in SIZES.items()}
     done = 0
     shots = os.path.join(ROOT, "appstore", "screenshots")
 
@@ -196,7 +199,7 @@ def main():
         return Image.open(os.path.join(shots, name)).convert("RGB")
     # output folder -> (raw screens folder in UI_DIR, frame)
     extra = {
-        "ipad13": ("ipad", Frame(tpl("template-ipad13.png"), (2064, 2752), keep_aspect=True, title_base=170)),
+        "ipad13": ("ipad", Frame(tpl("template-ipad13.png"), (2064, 2752), edge=46, keep_aspect=True, title_base=170)),
     }
     for s in cfg["sets"]:
         code = s["codes"][0]
