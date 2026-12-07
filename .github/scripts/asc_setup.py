@@ -234,9 +234,16 @@ def testflight():
             if g["attributes"].get("isInternalGroup"):
                 testers += items(f"/v1/betaGroups/{g['id']}/betaTesters?limit=200")
     new = [t for t in {t["id"]: t for t in testers}.values() if t["id"] not in have]
-    if new:
-        call("POST", f"/v1/betaGroups/{grp['id']}/relationships/betaTesters",
-             {"data": [{"type": "betaTesters", "id": t["id"]} for t in new]})
+    for t in new:
+        try:
+            call("POST", f"/v1/betaGroups/{grp['id']}/relationships/betaTesters",
+                 {"data": [{"type": "betaTesters", "id": t["id"]}]})
+        except RuntimeError as e:
+            print("Direct assignment refused, inviting by e-mail instead:", str(e).split("detail")[-1][:80])
+            a = t["attributes"]
+            call("POST", "/v1/betaTesters", {"data": {"type": "betaTesters", "attributes": {
+                "email": a.get("email"), "firstName": a.get("firstName"), "lastName": a.get("lastName")},
+                "relationships": {"betaGroups": {"data": [{"type": "betaGroups", "id": grp["id"]}]}}}})
     print(f"Testers in group: {len(have) + len(new)} (added {len(new)})")
 
 
@@ -252,7 +259,8 @@ step("Price", price)
 step("Availability", availability)
 step("Copyright", copyright)
 step("App Review Information", review)
-step("Wait for build", wait_build)
+if os.environ.get("ONLY_TESTERS") != "1":
+    step("Wait for build", wait_build)
 if build:
     step("Export compliance", compliance)
     step("Attach build", attach)
