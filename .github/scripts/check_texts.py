@@ -26,6 +26,8 @@ def words(text):
 
 def main():
     cfg = json.load(open(os.path.join(ROOT, "appstore", "locales.json")))
+    pbx = open(os.path.join(ROOT, "TVRemote.xcodeproj", "project.pbxproj"), encoding="utf-8").read()
+    version = re.search(r"MARKETING_VERSION = ([0-9.]+);", pbx).group(1)
     errors = []
     if OLD.search(json.dumps(cfg, ensure_ascii=False)):
         errors.append("locales.json still mentions the old app")
@@ -41,8 +43,13 @@ def main():
                 errors.append(f"{code}: {field} is empty")
             elif len(value) > limit:
                 errors.append(f"{code}: {field} is {len(value)} > {limit}")
-        if "whatsNew" in loc:
-            errors.append(f"{code}: whatsNew is not allowed for version 1.0")
+        if version == "1.0":
+            if "whatsNew" in loc:
+                errors.append(f"{code}: whatsNew is not allowed for version 1.0")
+        elif not loc.get("whatsNew"):
+            errors.append(f"{code}: whatsNew is empty (required for an update)")
+        elif len(loc["whatsNew"]) > 4000:
+            errors.append(f"{code}: whatsNew is {len(loc['whatsNew'])} > 4000")
         kw = loc.get("keywords", "")
         parts = kw.split(",")
         if any(p != p.strip() or not p for p in parts):
