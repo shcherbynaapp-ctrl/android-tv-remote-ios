@@ -178,13 +178,13 @@ build = {}
 
 
 def wait_build():
-    for i in range(40):
-        pre = items(f"/v1/preReleaseVersions?filter[app]={aid}&filter[version]={wanted}&filter[platform]=IOS")
-        bs = items(f"/v1/builds?filter[preReleaseVersion]={pre[0]['id']}&sort=-uploadedDate&limit=20") if pre else []
+    for i in range(int(os.environ.get("WAIT_TRIES", "20"))):
+        bs = call("GET", f"/v1/builds?filter[app]={aid}&filter[processingState]=PROCESSING,FAILED,INVALID,VALID"
+                         f"&sort=-uploadedDate&limit=20&include=preReleaseVersion").get("data", [])
         if bs:
             b = bs[0]
             st = b["attributes"]["processingState"]
-            print(f"Build {b['attributes']['version']}: {st}")
+            print(f"Build {b['attributes']['version']}: {st}, uploaded {b['attributes']['uploadedDate']}")
             if st == "VALID":
                 build.update(b)
                 return
