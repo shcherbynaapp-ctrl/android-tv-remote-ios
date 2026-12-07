@@ -6,18 +6,26 @@ import StoreKit
 /// A "launch" is a visit: a cold start or a return from the background.
 /// From the 2nd launch, once the remote has really been used in this session
 /// (a "happy moment"). If the person taps "Not now", we ask again later with
-/// growing gaps (3, 5, 8, 12, 20 launches, at least a day apart). After
-/// "Rate" we stop asking.
+/// growing gaps (3, 5, 8, 12, 20 launches, at least a day apart).
+///
+/// After "Rate" we can't know whether iOS actually showed its rating window
+/// (it silently skips it after a rating or 3 times a year), so we don't stop
+/// for good: we skip the rest of this app version and wait at least 120 days.
 enum ReviewPolicy {
     private static let launchesKey = "launchCount"
     private static let doneKey = "reviewPromptDone"
     private static let nextKey = "reviewPromptNextLaunch"
     private static let askedKey = "reviewPromptAsked"
     private static let lastKey = "reviewPromptLastDate"
+    private static let ratedDateKey = "reviewRatedDate"
+    private static let ratedVersionKey = "reviewRatedVersion"
+    private static let migratedKey = "reviewPolicyV2"
     private static let gaps = [3, 5, 8, 12, 20]
+    private static let rateCooldown: TimeInterval = 120 * 24 * 3600
 
-    /// Button presses in one session before we ask.
-    static let pressesBeforePrompt = 12
+    private static var appVersion: String {
+        Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? ""
+    }
 
     /// App Store Apple ID of Universal TV Remote: Smart (com.atv.universalremote).
     static let appStoreID = "6844059951"
@@ -26,10 +34,26 @@ enum ReviewPolicy {
     /// iOS never silently ignores this, so it is what a "Rate the app" button should use.
     static let writeReviewURL = URL(string: "https://apps.apple.com/app/id\(appStoreID)?action=write-review")!
 
+    /// Button presses in one session before we ask.
+    static let pressesBeforePrompt = 12
+
     /// Call once per visit: a cold start or a return from the background.
     static func registerLaunch() {
         let d = UserDefaults.standard
+        migrate(d)
         d.set(d.integer(forKey: launchesKey) + 1, forKey: launchesKey)
+    }
+
+    /// Version 1.0 stopped asking for good after "Rate". Turn that into the
+    /// new "rated" state; a stop after 6 "Not now" answers stays as it is.
+    private static func migrate(_ d: UserDefaults) {
+        guard !d.bool(forKey: migratedKey) else { return }
+        d.set(true, forKey: migratedKey)
+        if d.bool(forKey: doneKey), d.integer(forKey: askedKey) <= gaps.count {
+            d.set(false, forKey: doneKey)
+            d.set(Date(), forKey: ratedDateKey)
+            d.set("1.0", forKey: ratedVersionKey)
+        }
     }
 
     static var shouldPrompt: Bool {
@@ -38,6 +62,10 @@ enum ReviewPolicy {
         let next = d.object(forKey: nextKey) as? Int ?? 2
         guard d.integer(forKey: launchesKey) >= next else { return false }
         if let last = d.object(forKey: lastKey) as? Date, Date().timeIntervalSince(last) < 20 * 3600 { return false }
+        if let rated = d.object(forKey: ratedDateKey) as? Date {
+            if d.string(forKey: ratedVersionKey) == appVersion { return false }
+            if Date().timeIntervalSince(rated) < rateCooldown { return false }
+        }
         return true
     }
 
@@ -56,7 +84,15 @@ enum ReviewPolicy {
         }
     }
 
-    static func finish() { UserDefaults.standard.set(true, forKey: doneKey) }
+    /// The person chose to rate ("Rate" in the prompt or the Settings button).
+    /// Pause, don't stop: iOS may not have shown its window at all.
+    static func rated() {
+        let d = UserDefaults.standard
+        d.set(Date(), forKey: ratedDateKey)
+        d.set(appVersion, forKey: ratedVersionKey)
+        d.set(0, forKey: askedKey)
+        d.set(d.integer(forKey: launchesKey) + gaps[0], forKey: nextKey)
+    }
 }
 
 struct ReviewPromptView: View {

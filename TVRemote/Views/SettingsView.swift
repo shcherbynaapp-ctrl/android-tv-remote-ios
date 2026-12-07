@@ -155,7 +155,7 @@ struct SettingsView: View {
             LinkRow(icon: "star.fill", tint: Color.yellow, title: L("Оценить приложение"), external: true) {
                 // requestReview() is silently ignored by iOS after a rating or 3 prompts a year,
                 // so the button opens the App Store review page instead.
-                ReviewPolicy.finish()
+                ReviewPolicy.rated()
                 openURL(ReviewPolicy.writeReviewURL)
             }
             RowDivider()
