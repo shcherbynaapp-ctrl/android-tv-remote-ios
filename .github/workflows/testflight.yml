@@ -107,6 +107,12 @@ jobs:
           for key in CFBundleName CFBundleDisplayName CFBundleExecutable CFBundleIdentifier CFBundleVersion; do
             echo "$key = $(/usr/libexec/PlistBuddy -c "Print :$key" "$plist" 2>/dev/null)"
           done
+          gs="$(dirname "$plist")/GoogleService-Info.plist"
+          if [ -f "$gs" ]; then
+            echo "Firebase config in app: BUNDLE_ID=$(/usr/libexec/PlistBuddy -c 'Print :BUNDLE_ID' "$gs"), IS_ANALYTICS_ENABLED=$(/usr/libexec/PlistBuddy -c 'Print :IS_ANALYTICS_ENABLED' "$gs" 2>/dev/null)"
+          else
+            echo "::warning::GoogleService-Info.plist is NOT in the app: Firebase Analytics and Crashlytics will not work"
+          fi
 
       - name: Export and upload to TestFlight
         run: |
