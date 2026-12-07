@@ -67,11 +67,24 @@ if os.environ.get("FIX") != "1" or not missing:
     sys.exit(0)
 
 pid = prop.get("id", "").split("/")[-1]
-for a in missing:
-    if os.environ.get("BUNDLE_ID") and a.get("bundleId") != os.environ["BUNDLE_ID"]:
-        continue
-    print(f"\nCreating iOS data stream for {a['bundleId']} in property {pid}")
-    res = req(token, "POST", f"{GA}/properties/{pid}/dataStreams", {
-        "type": "IOS_APP_DATA_STREAM", "displayName": a.get("displayName") or a["bundleId"],
-        "iosAppStreamData": {"bundleId": a["bundleId"], "firebaseAppId": a["appId"]}})
-    print("  result:", json.dumps(res)[:600])
+if os.environ.get("BUNDLE_ID") and not any(a.get("bundleId") == os.environ["BUNDLE_ID"] for a in missing):
+    sys.exit(0)
+
+# The Analytics Admin API refuses to create app streams ("use the Firebase API").
+# Firebase's addGoogleAnalytics with the SAME property re-links existing iOS
+# streams by bundle ID and provisions a new stream for apps that have none.
+import time  # noqa: E402
+print(f"\naddGoogleAnalytics(property {pid}) to provision missing streams")
+op = req(token, "POST", f"{API}/projects/{project}:addGoogleAnalytics", {"analyticsPropertyId": pid})
+print("  started:", json.dumps(op)[:600])
+for _ in range(30):
+    if "_error" in op or op.get("done"):
+        break
+    time.sleep(5)
+    op = req(token, "GET", f"{API}/{op['name']}")
+print("  result:", json.dumps(op)[:800])
+streams = req(token, "GET", f"{GA}/properties/{pid}/dataStreams?pageSize=50")
+ok = any(s_.get("iosAppStreamData", {}).get("bundleId") == os.environ.get("BUNDLE_ID")
+         for s_ in streams.get("dataStreams", []))
+print("Stream for", os.environ.get("BUNDLE_ID"), "now:", "PRESENT" if ok else "STILL MISSING")
+sys.exit(0 if ok else 1)
