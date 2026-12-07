@@ -49,20 +49,35 @@ def soft(img, box, colour, alpha, blur, shape="ellipse"):
 
 
 def icon(path):
-    S, k = 4096, 4
-    img = gradient(S, S, [(0, DEEP), (0.42, VIOLET), (1, ORANGE)])
-    img = soft(img, (-S * 0.2, -S * 0.5, S * 0.9, S * 0.45), WHITE, 70, S * 0.08)
-    x0, y0, x1, y1 = 180 * k, 320 * k, 780 * k, 740 * k
-    img = soft(img, (x0, y0 + 30 * k, x1, y1 + 30 * k), (40, 10, 60), 90, 40 * k, "rectangle")
-    d = ImageDraw.Draw(img)
-    d.rounded_rectangle((x0, y0, x1, y1), radius=70 * k, outline=WHITE, width=52 * k)
-    d.rounded_rectangle((360 * k, 790 * k, 600 * k, 832 * k), radius=21 * k, fill=WHITE)
-    cx, cy, r = 480 * k, 530 * k, 105 * k
-    d.polygon([(cx - r * 0.75, cy - r), (cx - r * 0.75, cy + r), (cx + r * 1.05, cy)], fill=WHITE)
-    bx, by = 812 * k, 288 * k
-    for rad in (70, 125):
-        d.arc((bx - rad * k, by - rad * k, bx + rad * k, by + rad * k), start=-90, end=0, fill=WHITE, width=34 * k)
-    d.ellipse((bx - 22 * k, by - 22 * k, bx + 22 * k, by + 22 * k), fill=WHITE)
+    """White remote with a violet D-pad ring and orange OK on a violet-to-orange gradient."""
+    S, k = 2048, 2
+
+    def shape(draw):
+        m = Image.new("L", (S, S), 0)
+        draw(ImageDraw.Draw(m))
+        return m
+
+    def fill(img, mask, colour):
+        return Image.composite(Image.new("RGB", (S, S), colour), img, mask)
+
+    img = gradient(S, S, [(0, (0x5B, 0x2E, 0xD6)), (0.55, VIOLET), (1, ORANGE)])
+    body = (352 * k, 150 * k, 672 * k, 880 * k)
+    shadow = shape(lambda d: d.rounded_rectangle((body[0], body[1] + 40 * k, body[2], body[3] + 40 * k),
+                                                 radius=150 * k, fill=255))
+    img = Image.composite(Image.new("RGB", (S, S), (40, 10, 70)), img,
+                          shadow.filter(ImageFilter.GaussianBlur(40 * k)).point(lambda v: int(v * 0.55)))
+    img = fill(img, shape(lambda d: d.rounded_rectangle(body, radius=150 * k, fill=255)), WHITE)
+
+    def ring(d):
+        d.ellipse((392 * k, 250 * k, 632 * k, 490 * k), fill=255)
+        d.ellipse((462 * k, 320 * k, 562 * k, 420 * k), fill=0)
+    img = fill(img, shape(ring), VIOLET)
+    img = fill(img, shape(lambda d: d.ellipse((477 * k, 335 * k, 547 * k, 405 * k), fill=255)), ORANGE)
+    light = (0xE6, 0xDD, 0xFB)
+    for cx, cy in [(440, 580), (584, 580), (440, 690), (584, 690)]:
+        img = fill(img, shape(lambda d, cx=cx, cy=cy: d.ellipse(((cx - 38) * k, (cy - 38) * k,
+                                                                 (cx + 38) * k, (cy + 38) * k), fill=255)), light)
+    img = fill(img, shape(lambda d: d.rounded_rectangle((452 * k, 770 * k, 572 * k, 800 * k), radius=15 * k, fill=255)), light)
     img.resize((1024, 1024), Image.LANCZOS).convert("RGB").save(path)  # no alpha channel
 
 
