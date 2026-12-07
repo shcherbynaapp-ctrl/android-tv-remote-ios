@@ -113,7 +113,7 @@ struct RootView: View {
             if showReview {
                 ReviewPromptView(
                     onRate: {
-                        ReviewPolicy.finish()
+                        ReviewPolicy.rated()
                         AppAnalytics.log("review_prompt_rate")
                         withAnimation(.easeOut(duration: 0.25)) { showReview = false }
                         DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { requestReview() }
