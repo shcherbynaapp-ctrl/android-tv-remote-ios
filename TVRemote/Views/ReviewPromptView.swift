@@ -3,6 +3,7 @@ import StoreKit
 
 /// When to ask for a rating.
 ///
+/// A "launch" is a visit: a cold start or a return from the background.
 /// From the 2nd launch, once the remote has really been used in this session
 /// (a "happy moment"). If the person taps "Not now", we ask again later with
 /// growing gaps (3, 5, 8, 12, 20 launches, at least a day apart). After
@@ -18,7 +19,14 @@ enum ReviewPolicy {
     /// Button presses in one session before we ask.
     static let pressesBeforePrompt = 12
 
-    /// Call once per app launch.
+    /// App Store Apple ID of Universal TV Remote: Smart (com.atv.universalremote).
+    static let appStoreID = "6844059951"
+
+    /// Opens the "Write a review" page in the App Store. Unlike requestReview(),
+    /// iOS never silently ignores this, so it is what a "Rate the app" button should use.
+    static let writeReviewURL = URL(string: "https://apps.apple.com/app/id\(appStoreID)?action=write-review")!
+
+    /// Call once per visit: a cold start or a return from the background.
     static func registerLaunch() {
         let d = UserDefaults.standard
         d.set(d.integer(forKey: launchesKey) + 1, forKey: launchesKey)
