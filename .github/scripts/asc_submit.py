@@ -91,7 +91,7 @@ for l in locs:
     shots = sum(len(items(f"/v1/appScreenshotSets/{s['id']}/appScreenshots?limit=50")) for s in sets)
     if miss:
         problems.append(f"{a['locale']}: missing {miss}")
-    print(f"  {a['locale']:8} ok={not miss} screenshots={shots} whatsNew={a.get('whatsNew', '')[:40]!r}")
+    print(f"  {a['locale']:8} ok={not miss} screenshots={shots} whatsNew={(a.get('whatsNew') or '')[:40]!r}")
 if not any(len(items(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets?limit=50")) for l in locs
            if l["attributes"]["locale"] == "en-US"):
     problems.append("en-US: no screenshots")
