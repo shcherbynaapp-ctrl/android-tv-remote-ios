@@ -45,7 +45,13 @@ token = access_token(sa)
 apps = req(token, "GET", f"{API}/projects/{project}/iosApps?pageSize=100").get("apps", [])
 details = req(token, "GET", f"{API}/projects/{project}/analyticsDetails")
 if "_error" in details:
-    sys.exit(f"analyticsDetails: {details}")
+    print(f"analyticsDetails: {details}")
+    pid = os.environ.get("GA_PROPERTY_ID", "")
+    streams = req(token, "GET", f"{GA}/properties/{pid}/dataStreams?pageSize=50")
+    print("GA data streams:", json.dumps(streams)[:1500])
+    details = {"analyticsProperty": {"id": f"properties/{pid}"}, "streamMappings": [
+        {"app": "x/" + s_["iosAppStreamData"]["firebaseAppId"], "streamId": s_["name"].split("/")[-1]}
+        for s_ in streams.get("dataStreams", []) if "iosAppStreamData" in s_]}
 prop = details.get("analyticsProperty", {})
 print(f"Analytics property: {prop.get('displayName')} ({prop.get('id')})")
 mapped = {m["app"].split("/")[-1]: m for m in details.get("streamMappings", [])}

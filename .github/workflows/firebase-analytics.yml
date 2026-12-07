@@ -22,6 +22,7 @@ jobs:
       FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
       FIREBASE_PROJECT_ID: ${{ vars.FIREBASE_PROJECT_ID }}
       BUNDLE_ID: com.atv.universalremote
+      GA_PROPERTY_ID: "567563464"
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m pip install --quiet "pyjwt[crypto]" 2>/dev/null || true
