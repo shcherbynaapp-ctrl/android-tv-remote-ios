@@ -91,5 +91,15 @@ def appinfo():
         print("RESULT age rating fields still empty:", unknown)
 
 
+def names():
+    for name in open(os.path.join(os.path.dirname(__file__), "names.txt")).read().splitlines():
+        if not name.strip():
+            continue
+        found = store_names(name)
+        taken = [n for n in found if n.strip().lower() == name.strip().lower()]
+        close = [n for n in found if name.strip().lower()[:18] in n.lower()][:3]
+        print(f"RESULT name '{name}' ({len(name)}):", "TAKEN" if taken else "free on US store", close)
+
+
 if __name__ == "__main__":
-    {"bundle": bundle, "appinfo": appinfo}[sys.argv[1]]()
+    {"bundle": bundle, "appinfo": appinfo, "names": names}[sys.argv[1]]()

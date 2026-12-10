@@ -65,7 +65,7 @@ jobs:
 
   asc:
     needs: prepare
-    if: contains(needs.prepare.outputs.stages, ' firebase ') || contains(needs.prepare.outputs.stages, ' bundle ')
+    if: contains(needs.prepare.outputs.stages, ' firebase ') || contains(needs.prepare.outputs.stages, ' bundle ') || contains(needs.prepare.outputs.stages, ' names ')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -80,6 +80,9 @@ jobs:
       - name: Bundle ID and app record
         if: contains(needs.prepare.outputs.stages, ' bundle ')
         run: mkdir -p logs; python3 qrscanner/ci/asc_extra.py bundle 2>&1 | tee -a logs/asc.txt
+      - name: Name candidates
+        if: contains(needs.prepare.outputs.stages, ' names ')
+        run: mkdir -p logs; python3 qrscanner/ci/asc_extra.py names 2>&1 | tee -a logs/asc.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: log-asc, path: logs }
@@ -87,7 +90,7 @@ jobs:
   build:
     needs: prepare
     if: contains(needs.prepare.outputs.stages, ' build ') || contains(needs.prepare.outputs.stages, ' testflight ')
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -160,7 +163,7 @@ jobs:
   shots:
     needs: prepare
     if: contains(needs.prepare.outputs.stages, ' shots ')
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
