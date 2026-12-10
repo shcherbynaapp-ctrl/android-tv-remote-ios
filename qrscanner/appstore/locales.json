@@ -1,5 +1,5 @@
 {
- "name": "QR Code Reader: Barcode Scan",
+ "name": "QR Reader: Code & Barcode Scan",
  "supportUrl": "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/qrscanner/support/",
  "marketingUrl": "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/qrscanner/",
  "privacyPolicyUrl": "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/qrscanner/privacy/",
@@ -9,7 +9,7 @@
    "codes": [
     "en-US"
    ],
-   "name": "QR Code Reader: Barcode Scan",
+   "name": "QR Reader: Code & Barcode Scan",
    "subtitle": "Fast Scanner, No Ads, History",
    "keywords": "upc,ean,isbn,price,product,lookup,wifi,link,url,free,quick,simple,camera,ticket,menu,coupon,matrix",
    "promotionalText": "The fastest way to scan QR codes and barcodes. Point, scan, done. Free and without ads.",
@@ -20,7 +20,7 @@
    "codes": [
     "en-GB"
    ],
-   "name": "QR Code Reader: Barcode Scan",
+   "name": "QR Reader: Code & Barcode Scan",
    "subtitle": "Fast Scanner, No Ads, History",
    "keywords": "qrcode,scanning,reading,checker,photo,image,gallery,inventory,label,stock,shop,decode,pdf417,aztec",
    "promotionalText": "The fastest way to scan QR codes and barcodes. Point, scan, done. Free and without ads.",
@@ -141,7 +141,7 @@
    "codes": [
     "en-AU"
    ],
-   "name": "QR Code Reader: Barcode Scan",
+   "name": "QR Reader: Code & Barcode Scan",
    "subtitle": "Fast Scanner, No Ads, History",
    "keywords": "qrcode,scanning,reading,checker,photo,image,gallery,price,product,wifi,link,ean,upc,ticket,menu,free",
    "promotionalText": "The fastest way to scan QR codes and barcodes. Point, scan, done. Free and without ads.",
@@ -152,7 +152,7 @@
    "codes": [
     "en-CA"
    ],
-   "name": "QR Code Reader: Barcode Scan",
+   "name": "QR Reader: Code & Barcode Scan",
    "subtitle": "Fast Scanner, No Ads, History",
    "keywords": "qrcode,scanning,reading,checker,photo,image,price,product,lookup,wifi,link,ean,upc,isbn,coupon,free",
    "promotionalText": "The fastest way to scan QR codes and barcodes. Point, scan, done. Free and without ads.",

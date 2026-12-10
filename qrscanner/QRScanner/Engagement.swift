@@ -77,7 +77,7 @@ enum ReviewPolicy {
 /// and the newest released version for the "update available" prompt.
 @MainActor
 final class AppStoreInfo: ObservableObject {
-    static var currentVersion: String { Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "0" }
+    nonisolated static var currentVersion: String { Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "0" }
 
     @Published private(set) var appID: String? = UserDefaults.standard.string(forKey: "appStoreID")
     @Published var updateVersion: String?
