@@ -6,3 +6,5 @@ xcuserdata/
 *.xcscmblueprint
 TVRemote/GoogleService-Info.plist
 __pycache__/
+qrscanner/QRScanner/GoogleService-Info.plist
+qrscanner/QRScanner.xcodeproj/

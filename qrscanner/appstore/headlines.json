@@ -1,0 +1,669 @@
+{
+ "_comment": "Screens: scanner, result, wifi, product, history. '|' = line break.",
+ "sets": [
+  {
+   "codes": [
+    "en-US"
+   ],
+   "ui": "en",
+   "titles": [
+    "Scan Any Code|in a Snap",
+    "Smart Actions|in One Tap",
+    "Wi-Fi Password|in a Second",
+    "Find Products|by Barcode",
+    "Every Scan Saved.|Free, No Ads."
+   ]
+  },
+  {
+   "codes": [
+    "en-GB"
+   ],
+   "ui": "en",
+   "titles": [
+    "Scan Any Code|in a Snap",
+    "Smart Actions|in One Tap",
+    "Wi-Fi Password|in a Second",
+    "Find Products|by Barcode",
+    "Every Scan Saved.|Free, No Ads."
+   ]
+  },
+  {
+   "codes": [
+    "en-AU"
+   ],
+   "ui": "en",
+   "titles": [
+    "Scan Any Code|in a Snap",
+    "Smart Actions|in One Tap",
+    "Wi-Fi Password|in a Second",
+    "Find Products|by Barcode",
+    "Every Scan Saved.|Free, No Ads."
+   ]
+  },
+  {
+   "codes": [
+    "en-CA"
+   ],
+   "ui": "en",
+   "titles": [
+    "Scan Any Code|in a Snap",
+    "Smart Actions|in One Tap",
+    "Wi-Fi Password|in a Second",
+    "Find Products|by Barcode",
+    "Every Scan Saved.|Free, No Ads."
+   ]
+  },
+  {
+   "codes": [
+    "uk"
+   ],
+   "ui": "uk",
+   "titles": [
+    "Сканує будь-який|код за мить",
+    "Розумні дії|в один дотик",
+    "Пароль Wi-Fi|за секунду",
+    "Знайдіть товар|за штрихкодом",
+    "Усе в історії.|Без реклами."
+   ]
+  },
+  {
+   "codes": [
+    "ru"
+   ],
+   "ui": "ru",
+   "titles": [
+    "Сканирует любой|код за миг",
+    "Умные действия|в одно касание",
+    "Пароль Wi-Fi|за секунду",
+    "Найдите товар|по штрихкоду",
+    "Всё в истории.|Без рекламы."
+   ]
+  },
+  {
+   "codes": [
+    "de-DE"
+   ],
+   "ui": "de",
+   "titles": [
+    "Jeden Code|blitzschnell scannen",
+    "Smarte Aktionen|mit einem Tipp",
+    "WLAN-Passwort|in Sekunden",
+    "Produkte per|Barcode finden",
+    "Alles im Verlauf.|Ohne Werbung."
+   ]
+  },
+  {
+   "codes": [
+    "fr-FR"
+   ],
+   "ui": "fr",
+   "titles": [
+    "Scannez tout|en un éclair",
+    "Actions malignes|en un geste",
+    "Mot de passe Wi-Fi|en une seconde",
+    "Trouvez un produit|par code-barres",
+    "Tout l’historique.|Sans pub."
+   ]
+  },
+  {
+   "codes": [
+    "fr-CA"
+   ],
+   "ui": "fr",
+   "titles": [
+    "Scannez tout|en un éclair",
+    "Actions malignes|en un geste",
+    "Mot de passe Wi-Fi|en une seconde",
+    "Trouvez un produit|par code-barres",
+    "Tout l’historique.|Sans pub."
+   ]
+  },
+  {
+   "codes": [
+    "es-ES"
+   ],
+   "ui": "es",
+   "titles": [
+    "Escanea cualquier|código al instante",
+    "Acciones útiles|en un toque",
+    "Contraseña Wi-Fi|en un segundo",
+    "Encuentra productos|por código",
+    "Todo en tu historial.|Sin anuncios."
+   ]
+  },
+  {
+   "codes": [
+    "es-MX"
+   ],
+   "ui": "es",
+   "titles": [
+    "Escanea cualquier|código al instante",
+    "Acciones útiles|en un toque",
+    "Contraseña Wi-Fi|en un segundo",
+    "Encuentra productos|por código",
+    "Todo en tu historial.|Sin anuncios."
+   ]
+  },
+  {
+   "codes": [
+    "it"
+   ],
+   "ui": "it",
+   "titles": [
+    "Scansiona ogni|codice all’istante",
+    "Azioni smart|con un tocco",
+    "Password Wi-Fi|in un secondo",
+    "Trova prodotti|dal codice a barre",
+    "Tutto in cronologia.|Senza pubblicità."
+   ]
+  },
+  {
+   "codes": [
+    "pt-BR"
+   ],
+   "ui": "pt-BR",
+   "titles": [
+    "Leia qualquer|código na hora",
+    "Ações inteligentes|em um toque",
+    "Senha do Wi-Fi|em um segundo",
+    "Encontre produtos|pelo código",
+    "Tudo no histórico.|Sem anúncios."
+   ]
+  },
+  {
+   "codes": [
+    "pt-PT"
+   ],
+   "ui": "pt-PT",
+   "titles": [
+    "Leia qualquer|código num instante",
+    "Ações inteligentes|num toque",
+    "Palavra-passe Wi-Fi|num segundo",
+    "Encontre produtos|pelo código",
+    "Tudo no histórico.|Sem anúncios."
+   ]
+  },
+  {
+   "codes": [
+    "pl"
+   ],
+   "ui": "pl",
+   "titles": [
+    "Skanuj każdy kod|w mgnieniu oka",
+    "Sprytne akcje|jednym dotknięciem",
+    "Hasło Wi-Fi|w sekundę",
+    "Znajdź produkt|po kodzie",
+    "Wszystko w historii.|Bez reklam."
+   ]
+  },
+  {
+   "codes": [
+    "tr"
+   ],
+   "ui": "tr",
+   "titles": [
+    "Her kodu|anında tara",
+    "Akıllı işlemler|tek dokunuşla",
+    "Wi-Fi şifresi|bir saniyede",
+    "Ürünleri|barkodla bul",
+    "Hepsi geçmişte.|Reklamsız."
+   ]
+  },
+  {
+   "codes": [
+    "ja"
+   ],
+   "ui": "ja",
+   "titles": [
+    "どんなコードも|一瞬でスキャン",
+    "ワンタップで|スマートに操作",
+    "Wi-Fiパスワードも|すぐに",
+    "バーコードで|商品検索",
+    "履歴に自動保存|広告なし"
+   ]
+  },
+  {
+   "codes": [
+    "nl-NL"
+   ],
+   "ui": "nl",
+   "titles": [
+    "Scan elke code|in een flits",
+    "Slimme acties|met één tik",
+    "Wifi-wachtwoord|in een tel",
+    "Vind producten|via de barcode",
+    "Alles bewaard.|Geen reclame."
+   ]
+  },
+  {
+   "codes": [
+    "sv"
+   ],
+   "ui": "sv",
+   "titles": [
+    "Skanna alla koder|blixtsnabbt",
+    "Smarta åtgärder|med ett tryck",
+    "Wi-Fi-lösenord|på en sekund",
+    "Hitta produkter|via streckkod",
+    "Allt sparas.|Ingen reklam."
+   ]
+  },
+  {
+   "codes": [
+    "da"
+   ],
+   "ui": "da",
+   "titles": [
+    "Scan enhver kode|på et øjeblik",
+    "Smarte handlinger|med ét tryk",
+    "Wi-Fi-kode|på et sekund",
+    "Find produkter|via stregkode",
+    "Alt gemmes.|Ingen reklamer."
+   ]
+  },
+  {
+   "codes": [
+    "no"
+   ],
+   "ui": "nb",
+   "titles": [
+    "Skann alle koder|på et øyeblikk",
+    "Smarte handlinger|med ett trykk",
+    "Wi-Fi-passord|på et sekund",
+    "Finn produkter|via strekkode",
+    "Alt lagres.|Ingen reklame."
+   ]
+  },
+  {
+   "codes": [
+    "fi"
+   ],
+   "ui": "fi",
+   "titles": [
+    "Skannaa koodit|hetkessä",
+    "Älykkäät toiminnot|yhdellä napautuksella",
+    "Wi-Fi-salasana|sekunnissa",
+    "Löydä tuotteet|viivakoodilla",
+    "Kaikki tallessa.|Ei mainoksia."
+   ]
+  },
+  {
+   "codes": [
+    "cs"
+   ],
+   "ui": "cs",
+   "titles": [
+    "Naskenujte kód|během okamžiku",
+    "Chytré akce|jedním klepnutím",
+    "Heslo k Wi-Fi|za vteřinu",
+    "Najděte produkt|podle kódu",
+    "Vše v historii.|Bez reklam."
+   ]
+  },
+  {
+   "codes": [
+    "ro"
+   ],
+   "ui": "ro",
+   "titles": [
+    "Scanează orice cod|într-o clipă",
+    "Acțiuni inteligente|dintr-o atingere",
+    "Parola Wi-Fi|într-o secundă",
+    "Găsește produse|după cod",
+    "Totul în istoric.|Fără reclame."
+   ]
+  },
+  {
+   "codes": [
+    "hu"
+   ],
+   "ui": "hu",
+   "titles": [
+    "Bármilyen kód|egy pillanat alatt",
+    "Okos műveletek|egy érintéssel",
+    "Wi-Fi jelszó|egy másodperc alatt",
+    "Termékkeresés|vonalkóddal",
+    "Minden mentve.|Reklám nélkül."
+   ]
+  },
+  {
+   "codes": [
+    "el"
+   ],
+   "ui": "el",
+   "titles": [
+    "Σάρωση κάθε κωδικού|σε μια στιγμή",
+    "Έξυπνες ενέργειες|με ένα άγγιγμα",
+    "Κωδικός Wi-Fi|σε ένα δευτερόλεπτο",
+    "Βρείτε προϊόντα|με barcode",
+    "Όλα στο ιστορικό.|Χωρίς διαφημίσεις."
+   ]
+  },
+  {
+   "codes": [
+    "ko"
+   ],
+   "ui": "ko",
+   "titles": [
+    "모든 코드를|순식간에 스캔",
+    "한 번의 탭으로|스마트하게",
+    "Wi-Fi 암호도|바로",
+    "바코드로|상품 찾기",
+    "모든 기록 저장|광고 없음"
+   ]
+  },
+  {
+   "codes": [
+    "zh-Hans"
+   ],
+   "ui": "zh-Hans",
+   "titles": [
+    "任何码|一扫即识",
+    "智能操作|一触即达",
+    "Wi-Fi 密码|秒速获取",
+    "扫条码|查商品",
+    "扫码历史全保存|无广告"
+   ]
+  },
+  {
+   "codes": [
+    "zh-Hant"
+   ],
+   "ui": "zh-Hant",
+   "titles": [
+    "任何條碼|一掃即識",
+    "智慧操作|一觸即達",
+    "Wi-Fi 密碼|秒速取得",
+    "掃條碼|查商品",
+    "掃描紀錄全保存|無廣告"
+   ]
+  },
+  {
+   "codes": [
+    "vi"
+   ],
+   "ui": "vi",
+   "titles": [
+    "Quét mọi mã|trong chớp mắt",
+    "Thao tác thông minh|chỉ một chạm",
+    "Mật khẩu Wi-Fi|trong một giây",
+    "Tìm sản phẩm|bằng mã vạch",
+    "Lưu mọi lần quét.|Không quảng cáo."
+   ]
+  },
+  {
+   "codes": [
+    "th"
+   ],
+   "ui": "th",
+   "titles": [
+    "สแกนทุกโค้ด|ในพริบตา",
+    "ทำงานอัจฉริยะ|ในแตะเดียว",
+    "รหัส Wi-Fi|ในวินาทีเดียว",
+    "ค้นหาสินค้า|ด้วยบาร์โค้ด",
+    "บันทึกทุกการสแกน|ไม่มีโฆษณา"
+   ]
+  },
+  {
+   "codes": [
+    "id"
+   ],
+   "ui": "id",
+   "titles": [
+    "Pindai kode apa pun|dalam sekejap",
+    "Aksi pintar|sekali ketuk",
+    "Kata sandi Wi-Fi|dalam sedetik",
+    "Cari produk|lewat barcode",
+    "Semua tersimpan.|Tanpa iklan."
+   ]
+  },
+  {
+   "codes": [
+    "ms"
+   ],
+   "ui": "ms",
+   "titles": [
+    "Imbas apa-apa kod|sekelip mata",
+    "Tindakan pintar|satu ketikan",
+    "Kata laluan Wi-Fi|dalam sesaat",
+    "Cari produk|melalui kod bar",
+    "Semua disimpan.|Tanpa iklan."
+   ]
+  },
+  {
+   "codes": [
+    "hi"
+   ],
+   "ui": "hi",
+   "titles": [
+    "कोई भी कोड|पल में स्कैन",
+    "स्मार्ट एक्शन|एक टैप में",
+    "Wi-Fi पासवर्ड|एक सेकंड में",
+    "बारकोड से|उत्पाद खोजें",
+    "सब हिस्ट्री में.|बिना विज्ञापन."
+   ]
+  },
+  {
+   "codes": [
+    "ar-SA",
+    "ar"
+   ],
+   "ui": "ar",
+   "titles": [
+    "امسح أي رمز|في لحظة",
+    "إجراءات ذكية|بلمسة واحدة",
+    "كلمة سر Wi-Fi|في ثانية",
+    "ابحث عن المنتجات|بالباركود",
+    "كل شيء في السجل|بدون إعلانات"
+   ]
+  },
+  {
+   "codes": [
+    "he"
+   ],
+   "ui": "he",
+   "titles": [
+    "סורקים כל קוד|ברגע",
+    "פעולות חכמות|בהקשה אחת",
+    "סיסמת Wi-Fi|בשנייה",
+    "מוצאים מוצרים|לפי ברקוד",
+    "הכל נשמר.|בלי פרסומות."
+   ]
+  },
+  {
+   "codes": [
+    "sk"
+   ],
+   "ui": "sk",
+   "titles": [
+    "Naskenujte kód|za okamih",
+    "Inteligentné akcie|jedným ťuknutím",
+    "Heslo Wi-Fi|za sekundu",
+    "Nájdite produkt|podľa kódu",
+    "Všetko v histórii.|Bez reklám."
+   ]
+  },
+  {
+   "codes": [
+    "hr"
+   ],
+   "ui": "hr",
+   "titles": [
+    "Skenirajte bilo koji|kod u trenu",
+    "Pametne radnje|jednim dodirom",
+    "Wi-Fi lozinka|u sekundi",
+    "Pronađite proizvod|po barkodu",
+    "Sve u povijesti.|Bez reklama."
+   ]
+  },
+  {
+   "codes": [
+    "ca"
+   ],
+   "ui": "ca",
+   "titles": [
+    "Escaneja qualsevol|codi a l’instant",
+    "Accions útils|amb un toc",
+    "Contrasenya Wi-Fi|en un segon",
+    "Troba productes|pel codi",
+    "Tot a l’historial.|Sense anuncis."
+   ]
+  },
+  {
+   "codes": [
+    "sl-SI",
+    "sl"
+   ],
+   "ui": "sl",
+   "titles": [
+    "Skenirajte kodo|v trenutku",
+    "Pametna dejanja|z enim dotikom",
+    "Geslo Wi-Fi|v sekundi",
+    "Poiščite izdelek|po črtni kodi",
+    "Vse v zgodovini.|Brez oglasov."
+   ]
+  },
+  {
+   "codes": [
+    "bn-BD",
+    "bn",
+    "bn-IN"
+   ],
+   "ui": "bn",
+   "titles": [
+    "যেকোনো কোড|মুহূর্তে স্ক্যান",
+    "স্মার্ট কাজ|এক ট্যাপে",
+    "Wi-Fi পাসওয়ার্ড|এক সেকেন্ডে",
+    "বারকোড দিয়ে|পণ্য খুঁজুন",
+    "সব ইতিহাসে|বিজ্ঞাপন নেই"
+   ]
+  },
+  {
+   "codes": [
+    "gu-IN",
+    "gu"
+   ],
+   "ui": "gu",
+   "titles": [
+    "કોઈપણ કોડ|પળમાં સ્કેન",
+    "સ્માર્ટ ક્રિયાઓ|એક ટૅપમાં",
+    "Wi-Fi પાસવર્ડ|એક સેકન્ડમાં",
+    "બારકોડથી|ઉત્પાદન શોધો",
+    "બધું ઇતિહાસમાં|જાહેરાત નહીં"
+   ]
+  },
+  {
+   "codes": [
+    "kn-IN",
+    "kn"
+   ],
+   "ui": "kn",
+   "titles": [
+    "ಯಾವುದೇ ಕೋಡ್|ಕ್ಷಣದಲ್ಲಿ ಸ್ಕ್ಯಾನ್",
+    "ಸ್ಮಾರ್ಟ್ ಕ್ರಿಯೆಗಳು|ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ",
+    "Wi-Fi ಪಾಸ್‌ವರ್ಡ್|ಒಂದು ಸೆಕೆಂಡಿನಲ್ಲಿ",
+    "ಬಾರ್‌ಕೋಡ್‌ನಿಂದ|ಉತ್ಪನ್ನ ಹುಡುಕಿ",
+    "ಎಲ್ಲವೂ ಇತಿಹಾಸದಲ್ಲಿ|ಜಾಹೀರಾತು ಇಲ್ಲ"
+   ]
+  },
+  {
+   "codes": [
+    "ml-IN",
+    "ml"
+   ],
+   "ui": "ml",
+   "titles": [
+    "ഏത് കോഡും|നിമിഷത്തിൽ സ്കാൻ",
+    "സ്മാർട്ട് പ്രവർത്തനങ്ങൾ|ഒറ്റ ടാപ്പിൽ",
+    "Wi-Fi പാസ്‌വേഡ്|ഒരു സെക്കൻഡിൽ",
+    "ബാർകോഡ് വഴി|ഉൽപ്പന്നം കണ്ടെത്തൂ",
+    "എല്ലാം ചരിത്രത്തിൽ|പരസ്യമില്ല"
+   ]
+  },
+  {
+   "codes": [
+    "mr-IN",
+    "mr"
+   ],
+   "ui": "mr",
+   "titles": [
+    "कोणताही कोड|क्षणात स्कॅन",
+    "स्मार्ट क्रिया|एका टॅपमध्ये",
+    "Wi-Fi पासवर्ड|एका सेकंदात",
+    "बारकोडने|उत्पादन शोधा",
+    "सर्व इतिहासात|जाहिरात नाही"
+   ]
+  },
+  {
+   "codes": [
+    "or-IN",
+    "or"
+   ],
+   "ui": "or",
+   "titles": [
+    "ଯେକୌଣସି କୋଡ|କ୍ଷଣକରେ ସ୍କାନ",
+    "ସ୍ମାର୍ଟ କାର୍ଯ୍ୟ|ଗୋଟିଏ ଟ୍ୟାପରେ",
+    "Wi-Fi ପାସୱାର୍ଡ|ଗୋଟିଏ ସେକେଣ୍ଡରେ",
+    "ବାରକୋଡରେ|ଉତ୍ପାଦ ଖୋଜନ୍ତୁ",
+    "ସବୁ ଇତିହାସରେ|ବିଜ୍ଞାପନ ନାହିଁ"
+   ]
+  },
+  {
+   "codes": [
+    "pa-IN",
+    "pa"
+   ],
+   "ui": "pa",
+   "titles": [
+    "ਕੋਈ ਵੀ ਕੋਡ|ਪਲਾਂ ਵਿੱਚ ਸਕੈਨ",
+    "ਸਮਾਰਟ ਕਾਰਵਾਈਆਂ|ਇੱਕ ਟੈਪ ਵਿੱਚ",
+    "Wi-Fi ਪਾਸਵਰਡ|ਇੱਕ ਸਕਿੰਟ ਵਿੱਚ",
+    "ਬਾਰਕੋਡ ਨਾਲ|ਉਤਪਾਦ ਲੱਭੋ",
+    "ਸਭ ਇਤਿਹਾਸ ਵਿੱਚ|ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ"
+   ]
+  },
+  {
+   "codes": [
+    "ta-IN",
+    "ta"
+   ],
+   "ui": "ta",
+   "titles": [
+    "எந்தக் கோடும்|நொடியில் ஸ்கேன்",
+    "ஸ்மார்ட் செயல்கள்|ஒரே தட்டில்",
+    "Wi-Fi கடவுச்சொல்|ஒரு நொடியில்",
+    "பார்கோடு மூலம்|பொருள் தேடல்",
+    "அனைத்தும் வரலாற்றில்|விளம்பரமில்லை"
+   ]
+  },
+  {
+   "codes": [
+    "te-IN",
+    "te"
+   ],
+   "ui": "te",
+   "titles": [
+    "ఏ కోడ్ అయినా|క్షణంలో స్కాన్",
+    "స్మార్ట్ చర్యలు|ఒకే ట్యాప్‌లో",
+    "Wi-Fi పాస్‌వర్డ్|ఒక సెకనులో",
+    "బార్‌కోడ్‌తో|ఉత్పత్తి శోధన",
+    "అంతా చరిత్రలో|ప్రకటనలు లేవు"
+   ]
+  },
+  {
+   "codes": [
+    "ur-PK",
+    "ur",
+    "ur-IN"
+   ],
+   "ui": "ur",
+   "titles": [
+    "کوئی بھی کوڈ|پل میں اسکین",
+    "اسمارٹ کام|ایک ٹیپ میں",
+    "Wi-Fi پاس ورڈ|ایک سیکنڈ میں",
+    "بارکوڈ سے|پروڈکٹ تلاش کریں",
+    "سب ہسٹری میں|کوئی اشتہار نہیں"
+   ]
+  }
+ ]
+}

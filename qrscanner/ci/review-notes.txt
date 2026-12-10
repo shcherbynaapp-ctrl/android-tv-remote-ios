@@ -1,0 +1,8 @@
+QR Scanner is a free QR code and barcode scanner. No account or sign-in is needed. No ads, no in-app purchases.
+
+How to test:
+1. Open the app and allow camera access.
+2. Point the camera at any QR code or barcode (for example a product barcode or a QR code on a website). The result opens with actions: open link, copy, share, Wi-Fi password, call, email, maps or product web search.
+3. "Photo" reads a code from a picture in the photo library.
+4. "History" lists all scans with search and favorites.
+Scans are stored only on the device. Firebase Analytics collects anonymous usage events only.

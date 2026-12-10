@@ -1,0 +1,300 @@
+name: QR Scanner pipeline
+
+# Everything for the QR Scanner app (folder qrscanner/), in one workflow.
+# Runs when qrscanner/ci/run changes on a claude/** branch (its first line lists the
+# stages), or by hand from the Actions tab. Stages:
+#   firebase   register the app in the shared Firebase project (shows used / 30 slots)
+#   bundle     register the bundle ID, check the App Store Connect record and the name
+#   build      simulator build check
+#   testflight archive, sign in the cloud and upload to TestFlight
+#   shots      take screenshots in every language and upload them
+#   meta       texts in every language, category, age rating, price, availability,
+#              App Review info, wait for the build and attach it
+#   check      dry run of the submission
+#   submit     submit for App Review
+# Uses the same secrets as the TV remote: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8,
+# FIREBASE_SERVICE_ACCOUNT. A log of every run is committed to qrscanner/ci/logs/.
+
+on:
+  push:
+    branches: ['claude/**']
+    paths: [qrscanner/ci/run]
+  workflow_dispatch:
+    inputs:
+      stages:
+        description: "Stages, space-separated"
+        required: true
+        default: "build"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: qr-pipeline
+  cancel-in-progress: false
+
+env:
+  BUNDLE_ID: com.atv.qrscanner
+  ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+  ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+  ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+  FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+  FIREBASE_PROJECT_ID: ${{ vars.FIREBASE_PROJECT_ID }}
+  PBXPROJ: qrscanner/project.yml
+  LOCALES: qrscanner/appstore/locales.json
+  HEADLINES: qrscanner/appstore/headlines.json
+  UI_LANGS: "en uk ru de es fr it pt-BR pt-PT pl tr ja nl sv da nb fi cs ro hu el ko zh-Hans zh-Hant vi th id ms hi ar he sk hr ca sl bn gu kn ml mr or pa ta te ur"
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      stages: ${{ steps.s.outputs.stages }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: s
+        run: |
+          if [ -n "${{ inputs.stages }}" ]; then s="${{ inputs.stages }}"; else s=$(head -1 qrscanner/ci/run); fi
+          echo "stages= $s " >> "$GITHUB_OUTPUT"
+          echo "Stages: $s"
+          missing=""
+          for n in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8 FIREBASE_SERVICE_ACCOUNT; do [ -z "${!n}" ] && missing="$missing $n"; done
+          mkdir -p logs; echo "stages: $s; missing secrets:${missing:- none}" | tee logs/prepare.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: log-prepare, path: logs }
+
+  asc:
+    needs: prepare
+    if: contains(needs.prepare.outputs.stages, ' firebase ') || contains(needs.prepare.outputs.stages, ' bundle ')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet "pyjwt[crypto]"
+      - name: Firebase
+        if: contains(needs.prepare.outputs.stages, ' firebase ')
+        run: |
+          mkdir -p logs
+          python3 .github/scripts/firebase_ios_config.py --bundle-id "$BUNDLE_ID" --display-name "QR Scanner" \
+            --out "$RUNNER_TEMP/gs.plist" 2>&1 | tee -a logs/asc.txt
+          rm -f "$RUNNER_TEMP/gs.plist"
+      - name: Bundle ID and app record
+        if: contains(needs.prepare.outputs.stages, ' bundle ')
+        run: mkdir -p logs; python3 qrscanner/ci/asc_extra.py bundle 2>&1 | tee -a logs/asc.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: log-asc, path: logs }
+
+  build:
+    needs: prepare
+    if: contains(needs.prepare.outputs.stages, ' build ') || contains(needs.prepare.outputs.stages, ' testflight ')
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Xcode and project
+        run: |
+          latest=$(ls -d /Applications/Xcode_*.app | grep -v beta | sort -V | tail -1)
+          sudo xcode-select -s "$latest"; xcodebuild -version
+          brew install xcodegen >/dev/null
+          cd qrscanner && xcodegen generate
+      - name: Firebase config
+        run: |
+          if [ -n "$FIREBASE_SERVICE_ACCOUNT" ]; then
+            python3 .github/scripts/firebase_ios_config.py --bundle-id "$BUNDLE_ID" --display-name "QR Scanner" \
+              --out qrscanner/QRScanner/GoogleService-Info.plist
+            cd qrscanner && xcodegen generate
+          fi
+      - name: Simulator build
+        if: contains(needs.prepare.outputs.stages, ' build ')
+        run: |
+          mkdir -p logs
+          cd qrscanner
+          xcodebuild -project QRScanner.xcodeproj -scheme QRScanner -destination 'generic/platform=iOS Simulator' \
+            -configuration Debug CODE_SIGNING_ALLOWED=NO build > ../logs/build-full.txt 2>&1 || true
+          cd ..
+          grep -E "error:|warning: .*QRScanner/|BUILD (SUCCEEDED|FAILED)" logs/build-full.txt | sort -u | head -150 > logs/build.txt || true
+          rm logs/build-full.txt
+          cat logs/build.txt
+          grep -q "BUILD SUCCEEDED" logs/build.txt
+      - name: Archive and upload to TestFlight
+        if: contains(needs.prepare.outputs.stages, ' testflight ')
+        run: |
+          set -o pipefail
+          mkdir -p logs "$RUNNER_TEMP/keys"
+          printf '%s\n' "$ASC_KEY_P8" > "$RUNNER_TEMP/keys/AuthKey_${ASC_KEY_ID}.p8"
+          cd qrscanner
+          xcodebuild archive -project QRScanner.xcodeproj -scheme QRScanner -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/QR.xcarchive" \
+            DEVELOPMENT_TEAM=K2D223J9QH CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            CURRENT_PROJECT_VERSION="${{ github.run_number }}" 2>&1 | grep -E "error:|ARCHIVE" | tee ../logs/testflight.txt
+          app=$(ls -d "$RUNNER_TEMP"/QR.xcarchive/Products/Applications/*.app)
+          if [ -d "$app/Frameworks" ]; then
+            find "$app/Frameworks" -maxdepth 1 \( -name "*.framework" -o -name "*.dylib" \) -exec codesign --force --sign - --timestamp=none {} \;
+          fi
+          codesign --force --sign - --timestamp=none "$app"
+          [ -f "$app/GoogleService-Info.plist" ] && echo "Firebase config in app: yes" | tee -a ../logs/testflight.txt
+          cat > "$RUNNER_TEMP/Export.plist" <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>upload</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>teamID</key><string>K2D223J9QH</string>
+            <key>uploadSymbols</key><true/>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+          </dict></plist>
+          PLIST
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/QR.xcarchive" -exportOptionsPlist "$RUNNER_TEMP/Export.plist" \
+            -exportPath "$RUNNER_TEMP/export" -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_${ASC_KEY_ID}.p8" \
+            -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" 2>&1 | tail -n 40 | tee -a ../logs/testflight.txt
+          echo "Uploaded build ${{ github.run_number }}" | tee -a ../logs/testflight.txt
+      - name: Clean up key
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/keys"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: log-build, path: logs }
+
+  shots:
+    needs: prepare
+    if: contains(needs.prepare.outputs.stages, ' shots ')
+    runs-on: macos-15
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build for simulator
+        run: |
+          latest=$(ls -d /Applications/Xcode_*.app | grep -v beta | sort -V | tail -1)
+          sudo xcode-select -s "$latest"
+          brew install xcodegen >/dev/null
+          cd qrscanner && xcodegen generate
+          xcodebuild -project QRScanner.xcodeproj -scheme QRScanner -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/dd" CODE_SIGNING_ALLOWED=NO build | tail -3
+          echo "APP=$(ls -d "$RUNNER_TEMP"/dd/Build/Products/Debug-iphonesimulator/*.app)" >> "$GITHUB_ENV"
+      - name: Simulator (iPhone Pro Max)
+        run: |
+          runtime=$(xcrun simctl list runtimes -j | python3 -c "import json,sys; r=[x for x in json.load(sys.stdin)['runtimes'] if x['isAvailable'] and x['platform']=='iOS']; print(sorted(r,key=lambda x:[int(p) for p in x['version'].split('.')])[-1]['identifier'])")
+          devtype=$(xcrun simctl list devicetypes -j | python3 -c "import json,sys,re; d=[x for x in json.load(sys.stdin)['devicetypes'] if re.fullmatch(r'iPhone \d+ Pro Max', x['name'])]; print(sorted(d,key=lambda x:int(re.findall(r'\d+',x['name'])[0]))[-1]['identifier'])")
+          udid=$(xcrun simctl create Shots "$devtype" "$runtime")
+          echo "UDID=$udid" >> "$GITHUB_ENV"
+          xcrun simctl boot "$udid"; xcrun simctl bootstatus "$udid" -b
+          xcrun simctl ui "$udid" appearance dark
+          xcrun simctl status_bar "$udid" override --time "9:41" --dataNetwork wifi --wifiMode active --wifiBars 3 \
+            --cellularMode active --cellularBars 4 --batteryState charged --batteryLevel 100
+          xcrun simctl install "$udid" "$APP"
+      - name: Capture
+        run: |
+          out=raw; n=0
+          for lang in $UI_LANGS; do
+            mkdir -p "$out/$lang"
+            locale=$(echo "$lang" | sed 's/-Hans/_CN/; s/-Hant/_TW/; s/-/_/')
+            for scene in scanner result wifi product history; do
+              n=$((n % 5 + 1))
+              xcrun simctl terminate "$UDID" "$BUNDLE_ID" 2>/dev/null || true
+              xcrun simctl launch "$UDID" "$BUNDLE_ID" -AppleLanguages "($lang)" -AppleLocale "$locale" \
+                -screenshotScene "$scene" >/dev/null
+              sleep 4
+              xcrun simctl io "$UDID" screenshot "$out/$lang/$n.png" >/dev/null 2>&1
+            done
+            echo "captured $lang"
+          done
+      - uses: actions/upload-artifact@v4
+        with: { name: raw-shots, path: raw, retention-days: 3 }
+
+  shots-upload:
+    needs: [prepare, shots]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: raw-shots, path: raw }
+      - name: Compose
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-inter fonts-noto-core fonts-noto-cjk fonts-lohit-orya libraqm0 >/dev/null
+          pip install --quiet pillow "pyjwt[crypto]"
+          mkdir -p logs
+          python3 qrscanner/ci/compose.py raw shots 2>&1 | tail -5 | tee logs/shots.txt
+          mkdir -p qrscanner/appstore/samples
+          for c in en-US uk; do for n in 1 2 3 4 5; do
+            python3 -c "from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])" \
+              "shots/$c/6.9/$n.png" "qrscanner/appstore/samples/$c-$n.png"
+          done; done
+      - uses: actions/upload-artifact@v4
+        with: { name: samples, path: qrscanner/appstore/samples }
+      - name: Upload to App Store Connect
+        run: python3 .github/scripts/asc_screenshots.py shots 2>&1 | tail -70 | tee -a logs/shots.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: log-shots, path: logs }
+
+  meta:
+    needs: prepare
+    if: contains(needs.prepare.outputs.stages, ' meta ')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet "pyjwt[crypto]"
+      - name: Texts in every language
+        run: mkdir -p logs; python3 .github/scripts/asc_localize.py 2>&1 | tail -70 | tee logs/meta.txt
+      - name: Category, age rating, content rights
+        if: always()
+        run: python3 qrscanner/ci/asc_extra.py appinfo 2>&1 | tee -a logs/meta.txt
+      - name: Price, availability, review info, build
+        if: always()
+        env:
+          COPY_FROM_BUNDLE: com.atv.universalremote
+          COPYRIGHT: 2026 Serhii Shcherbyna
+          REVIEW_NOTES: qrscanner/ci/review-notes.txt
+          WAIT_TRIES: "40"
+        run: python3 .github/scripts/asc_setup.py 2>&1 | tee -a logs/meta.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: log-meta, path: logs }
+
+  submit:
+    needs: [prepare, meta, shots-upload]
+    if: always() && (contains(needs.prepare.outputs.stages, ' check ') || contains(needs.prepare.outputs.stages, ' submit '))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet "pyjwt[crypto]"
+      - name: Check and submit
+        run: |
+          mkdir -p logs
+          DRY_RUN=${{ contains(needs.prepare.outputs.stages, ' submit ') && '0' || '1' }} \
+            python3 .github/scripts/asc_submit.py 2>&1 | tail -80 | tee logs/submit.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: log-submit, path: logs }
+
+  report:
+    needs: [prepare, asc, build, shots-upload, meta, submit]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "log-*", path: dl }
+        continue-on-error: true
+      - uses: actions/download-artifact@v4
+        with: { name: samples, path: qrscanner/appstore/samples }
+        continue-on-error: true
+      - name: Commit log
+        run: |
+          f=qrscanner/ci/logs/run-${{ github.run_number }}.txt
+          mkdir -p qrscanner/ci/logs
+          {
+            echo "run ${{ github.run_number }} on ${{ github.sha }}"
+            echo "results: asc=${{ needs.asc.result }} build=${{ needs.build.result }} shots=${{ needs.shots-upload.result }} meta=${{ needs.meta.result }} submit=${{ needs.submit.result }}"
+            for x in dl/*/*.txt; do [ -f "$x" ] && { echo; echo "=== $x"; cat "$x"; }; done
+          } > "$f"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add qrscanner/ci/logs qrscanner/appstore/samples 2>/dev/null || git add qrscanner/ci/logs
+          git commit -m "QR pipeline log ${{ github.run_number }}" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin "${{ github.ref_name }}" && git push -q origin HEAD:"${{ github.ref_name }}" && break; sleep 5; done
