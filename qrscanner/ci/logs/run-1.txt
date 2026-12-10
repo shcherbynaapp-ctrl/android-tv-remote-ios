@@ -1,0 +1,13 @@
+run 1 on 03c0b4d3e67483fa1a6496ed6df8ac45a4941965
+results: asc=success build=abandoned shots=skipped meta=skipped submit=skipped
+
+=== dl/log-asc/asc.txt
+Firebase: 6 of 30 apps used in the shared project, 24 left
+Firebase: registered new iOS app for com.atv.qrscanner
+Firebase: GoogleService-Info.plist downloaded
+RESULT bundle: com.atv.qrscanner registered now
+RESULT app record: missing (create it in App Store Connect)
+RESULT name 'QR Code Reader: Barcode Scan': TAKEN on the US store
+
+=== dl/log-prepare/prepare.txt
+stages: bundle firebase build; missing secrets: none
