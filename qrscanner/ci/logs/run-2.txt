@@ -1,0 +1,19 @@
+run 2 on da7f171c59bb640d30682957c7b728ba3d7ddc2d
+results: asc=success build=failure shots=skipped meta=skipped submit=skipped
+
+=== dl/log-asc/asc.txt
+RESULT name 'QR Code Reader・Barcode Scanner' (30): TAKEN ['QR Code Reader・Barcode Scanner']
+RESULT name 'QR Code Reader + Barcode Scan' (29): TAKEN ['QR Code Reader + Barcode Scan', 'QR Code Reader + Barcode App']
+RESULT name 'QR Reader: Code & Barcode Scan' (30): free on US store []
+RESULT name 'QR Code & Barcode Reader: Scan' (30): free on US store ['QR Code & Barcode Reader, Scan', 'QR Code & Barcode Scanner app.', 'QR Code & Barcode Scanner :']
+RESULT name 'QR Code Scanner: Barcode Lens' (29): free on US store []
+RESULT name 'QR Code Reader - Scan Barcode' (29): free on US store ['QR Code Reader - Scan Barcode.', 'Easy QR Code Reader - Scanner', 'QR Code Reader - Scan Now']
+RESULT name 'QRly: QR Code Reader & Barcode' (30): free on US store []
+
+=== dl/log-build/build.txt
+** BUILD FAILED **
+/Users/runner/work/android-tv-remote-ios/android-tv-remote-ios/qrscanner/QRScanner/Engagement.swift:41:66: error: main actor-isolated static property 'currentVersion' can not be referenced from a nonisolated context
+/Users/runner/work/android-tv-remote-ios/android-tv-remote-ios/qrscanner/QRScanner/Engagement.swift:69:28: error: main actor-isolated static property 'currentVersion' can not be referenced from a nonisolated context
+
+=== dl/log-prepare/prepare.txt
+stages: names build; missing secrets: none
