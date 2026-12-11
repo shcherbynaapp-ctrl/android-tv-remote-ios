@@ -1,0 +1,24 @@
+run 11 on 980e8fcf789c6d262fb265d5ee5ea11026aed3c4
+results: asc=skipped build=skipped shots=skipped meta=skipped submit=skipped
+
+=== dl/log-capture/capture.txt
+  en history not ready, waiting
+  en history not ready, waiting
+  en history not ready, waiting
+  en history not ready, waiting
+  en history not ready, waiting
+  uk scanner not ready, waiting
+  uk scanner not ready, waiting
+  uk scanner not ready, waiting
+  uk scanner not ready, waiting
+  uk scanner not ready, waiting
+  uk result not ready, waiting
+  uk result not ready, waiting
+  uk result not ready, waiting
+  uk result not ready, waiting
+  ru wifi not ready, waiting
+  ru wifi not ready, waiting
+  ru wifi not ready, waiting
+
+=== dl/log-prepare/prepare.txt
+stages: shots upload; missing secrets: none
