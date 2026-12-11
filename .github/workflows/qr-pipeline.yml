@@ -191,6 +191,7 @@ jobs:
       - name: Capture
         run: |
           out=raw; n=0
+          [ -s qrscanner/ci/shot-langs ] && UI_LANGS=$(head -1 qrscanner/ci/shot-langs)
           for lang in $UI_LANGS; do
             mkdir -p "$out/$lang"
             locale=$(echo "$lang" | sed 's/-Hans/_CN/; s/-Hant/_TW/; s/-/_/')
@@ -199,11 +200,17 @@ jobs:
               xcrun simctl terminate "$UDID" "$BUNDLE_ID" 2>/dev/null || true
               xcrun simctl launch "$UDID" "$BUNDLE_ID" -AppleLanguages "($lang)" -AppleLocale "$locale" \
                 -screenshotScene "$scene" >/dev/null
-              sleep 4
+              sleep 10
               xcrun simctl io "$UDID" screenshot "$out/$lang/$n.png" >/dev/null 2>&1
             done
             echo "captured $lang"
           done
+          mkdir -p logs
+          ls ~/Library/Logs/DiagnosticReports/ 2>/dev/null | grep -i qr | head | tee logs/crashes.txt || true
+          for f in $(ls ~/Library/Logs/DiagnosticReports/*QRScanner* 2>/dev/null | head -2); do head -c 6000 "$f" >> logs/crashes.txt; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: log-capture, path: logs }
       - uses: actions/upload-artifact@v4
         with: { name: raw-shots, path: raw, retention-days: 3 }
 
