@@ -89,12 +89,16 @@ struct RootView: View {
         }
         .onAppear {
             withAnimation(.easeInOut(duration: 1.6).repeatForever(autoreverses: true)) { pulse = true }
-            switch ScreenshotMode.scene {
-            case "result": result = store.items[0]
-            case "wifi": result = store.items[1]
-            case "product": result = store.items[2]
-            case "history": showHistory = true
-            default: break
+            // Screenshot scenes open their sheet a moment after launch: a sheet presented
+            // in the very first frame is sometimes dropped by SwiftUI.
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
+                switch ScreenshotMode.scene {
+                case "result": result = store.items[0]
+                case "wifi": result = store.items[1]
+                case "product": result = store.items[2]
+                case "history": showHistory = true
+                default: break
+                }
             }
         }
         .alert("No code found in this photo", isPresented: $notFound) { Button("OK", role: .cancel) {} }

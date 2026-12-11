@@ -165,7 +165,7 @@ jobs:
     needs: prepare
     if: contains(needs.prepare.outputs.stages, ' shots ')
     runs-on: macos-15-intel
-    timeout-minutes: 90
+    timeout-minutes: 170
     steps:
       - uses: actions/checkout@v4
       - name: Build for simulator
@@ -191,7 +191,7 @@ jobs:
           python3 -m pip install --quiet --user pillow || python3 -m pip install --quiet --break-system-packages pillow
       - name: Capture
         run: |
-          out=raw; n=0
+          out=raw; n=0; mkdir -p logs
           [ -s qrscanner/ci/shot-langs ] && UI_LANGS=$(head -1 qrscanner/ci/shot-langs)
           for lang in $UI_LANGS; do
             mkdir -p "$out/$lang"
@@ -201,11 +201,11 @@ jobs:
               xcrun simctl terminate "$UDID" "$BUNDLE_ID" 2>/dev/null || true
               xcrun simctl launch "$UDID" "$BUNDLE_ID" -AppleLanguages "($lang)" -AppleLocale "$locale" \
                 -screenshotScene "$scene" >/dev/null
-              sleep 8
-              for try in 1 2 3 4; do
+              sleep 11
+              for try in 1 2 3 4 5; do
                 xcrun simctl io "$UDID" screenshot "$out/$lang/$n.png" >/dev/null 2>&1
                 python3 qrscanner/ci/is_ready.py "$out/$lang/$n.png" && break
-                echo "  $lang $scene not ready, waiting"; sleep 6
+                echo "  $lang $scene not ready, waiting" | tee -a logs/capture.txt; sleep 8
               done
             done
             echo "captured $lang"
