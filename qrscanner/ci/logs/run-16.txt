@@ -1,0 +1,182 @@
+run 16 on 14293e9e7fbe63dfe53f76f8895ead488bb415d8
+results: asc=skipped build=skipped shots=skipped meta=success submit=success
+
+=== dl/log-meta/meta.txt
+Version 1.0 — PREPARE_FOR_SUBMISSION
+App Information — PREPARE_FOR_SUBMISSION
+✓ English (U.S.): texts updated (en-US), name/subtitle updated (en-US)
+✓ English (U.K.): texts updated (en-GB), name/subtitle updated (en-GB)
+✓ Ukrainian: texts updated (uk), name/subtitle updated (uk) (name: Сканер QR і штрихкодів: Лінза)
+✓ Russian: texts updated (ru), name/subtitle updated (ru) (name: Сканер QR и штрихкодов: Линза)
+✓ German: texts updated (de-DE), name/subtitle updated (de-DE) (name: QR Code Leser & Barcode Lens)
+✓ French: texts updated (fr-FR), name/subtitle updated (fr-FR) (name: Lecteur QR & Code-barre: Lens)
+✓ Spanish (Spain): texts updated (es-ES), name/subtitle updated (es-ES) (name: Lector QR y Códigos: QR Lens)
+✓ Spanish (Mexico): texts updated (es-MX), name/subtitle updated (es-MX) (name: Lector QR y Códigos: QR Lens)
+✓ Italian: texts updated (it), name/subtitle updated (it)
+✓ Portuguese (Brazil): texts updated (pt-BR), name/subtitle updated (pt-BR) (name: Leitor QR e Código Barras Lens)
+✓ Polish: texts updated (pl), name/subtitle updated (pl) (name: Skaner QR i kodów kreskowych+)
+✓ Turkish: texts updated (tr), name/subtitle updated (tr) (name: QR Kod Okuyucu: Barkod Lens)
+✓ English (Australia): texts updated (en-AU), name/subtitle updated (en-AU)
+✓ English (Canada): texts updated (en-CA), name/subtitle updated (en-CA)
+✓ French (Canada): texts updated (fr-CA), name/subtitle updated (fr-CA)
+✓ Japanese: texts updated (ja), name/subtitle updated (ja) (name: QRコードリーダー・バーコード Lens)
+✓ Portuguese (Portugal): texts updated (pt-PT), name/subtitle updated (pt-PT)
+✓ Dutch: texts updated (nl-NL), name/subtitle updated (nl-NL)
+✓ Swedish: texts updated (sv), name/subtitle updated (sv)
+✓ Danish: texts updated (da), name/subtitle updated (da)
+✓ Norwegian: texts updated (no), name/subtitle updated (no)
+✓ Finnish: texts updated (fi), name/subtitle updated (fi)
+✓ Czech: texts updated (cs), name/subtitle updated (cs) (name: Čtečka QR a čárových kódů Lens)
+✓ Romanian: texts updated (ro), name/subtitle updated (ro) (name: Cititor QR și Cod de Bare Lens)
+✓ Hungarian: texts updated (hu), name/subtitle updated (hu)
+✓ Greek: texts updated (el), name/subtitle updated (el)
+✓ Korean: texts updated (ko), name/subtitle updated (ko)
+✓ Chinese (Simplified): texts updated (zh-Hans), name/subtitle updated (zh-Hans) (name: 二维码扫描器 - 条形码扫码 Lens)
+✓ Chinese (Traditional): texts updated (zh-Hant), name/subtitle updated (zh-Hant)
+✓ Vietnamese: texts updated (vi), name/subtitle updated (vi) (name: Quét Mã QR & Mã Vạch: QR Lens)
+✓ Thai: texts updated (th), name/subtitle updated (th) (name: สแกน QR Code และบาร์โค้ด Lens)
+✓ Indonesian: texts updated (id), name/subtitle updated (id)
+✓ Malay: texts updated (ms), name/subtitle updated (ms) (name: QR Lens: Pengimbas Kod Bar)
+✓ Hindi: texts updated (hi), name/subtitle updated (hi) (name: QR कोड स्कैनर - बारकोड Lens)
+✓ Arabic: texts updated (ar-SA), name/subtitle updated (ar-SA)
+✓ Hebrew: texts updated (he), name/subtitle updated (he)
+✓ Slovak: texts updated (sk), name/subtitle updated (sk) (name: Čítačka QR a čiarových kódov+)
+✓ Croatian: texts updated (hr), name/subtitle updated (hr) (name: Čitač QR koda i barkoda: Lens)
+✓ Catalan: texts updated (ca), name/subtitle updated (ca) (name: QR Lens: Lector Codi de Barres)
+✓ Slovenian: texts updated (sl-SI), name/subtitle updated (sl-SI)
+✓ Bangla: texts updated (bn-BD), name/subtitle updated (bn-BD)
+✓ Gujarati: texts updated (gu-IN), name/subtitle updated (gu-IN)
+✓ Kannada: texts updated (kn-IN), name/subtitle updated (kn-IN)
+✓ Malayalam: texts updated (ml-IN), name/subtitle updated (ml-IN)
+✓ Marathi: texts updated (mr-IN), name/subtitle updated (mr-IN)
+✓ Odia: texts updated (or-IN), name/subtitle updated (or-IN)
+✓ Punjabi: texts updated (pa-IN), name/subtitle updated (pa-IN)
+✓ Tamil: texts updated (ta-IN), name/subtitle updated (ta-IN)
+✓ Telugu: texts updated (te-IN), name/subtitle updated (te-IN)
+✓ Urdu: texts updated (ur-PK), name/subtitle updated (ur-PK)
+
+Saved 50 languages, 0 problems
+RESULT content rights: no third-party content
+RESULT category: Utilities / Productivity
+RESULT age rating: all answers None/No
+RESULT age rating fields still empty: ['datingAndRelationships', 'kidsAgeBand', 'sharedLocation', 'socialMediaAgeRestricted', 'gracRatingClassificationNumber', 'developerAgeRatingInfoUrl']
+App QR Reader: Code & Barcode Scan (com.atv.qrscanner) id=6845826666
+Version 1.0: PREPARE_FOR_SUBMISSION
+
+== Price
+Price schedule already set: ['eyJzIjoiNjg0NTgyNjY2NiIsInQiOiJVU0EiLCJwIjoiMTAwMDAiLCJzZCI6MC4wLCJlZCI6MC4wfQ']
+  price point 0.0
+
+== Availability
+Availability exists: 174 of 175 territories available
+China mainland already off
+
+== Copyright
+Copyright: 2026 Serhii Shcherbyna
+
+== App Review Information
+Contact copied: {'contactFirstName': 'S***', 'contactLastName': 'S***', 'contactPhone': '+***', 'contactEmail': 's***'} video: True
+App Review Information updated
+
+== Wait for build
+Pre-release versions: ['1.0']
+Upload: 1.0 15 {'errors': [], 'warnings': [{'code': '90725', 'description': 'SDK version issue. This app was built with the iOS 26.2 SDK. Starting April 2027, iOS and iPadOS apps must be built with the iOS 27 SDK or later, included in Xcode 27 or later, in order to be uploaded to App Store Connect or submitted for distribution.'}], 'infos': [], 'state': 'COMPLETE'}
+Upload: 1.0 15 {'errors': [], 'warnings': [], 'infos': [], 'state': 'AWAITING_UPLOAD'}
+Upload: 1.0 10 {'errors': [], 'warnings': [{'code': '90725', 'description': 'SDK version issue. This app was built with the iOS 26.2 SDK. Starting April 2027, iOS and iPadOS apps must be built with the iOS 27 SDK or later, included in Xcode 27 or later, in order to be uploaded to App Store Connect or submitted for distribution.'}], 'infos': [], 'state': 'COMPLETE'}
+Upload: 1.0 10 {'errors': [], 'warnings': [], 'infos': [], 'state': 'AWAITING_UPLOAD'}
+Upload: 1.0 8 {'errors': [], 'warnings': [{'code': '90725', 'description': 'SDK version issue. This app was built with the iOS 26.2 SDK. Starting April 2027, iOS and iPadOS apps must be built with the iOS 27 SDK or later, included in Xcode 27 or later, in order to be uploaded to App Store Connect or submitted for distribution.'}], 'infos': [], 'state': 'COMPLETE'}
+Upload: 1.0 8 {'errors': [], 'warnings': [], 'infos': [], 'state': 'AWAITING_UPLOAD'}
+Build 15: VALID, uploaded 2026-12-11T00:55:15-08:00
+
+== Export compliance
+Export compliance already answered: usesNonExemptEncryption=False
+
+== Attach build
+Build 15 attached to version 1.0
+
+== TestFlight internal group
+Internal group exists: Internal
+Direct assignment refused, inviting by e-mail instead: " : "Tester(s) cannot be assigned",
+    "meta" : {
+      "associatedErrors" : { 
+::error::TestFlight internal group: POST /v1/betaTesters -> HTTP 409: {
+  "errors" : [ {
+    "id" : "7ab92220-b742-4775-a42e-77858417f11c",
+    "status" : "409",
+    "code" : "STATE_ERROR",
+    "title" : "The request cannot be fulfilled because of the state of another resource.",
+    "detail" : "Tester(s) cannot be assigned",
+    "meta" : {
+      "associatedErrors" : { }
+    }
+  } ]
+}
+
+== App Information (read only)
+App info PREPARE_FOR_SUBMISSION: age rating FOUR_PLUS
+  primary category: UTILITIES
+
+Problems: ['TestFlight internal group']
+
+=== dl/log-prepare/prepare.txt
+stages: meta submit; missing secrets: none
+
+=== dl/log-submit/submit.txt
+Version 1.0: PREPARE_FOR_SUBMISSION
+Build 15 (1.0), uploaded 2026-12-11T00:55:15-08:00, encryption=False
+  en-US    ok=True screenshots=10 whatsNew=''
+  ca       ok=True screenshots=10 whatsNew=''
+  bn-BD    ok=True screenshots=10 whatsNew=''
+  mr-IN    ok=True screenshots=10 whatsNew=''
+  hu       ok=True screenshots=10 whatsNew=''
+  pt-BR    ok=True screenshots=10 whatsNew=''
+  sv       ok=True screenshots=10 whatsNew=''
+  ms       ok=True screenshots=10 whatsNew=''
+  ru       ok=True screenshots=10 whatsNew=''
+  en-GB    ok=True screenshots=10 whatsNew=''
+  en-CA    ok=True screenshots=10 whatsNew=''
+  nl-NL    ok=True screenshots=10 whatsNew=''
+  sk       ok=True screenshots=10 whatsNew=''
+  pl       ok=True screenshots=10 whatsNew=''
+  de-DE    ok=True screenshots=10 whatsNew=''
+  el       ok=True screenshots=10 whatsNew=''
+  kn-IN    ok=True screenshots=10 whatsNew=''
+  it       ok=True screenshots=10 whatsNew=''
+  en-AU    ok=True screenshots=10 whatsNew=''
+  zh-Hant  ok=True screenshots=10 whatsNew=''
+  da       ok=True screenshots=10 whatsNew=''
+  ro       ok=True screenshots=10 whatsNew=''
+  ko       ok=True screenshots=10 whatsNew=''
+  gu-IN    ok=True screenshots=10 whatsNew=''
+  ta-IN    ok=True screenshots=10 whatsNew=''
+  tr       ok=True screenshots=10 whatsNew=''
+  hr       ok=True screenshots=10 whatsNew=''
+  or-IN    ok=True screenshots=10 whatsNew=''
+  th       ok=True screenshots=10 whatsNew=''
+  no       ok=True screenshots=10 whatsNew=''
+  ja       ok=True screenshots=10 whatsNew=''
+  hi       ok=True screenshots=10 whatsNew=''
+  es-MX    ok=True screenshots=10 whatsNew=''
+  fi       ok=True screenshots=10 whatsNew=''
+  zh-Hans  ok=True screenshots=10 whatsNew=''
+  es-ES    ok=True screenshots=10 whatsNew=''
+  pt-PT    ok=True screenshots=10 whatsNew=''
+  fr-FR    ok=True screenshots=10 whatsNew=''
+  ml-IN    ok=True screenshots=10 whatsNew=''
+  uk       ok=True screenshots=10 whatsNew=''
+  sl-SI    ok=True screenshots=10 whatsNew=''
+  fr-CA    ok=True screenshots=10 whatsNew=''
+  he       ok=True screenshots=10 whatsNew=''
+  ar-SA    ok=True screenshots=10 whatsNew=''
+  pa-IN    ok=True screenshots=10 whatsNew=''
+  ur-PK    ok=True screenshots=10 whatsNew=''
+  id       ok=True screenshots=10 whatsNew=''
+  cs       ok=True screenshots=10 whatsNew=''
+  vi       ok=True screenshots=10 whatsNew=''
+  te-IN    ok=True screenshots=10 whatsNew=''
+50 languages checked
+Attached build now: 721489d8-5845-4972-8ea2-1258651b9a92
+Created review submission cdad8308-108e-4f89-99dc-40837739857d
+Added version to the submission
+Submitted for review: state=WAITING_FOR_REVIEW
+Version 1.0 is now WAITING_FOR_REVIEW
