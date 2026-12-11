@@ -1,0 +1,170 @@
+run 10 on c4ce0ed911bf3317daf64c3780fec6bff2a5c235
+results: asc=skipped build=success shots=success meta=skipped submit=skipped
+
+=== dl/log-build/testflight.txt
+** ARCHIVE SUCCEEDED **
+Firebase config in app: yes
+2026-12-11 01:49:03.247 xcodebuild[15925:44886] [MT] IDEDistribution: -[IDEDistributionLogging _createLoggingBundleAtPath:]: Created bundle at path "/var/folders/20/jp1_0n3n7kndh6rnbqb5344m0000gn/T/QRScanner_2026-12-11_01-49-03.240.xcdistributionlogs".
+2026-12-11 01:49:26.834 xcodebuild[15925:44886] Starting upload
+2026-12-11 01:49:27.394 xcodebuild[15925:44935] Progress 0%: Making copy of ‘QRScanner.ipa’…
+2026-12-11 01:49:27.395 xcodebuild[15925:44935] Progress 0%: Making copy of ‘QRScanner.ipa’…
+2026-12-11 01:49:27.397 xcodebuild[15925:44935] Progress 0%: Preparing to upload ‘QRScanner.ipa’…
+2026-12-11 01:49:27.410 xcodebuild[15925:44935] Progress 0%: Analyzing package…
+2026-12-11 01:49:39.271 xcodebuild[15925:44887] Progress 0%: Sending analysis to App Store Connect…
+2026-12-11 01:49:40.290 xcodebuild[15925:44887] Progress 0%: Waiting for App Store Connect analysis response…
+2026-12-11 01:50:01.142 xcodebuild[15925:44934] Progress 0%: Sending SPI analysis to App Store Connect…
+2026-12-11 01:50:01.782 xcodebuild[15925:44934] Progress 0%: Waiting for App Store Connect SPI analysis response…
+2026-12-11 01:50:14.460 xcodebuild[15925:47158] Progress 0%: Requesting upload instructions from App Store Connect…
+2026-12-11 01:50:15.048 xcodebuild[15925:47158] Progress 0%: Preparing file for upload to App Store Connect…
+2026-12-11 01:50:15.058 xcodebuild[15925:47158] Progress 0%: Preparing file for upload to App Store Connect…
+2026-12-11 01:50:15.059 xcodebuild[15925:47158] Progress 0%: Uploading to App Store Connect…
+2026-12-11 01:50:15.080 xcodebuild[15925:47158] Progress 100%: Uploading to App Store Connect…
+2026-12-11 01:50:15.080 xcodebuild[15925:47158] Progress 100%: Uploading to App Store Connect…
+2026-12-11 01:50:15.303 xcodebuild[15925:47158] Progress 100%: Completing upload…
+2026-12-11 01:50:16.440 xcodebuild[15925:47158] Progress 100%: Waiting for package to begin processing…
+2026-12-11 01:50:16.639 xcodebuild[15925:47158] Progress 100%: Uploaded package is processing.
+2026-12-11 01:50:16.646 xcodebuild[15925:47158] Progress 100%: Upload succeeded.
+warning: exportArchive App Store Connect Warning. SDK version issue. This app was built with the iOS 26.2 SDK. Starting April 2027, iOS and iPadOS apps must be built with the iOS 27 SDK or later, included in Xcode 27 or later, in order to be uploaded to App Store Connect or submitted for distribution.
+
+warning: exportArchive Upload Symbols Failed. The archive did not include a dSYM for the FirebaseAnalytics.framework with the UUIDs [8884E886-7AAF-3102-B5DB-2DE7D5452FCF]. Ensure that the archive's dSYM folder includes a DWARF file for FirebaseAnalytics.framework with the expected UUIDs.
+
+warning: exportArchive Upload Symbols Failed. The archive did not include a dSYM for the GoogleAdsOnDeviceConversion.framework with the UUIDs [B7939276-5C5A-3D74-A7AE-378E502421E4]. Ensure that the archive's dSYM folder includes a DWARF file for GoogleAdsOnDeviceConversion.framework with the expected UUIDs.
+
+warning: exportArchive Upload Symbols Failed. The archive did not include a dSYM for the GoogleAppMeasurement.framework with the UUIDs [4B85D2B0-B062-3193-A218-632CD7B5A900]. Ensure that the archive's dSYM folder includes a DWARF file for GoogleAppMeasurement.framework with the expected UUIDs.
+
+warning: exportArchive Upload Symbols Failed. The archive did not include a dSYM for the GoogleAppMeasurementIdentitySupport.framework with the UUIDs [6B102591-2BAF-3446-AD63-36AC8767596C]. Ensure that the archive's dSYM folder includes a DWARF file for GoogleAppMeasurementIdentitySupport.framework with the expected UUIDs.
+
+Uploaded QRScanner
+** EXPORT SUCCEEDED **
+
+Uploaded build 10
+
+=== dl/log-capture/crashes.txt
+
+=== dl/log-prepare/prepare.txt
+stages: testflight shots upload; missing secrets: none
+
+=== dl/log-shots/shots.txt
+raw: 45 languages
++ ls raw/en
++ head
+1.png
+2.png
+3.png
+4.png
+5.png
++ for i in 1 2 3
++ sudo apt-get update -qq
++ break
++ sudo apt-get install -y -qq fonts-inter fonts-noto-core fonts-noto-cjk fonts-lohit-orya libraqm0
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
++ python3 -m pip install --quiet pillow 'pyjwt[crypto]'
++ python3 qrscanner/ci/compose.py raw shots
++ tail -2 compose.txt
+composed te-IN ui te
+composed ur-PK ui ur
++ mkdir -p qrscanner/appstore/samples
++ for c in en-US uk
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/1.png qrscanner/appstore/samples/en-US-1.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/2.png qrscanner/appstore/samples/en-US-2.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/3.png qrscanner/appstore/samples/en-US-3.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/4.png qrscanner/appstore/samples/en-US-4.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/5.png qrscanner/appstore/samples/en-US-5.png
++ for c in en-US uk
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/1.png qrscanner/appstore/samples/uk-1.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/2.png qrscanner/appstore/samples/uk-2.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/3.png qrscanner/appstore/samples/uk-3.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/4.png qrscanner/appstore/samples/uk-4.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/5.png qrscanner/appstore/samples/uk-5.png
+✓ hu: 6.9", 6.3"
+sk: existing sets []
+✓ sv: 6.9", 6.3"
+pl: existing sets []
+✓ ms: 6.9", 6.3"
+de-DE: existing sets []
+el: existing sets []
+✓ en-GB: 6.9", 6.3"
+✓ en-CA: 6.9", 6.3"
+kn-IN: existing sets []
+✓ nl-NL: 6.9", 6.3"
+en-AU: existing sets []
+✓ sk: 6.9", 6.3"
+zh-Hant: existing sets []
+da: existing sets []
+✓ pl: 6.9", 6.3"
+✓ de-DE: 6.9", 6.3"
+ro: existing sets []
+✓ el: 6.9", 6.3"
+✓ kn-IN: 6.9", 6.3"
+ko: existing sets []
+gu-IN: existing sets []
+✓ en-AU: 6.9", 6.3"
+✓ zh-Hant: 6.9", 6.3"
+ta-IN: existing sets []
+tr: existing sets []
+✓ da: 6.9", 6.3"
+hr: existing sets []
+✓ ro: 6.9", 6.3"
+or-IN: existing sets []
+th: existing sets []
+✓ ko: 6.9", 6.3"
+✓ gu-IN: 6.9", 6.3"
+no: existing sets []
+✓ ta-IN: 6.9", 6.3"
+ja: existing sets []
+✓ tr: 6.9", 6.3"
+✓ hr: 6.9", 6.3"
+hi: existing sets []
+es-MX: existing sets []
+✓ or-IN: 6.9", 6.3"
+fi: existing sets []
+✓ th: 6.9", 6.3"
+zh-Hans: existing sets []
+✓ no: 6.9", 6.3"
+es-ES: existing sets []
+✓ ja: 6.9", 6.3"
+pt-PT: existing sets []
+✓ hi: 6.9", 6.3"
+✓ es-MX: 6.9", 6.3"
+fr-FR: existing sets []
+ml-IN: existing sets []
+✓ fi: 6.9", 6.3"
+✓ zh-Hans: 6.9", 6.3"
+he: existing sets []
+pa-IN: existing sets []
+✓ es-ES: 6.9", 6.3"
+ur-PK: existing sets []
+✓ pt-PT: 6.9", 6.3"
+id: existing sets []
+✓ fr-FR: 6.9", 6.3"
+✓ ml-IN: 6.9", 6.3"
+cs: existing sets []
+✓ he: 6.9", 6.3"
+✓ pa-IN: 6.9", 6.3"
+✓ ur-PK: 6.9", 6.3"
+✓ id: 6.9", 6.3"
+✓ cs: 6.9", 6.3"
+
+50 languages uploaded, 0 problems, 0 iPad warnings
