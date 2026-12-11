@@ -188,6 +188,7 @@ jobs:
           xcrun simctl status_bar "$udid" override --time "9:41" --dataNetwork wifi --wifiMode active --wifiBars 3 \
             --cellularMode active --cellularBars 4 --batteryState charged --batteryLevel 100
           xcrun simctl install "$udid" "$APP"
+          python3 -m pip install --quiet --user pillow || python3 -m pip install --quiet --break-system-packages pillow
       - name: Capture
         run: |
           out=raw; n=0
@@ -200,8 +201,12 @@ jobs:
               xcrun simctl terminate "$UDID" "$BUNDLE_ID" 2>/dev/null || true
               xcrun simctl launch "$UDID" "$BUNDLE_ID" -AppleLanguages "($lang)" -AppleLocale "$locale" \
                 -screenshotScene "$scene" >/dev/null
-              sleep 10
-              xcrun simctl io "$UDID" screenshot "$out/$lang/$n.png" >/dev/null 2>&1
+              sleep 8
+              for try in 1 2 3 4; do
+                xcrun simctl io "$UDID" screenshot "$out/$lang/$n.png" >/dev/null 2>&1
+                python3 qrscanner/ci/is_ready.py "$out/$lang/$n.png" && break
+                echo "  $lang $scene not ready, waiting"; sleep 6
+              done
             done
             echo "captured $lang"
           done

@@ -112,7 +112,6 @@ struct ResultView: View {
     private func open(_ url: URL?, _ name: String) {
         guard let url else { return }
         AppAnalytics.log("action", ["name": name])
-        ReviewPolicy.action()
         openURL(url)
     }
 
@@ -125,7 +124,6 @@ struct ResultView: View {
     private func copy(_ text: String, _ name: String) {
         UIPasteboard.general.string = text
         AppAnalytics.log("action", ["name": name])
-        ReviewPolicy.action()
         copied = true
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) { copied = false }
     }

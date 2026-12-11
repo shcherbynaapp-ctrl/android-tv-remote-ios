@@ -18,6 +18,7 @@ struct RootView: View {
     @State private var reviewRated = false
     @State private var wasInBackground = false
     @StateObject private var appStore = AppStoreInfo()
+    @StateObject private var camera = CameraScanner()
 
     private var scanning: Bool {
         result == nil && !showHistory && !showReview && phase == .active && !cameraDenied && !ScreenshotMode.isOn
@@ -25,7 +26,7 @@ struct RootView: View {
 
     var body: some View {
         ZStack {
-            camera.ignoresSafeArea()
+            cameraView.ignoresSafeArea()
             Viewfinder(pulse: pulse).ignoresSafeArea().allowsHitTesting(false)
             VStack {
                 hint
@@ -70,10 +71,7 @@ struct RootView: View {
             switch p {
             case .background: wasInBackground = true
             case .active:
-                if wasInBackground {
-                    wasInBackground = false
-                    ReviewPolicy.registerLaunch()
-                }
+                wasInBackground = false
                 Task { await appStore.refresh() }
             default: break
             }
@@ -82,9 +80,11 @@ struct RootView: View {
             guard let item else { return }
             Task { await read(item) }
         }
-        .onChange(of: scanning) { _, on in if !on, torchOn { torchOn = false; Torch.set(false) } }
+        .onChange(of: scanning) { _, on in updateCamera(on) }
         .task {
+            camera.onFound = { value, symbology in found(value, symbology, source: "camera") }
             await checkCamera()
+            updateCamera(scanning)
             await appStore.refresh()
         }
         .onAppear {
@@ -100,18 +100,18 @@ struct RootView: View {
         .alert("No code found in this photo", isPresented: $notFound) { Button("OK", role: .cancel) {} }
     }
 
-    @ViewBuilder private var camera: some View {
+    @ViewBuilder private var cameraView: some View {
         if ScreenshotMode.isOn {
             ScreenshotBackdrop()
-        } else if LiveScanner.isAvailable {
-            LiveScanner(isActive: scanning) { value, symbology in found(value, symbology, source: "camera") }
+        } else if CameraScanner.isAvailable && !cameraDenied {
+            CameraPreview(scanner: camera)
         } else {
             LinearGradient(colors: [.black, Color(white: 0.12)], startPoint: .top, endPoint: .bottom)
         }
     }
 
     private var hint: some View {
-        Label(LiveScanner.isAvailable || ScreenshotMode.isOn ? "Point at a QR code or barcode" : "Pick a photo with a code",
+        Label(CameraScanner.isAvailable || ScreenshotMode.isOn ? "Point at a QR code or barcode" : "Pick a photo with a code",
               systemImage: "viewfinder")
             .font(.subheadline.weight(.semibold))
             .padding(.horizontal, 16).padding(.vertical, 10)
@@ -126,12 +126,12 @@ struct RootView: View {
             }
             Button {
                 torchOn.toggle()
-                Torch.set(torchOn)
+                camera.setTorch(torchOn)
             } label: {
                 ControlIcon(symbol: torchOn ? "flashlight.on.fill" : "flashlight.off.fill", title: "Light",
                             active: torchOn)
             }
-            .disabled(!Torch.isAvailable && !ScreenshotMode.isOn)
+            .disabled(!camera.hasTorch && !ScreenshotMode.isOn)
             Button { showHistory = true } label: {
                 ControlIcon(symbol: "clock.arrow.circlepath", title: "History")
                     .overlay(alignment: .topTrailing) {
@@ -167,6 +167,18 @@ struct RootView: View {
         .padding(.bottom, 12)
     }
 
+    /// Runs the camera only while the scan screen is visible. Stopping the session turns
+    /// the light off, so it is switched back on when the camera resumes.
+    private func updateCamera(_ on: Bool) {
+        guard !ScreenshotMode.isOn, CameraScanner.isAvailable else { return }
+        if on {
+            camera.start()
+            if torchOn { camera.setTorch(true) }
+        } else {
+            camera.stop()
+        }
+    }
+
     private func checkCamera() async {
         guard !ScreenshotMode.isOn else { return }
         switch AVCaptureDevice.authorizationStatus(for: .video) {
@@ -190,7 +202,7 @@ struct RootView: View {
         guard result == nil else { return }
         let item = store.add(payload: value, symbology: symbology)
         UINotificationFeedbackGenerator().notificationOccurred(.success)
-        ReviewPolicy.action()
+        ReviewPolicy.scanned()
         AppAnalytics.log("scan", ["kind": item.kind.analyticsName, "source": source])
         result = item
     }

@@ -21,7 +21,8 @@ struct HistoryView: View {
         NavigationStack {
             List {
                 ForEach(shown) { item in
-                    Button { selected = item } label: { HistoryRow(item: item) }
+                    Button { selected = item } label: { HistoryRow(item: item).contentShape(Rectangle()) }
+                        .buttonStyle(.plain)
                         .swipeActions(edge: .leading) {
                             Button { store.toggleFavorite(item) } label: {
                                 Label("Favorite", systemImage: item.favorite ? "star.slash" : "star")

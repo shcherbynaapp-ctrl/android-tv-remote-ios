@@ -1,16 +1,16 @@
 import StoreKit
 import SwiftUI
 
-/// When to ask for a rating (same rules as the TV remote, see rating-prompt.md).
+/// When to ask for a rating (rating-prompt.md, adapted for a scanner).
 ///
-/// A visit is a cold start or a return from the background. From the 2nd visit,
-/// after `actionsBeforePrompt` useful actions in this visit (a scan, open, copy),
-/// at least 20 hours after the last prompt. "Not now" waits 3, 5, 8, 12, 20 visits,
-/// then stops. "Rate" pauses until the next app version and at least 120 days.
+/// A scanner is used in short visits, so we count scans, not visits: the card shows
+/// after the 2nd successful scan, whatever the session. "Not now" waits 3, 5, 8, 12,
+/// 20 more scans and at least 20 hours, then stops. "Rate" pauses until the next app
+/// version and at least 120 days, because iOS may not have shown its window.
 enum ReviewPolicy {
-    private static let launchesKey = "launchCount"
+    private static let scansKey = "scanCount"
     private static let doneKey = "reviewPromptDone"
-    private static let nextKey = "reviewPromptNextLaunch"
+    private static let nextKey = "reviewPromptNextScan"
     private static let askedKey = "reviewPromptAsked"
     private static let lastKey = "reviewPromptLastDate"
     private static let ratedDateKey = "reviewRatedDate"
@@ -18,24 +18,20 @@ enum ReviewPolicy {
     private static let gaps = [3, 5, 8, 12, 20]
     private static let rateCooldown: TimeInterval = 120 * 24 * 3600
 
-    /// Useful actions in one visit before we ask.
-    static let actionsBeforePrompt = 2
-    /// Useful actions in the current visit.
-    static var visitActions = 0
+    /// Scans before the first prompt.
+    static let scansBeforePrompt = 2
 
-    static func registerLaunch() {
+    /// Call after every successful scan.
+    static func scanned() {
         let d = UserDefaults.standard
-        d.set(d.integer(forKey: launchesKey) + 1, forKey: launchesKey)
-        visitActions = 0
+        d.set(d.integer(forKey: scansKey) + 1, forKey: scansKey)
     }
-
-    static func action() { visitActions += 1 }
 
     static var shouldPrompt: Bool {
         let d = UserDefaults.standard
-        guard !ScreenshotMode.isOn, !d.bool(forKey: doneKey), visitActions >= actionsBeforePrompt else { return false }
-        let next = d.object(forKey: nextKey) as? Int ?? 2
-        guard d.integer(forKey: launchesKey) >= next else { return false }
+        guard !ScreenshotMode.isOn, !d.bool(forKey: doneKey) else { return false }
+        let next = d.object(forKey: nextKey) as? Int ?? scansBeforePrompt
+        guard d.integer(forKey: scansKey) >= next else { return false }
         if let last = d.object(forKey: lastKey) as? Date, Date().timeIntervalSince(last) < 20 * 3600 { return false }
         if let rated = d.object(forKey: ratedDateKey) as? Date {
             if d.string(forKey: ratedVersionKey) == AppStoreInfo.currentVersion { return false }
@@ -56,19 +52,18 @@ enum ReviewPolicy {
         if asked >= gaps.count {
             d.set(true, forKey: doneKey)
         } else {
-            d.set(d.integer(forKey: launchesKey) + gaps[asked], forKey: nextKey)
+            d.set(d.integer(forKey: scansKey) + gaps[asked], forKey: nextKey)
         }
         AppAnalytics.log("review_prompt_later")
     }
 
-    /// "Rate" in the prompt or the menu button: pause, don't stop for good,
-    /// because iOS may not have shown its window at all.
+    /// "Rate" in the card or the menu button.
     static func rated() {
         let d = UserDefaults.standard
         d.set(Date(), forKey: ratedDateKey)
         d.set(AppStoreInfo.currentVersion, forKey: ratedVersionKey)
         d.set(0, forKey: askedKey)
-        d.set(d.integer(forKey: launchesKey) + gaps[0], forKey: nextKey)
+        d.set(d.integer(forKey: scansKey) + gaps[0], forKey: nextKey)
         AppAnalytics.log("review_prompt_rate")
     }
 }

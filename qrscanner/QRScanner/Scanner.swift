@@ -1,76 +1,125 @@
 import AVFoundation
 import SwiftUI
 import Vision
-import VisionKit
 
-/// Live camera scanner (VisionKit). Reports the first code it sees.
-struct LiveScanner: UIViewControllerRepresentable {
-    var isActive: Bool
-    let onFound: (String, String) -> Void
+/// Live camera scanner on its own AVCaptureSession, so the flashlight, zoom and
+/// scanning all use one device and never fight over its configuration.
+final class CameraScanner: NSObject, ObservableObject, AVCaptureMetadataOutputObjectsDelegate {
+    let session = AVCaptureSession()
+    private let queue = DispatchQueue(label: "camera.session")
+    private var device: AVCaptureDevice?
+    private var configured = false
+    private var locked = false
+    private var startZoom: CGFloat = 1
+    var onFound: ((String, String) -> Void)?
 
-    static var isAvailable: Bool { DataScannerViewController.isSupported && DataScannerViewController.isAvailable }
+    static var isAvailable: Bool { AVCaptureDevice.default(for: .video) != nil }
+    @Published private(set) var hasTorch = false
 
-    func makeUIViewController(context: Context) -> DataScannerViewController {
-        let vc = DataScannerViewController(
-            recognizedDataTypes: [.barcode()],
-            qualityLevel: .balanced,
-            recognizesMultipleItems: false,
-            isHighFrameRateTrackingEnabled: true,
-            isPinchToZoomEnabled: true,
-            isGuidanceEnabled: false,
-            isHighlightingEnabled: true)
-        vc.delegate = context.coordinator
-        return vc
+    private static let types: [AVMetadataObject.ObjectType] = [
+        .qr, .ean8, .ean13, .upce, .code39, .code39Mod43, .code93, .code128, .pdf417, .aztec,
+        .dataMatrix, .itf14, .interleaved2of5, .codabar, .gs1DataBar, .gs1DataBarExpanded, .gs1DataBarLimited, .microQR,
+        .microPDF417,
+    ]
+
+    private func configure() {
+        guard !configured, let device = AVCaptureDevice.default(.builtInWideAngleCamera, for: .video, position: .back)
+            ?? AVCaptureDevice.default(for: .video),
+              let input = try? AVCaptureDeviceInput(device: device) else { return }
+        session.beginConfiguration()
+        session.sessionPreset = .high
+        if session.canAddInput(input) { session.addInput(input) }
+        let output = AVCaptureMetadataOutput()
+        if session.canAddOutput(output) {
+            session.addOutput(output)
+            output.setMetadataObjectsDelegate(self, queue: .main)
+            output.metadataObjectTypes = Self.types.filter { output.availableMetadataObjectTypes.contains($0) }
+        }
+        session.commitConfiguration()
+        if (try? device.lockForConfiguration()) != nil {
+            if device.isFocusModeSupported(.continuousAutoFocus) { device.focusMode = .continuousAutoFocus }
+            if device.isAutoFocusRangeRestrictionSupported { device.autoFocusRangeRestriction = .near }
+            device.unlockForConfiguration()
+        }
+        self.device = device
+        configured = true
+        let torch = device.hasTorch
+        DispatchQueue.main.async { self.hasTorch = torch }
     }
 
-    func updateUIViewController(_ vc: DataScannerViewController, context: Context) {
-        context.coordinator.onFound = onFound
-        if isActive, !vc.isScanning {
-            context.coordinator.locked = false
-            try? vc.startScanning()
-        } else if !isActive, vc.isScanning {
-            vc.stopScanning()
+    func start() {
+        locked = false
+        queue.async {
+            self.configure()
+            if !self.session.isRunning { self.session.startRunning() }
         }
     }
 
-    static func dismantleUIViewController(_ vc: DataScannerViewController, coordinator: Coordinator) {
-        vc.stopScanning()
+    func stop() {
+        queue.async {
+            if self.session.isRunning { self.session.stopRunning() }
+        }
     }
 
-    func makeCoordinator() -> Coordinator { Coordinator(onFound: onFound) }
+    func setTorch(_ on: Bool) {
+        queue.async {
+            guard let d = self.device, d.hasTorch, d.isTorchAvailable, (try? d.lockForConfiguration()) != nil else { return }
+            if on { try? d.setTorchModeOn(level: AVCaptureDevice.maxAvailableTorchLevel) } else { d.torchMode = .off }
+            d.unlockForConfiguration()
+        }
+    }
 
-    @MainActor
-    final class Coordinator: NSObject, DataScannerViewControllerDelegate {
-        var onFound: (String, String) -> Void
-        var locked = false
-        init(onFound: @escaping (String, String) -> Void) { self.onFound = onFound }
+    func zoom(_ scale: CGFloat, ended: Bool) {
+        queue.async {
+            guard let d = self.device, (try? d.lockForConfiguration()) != nil else { return }
+            let maxZoom = min(d.activeFormat.videoMaxZoomFactor, 8)
+            d.videoZoomFactor = max(1, min(self.startZoom * scale, maxZoom))
+            if ended { self.startZoom = d.videoZoomFactor }
+            d.unlockForConfiguration()
+        }
+    }
 
-        private func handle(_ items: [RecognizedItem]) {
-            guard !locked else { return }
-            for item in items {
-                if case .barcode(let code) = item, let value = code.payloadStringValue, !value.isEmpty {
-                    locked = true
-                    onFound(value, code.observation.symbology.rawValue)
-                    return
-                }
+    func metadataOutput(_ output: AVCaptureMetadataOutput, didOutput objects: [AVMetadataObject],
+                        from connection: AVCaptureConnection) {
+        guard !locked else { return }
+        for case let code as AVMetadataMachineReadableCodeObject in objects {
+            if let value = code.stringValue, !value.isEmpty {
+                locked = true
+                onFound?(value, code.type.rawValue)
+                return
             }
         }
-
-        func dataScanner(_ dataScanner: DataScannerViewController, didAdd addedItems: [RecognizedItem],
-                         allItems: [RecognizedItem]) { handle(addedItems) }
-
-        func dataScanner(_ dataScanner: DataScannerViewController, didTapOn item: RecognizedItem) { handle([item]) }
     }
 }
 
-enum Torch {
-    static var isAvailable: Bool { AVCaptureDevice.default(for: .video)?.hasTorch ?? false }
+struct CameraPreview: UIViewRepresentable {
+    let scanner: CameraScanner
 
-    static func set(_ on: Bool) {
-        guard let device = AVCaptureDevice.default(for: .video), device.hasTorch else { return }
-        try? device.lockForConfiguration()
-        device.torchMode = on ? .on : .off
-        device.unlockForConfiguration()
+    final class PreviewView: UIView {
+        override class var layerClass: AnyClass { AVCaptureVideoPreviewLayer.self }
+        var previewLayer: AVCaptureVideoPreviewLayer { layer as! AVCaptureVideoPreviewLayer }
+    }
+
+    func makeUIView(context: Context) -> PreviewView {
+        let view = PreviewView()
+        view.previewLayer.session = scanner.session
+        view.previewLayer.videoGravity = .resizeAspectFill
+        view.backgroundColor = .black
+        let pinch = UIPinchGestureRecognizer(target: context.coordinator, action: #selector(Coordinator.pinch(_:)))
+        view.addGestureRecognizer(pinch)
+        return view
+    }
+
+    func updateUIView(_ view: PreviewView, context: Context) {}
+
+    func makeCoordinator() -> Coordinator { Coordinator(scanner: scanner) }
+
+    final class Coordinator: NSObject {
+        let scanner: CameraScanner
+        init(scanner: CameraScanner) { self.scanner = scanner }
+        @objc func pinch(_ g: UIPinchGestureRecognizer) {
+            scanner.zoom(g.scale, ended: g.state == .ended || g.state == .cancelled)
+        }
     }
 }
 

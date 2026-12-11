@@ -6,7 +6,6 @@ struct QRScannerApp: App {
 
     init() {
         AppAnalytics.start()
-        ReviewPolicy.registerLaunch()
     }
 
     var body: some Scene {
