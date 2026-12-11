@@ -322,6 +322,19 @@ jobs:
         if: always()
         with: { name: log-meta, path: logs }
 
+  notes:
+    needs: prepare
+    if: contains(needs.prepare.outputs.stages, ' notes ')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet "pyjwt[crypto]"
+      - name: App Review notes
+        run: mkdir -p logs; python3 qrscanner/ci/review_notes.py qrscanner/ci/review-notes.txt 2>&1 | tee logs/notes.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: log-notes, path: logs }
+
   submit:
     needs: [prepare, meta, shots-upload]
     if: always() && (contains(needs.prepare.outputs.stages, ' check ') || contains(needs.prepare.outputs.stages, ' submit '))
@@ -339,7 +352,7 @@ jobs:
         with: { name: log-submit, path: logs }
 
   report:
-    needs: [prepare, asc, build, shots-upload, meta, submit]
+    needs: [prepare, asc, build, shots-upload, meta, notes, submit]
     if: always()
     runs-on: ubuntu-latest
     steps:
