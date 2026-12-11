@@ -176,8 +176,8 @@ struct RootView: View {
     private func updateCamera(_ on: Bool) {
         guard !ScreenshotMode.isOn, CameraScanner.isAvailable else { return }
         if on {
+            camera.setTorch(torchOn)
             camera.start()
-            if torchOn { camera.setTorch(true) }
         } else {
             camera.stop()
         }
