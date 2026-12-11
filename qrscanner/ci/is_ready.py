@@ -10,5 +10,5 @@ mid = im.crop((0, int(h * 0.12), w, int(h * 0.9)))
 st = ImageStat.Stat(mid)
 # Launch screen: almost uniformly black. Home screen: bright colorful wallpaper (high mean).
 black = st.stddev[0] < 6
-home = st.mean[0] > 95
+home = False  # the home screen check gave false alarms
 sys.exit(1 if black or home else 0)

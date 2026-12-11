@@ -188,7 +188,7 @@ jobs:
           xcrun simctl status_bar "$udid" override --time "9:41" --dataNetwork wifi --wifiMode active --wifiBars 3 \
             --cellularMode active --cellularBars 4 --batteryState charged --batteryLevel 100
           xcrun simctl install "$udid" "$APP"
-          python3 -m pip install --quiet --user pillow || python3 -m pip install --quiet --break-system-packages pillow
+          python3 -m venv "$RUNNER_TEMP/v" && "$RUNNER_TEMP/v/bin/pip" install --quiet pillow
       - name: Capture
         run: |
           out=raw; n=0; mkdir -p logs
@@ -201,14 +201,14 @@ jobs:
               xcrun simctl terminate "$UDID" "$BUNDLE_ID" 2>/dev/null || true
               xcrun simctl launch "$UDID" "$BUNDLE_ID" -AppleLanguages "($lang)" -AppleLocale "$locale" \
                 -screenshotScene "$scene" >/dev/null
-              sleep 11
-              for try in 1 2 3 4 5; do
+              sleep 9
+              for try in 1 2 3 4; do
                 xcrun simctl io "$UDID" screenshot "$out/$lang/$n.png" >/dev/null 2>&1
-                python3 qrscanner/ci/is_ready.py "$out/$lang/$n.png" && break
-                echo "  $lang $scene not ready, waiting" | tee -a logs/capture.txt; sleep 8
+                "$RUNNER_TEMP/v/bin/python" qrscanner/ci/is_ready.py "$out/$lang/$n.png" && break
+                echo "$(date +%T) $lang $scene not ready" | tee -a logs/capture.txt; sleep 6
               done
             done
-            echo "captured $lang"
+            echo "$(date +%T) captured $lang" | tee -a logs/capture.txt
           done
           mkdir -p logs
           ls ~/Library/Logs/DiagnosticReports/ 2>/dev/null | grep -i qr | head | tee logs/crashes.txt || true
@@ -227,13 +227,21 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        if: needs.shots.result == 'success'
-        with: { name: raw-shots, path: raw }
-      - name: Raw screens from an earlier run
-        if: needs.shots.result != 'success'
+      - name: Raw screens from an earlier run (base)
+        if: hashFiles('qrscanner/ci/raw-run') != ''
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh run download "$(head -1 qrscanner/ci/raw-run)" -n raw-shots -D raw
+      - uses: actions/download-artifact@v4
+        if: needs.shots.result == 'success'
+        with: { name: raw-shots, path: raw-new }
+      - name: Overlay new screens and list blank ones
+        run: |
+          mkdir -p raw logs
+          [ -d raw-new ] && cp -R raw-new/. raw/
+          pip install --quiet pillow
+          bad=""
+          for f in raw/*/*.png; do python3 qrscanner/ci/is_ready.py "$f" || bad="$bad $f"; done
+          echo "blank raw screens:${bad:- none}" | tee logs/audit.txt
       - name: Compose
         timeout-minutes: 30
         run: |
