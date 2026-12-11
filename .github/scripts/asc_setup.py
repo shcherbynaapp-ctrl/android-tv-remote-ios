@@ -75,8 +75,8 @@ aid = app["id"]
 print(f"App {app['attributes']['name']} ({bundle}) id={aid}")
 old = call("GET", f"/v1/apps?filter[bundleId]={os.environ['COPY_FROM_BUNDLE']}")["data"]
 old_id = old[0]["id"] if old else None
-pbx = open("TVRemote.xcodeproj/project.pbxproj", encoding="utf-8").read()
-wanted = re.search(r"MARKETING_VERSION = ([0-9.]+);", pbx).group(1)
+pbx = open(os.environ.get("PBXPROJ") or "TVRemote.xcodeproj/project.pbxproj", encoding="utf-8").read()
+wanted = re.search(r"MARKETING_VERSION[ =:]+\"?([0-9.]+)", pbx).group(1)
 versions = items(f"/v1/apps/{aid}/appStoreVersions?filter[platform]=IOS&limit=50")
 ver = next((v for v in versions if v["attributes"]["versionString"] == wanted), None)
 if not ver:
@@ -159,7 +159,7 @@ def review():
         raise RuntimeError("no review contact found in the old app")
     urls = re.findall(r"https?://\S+", src.get("notes") or "")
     video = [u for u in urls if "youtu" in u or "vimeo" in u or "drive.google" in u]
-    notes = NOTES + (f"\nVideo of the app working with a real Android TV: {video[0]}\n" if video else "")
+    notes = open(os.environ["REVIEW_NOTES"]).read() if os.environ.get("REVIEW_NOTES") else NOTES + (f"\nVideo of the app working with a real Android TV: {video[0]}\n" if video else "")
     attrs = {k: src.get(k) for k in ("contactFirstName", "contactLastName", "contactPhone", "contactEmail")}
     attrs.update(demoAccountRequired=False, notes=notes)
     print("Contact copied:", {k: mask(v) for k, v in attrs.items() if k.startswith("contact")}, "video:", bool(video))

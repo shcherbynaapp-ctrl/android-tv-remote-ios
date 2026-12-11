@@ -1,0 +1,12 @@
+run 4 on 57e834200174d56b5af901c149243f2288076446
+results: asc=skipped build=skipped shots=cancelled meta=skipped submit=cancelled
+
+=== dl/log-prepare/prepare.txt
+stages: shots; missing secrets: none
+
+=== dl/log-shots/shots.txt
+composed or-IN ui or
+composed pa-IN ui pa
+composed ta-IN ui ta
+composed te-IN ui te
+composed ur-PK ui ur

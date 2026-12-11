@@ -1,0 +1,647 @@
+{
+ "name": "QR Reader: Code & Barcode Scan",
+ "supportUrl": "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/qrscanner/support/",
+ "marketingUrl": "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/qrscanner/",
+ "privacyPolicyUrl": "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/qrscanner/privacy/",
+ "locales": [
+  {
+   "language": "English (U.S.)",
+   "codes": [
+    "en-US"
+   ],
+   "name": "QR Reader: Code & Barcode Scan",
+   "subtitle": "Fast Scanner, No Ads, History",
+   "keywords": "upc,ean,isbn,price,product,lookup,wifi,link,url,free,quick,simple,camera,ticket,menu,coupon,matrix",
+   "promotionalText": "The fastest way to scan QR codes and barcodes. Point, scan, done. Free and without ads.",
+   "description": "Scan any QR code or barcode in a split second. Just point your camera: no buttons, no waiting, no ads.\n\nWHY YOU'LL LIKE IT\n• Instant scanning with Apple's Live Text camera technology\n• Reads QR, EAN, UPC, Code 128, Code 39, PDF417, Aztec, Data Matrix and more\n• Smart actions: open links, join info for Wi-Fi, call, email, maps, product search\n• Scan from a photo or screenshot in your gallery\n• Flashlight for dark places, pinch to zoom\n• History of every scan with search and favorites\n• Copy or share any result in one tap\n• Clean, modern design. Light, fast and private\n\nPRIVATE BY DESIGN\nYour scans stay on your iPhone. No account, no sign-up.\n\n100% FREE, NO ADS\nNo banners, no pop-ups, no subscriptions."
+  },
+  {
+   "language": "English (U.K.)",
+   "codes": [
+    "en-GB"
+   ],
+   "name": "QR Reader: Code & Barcode Scan",
+   "subtitle": "Fast Scanner, No Ads, History",
+   "keywords": "qrcode,scanning,reading,checker,photo,image,gallery,inventory,label,stock,shop,decode,pdf417,aztec",
+   "promotionalText": "The fastest way to scan QR codes and barcodes. Point, scan, done. Free and without ads.",
+   "description": "Scan any QR code or barcode in a split second. Just point your camera: no buttons, no waiting, no ads.\n\nWHY YOU'LL LIKE IT\n• Instant scanning with Apple's Live Text camera technology\n• Reads QR, EAN, UPC, Code 128, Code 39, PDF417, Aztec, Data Matrix and more\n• Smart actions: open links, join info for Wi-Fi, call, email, maps, product search\n• Scan from a photo or screenshot in your gallery\n• Flashlight for dark places, pinch to zoom\n• History of every scan with search and favorites\n• Copy or share any result in one tap\n• Clean, modern design. Light, fast and private\n\nPRIVATE BY DESIGN\nYour scans stay on your iPhone. No account, no sign-up.\n\n100% FREE, NO ADS\nNo banners, no pop-ups, no subscriptions."
+  },
+  {
+   "language": "Ukrainian",
+   "codes": [
+    "uk"
+   ],
+   "name": "Сканер QR коду та штрихкоду",
+   "subtitle": "Швидко, без реклами, історія",
+   "keywords": "зчитувач,читач,код,штрих,ціна,товар,wifi,вайфай,посилання,камера,фото,безкоштовно,ean,upc,квиток",
+   "promotionalText": "Найшвидший спосіб сканувати QR-коди та штрихкоди. Навели, відсканували, готово. Безкоштовно і без реклами.",
+   "description": "Скануйте будь-який QR-код або штрихкод за мить. Просто наведіть камеру: без кнопок, без очікування, без реклами.\n\nЧОМУ ВАМ СПОДОБАЄТЬСЯ\n• Миттєве сканування на технології камери Apple\n• Читає QR, EAN, UPC, Code 128, Code 39, PDF417, Aztec, Data Matrix та інші\n• Розумні дії: відкрити посилання, пароль Wi-Fi, дзвінок, пошта, карти, пошук товару\n• Сканування з фото або скриншота з галереї\n• Ліхтарик для темряви, масштаб жестом\n• Історія всіх сканувань з пошуком і обраним\n• Копіювати чи поділитися одним дотиком\n• Чистий сучасний дизайн. Легкий, швидкий, приватний\n\nПРИВАТНО\nВаші сканування зберігаються лише на iPhone. Без акаунта й реєстрації.\n\n100% БЕЗКОШТОВНО, БЕЗ РЕКЛАМИ\nНі банерів, ні спливаючих вікон, ні підписок.",
+   "nameAlts": [
+    "Сканер QR і штрихкодів: Лінза",
+    "QR Лінза: сканер штрихкодів"
+   ]
+  },
+  {
+   "language": "Russian",
+   "codes": [
+    "ru"
+   ],
+   "name": "Сканер QR кода и штрихкода",
+   "subtitle": "Быстро, без рекламы, история",
+   "keywords": "считыватель,читалка,код,штрих,цена,товар,wifi,вайфай,ссылка,камера,фото,бесплатно,ean,upc,билет",
+   "promotionalText": "Самый быстрый способ сканировать QR-коды и штрихкоды. Навели, отсканировали, готово. Бесплатно и без рекламы.",
+   "description": "Сканируйте любой QR-код или штрихкод за мгновение. Просто наведите камеру: без кнопок, без ожидания, без рекламы.\n\nПОЧЕМУ ВАМ ПОНРАВИТСЯ\n• Мгновенное сканирование на технологии камеры Apple\n• Читает QR, EAN, UPC, Code 128, Code 39, PDF417, Aztec, Data Matrix и другие\n• Умные действия: открыть ссылку, пароль Wi-Fi, звонок, почта, карты, поиск товара\n• Сканирование с фото или скриншота из галереи\n• Фонарик для темноты, масштаб жестом\n• История всех сканирований с поиском и избранным\n• Скопировать или поделиться в одно касание\n• Чистый современный дизайн. Лёгкий, быстрый, приватный\n\nПРИВАТНО\nВаши сканирования хранятся только на iPhone. Без аккаунта и регистрации.\n\n100% БЕСПЛАТНО, БЕЗ РЕКЛАМЫ\nНи баннеров, ни всплывающих окон, ни подписок.",
+   "nameAlts": [
+    "Сканер QR и штрихкодов: Линза",
+    "QR Линза: сканер штрихкодов"
+   ]
+  },
+  {
+   "language": "German",
+   "codes": [
+    "de-DE"
+   ],
+   "name": "QR Code Scanner: Barcode Leser",
+   "subtitle": "Schnell, ohne Werbung, Verlauf",
+   "keywords": "lesen,scannen,reader,strichcode,ean,preis,produkt,wlan,wifi,link,kamera,foto,kostenlos,gratis,ticket",
+   "promotionalText": "Der schnellste Weg, QR-Codes und Barcodes zu scannen. Zielen, scannen, fertig. Kostenlos und ohne Werbung.",
+   "description": "Scanne jeden QR-Code und Barcode in Sekundenbruchteilen. Einfach die Kamera draufhalten: keine Tasten, kein Warten, keine Werbung.\n\nDARUM WIRST DU ES MÖGEN\n• Sofortiges Scannen mit Apples Kameratechnologie\n• Liest QR, EAN, UPC, Code 128, Code 39, PDF417, Aztec, Data Matrix und mehr\n• Smarte Aktionen: Links öffnen, WLAN-Passwort, Anruf, E-Mail, Karten, Produktsuche\n• Scannen aus Fotos und Screenshots\n• Taschenlampe für dunkle Orte, Zoom per Fingergeste\n• Verlauf aller Scans mit Suche und Favoriten\n• Kopieren oder teilen mit einem Tipp\n• Klares, modernes Design. Leicht, schnell und privat\n\nPRIVAT\nDeine Scans bleiben auf deinem iPhone. Kein Konto, keine Anmeldung.\n\n100 % KOSTENLOS, OHNE WERBUNG\nKeine Banner, keine Pop-ups, keine Abos.",
+   "nameAlts": [
+    "QR Code Leser & Barcode Lens",
+    "QR Lens: Barcode Scanner Leser"
+   ]
+  },
+  {
+   "language": "French",
+   "codes": [
+    "fr-FR"
+   ],
+   "name": "Lecteur QR Code & Code-barre",
+   "subtitle": "Scanner rapide, sans pub",
+   "keywords": "flash,flasher,scan,lire,codebarre,prix,produit,wifi,lien,caméra,photo,gratuit,ean,ticket,historique",
+   "promotionalText": "Le moyen le plus rapide de scanner QR codes et codes-barres. Visez, scannez, c’est fait. Gratuit et sans pub.",
+   "description": "Scannez n’importe quel QR code ou code-barres en une fraction de seconde. Visez avec l’appareil photo : sans bouton, sans attente, sans pub.\n\nPOURQUOI VOUS L’AIMEREZ\n• Scan instantané grâce à la technologie photo d’Apple\n• Lit QR, EAN, UPC, Code 128, Code 39, PDF417, Aztec, Data Matrix et plus\n• Actions intelligentes : ouvrir un lien, mot de passe Wi-Fi, appel, e-mail, Plans, recherche produit\n• Scan depuis une photo ou une capture d’écran\n• Lampe pour les endroits sombres, zoom au pincement\n• Historique de tous les scans avec recherche et favoris\n• Copier ou partager en un geste\n• Design épuré et moderne. Léger, rapide et privé\n\nPRIVÉ\nVos scans restent sur votre iPhone. Sans compte, sans inscription.\n\n100 % GRATUIT, SANS PUB\nPas de bannières, pas de pop-ups, pas d’abonnement.",
+   "nameAlts": [
+    "Lecteur QR & Code-barre: Lens",
+    "QR Lens: Lecteur Code-barre"
+   ]
+  },
+  {
+   "language": "Spanish (Spain)",
+   "codes": [
+    "es-ES"
+   ],
+   "name": "Lector QR y Código de Barras",
+   "subtitle": "Escáner rápido sin anuncios",
+   "keywords": "escanear,leer,codigo,barra,precio,producto,wifi,enlace,camara,foto,gratis,ean,upc,historial,ticket",
+   "promotionalText": "La forma más rápida de escanear códigos QR y de barras. Apunta, escanea y listo. Gratis y sin anuncios.",
+   "description": "Escanea cualquier código QR o de barras en un instante. Solo apunta la cámara: sin botones, sin esperas, sin anuncios.\n\nPOR QUÉ TE GUSTARÁ\n• Escaneo instantáneo con la tecnología de cámara de Apple\n• Lee QR, EAN, UPC, Code 128, Code 39, PDF417, Aztec, Data Matrix y más\n• Acciones inteligentes: abrir enlaces, contraseña Wi-Fi, llamar, correo, mapas, buscar producto\n• Escanea desde una foto o captura de pantalla\n• Linterna para lugares oscuros, zoom con los dedos\n• Historial de todos los escaneos con búsqueda y favoritos\n• Copia o comparte con un toque\n• Diseño limpio y moderno. Ligero, rápido y privado\n\nPRIVADO\nTus escaneos se quedan en tu iPhone. Sin cuenta ni registro.\n\n100 % GRATIS, SIN ANUNCIOS\nSin banners, sin ventanas emergentes, sin suscripciones.",
+   "nameAlts": [
+    "Lector QR y Códigos: QR Lens",
+    "QR Lens: Lector Código Barras"
+   ]
+  },
+  {
+   "language": "Spanish (Mexico)",
+   "codes": [
+    "es-MX"
+   ],
+   "name": "Lector QR y Código de Barras",
+   "subtitle": "Escáner rápido sin anuncios",
+   "keywords": "escaner,scanner,lectora,leer,precio,producto,wifi,link,camara,foto,gratis,ean,upc,boleto,menu,cupon",
+   "promotionalText": "La forma más rápida de escanear códigos QR y de barras. Apunta, escanea y listo. Gratis y sin anuncios.",
+   "description": "Escanea cualquier código QR o de barras en un instante. Solo apunta la cámara: sin botones, sin esperas, sin anuncios.\n\nPOR QUÉ TE GUSTARÁ\n• Escaneo instantáneo con la tecnología de cámara de Apple\n• Lee QR, EAN, UPC, Code 128, Code 39, PDF417, Aztec, Data Matrix y más\n• Acciones inteligentes: abrir enlaces, contraseña Wi-Fi, llamar, correo, mapas, buscar producto\n• Escanea desde una foto o captura de pantalla\n• Linterna para lugares oscuros, zoom con los dedos\n• Historial de todos los escaneos con búsqueda y favoritos\n• Copia o comparte con un toque\n• Diseño limpio y moderno. Ligero, rápido y privado\n\nPRIVADO\nTus escaneos se quedan en tu iPhone. Sin cuenta ni registro.\n\n100 % GRATIS, SIN ANUNCIOS\nSin banners, sin ventanas emergentes, sin suscripciones.",
+   "nameAlts": [
+    "Lector QR y Códigos: QR Lens",
+    "QR Lens: Lector Código Barras"
+   ]
+  },
+  {
+   "language": "Italian",
+   "codes": [
+    "it"
+   ],
+   "name": "Lettore QR Code e Codici Barre",
+   "subtitle": "Scanner rapido senza annunci",
+   "keywords": "scansione,leggere,scan,prezzo,prodotto,wifi,link,fotocamera,foto,gratis,ean,biglietto,cronologia",
+   "promotionalText": "Il modo più veloce per scansionare QR code e codici a barre. Inquadra, scansiona, fatto. Gratis e senza pubblicità.",
+   "description": "Scansiona qualsiasi QR code o codice a barre in un attimo. Inquadra con la fotocamera: niente tasti, niente attese, niente pubblicità.\n\nPERCHÉ TI PIACERÀ\n• Scansione istantanea con la tecnologia della fotocamera Apple\n• Legge QR, EAN, UPC, Code 128, Code 39, PDF417, Aztec, Data Matrix e altri\n• Azioni smart: apri link, password Wi-Fi, chiamata, email, Mappe, ricerca prodotto\n• Scansione da foto o screenshot\n• Torcia per i luoghi bui, zoom con le dita\n• Cronologia di tutte le scansioni con ricerca e preferiti\n• Copia o condividi con un tocco\n• Design pulito e moderno. Leggero, veloce e privato\n\nPRIVATO\nLe scansioni restano sul tuo iPhone. Nessun account, nessuna registrazione.\n\n100% GRATIS, SENZA PUBBLICITÀ\nNiente banner, niente pop-up, niente abbonamenti."
+  },
+  {
+   "language": "Portuguese (Brazil)",
+   "codes": [
+    "pt-BR"
+   ],
+   "name": "Leitor QR Code e Código Barras",
+   "subtitle": "Scanner rápido e sem anúncios",
+   "keywords": "ler,escanear,qrcode,preço,produto,wifi,link,câmera,foto,grátis,ean,boleto,histórico,cupom,cardápio",
+   "promotionalText": "O jeito mais rápido de escanear QR codes e códigos de barras. Aponte, escaneie, pronto. Grátis e sem anúncios.",
+   "description": "Escaneie qualquer QR code ou código de barras num instante. Basta apontar a câmera: sem botões, sem espera, sem anúncios.\n\nPOR QUE VOCÊ VAI GOSTAR\n• Leitura instantânea com a tecnologia de câmera da Apple\n• Lê QR, EAN, UPC, Code 128, Code 39, ITF, PDF417, Aztec, Data Matrix e mais\n• Ações inteligentes: abrir links, senha do Wi-Fi, ligar, e-mail, mapas, buscar produto\n• Leia códigos de fotos e capturas de tela\n• Lanterna para lugares escuros, zoom com os dedos\n• Histórico de todas as leituras com busca e favoritos\n• Copie ou compartilhe com um toque\n• Design limpo e moderno. Leve, rápido e privado\n\nPRIVADO\nSuas leituras ficam no seu iPhone. Sem conta, sem cadastro.\n\n100% GRÁTIS, SEM ANÚNCIOS\nSem banners, sem pop-ups, sem assinaturas.",
+   "nameAlts": [
+    "Leitor QR e Código Barras Lens",
+    "QR Lens: Leitor Código Barras"
+   ]
+  },
+  {
+   "language": "Polish",
+   "codes": [
+    "pl"
+   ],
+   "name": "Skaner kodów QR i kreskowych",
+   "subtitle": "Szybki czytnik bez reklam",
+   "keywords": "kod,skanowanie,skanuj,odczyt,cena,produkt,wifi,link,aparat,zdjęcie,darmowy,ean,bilet,historia",
+   "promotionalText": "Najszybszy sposób na skanowanie kodów QR i kreskowych. Celuj, skanuj, gotowe. Za darmo i bez reklam.",
+   "description": "Zeskanuj dowolny kod QR lub kreskowy w ułamku sekundy. Wystarczy skierować aparat: bez przycisków, bez czekania, bez reklam.\n\nDLACZEGO GO POLUBISZ\n• Błyskawiczne skanowanie dzięki technologii aparatu Apple\n• Odczytuje QR, EAN, UPC, Code 128, Code 39, PDF417, Aztec, Data Matrix i inne\n• Sprytne akcje: otwórz link, hasło Wi-Fi, połączenie, e-mail, mapy, wyszukiwanie produktu\n• Skanowanie ze zdjęcia lub zrzutu ekranu\n• Latarka w ciemnych miejscach, powiększanie gestem\n• Historia wszystkich skanów z wyszukiwaniem i ulubionymi\n• Kopiuj lub udostępniaj jednym dotknięciem\n• Czysty, nowoczesny design. Lekki, szybki i prywatny\n\nPRYWATNIE\nSkany zostają na Twoim iPhonie. Bez konta i rejestracji.\n\n100% ZA DARMO, BEZ REKLAM\nBez banerów, bez wyskakujących okien, bez subskrypcji.",
+   "nameAlts": [
+    "Skaner QR i kodów kreskowych+"
+   ]
+  },
+  {
+   "language": "Turkish",
+   "codes": [
+    "tr"
+   ],
+   "name": "QR Kod Okuyucu & Barkod Tarama",
+   "subtitle": "Hızlı, reklamsız tarayıcı",
+   "keywords": "karekod,okutma,okut,fiyat,ürün,wifi,link,kamera,fotoğraf,ücretsiz,ean,bilet,geçmiş,menü,kupon",
+   "promotionalText": "QR kodları ve barkodları taramanın en hızlı yolu. Doğrult, tara, bitti. Ücretsiz ve reklamsız.",
+   "description": "Her QR kodu veya barkodu bir anda tarayın. Kamerayı doğrultmanız yeterli: düğme yok, bekleme yok, reklam yok.\n\nNEDEN SEVECEKSİNİZ\n• Apple kamera teknolojisiyle anında tarama\n• QR, EAN, UPC, Code 128, Code 39, PDF417, Aztec, Data Matrix ve daha fazlasını okur\n• Akıllı işlemler: bağlantı açma, Wi-Fi şifresi, arama, e-posta, Haritalar, ürün arama\n• Fotoğraftan veya ekran görüntüsünden tarama\n• Karanlık yerler için fener, parmakla yakınlaştırma\n• Arama ve favorilerle tüm tarama geçmişi\n• Tek dokunuşla kopyalama veya paylaşma\n• Sade, modern tasarım. Hafif, hızlı ve gizli\n\nGİZLİ\nTaramalarınız iPhone’unuzda kalır. Hesap yok, kayıt yok.\n\n%100 ÜCRETSİZ, REKLAMSIZ\nBanner yok, açılır pencere yok, abonelik yok.",
+   "nameAlts": [
+    "QR Kod Okuyucu: Barkod Lens",
+    "QR Lens: Barkod Okuyucu Tara"
+   ]
+  },
+  {
+   "language": "English (Australia)",
+   "codes": [
+    "en-AU"
+   ],
+   "name": "QR Reader: Code & Barcode Scan",
+   "subtitle": "Fast Scanner, No Ads, History",
+   "keywords": "qrcode,scanning,reading,checker,photo,image,gallery,price,product,wifi,link,ean,upc,ticket,menu,free",
+   "promotionalText": "The fastest way to scan QR codes and barcodes. Point, scan, done. Free and without ads.",
+   "description": "Scan any QR code or barcode in a split second. Just point your camera: no buttons, no waiting, no ads.\n\nWHY YOU'LL LIKE IT\n• Instant scanning with Apple's Live Text camera technology\n• Reads QR, EAN, UPC, Code 128, Code 39, PDF417, Aztec, Data Matrix and more\n• Smart actions: open links, join info for Wi-Fi, call, email, maps, product search\n• Scan from a photo or screenshot in your gallery\n• Flashlight for dark places, pinch to zoom\n• History of every scan with search and favorites\n• Copy or share any result in one tap\n• Clean, modern design. Light, fast and private\n\nPRIVATE BY DESIGN\nYour scans stay on your iPhone. No account, no sign-up.\n\n100% FREE, NO ADS\nNo banners, no pop-ups, no subscriptions."
+  },
+  {
+   "language": "English (Canada)",
+   "codes": [
+    "en-CA"
+   ],
+   "name": "QR Reader: Code & Barcode Scan",
+   "subtitle": "Fast Scanner, No Ads, History",
+   "keywords": "qrcode,scanning,reading,checker,photo,image,price,product,lookup,wifi,link,ean,upc,isbn,coupon,free",
+   "promotionalText": "The fastest way to scan QR codes and barcodes. Point, scan, done. Free and without ads.",
+   "description": "Scan any QR code or barcode in a split second. Just point your camera: no buttons, no waiting, no ads.\n\nWHY YOU'LL LIKE IT\n• Instant scanning with Apple's Live Text camera technology\n• Reads QR, EAN, UPC, Code 128, Code 39, PDF417, Aztec, Data Matrix and more\n• Smart actions: open links, join info for Wi-Fi, call, email, maps, product search\n• Scan from a photo or screenshot in your gallery\n• Flashlight for dark places, pinch to zoom\n• History of every scan with search and favorites\n• Copy or share any result in one tap\n• Clean, modern design. Light, fast and private\n\nPRIVATE BY DESIGN\nYour scans stay on your iPhone. No account, no sign-up.\n\n100% FREE, NO ADS\nNo banners, no pop-ups, no subscriptions."
+  },
+  {
+   "language": "French (Canada)",
+   "codes": [
+    "fr-CA"
+   ],
+   "name": "Lecteur QR Code & Code-barre",
+   "subtitle": "Scanner rapide, sans pub",
+   "keywords": "balayer,numériser,scan,lire,codebarre,prix,produit,wifi,lien,caméra,photo,gratuit,ean,upc,coupon",
+   "promotionalText": "Le moyen le plus rapide de scanner QR codes et codes-barres. Visez, scannez, c’est fait. Gratuit et sans pub.",
+   "description": "Scannez n’importe quel QR code ou code-barres en une fraction de seconde. Visez avec l’appareil photo : sans bouton, sans attente, sans pub.\n\nPOURQUOI VOUS L’AIMEREZ\n• Scan instantané grâce à la technologie photo d’Apple\n• Lit QR, EAN, UPC, Code 128, Code 39, PDF417, Aztec, Data Matrix et plus\n• Actions intelligentes : ouvrir un lien, mot de passe Wi-Fi, appel, e-mail, Plans, recherche produit\n• Scan depuis une photo ou une capture d’écran\n• Lampe pour les endroits sombres, zoom au pincement\n• Historique de tous les scans avec recherche et favoris\n• Copier ou partager en un geste\n• Design épuré et moderne. Léger, rapide et privé\n\nPRIVÉ\nVos scans restent sur votre iPhone. Sans compte, sans inscription.\n\n100 % GRATUIT, SANS PUB\nPas de bannières, pas de pop-ups, pas d’abonnement."
+  },
+  {
+   "language": "Japanese",
+   "codes": [
+    "ja"
+   ],
+   "name": "QRコードリーダー・バーコード読み取り",
+   "subtitle": "無料・広告なし・履歴保存",
+   "keywords": "qr,スキャン,スキャナー,カメラ,読取,バーコードリーダー,ean,jan,商品,価格,wifi,リンク,写真,簡単,高速",
+   "promotionalText": "QRコードとバーコードを一瞬で読み取り。かざすだけ。無料で広告なし。",
+   "description": "カメラをかざすだけで、QRコードやバーコードを一瞬で読み取ります。ボタンも待ち時間も広告もありません。\n\n• AppleのカメラテクノロジーでQR、JAN/EAN、UPC、Code 128、PDF417、Aztec、Data Matrixなどを高速認識\n• リンクを開く、Wi-Fiパスワード、電話、メール、マップ、商品検索\n• 写真やスクリーンショットから読み取り\n• 暗い場所ではライト、ピンチでズーム\n• 検索とお気に入り付きのスキャン履歴\n• ワンタップでコピー・共有\n\nスキャンデータはiPhoneの中だけに保存。アカウント不要。完全無料、広告なし。",
+   "nameAlts": [
+    "QRコードリーダー・バーコード Lens",
+    "QR Lens：QRコード読み取り"
+   ]
+  },
+  {
+   "language": "Portuguese (Portugal)",
+   "codes": [
+    "pt-PT"
+   ],
+   "name": "Leitor QR Code e Código Barras",
+   "subtitle": "Scanner rápido e sem anúncios",
+   "keywords": "ler,leitura,digitalizar,qrcode,preço,produto,wifi,link,câmara,foto,grátis,ean,bilhete,histórico",
+   "promotionalText": "A forma mais rápida de ler códigos QR e de barras. Aponte, leia, pronto. Grátis e sem anúncios.",
+   "description": "Leia qualquer código QR ou de barras num instante. Basta apontar a câmara: sem botões, sem espera, sem anúncios.\n\n• Leitura instantânea com a tecnologia de câmara da Apple\n• Lê QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix e mais\n• Ações inteligentes: links, palavra-passe Wi-Fi, chamadas, e-mail, mapas, pesquisa de produto\n• Leitura a partir de fotos e capturas de ecrã\n• Lanterna e zoom\n• Histórico com pesquisa e favoritos\n• Copiar ou partilhar com um toque\n\nAs leituras ficam no seu iPhone. Sem conta. 100% grátis, sem anúncios."
+  },
+  {
+   "language": "Dutch",
+   "codes": [
+    "nl-NL"
+   ],
+   "name": "QR Code Lezer & Barcode Scan",
+   "subtitle": "Snelle scanner zonder reclame",
+   "keywords": "scannen,reader,streepjescode,ean,prijs,product,wifi,link,camera,foto,gratis,ticket,menu,coupon",
+   "promotionalText": "De snelste manier om QR-codes en barcodes te scannen. Richten, scannen, klaar. Gratis en zonder reclame.",
+   "description": "Scan elke QR-code of barcode in een oogwenk. Richt je camera: geen knoppen, geen wachten, geen reclame.\n\n• Direct scannen met de cameratechnologie van Apple\n• Leest QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix en meer\n• Slimme acties: links, wifi-wachtwoord, bellen, e-mail, kaarten, product zoeken\n• Scannen vanaf foto's en screenshots\n• Lamp en zoom\n• Geschiedenis met zoeken en favorieten\n• Kopiëren of delen met één tik\n\nJe scans blijven op je iPhone. Geen account. 100% gratis, zonder reclame."
+  },
+  {
+   "language": "Swedish",
+   "codes": [
+    "sv"
+   ],
+   "name": "QR-kodläsare & Streckkod Scan",
+   "subtitle": "Snabb skanner utan reklam",
+   "keywords": "skanna,läsare,scanner,ean,pris,produkt,wifi,länk,kamera,foto,gratis,biljett,meny,kupong",
+   "promotionalText": "Det snabbaste sättet att skanna QR-koder och streckkoder. Rikta, skanna, klart. Gratis och utan reklam.",
+   "description": "Skanna vilken QR-kod eller streckkod som helst på ett ögonblick. Rikta kameran: inga knappar, ingen väntan, ingen reklam.\n\n• Blixtsnabb skanning med Apples kamerateknik\n• Läser QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix med mera\n• Smarta åtgärder: länkar, wifi-lösenord, samtal, e-post, kartor, produktsök\n• Skanna från foton och skärmbilder\n• Lampa och zoom\n• Historik med sök och favoriter\n• Kopiera eller dela med ett tryck\n\nDina skanningar stannar på din iPhone. Inget konto. 100 % gratis, utan reklam."
+  },
+  {
+   "language": "Danish",
+   "codes": [
+    "da"
+   ],
+   "name": "QR-kode Læser & Stregkode Scan",
+   "subtitle": "Hurtig scanner uden reklamer",
+   "keywords": "scanne,læse,reader,ean,pris,produkt,wifi,link,kamera,foto,gratis,billet,menu,kupon",
+   "promotionalText": "Den hurtigste måde at scanne QR-koder og stregkoder på. Peg, scan, færdig. Gratis og uden reklamer.",
+   "description": "Scan enhver QR-kode eller stregkode på et øjeblik. Peg med kameraet: ingen knapper, ingen ventetid, ingen reklamer.\n\n• Lynhurtig scanning med Apples kamerateknologi\n• Læser QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix og mere\n• Smarte handlinger: links, wifi-kode, opkald, e-mail, kort, produktsøgning\n• Scan fra fotos og skærmbilleder\n• Lygte og zoom\n• Historik med søgning og favoritter\n• Kopiér eller del med ét tryk\n\nDine scanninger bliver på din iPhone. Ingen konto. 100 % gratis, uden reklamer."
+  },
+  {
+   "language": "Norwegian",
+   "codes": [
+    "no"
+   ],
+   "name": "QR-kode Leser & Strekkode Scan",
+   "subtitle": "Rask skanner uten reklame",
+   "keywords": "skanne,lese,scanner,reader,ean,pris,produkt,wifi,lenke,kamera,bilde,gratis,billett,meny,kupong",
+   "promotionalText": "Den raskeste måten å skanne QR-koder og strekkoder på. Pek, skann, ferdig. Gratis og uten reklame.",
+   "description": "Skann hvilken som helst QR-kode eller strekkode på et øyeblikk. Pek med kameraet: ingen knapper, ingen venting, ingen reklame.\n\n• Lynrask skanning med Apples kamerateknologi\n• Leser QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix og mer\n• Smarte handlinger: lenker, wifi-passord, anrop, e-post, kart, produktsøk\n• Skann fra bilder og skjermbilder\n• Lykt og zoom\n• Historikk med søk og favoritter\n• Kopier eller del med ett trykk\n\nSkanningene blir på din iPhone. Ingen konto. 100 % gratis, uten reklame."
+  },
+  {
+   "language": "Finnish",
+   "codes": [
+    "fi"
+   ],
+   "name": "QR-koodin lukija & Viivakoodi",
+   "subtitle": "Nopea skanneri ilman mainoksia",
+   "keywords": "skannaus,skannaa,ean,hinta,tuote,wifi,linkki,kamera,kuva,ilmainen,lippu,ruokalista",
+   "promotionalText": "Nopein tapa skannata QR-koodit ja viivakoodit. Osoita, skannaa, valmis. Ilmainen ja mainokseton.",
+   "description": "Skannaa mikä tahansa QR-koodi tai viivakoodi hetkessä. Osoita kameralla: ei nappeja, ei odottelua, ei mainoksia.\n\n• Salamannopea skannaus Applen kameratekniikalla\n• Lukee QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix ja muita\n• Älykkäät toiminnot: linkit, Wi-Fi-salasana, puhelu, sähköposti, kartat, tuotehaku\n• Skannaus kuvista ja kuvakaappauksista\n• Valo ja zoom\n• Historia haulla ja suosikeilla\n• Kopioi tai jaa yhdellä napautuksella\n\nSkannaukset pysyvät iPhonessasi. Ei tiliä. 100 % ilmainen, ei mainoksia."
+  },
+  {
+   "language": "Czech",
+   "codes": [
+    "cs"
+   ],
+   "name": "Čtečka QR kódů a čárových kódů",
+   "subtitle": "Rychlý skener bez reklam",
+   "keywords": "skenovat,skenování,čtení,ean,cena,produkt,wifi,odkaz,fotoaparát,fotka,zdarma,lístek,menu",
+   "promotionalText": "Nejrychlejší způsob, jak skenovat QR kódy a čárové kódy. Namiř, naskenuj, hotovo. Zdarma a bez reklam.",
+   "description": "Naskenujte jakýkoli QR kód nebo čárový kód během okamžiku. Stačí namířit fotoaparát: žádná tlačítka, žádné čekání, žádné reklamy.\n\n• Bleskové skenování s technologií fotoaparátu Apple\n• Čte QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix a další\n• Chytré akce: odkazy, heslo k Wi-Fi, hovor, e-mail, mapy, hledání produktu\n• Skenování z fotek a snímků obrazovky\n• Svítilna a zoom\n• Historie s hledáním a oblíbenými\n• Kopírování nebo sdílení jedním klepnutím\n\nSkeny zůstávají ve vašem iPhonu. Bez účtu. 100% zdarma, bez reklam.",
+   "nameAlts": [
+    "Čtečka QR a čárových kódů Lens",
+    "QR Lens: čtečka čárových kódů"
+   ]
+  },
+  {
+   "language": "Romanian",
+   "codes": [
+    "ro"
+   ],
+   "name": "Cititor Cod QR și Cod de Bare",
+   "subtitle": "Scanner rapid fără reclame",
+   "keywords": "scanare,scaneaza,citire,ean,pret,produs,wifi,link,camera,poza,gratis,bilet,meniu,cupon",
+   "promotionalText": "Cel mai rapid mod de a scana coduri QR și de bare. Țintești, scanezi, gata. Gratuit și fără reclame.",
+   "description": "Scanează orice cod QR sau cod de bare într-o clipă. Îndreaptă camera: fără butoane, fără așteptare, fără reclame.\n\n• Scanare instantanee cu tehnologia camerei Apple\n• Citește QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix și altele\n• Acțiuni inteligente: linkuri, parolă Wi-Fi, apel, e-mail, hărți, căutare produs\n• Scanare din poze și capturi de ecran\n• Lanternă și zoom\n• Istoric cu căutare și favorite\n• Copiază sau partajează dintr-o atingere\n\nScanările rămân pe iPhone-ul tău. Fără cont. 100% gratuit, fără reclame.",
+   "nameAlts": [
+    "Cititor QR și Cod de Bare Lens",
+    "QR Lens: Scanner Cod de Bare"
+   ]
+  },
+  {
+   "language": "Hungarian",
+   "codes": [
+    "hu"
+   ],
+   "name": "QR-kód olvasó & Vonalkód Scan",
+   "subtitle": "Gyors szkenner reklám nélkül",
+   "keywords": "beolvasó,beolvasás,ean,ár,termék,wifi,link,kamera,fotó,ingyenes,jegy,menü,kupon",
+   "promotionalText": "A leggyorsabb módja a QR-kódok és vonalkódok beolvasásának. Célozz, olvass be, kész. Ingyenes és reklámmentes.",
+   "description": "Olvass be bármilyen QR-kódot vagy vonalkódot egy pillanat alatt. Csak irányítsd rá a kamerát: nincs gomb, nincs várakozás, nincs reklám.\n\n• Villámgyors beolvasás az Apple kameratechnológiájával\n• Olvassa a QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix és más kódokat\n• Okos műveletek: linkek, Wi-Fi jelszó, hívás, e-mail, térkép, termékkeresés\n• Beolvasás fotókról és képernyőképekről\n• Lámpa és zoom\n• Előzmények kereséssel és kedvencekkel\n• Másolás vagy megosztás egy érintéssel\n\nA beolvasások az iPhone-odon maradnak. Nincs fiók. 100% ingyenes, reklám nélkül."
+  },
+  {
+   "language": "Greek",
+   "codes": [
+    "el"
+   ],
+   "name": "Σαρωτής QR Code & Barcode",
+   "subtitle": "Γρήγορος, χωρίς διαφημίσεις",
+   "keywords": "σάρωση,αναγνώστης,κωδικός,ean,τιμή,προϊόν,wifi,σύνδεσμος,κάμερα,φωτογραφία,δωρεάν,εισιτήριο",
+   "promotionalText": "Ο πιο γρήγορος τρόπος να σαρώνετε QR και barcode. Στοχεύστε, σαρώστε, τέλος. Δωρεάν και χωρίς διαφημίσεις.",
+   "description": "Σαρώστε οποιονδήποτε κωδικό QR ή barcode σε μια στιγμή. Απλώς στρέψτε την κάμερα: χωρίς κουμπιά, χωρίς αναμονή, χωρίς διαφημίσεις.\n\n• Άμεση σάρωση με την τεχνολογία κάμερας της Apple\n• Διαβάζει QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix κ.ά.\n• Έξυπνες ενέργειες: σύνδεσμοι, κωδικός Wi-Fi, κλήση, email, χάρτες, αναζήτηση προϊόντος\n• Σάρωση από φωτογραφίες και στιγμιότυπα\n• Φακός και ζουμ\n• Ιστορικό με αναζήτηση και αγαπημένα\n• Αντιγραφή ή κοινοποίηση με ένα άγγιγμα\n\nΟι σαρώσεις μένουν στο iPhone σας. Χωρίς λογαριασμό. 100% δωρεάν, χωρίς διαφημίσεις."
+  },
+  {
+   "language": "Korean",
+   "codes": [
+    "ko"
+   ],
+   "name": "QR코드 스캐너 - 바코드 리더기",
+   "subtitle": "빠르고 광고 없는 큐알 리더",
+   "keywords": "qr,큐알코드,스캔,인식,판독기,카메라,가격,상품,와이파이,링크,사진,무료,ean,티켓,쿠폰",
+   "promotionalText": "QR코드와 바코드를 가장 빠르게 스캔하세요. 비추면 끝. 무료, 광고 없음.",
+   "description": "카메라를 비추기만 하면 QR코드와 바코드를 순식간에 인식합니다. 버튼도, 기다림도, 광고도 없습니다.\n\n• Apple 카메라 기술로 즉시 인식\n• QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix 등 지원\n• 스마트 동작: 링크 열기, Wi-Fi 암호, 전화, 이메일, 지도, 상품 검색\n• 사진과 스크린샷에서 스캔\n• 손전등과 확대\n• 검색과 즐겨찾기가 있는 기록\n• 한 번에 복사 또는 공유\n\n스캔 기록은 iPhone에만 저장됩니다. 계정 불필요. 100% 무료, 광고 없음."
+  },
+  {
+   "language": "Chinese (Simplified)",
+   "codes": [
+    "zh-Hans"
+   ],
+   "name": "二维码扫描器 - 条形码扫码",
+   "subtitle": "快速识别，无广告，扫码历史",
+   "keywords": "qr,扫一扫,扫码,识别,条码,商品,价格,wifi,链接,相机,照片,免费,ean,票,优惠券",
+   "promotionalText": "最快的二维码和条形码扫描方式。对准即扫，免费无广告。",
+   "description": "只需将相机对准，即可瞬间识别任何二维码或条形码。没有按钮，无需等待，没有广告。\n\n• 采用 Apple 相机技术，即时识别\n• 支持 QR、EAN、UPC、Code 128、PDF417、Aztec、Data Matrix 等\n• 智能操作：打开链接、Wi-Fi 密码、拨号、邮件、地图、商品搜索\n• 从照片和截图中识别\n• 手电筒与缩放\n• 带搜索和收藏的扫描历史\n• 一键复制或分享\n\n扫描记录仅保存在你的 iPhone 上。无需账号。完全免费，无广告。",
+   "nameAlts": [
+    "二维码扫描器 - 条形码扫码 Lens",
+    "QR Lens 二维码扫描器"
+   ]
+  },
+  {
+   "language": "Chinese (Traditional)",
+   "codes": [
+    "zh-Hant"
+   ],
+   "name": "QR Code 掃描器 - 條碼掃描",
+   "subtitle": "快速辨識，無廣告，掃描紀錄",
+   "keywords": "二維碼,掃碼,辨識,讀取,條碼,發票,載具,商品,價格,wifi,連結,相機,照片,免費,ean,票券,快速",
+   "promotionalText": "最快的 QR 碼與條碼掃描方式。對準即掃，免費無廣告。",
+   "description": "只要將相機對準，即可瞬間辨識任何 QR 碼或條碼。沒有按鈕，無需等待，沒有廣告。\n\n• 採用 Apple 相機技術，即時辨識\n• 支援 QR、EAN、UPC、Code 128、PDF417、Aztec、Data Matrix 等\n• 智慧操作：打開連結、Wi-Fi 密碼、撥號、郵件、地圖、商品搜尋\n• 從照片和截圖中辨識\n• 手電筒與縮放\n• 含搜尋與收藏的掃描紀錄\n• 一鍵拷貝或分享\n\n掃描紀錄只儲存在你的 iPhone。不需帳號。完全免費，無廣告。"
+  },
+  {
+   "language": "Vietnamese",
+   "codes": [
+    "vi"
+   ],
+   "name": "Quét Mã QR & Mã Vạch",
+   "subtitle": "Nhanh, không quảng cáo",
+   "keywords": "quet,đọc,máy quét,ean,giá,sản phẩm,wifi,liên kết,camera,ảnh,miễn phí,vé,thực đơn",
+   "promotionalText": "Cách nhanh nhất để quét mã QR và mã vạch. Hướng, quét, xong. Miễn phí, không quảng cáo.",
+   "description": "Quét mọi mã QR hoặc mã vạch trong chớp mắt. Chỉ cần hướng camera: không nút bấm, không chờ đợi, không quảng cáo.\n\n• Quét tức thì với công nghệ camera của Apple\n• Đọc QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix và hơn nữa\n• Thao tác thông minh: mở liên kết, mật khẩu Wi-Fi, gọi, email, bản đồ, tìm sản phẩm\n• Quét từ ảnh và ảnh chụp màn hình\n• Đèn pin và thu phóng\n• Lịch sử với tìm kiếm và yêu thích\n• Sao chép hoặc chia sẻ chỉ một chạm\n\nDữ liệu quét chỉ lưu trên iPhone của bạn. Không cần tài khoản. Miễn phí 100%, không quảng cáo.",
+   "nameAlts": [
+    "Quét Mã QR & Mã Vạch: QR Lens",
+    "QR Lens: Quét Mã QR, Mã Vạch"
+   ]
+  },
+  {
+   "language": "Thai",
+   "codes": [
+    "th"
+   ],
+   "name": "สแกน QR Code และบาร์โค้ด",
+   "subtitle": "เร็ว ไม่มีโฆษณา มีประวัติ",
+   "keywords": "คิวอาร์,สแกนเนอร์,อ่าน,ราคา,สินค้า,wifi,ลิงก์,กล้อง,รูป,ฟรี,ean,ตั๋ว,เมนู,คูปอง",
+   "promotionalText": "วิธีที่เร็วที่สุดในการสแกน QR และบาร์โค้ด เล็ง สแกน เสร็จ ฟรีและไม่มีโฆษณา",
+   "description": "สแกน QR Code หรือบาร์โค้ดได้ในพริบตา แค่เล็งกล้อง ไม่ต้องกดปุ่ม ไม่ต้องรอ ไม่มีโฆษณา\n\n• สแกนทันทีด้วยเทคโนโลยีกล้องของ Apple\n• อ่าน QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix และอื่นๆ\n• การทำงานอัจฉริยะ: เปิดลิงก์ รหัส Wi-Fi โทร อีเมล แผนที่ ค้นหาสินค้า\n• สแกนจากรูปภาพและภาพหน้าจอ\n• ไฟฉายและซูม\n• ประวัติพร้อมการค้นหาและรายการโปรด\n• คัดลอกหรือแชร์ในแตะเดียว\n\nข้อมูลการสแกนอยู่ใน iPhone ของคุณเท่านั้น ไม่ต้องมีบัญชี ฟรี 100% ไม่มีโฆษณา",
+   "nameAlts": [
+    "สแกน QR Code และบาร์โค้ด Lens",
+    "QR Lens สแกนคิวอาร์บาร์โค้ด"
+   ]
+  },
+  {
+   "language": "Indonesian",
+   "codes": [
+    "id"
+   ],
+   "name": "Scan QR Code & Barcode Reader",
+   "subtitle": "Cepat, tanpa iklan, riwayat",
+   "keywords": "pindai,pemindai,baca,ean,harga,produk,wifi,tautan,kamera,foto,gratis,tiket,menu,kupon",
+   "promotionalText": "Cara tercepat memindai kode QR dan barcode. Arahkan, pindai, selesai. Gratis dan tanpa iklan.",
+   "description": "Pindai kode QR atau barcode apa pun dalam sekejap. Cukup arahkan kamera: tanpa tombol, tanpa menunggu, tanpa iklan.\n\n• Pemindaian instan dengan teknologi kamera Apple\n• Membaca QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix, dan lainnya\n• Aksi pintar: buka tautan, kata sandi Wi-Fi, telepon, email, peta, cari produk\n• Pindai dari foto dan tangkapan layar\n• Senter dan zoom\n• Riwayat dengan pencarian dan favorit\n• Salin atau bagikan sekali ketuk\n\nHasil pindaian tetap di iPhone Anda. Tanpa akun. 100% gratis, tanpa iklan."
+  },
+  {
+   "language": "Malay",
+   "codes": [
+    "ms"
+   ],
+   "name": "Pengimbas Kod QR & Kod Bar",
+   "subtitle": "Pantas, tanpa iklan, sejarah",
+   "keywords": "imbas,scanner,baca,ean,harga,produk,wifi,pautan,kamera,foto,percuma,tiket,menu,kupon",
+   "promotionalText": "Cara terpantas mengimbas kod QR dan kod bar. Halakan, imbas, siap. Percuma dan tanpa iklan.",
+   "description": "Imbas sebarang kod QR atau kod bar dalam sekelip mata. Halakan kamera: tiada butang, tiada menunggu, tiada iklan.\n\n• Imbasan segera dengan teknologi kamera Apple\n• Membaca QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix dan lain-lain\n• Tindakan pintar: buka pautan, kata laluan Wi-Fi, panggil, e-mel, peta, cari produk\n• Imbas daripada foto dan tangkapan skrin\n• Lampu suluh dan zum\n• Sejarah dengan carian dan kegemaran\n• Salin atau kongsi dengan satu ketikan\n\nImbasan kekal dalam iPhone anda. Tiada akaun. 100% percuma, tanpa iklan.",
+   "nameAlts": [
+    "QR Lens: Pengimbas Kod Bar"
+   ]
+  },
+  {
+   "language": "Hindi",
+   "codes": [
+    "hi"
+   ],
+   "name": "QR कोड स्कैनर - बारकोड रीडर",
+   "subtitle": "तेज़, बिना विज्ञापन, हिस्ट्री",
+   "keywords": "scanner,स्कैन,कोड,पढ़ें,कीमत,उत्पाद,wifi,लिंक,कैमरा,फ़ोटो,मुफ़्त,ean,टिकट,कूपन",
+   "promotionalText": "QR कोड और बारकोड स्कैन करने का सबसे तेज़ तरीका। कैमरा करें, स्कैन करें, हो गया। मुफ़्त और बिना विज्ञापन।",
+   "description": "किसी भी QR कोड या बारकोड को पल भर में स्कैन करें। बस कैमरा करें: न बटन, न इंतज़ार, न विज्ञापन।\n\n• Apple कैमरा तकनीक से तुरंत स्कैन\n• QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix आदि पढ़ता है\n• स्मार्ट क्रियाएँ: लिंक खोलें, Wi-Fi पासवर्ड, कॉल, ईमेल, मैप्स, उत्पाद खोज\n• फ़ोटो और स्क्रीनशॉट से स्कैन\n• टॉर्च और ज़ूम\n• खोज और पसंदीदा के साथ हिस्ट्री\n• एक टैप में कॉपी या शेयर\n\nआपके स्कैन सिर्फ़ आपके iPhone पर रहते हैं। कोई अकाउंट नहीं। 100% मुफ़्त, बिना विज्ञापन।",
+   "nameAlts": [
+    "QR कोड स्कैनर - बारकोड Lens",
+    "QR Lens: QR कोड स्कैनर"
+   ]
+  },
+  {
+   "language": "Arabic",
+   "codes": [
+    "ar-SA",
+    "ar"
+   ],
+   "name": "قارئ رمز QR والباركود",
+   "subtitle": "سريع، بدون إعلانات، مع السجل",
+   "keywords": "ماسح,مسح,قراءة,كود,سعر,منتج,wifi,رابط,كاميرا,صورة,مجاني,ean,تذكرة,كوبون",
+   "promotionalText": "أسرع طريقة لمسح رموز QR والباركود. وجّه، امسح، انتهى. مجاني وبدون إعلانات.",
+   "description": "امسح أي رمز QR أو باركود في لحظة. فقط وجّه الكاميرا: بلا أزرار، بلا انتظار، بلا إعلانات.\n\n• مسح فوري بتقنية كاميرا Apple\n• يقرأ QR وEAN وUPC وCode 128 وPDF417 وAztec وData Matrix وغيرها\n• إجراءات ذكية: فتح الروابط، كلمة سر Wi-Fi، اتصال، بريد، خرائط، بحث عن منتج\n• المسح من الصور ولقطات الشاشة\n• مصباح وتكبير\n• سجل مع بحث ومفضلة\n• نسخ أو مشاركة بلمسة واحدة\n\nتبقى عمليات المسح على جهاز iPhone فقط. بلا حساب. مجاني 100% وبدون إعلانات."
+  },
+  {
+   "language": "Hebrew",
+   "codes": [
+    "he"
+   ],
+   "name": "סורק QR וברקוד - קורא קודים",
+   "subtitle": "מהיר, בלי פרסומות, היסטוריה",
+   "keywords": "סריקה,קוד,מחיר,מוצר,wifi,קישור,מצלמה,תמונה,חינם,ean,כרטיס,קופון,תפריט",
+   "promotionalText": "הדרך המהירה ביותר לסרוק קודי QR וברקודים. מכוונים, סורקים, וזהו. חינם ובלי פרסומות.",
+   "description": "סרקו כל קוד QR או ברקוד ברגע. רק מכוונים את המצלמה: בלי כפתורים, בלי המתנה, בלי פרסומות.\n\n• סריקה מיידית עם טכנולוגיית המצלמה של Apple\n• קורא QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix ועוד\n• פעולות חכמות: קישורים, סיסמת Wi-Fi, שיחה, דוא״ל, מפות, חיפוש מוצר\n• סריקה מתמונות וצילומי מסך\n• פנס וזום\n• היסטוריה עם חיפוש ומועדפים\n• העתקה או שיתוף בהקשה\n\nהסריקות נשארות ב-iPhone שלכם. בלי חשבון. 100% חינם, בלי פרסומות."
+  },
+  {
+   "language": "Slovak",
+   "codes": [
+    "sk"
+   ],
+   "name": "Čítačka QR kódov a čiarových",
+   "subtitle": "Rýchly skener bez reklám",
+   "keywords": "skenovať,čítanie,kód,ean,cena,produkt,wifi,odkaz,fotoaparát,fotka,zadarmo,lístok",
+   "promotionalText": "Najrýchlejší spôsob, ako skenovať QR kódy a čiarové kódy. Namier, naskenuj, hotovo. Zadarmo a bez reklám.",
+   "description": "Naskenujte akýkoľvek QR kód alebo čiarový kód za okamih. Stačí namieriť fotoaparát: žiadne tlačidlá, žiadne čakanie, žiadne reklamy.\n\n• Bleskové skenovanie s technológiou fotoaparátu Apple\n• Číta QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix a ďalšie\n• Inteligentné akcie: odkazy, heslo Wi-Fi, hovor, e-mail, mapy, hľadanie produktu\n• Skenovanie z fotiek a snímok obrazovky\n• Baterka a zoom\n• História s vyhľadávaním a obľúbenými\n• Kopírovanie alebo zdieľanie jedným ťuknutím\n\nSkeny zostávajú vo vašom iPhone. Bez účtu. 100 % zadarmo, bez reklám.",
+   "nameAlts": [
+    "Čítačka QR a čiarových kódov+"
+   ]
+  },
+  {
+   "language": "Croatian",
+   "codes": [
+    "hr"
+   ],
+   "name": "Čitač QR koda i barkoda",
+   "subtitle": "Brzi skener bez reklama",
+   "keywords": "skeniranje,skeniraj,kod,ean,cijena,proizvod,wifi,poveznica,kamera,slika,besplatno,karta",
+   "promotionalText": "Najbrži način za skeniranje QR kodova i barkodova. Usmjeri, skeniraj, gotovo. Besplatno i bez reklama.",
+   "description": "Skenirajte bilo koji QR kod ili barkod u trenu. Samo usmjerite kameru: bez gumba, bez čekanja, bez reklama.\n\n• Trenutno skeniranje uz Appleovu tehnologiju kamere\n• Čita QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix i druge\n• Pametne radnje: poveznice, Wi-Fi lozinka, poziv, e-pošta, karte, traženje proizvoda\n• Skeniranje s fotografija i snimki zaslona\n• Svjetiljka i zum\n• Povijest s pretraživanjem i favoritima\n• Kopiranje ili dijeljenje jednim dodirom\n\nSkeniranja ostaju na vašem iPhoneu. Bez računa. 100% besplatno, bez reklama.",
+   "nameAlts": [
+    "Čitač QR koda i barkoda: Lens"
+   ]
+  },
+  {
+   "language": "Catalan",
+   "codes": [
+    "ca"
+   ],
+   "name": "Lector QR i Codi de Barres",
+   "subtitle": "Escàner ràpid sense anuncis",
+   "keywords": "escanejar,escaner,llegir,ean,preu,producte,wifi,enllaç,càmera,foto,gratis,entrada,menú",
+   "promotionalText": "La manera més ràpida d’escanejar codis QR i de barres. Apunta, escaneja i llest. Gratis i sense anuncis.",
+   "description": "Escaneja qualsevol codi QR o de barres en un instant. Només cal apuntar la càmera: sense botons, sense esperes, sense anuncis.\n\n• Escaneig instantani amb la tecnologia de càmera d’Apple\n• Llegeix QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix i més\n• Accions intel·ligents: enllaços, contrasenya Wi-Fi, trucades, correu, mapes, cerca de productes\n• Escaneig des de fotos i captures\n• Llanterna i zoom\n• Historial amb cerca i preferits\n• Copia o comparteix amb un toc\n\nEls escanejos es queden al teu iPhone. Sense compte. 100% gratis, sense anuncis.",
+   "nameAlts": [
+    "QR Lens: Lector Codi de Barres"
+   ]
+  },
+  {
+   "language": "Slovenian",
+   "codes": [
+    "sl-SI",
+    "sl"
+   ],
+   "name": "Bralnik QR kode in črtne kode",
+   "subtitle": "Hiter skener brez oglasov",
+   "keywords": "skeniranje,skeniraj,koda,ean,cena,izdelek,wifi,povezava,kamera,slika,brezplačno,vstopnica",
+   "promotionalText": "Najhitrejši način za skeniranje QR kod in črtnih kod. Usmeri, skeniraj, končano. Brezplačno in brez oglasov.",
+   "description": "Skenirajte katero koli QR kodo ali črtno kodo v trenutku. Samo usmerite kamero: brez gumbov, brez čakanja, brez oglasov.\n\n• Takojšnje skeniranje z Applovo tehnologijo kamere\n• Bere QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix in druge\n• Pametna dejanja: povezave, geslo Wi-Fi, klic, e-pošta, zemljevidi, iskanje izdelka\n• Skeniranje s fotografij in posnetkov zaslona\n• Svetilka in povečava\n• Zgodovina z iskanjem in priljubljenimi\n• Kopiranje ali deljenje z enim dotikom\n\nSkeniranja ostanejo v vašem iPhonu. Brez računa. 100 % brezplačno, brez oglasov."
+  },
+  {
+   "language": "Bangla",
+   "codes": [
+    "bn-BD",
+    "bn",
+    "bn-IN"
+   ],
+   "name": "QR কোড স্ক্যানার ও বারকোড",
+   "subtitle": "দ্রুত, বিজ্ঞাপন ছাড়া, ইতিহাস",
+   "keywords": "scanner,reader,স্ক্যান,পড়ুন,দাম,পণ্য,wifi,লিংক,ক্যামেরা,ছবি,ফ্রি,ean,টিকিট",
+   "promotionalText": "QR কোড ও বারকোড স্ক্যানের সবচেয়ে দ্রুত উপায়। ধরুন, স্ক্যান করুন, শেষ। ফ্রি ও বিজ্ঞাপন ছাড়া।",
+   "description": "যেকোনো QR কোড বা বারকোড মুহূর্তে স্ক্যান করুন। শুধু ক্যামেরা ধরুন: কোনো বোতাম নেই, অপেক্ষা নেই, বিজ্ঞাপন নেই।\n\n• Apple ক্যামেরা প্রযুক্তিতে তাৎক্ষণিক স্ক্যান\n• QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix ইত্যাদি পড়ে\n• স্মার্ট কাজ: লিংক খোলা, Wi-Fi পাসওয়ার্ড, কল, ইমেল, ম্যাপ, পণ্য খোঁজা\n• ছবি ও স্ক্রিনশট থেকে স্ক্যান\n• টর্চ ও জুম\n• খোঁজ ও প্রিয়সহ ইতিহাস\n\nস্ক্যান শুধু আপনার iPhone-এ থাকে। কোনো অ্যাকাউন্ট নেই। ১০০% ফ্রি, বিজ্ঞাপন ছাড়া।"
+  },
+  {
+   "language": "Gujarati",
+   "codes": [
+    "gu-IN",
+    "gu"
+   ],
+   "name": "QR કોડ સ્કેનર અને બારકોડ",
+   "subtitle": "ઝડપી, જાહેરાત વગર, ઇતિહાસ",
+   "keywords": "scanner,reader,સ્કેન,વાંચો,કિંમત,ઉત્પાદન,wifi,લિંક,કેમેરા,ફોટો,મફત,ean,ટિકિટ",
+   "promotionalText": "QR કોડ અને બારકોડ સ્કેન કરવાની સૌથી ઝડપી રીત. રાખો, સ્કેન કરો, થઈ ગયું. મફત અને જાહેરાત વગર.",
+   "description": "કોઈપણ QR કોડ કે બારકોડ ક્ષણમાં સ્કેન કરો. બસ કેમેરા રાખો: બટન નહીં, રાહ નહીં, જાહેરાત નહીં.\n\n• Apple કેમેરા ટેક્નોલોજીથી તરત સ્કેન\n• QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix વગેરે વાંચે\n• સ્માર્ટ ક્રિયાઓ: લિંક, Wi-Fi પાસવર્ડ, કૉલ, ઇમેઇલ, નકશા, ઉત્પાદન શોધ\n• ફોટો અને સ્ક્રીનશૉટમાંથી સ્કેન\n• ટોર્ચ અને ઝૂમ\n• શોધ અને મનપસંદ સાથે ઇતિહાસ\n\nસ્કેન ફક્ત તમારા iPhone પર રહે છે. એકાઉન્ટ નહીં. 100% મફત, જાહેરાત વગર."
+  },
+  {
+   "language": "Kannada",
+   "codes": [
+    "kn-IN",
+    "kn"
+   ],
+   "name": "QR ಕೋಡ್ ಸ್ಕ್ಯಾನರ್, ಬಾರ್‌ಕೋಡ್",
+   "subtitle": "ವೇಗ, ಜಾಹೀರಾತು ಇಲ್ಲ, ಇತಿಹಾಸ",
+   "keywords": "scanner,reader,ಸ್ಕ್ಯಾನ್,ಓದು,ಬೆಲೆ,ಉತ್ಪನ್ನ,wifi,ಲಿಂಕ್,ಕ್ಯಾಮೆರಾ,ಫೋಟೋ,ಉಚಿತ,ean",
+   "promotionalText": "QR ಕೋಡ್ ಮತ್ತು ಬಾರ್‌ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಲು ಅತ್ಯಂತ ವೇಗದ ಮಾರ್ಗ. ಉಚಿತ ಮತ್ತು ಜಾಹೀರಾತು ಇಲ್ಲ.",
+   "description": "ಯಾವುದೇ QR ಕೋಡ್ ಅಥವಾ ಬಾರ್‌ಕೋಡ್ ಕ್ಷಣದಲ್ಲಿ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ. ಕ್ಯಾಮೆರಾ ತೋರಿಸಿದರೆ ಸಾಕು: ಬಟನ್ ಇಲ್ಲ, ಕಾಯುವಿಕೆ ಇಲ್ಲ, ಜಾಹೀರಾತು ಇಲ್ಲ.\n\n• Apple ಕ್ಯಾಮೆರಾ ತಂತ್ರಜ್ಞಾನದಿಂದ ತಕ್ಷಣ ಸ್ಕ್ಯಾನ್\n• QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix ಇತ್ಯಾದಿ ಓದುತ್ತದೆ\n• ಸ್ಮಾರ್ಟ್ ಕ್ರಿಯೆಗಳು: ಲಿಂಕ್, Wi-Fi ಪಾಸ್‌ವರ್ಡ್, ಕರೆ, ಇಮೇಲ್, ನಕ್ಷೆ, ಉತ್ಪನ್ನ ಹುಡುಕಾಟ\n• ಫೋಟೋ ಮತ್ತು ಸ್ಕ್ರೀನ್‌ಶಾಟ್‌ನಿಂದ ಸ್ಕ್ಯಾನ್\n• ಟಾರ್ಚ್ ಮತ್ತು ಜೂಮ್\n• ಹುಡುಕಾಟ ಮತ್ತು ಮೆಚ್ಚಿನವುಗಳೊಂದಿಗೆ ಇತಿಹಾಸ\n\nಸ್ಕ್ಯಾನ್‌ಗಳು ನಿಮ್ಮ iPhone ನಲ್ಲೇ ಇರುತ್ತವೆ. ಖಾತೆ ಬೇಕಿಲ್ಲ. 100% ಉಚಿತ, ಜಾಹೀರಾತು ಇಲ್ಲ."
+  },
+  {
+   "language": "Malayalam",
+   "codes": [
+    "ml-IN",
+    "ml"
+   ],
+   "name": "QR കോഡ് സ്കാനർ, ബാർകോഡ്",
+   "subtitle": "വേഗം, പരസ്യമില്ല, ചരിത്രം",
+   "keywords": "scanner,reader,സ്കാൻ,വായിക്കുക,വില,ഉൽപ്പന്നം,wifi,ലിങ്ക്,ക്യാമറ,ഫോട്ടോ,സൗജന്യം,ean",
+   "promotionalText": "QR കോഡും ബാർകോഡും സ്കാൻ ചെയ്യാനുള്ള ഏറ്റവും വേഗമേറിയ വഴി. സൗജന്യം, പരസ്യമില്ല.",
+   "description": "ഏത് QR കോഡും ബാർകോഡും നിമിഷനേരം കൊണ്ട് സ്കാൻ ചെയ്യൂ. ക്യാമറ ചൂണ്ടിയാൽ മതി: ബട്ടണില്ല, കാത്തിരിപ്പില്ല, പരസ്യമില്ല.\n\n• Apple ക്യാമറ സാങ്കേതികവിദ്യയിൽ തൽക്ഷണ സ്കാൻ\n• QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix തുടങ്ങിയവ വായിക്കുന്നു\n• സ്മാർട്ട് പ്രവർത്തനങ്ങൾ: ലിങ്ക്, Wi-Fi പാസ്‌വേഡ്, കോൾ, ഇമെയിൽ, മാപ്പ്, ഉൽപ്പന്ന തിരച്ചിൽ\n• ഫോട്ടോകളിൽ നിന്നും സ്ക്രീൻഷോട്ടുകളിൽ നിന്നും സ്കാൻ\n• ടോർച്ചും സൂമും\n• തിരയലും പ്രിയപ്പെട്ടവയും ഉള്ള ചരിത്രം\n\nസ്കാനുകൾ നിങ്ങളുടെ iPhone-ൽ മാത്രം. അക്കൗണ്ട് വേണ്ട. 100% സൗജന്യം, പരസ്യമില്ല."
+  },
+  {
+   "language": "Marathi",
+   "codes": [
+    "mr-IN",
+    "mr"
+   ],
+   "name": "QR कोड स्कॅनर आणि बारकोड",
+   "subtitle": "जलद, जाहिरातीशिवाय, इतिहास",
+   "keywords": "scanner,reader,स्कॅन,वाचा,किंमत,उत्पादन,wifi,लिंक,कॅमेरा,फोटो,मोफत,ean,तिकीट",
+   "promotionalText": "QR कोड आणि बारकोड स्कॅन करण्याचा सर्वात जलद मार्ग. मोफत आणि जाहिरातीशिवाय.",
+   "description": "कोणताही QR कोड किंवा बारकोड क्षणात स्कॅन करा. फक्त कॅमेरा धरा: बटण नाही, वाट पाहणे नाही, जाहिरात नाही.\n\n• Apple कॅमेरा तंत्रज्ञानाने त्वरित स्कॅन\n• QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix इ. वाचते\n• स्मार्ट क्रिया: लिंक, Wi-Fi पासवर्ड, कॉल, ईमेल, नकाशे, उत्पादन शोध\n• फोटो आणि स्क्रीनशॉटमधून स्कॅन\n• टॉर्च आणि झूम\n• शोध आणि आवडत्यांसह इतिहास\n\nस्कॅन फक्त तुमच्या iPhone वर राहतात. खाते नाही. 100% मोफत, जाहिरातीशिवाय."
+  },
+  {
+   "language": "Odia",
+   "codes": [
+    "or-IN",
+    "or"
+   ],
+   "name": "QR କୋଡ ସ୍କାନର ଓ ବାରକୋଡ",
+   "subtitle": "ଦ୍ରୁତ, ବିଜ୍ଞାପନ ନାହିଁ, ଇତିହାସ",
+   "keywords": "scanner,reader,ସ୍କାନ,ପଢ଼ନ୍ତୁ,ଦାମ,ଉତ୍ପାଦ,wifi,ଲିଙ୍କ,କ୍ୟାମେରା,ଫଟୋ,ମାଗଣା,ean",
+   "promotionalText": "QR କୋଡ ଓ ବାରକୋଡ ସ୍କାନ କରିବାର ସବୁଠୁ ଦ୍ରୁତ ଉପାୟ। ମାଗଣା ଓ ବିଜ୍ଞାପନ ବିନା।",
+   "description": "ଯେକୌଣସି QR କୋଡ କିମ୍ବା ବାରକୋଡ କ୍ଷଣକରେ ସ୍କାନ କରନ୍ତୁ। କେବଳ କ୍ୟାମେରା ଧରନ୍ତୁ: ବଟନ ନାହିଁ, ଅପେକ୍ଷା ନାହିଁ, ବିଜ୍ଞାପନ ନାହିଁ।\n\n• Apple କ୍ୟାମେରା ପ୍ରଯୁକ୍ତିରେ ତୁରନ୍ତ ସ୍କାନ\n• QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix ଆଦି ପଢ଼େ\n• ସ୍ମାର୍ଟ କାର୍ଯ୍ୟ: ଲିଙ୍କ, Wi-Fi ପାସୱାର୍ଡ, କଲ, ଇମେଲ, ମ୍ୟାପ, ଉତ୍ପାଦ ଖୋଜ\n• ଫଟୋ ଓ ସ୍କ୍ରିନସଟରୁ ସ୍କାନ\n• ଟର୍ଚ୍ଚ ଓ ଜୁମ\n• ଖୋଜ ଓ ପସନ୍ଦ ସହ ଇତିହାସ\n\nସ୍କାନ କେବଳ ଆପଣଙ୍କ iPhoneରେ ରହେ। ଆକାଉଣ୍ଟ ନାହିଁ। 100% ମାଗଣା, ବିଜ୍ଞାପନ ନାହିଁ।"
+  },
+  {
+   "language": "Punjabi",
+   "codes": [
+    "pa-IN",
+    "pa"
+   ],
+   "name": "QR ਕੋਡ ਸਕੈਨਰ ਅਤੇ ਬਾਰਕੋਡ",
+   "subtitle": "ਤੇਜ਼, ਬਿਨਾਂ ਇਸ਼ਤਿਹਾਰ, ਇਤਿਹਾਸ",
+   "keywords": "scanner,reader,ਸਕੈਨ,ਪੜ੍ਹੋ,ਕੀਮਤ,ਉਤਪਾਦ,wifi,ਲਿੰਕ,ਕੈਮਰਾ,ਫ਼ੋਟੋ,ਮੁਫ਼ਤ,ean,ਟਿਕਟ",
+   "promotionalText": "QR ਕੋਡ ਅਤੇ ਬਾਰਕੋਡ ਸਕੈਨ ਕਰਨ ਦਾ ਸਭ ਤੋਂ ਤੇਜ਼ ਤਰੀਕਾ। ਮੁਫ਼ਤ ਅਤੇ ਬਿਨਾਂ ਇਸ਼ਤਿਹਾਰ।",
+   "description": "ਕੋਈ ਵੀ QR ਕੋਡ ਜਾਂ ਬਾਰਕੋਡ ਪਲਾਂ ਵਿੱਚ ਸਕੈਨ ਕਰੋ। ਬੱਸ ਕੈਮਰਾ ਕਰੋ: ਨਾ ਬਟਨ, ਨਾ ਉਡੀਕ, ਨਾ ਇਸ਼ਤਿਹਾਰ।\n\n• Apple ਕੈਮਰਾ ਤਕਨੀਕ ਨਾਲ ਤੁਰੰਤ ਸਕੈਨ\n• QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix ਆਦਿ ਪੜ੍ਹਦਾ ਹੈ\n• ਸਮਾਰਟ ਕਾਰਵਾਈਆਂ: ਲਿੰਕ, Wi-Fi ਪਾਸਵਰਡ, ਕਾਲ, ਈਮੇਲ, ਨਕਸ਼ੇ, ਉਤਪਾਦ ਖੋਜ\n• ਫ਼ੋਟੋਆਂ ਅਤੇ ਸਕ੍ਰੀਨਸ਼ਾਟਾਂ ਤੋਂ ਸਕੈਨ\n• ਟਾਰਚ ਅਤੇ ਜ਼ੂਮ\n• ਖੋਜ ਅਤੇ ਮਨਪਸੰਦ ਨਾਲ ਇਤਿਹਾਸ\n\nਸਕੈਨ ਸਿਰਫ਼ ਤੁਹਾਡੇ iPhone 'ਤੇ ਰਹਿੰਦੇ ਹਨ। ਕੋਈ ਖਾਤਾ ਨਹੀਂ। 100% ਮੁਫ਼ਤ, ਬਿਨਾਂ ਇਸ਼ਤਿਹਾਰ।"
+  },
+  {
+   "language": "Tamil",
+   "codes": [
+    "ta-IN",
+    "ta"
+   ],
+   "name": "QR கோட் ஸ்கேனர், பார்கோட்",
+   "subtitle": "வேகம், விளம்பரமில்லை, வரலாறு",
+   "keywords": "scanner,reader,ஸ்கேன்,படி,விலை,பொருள்,wifi,இணைப்பு,கேமரா,படம்,இலவசம்,ean",
+   "promotionalText": "QR கோட் மற்றும் பார்கோடை ஸ்கேன் செய்ய மிக வேகமான வழி. இலவசம், விளம்பரமில்லை.",
+   "description": "எந்த QR கோட் அல்லது பார்கோடையும் நொடியில் ஸ்கேன் செய்யுங்கள். கேமராவைக் காட்டினால் போதும்: பட்டன் இல்லை, காத்திருப்பு இல்லை, விளம்பரம் இல்லை.\n\n• Apple கேமரா தொழில்நுட்பத்தில் உடனடி ஸ்கேன்\n• QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix போன்றவற்றைப் படிக்கும்\n• ஸ்மார்ட் செயல்கள்: இணைப்பு, Wi-Fi கடவுச்சொல், அழைப்பு, மின்னஞ்சல், வரைபடம், பொருள் தேடல்\n• படங்கள் மற்றும் ஸ்கிரீன்ஷாட்களிலிருந்து ஸ்கேன்\n• டார்ச் மற்றும் ஜூம்\n• தேடல் மற்றும் பிடித்தவையுடன் வரலாறு\n\nஸ்கேன்கள் உங்கள் iPhone-இல் மட்டுமே. கணக்கு தேவையில்லை. 100% இலவசம், விளம்பரமில்லை."
+  },
+  {
+   "language": "Telugu",
+   "codes": [
+    "te-IN",
+    "te"
+   ],
+   "name": "QR కోడ్ స్కానర్ & బార్‌కోడ్",
+   "subtitle": "వేగం, ప్రకటనలు లేవు, చరిత్ర",
+   "keywords": "scanner,reader,స్కాన్,చదవండి,ధర,ఉత్పత్తి,wifi,లింక్,కెమెరా,ఫోటో,ఉచితం,ean",
+   "promotionalText": "QR కోడ్‌లు, బార్‌కోడ్‌లు స్కాన్ చేయడానికి అత్యంత వేగవంతమైన మార్గం. ఉచితం, ప్రకటనలు లేవు.",
+   "description": "ఏ QR కోడ్ లేదా బార్‌కోడ్‌నైనా క్షణంలో స్కాన్ చేయండి. కెమెరా చూపిస్తే చాలు: బటన్లు లేవు, వేచి ఉండటం లేదు, ప్రకటనలు లేవు.\n\n• Apple కెమెరా సాంకేతికతతో తక్షణ స్కాన్\n• QR, EAN, UPC, Code 128, PDF417, Aztec, Data Matrix మొదలైనవి చదువుతుంది\n• స్మార్ట్ చర్యలు: లింక్, Wi-Fi పాస్‌వర్డ్, కాల్, ఇమెయిల్, మ్యాప్స్, ఉత్పత్తి శోధన\n• ఫోటోలు, స్క్రీన్‌షాట్‌ల నుండి స్కాన్\n• టార్చ్ మరియు జూమ్\n• శోధన మరియు ఇష్టమైనవితో చరిత్ర\n\nస్కాన్‌లు మీ iPhoneలోనే ఉంటాయి. ఖాతా అవసరం లేదు. 100% ఉచితం, ప్రకటనలు లేవు."
+  },
+  {
+   "language": "Urdu",
+   "codes": [
+    "ur-PK",
+    "ur",
+    "ur-IN"
+   ],
+   "name": "QR کوڈ اسکینر اور بارکوڈ",
+   "subtitle": "تیز، بغیر اشتہار، ہسٹری",
+   "keywords": "scanner,reader,اسکین,پڑھیں,قیمت,پروڈکٹ,wifi,لنک,کیمرا,تصویر,مفت,ean,ٹکٹ",
+   "promotionalText": "QR کوڈ اور بارکوڈ اسکین کرنے کا سب سے تیز طریقہ۔ مفت اور بغیر اشتہار۔",
+   "description": "کوئی بھی QR کوڈ یا بارکوڈ لمحوں میں اسکین کریں۔ بس کیمرا کریں: نہ بٹن، نہ انتظار، نہ اشتہار۔\n\n• Apple کیمرا ٹیکنالوجی سے فوری اسکین\n• QR، EAN، UPC، Code 128، PDF417، Aztec، Data Matrix وغیرہ پڑھتا ہے\n• اسمارٹ کام: لنک، Wi-Fi پاس ورڈ، کال، ای میل، نقشے، پروڈکٹ تلاش\n• تصاویر اور اسکرین شاٹس سے اسکین\n• ٹارچ اور زوم\n• تلاش اور پسندیدہ کے ساتھ ہسٹری\n\nاسکین صرف آپ کے iPhone پر رہتے ہیں۔ کوئی اکاؤنٹ نہیں۔ 100% مفت، بغیر اشتہار۔"
+  }
+ ]
+}

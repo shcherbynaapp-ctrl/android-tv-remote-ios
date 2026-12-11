@@ -94,16 +94,16 @@ def upsert(kind, parent_rel, parent_type, parent_id, existing, codes, attrs):
 def marketing_version():
     root = os.path.join(os.path.dirname(__file__), "..", "..")
     try:
-        text = open(os.path.join(root, "TVRemote.xcodeproj", "project.pbxproj")).read()
+        text = open(os.environ.get("PBXPROJ") or os.path.join(root, "TVRemote.xcodeproj", "project.pbxproj")).read()
     except OSError:
         return None
     import re
-    found = re.findall(r"MARKETING_VERSION = ([0-9.]+);", text)
+    found = re.findall(r"MARKETING_VERSION[ =:]+\"?([0-9.]+)", text)
     return found[0] if found else None
 
 
 def main():
-    cfg = json.load(open(os.path.join(os.path.dirname(__file__), "..", "..", "appstore", "locales.json")))
+    cfg = json.load(open(os.environ.get("LOCALES") or os.path.join(os.path.dirname(__file__), "..", "..", "appstore", "locales.json")))
     only = {x.strip().lower() for x in os.environ.get("ONLY", "").split(",") if x.strip()}
     bundle = os.environ.get("BUNDLE_ID") or "com.atv.universalremote"
 
@@ -165,14 +165,20 @@ def main():
             lang = loc["language"]
             if lang not in notes or "subtitle" not in loc:
                 continue
-            try:
-                r = upsert("appInfoLocalizations", "appInfo", "appInfos", info["id"], info_loc,
-                           loc["codes"], {"name": loc.get("name") or cfg["name"], "subtitle": loc["subtitle"],
-                                          "privacyPolicyUrl": cfg["privacyPolicyUrl"]})
-                notes[lang].append(f"name/subtitle {r}")
-            except RuntimeError as e:
-                failed.append(f"{lang}: name/subtitle — {e}")
-                notes[lang].append(f"name/subtitle NOT saved: {e}")
+            names = [loc.get("name") or cfg["name"]] + loc.get("nameAlts", [])
+            for i, name in enumerate(names):
+                try:
+                    r = upsert("appInfoLocalizations", "appInfo", "appInfos", info["id"], info_loc,
+                               loc["codes"], {"name": name, "subtitle": loc["subtitle"],
+                                              "privacyPolicyUrl": cfg["privacyPolicyUrl"]})
+                    notes[lang].append(f"name/subtitle {r}" + (f" (name: {name})" if i else ""))
+                    break
+                except RuntimeError as e:
+                    if "already being used" in str(e) and i + 1 < len(names):
+                        continue
+                    failed.append(f"{lang}: name/subtitle — {str(e)[:160]}")
+                    notes[lang].append(f"name/subtitle NOT saved: {str(e)[:160]}")
+                    break
 
     for lang in ok:
         print(f"✓ {lang}: " + ", ".join(notes[lang]))

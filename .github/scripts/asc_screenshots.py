@@ -104,7 +104,7 @@ def do_locale(loc, folder):
 
 def main():
     shots = sys.argv[1]
-    cfg = json.load(open(os.path.join(ROOT, "appstore", "screenshots", "headlines.json")))
+    cfg = json.load(open(os.environ.get("HEADLINES") or os.path.join(ROOT, "appstore", "screenshots", "headlines.json")))
     by_code = {c: s["codes"][0] for s in cfg["sets"] for c in s["codes"]}
     only = {x.strip() for x in os.environ.get("ONLY", "").split(",") if x.strip()}
     bundle = os.environ.get("BUNDLE_ID") or "com.atv.universalremote"

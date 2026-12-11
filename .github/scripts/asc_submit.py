@@ -56,8 +56,8 @@ bundle = os.environ.get("BUNDLE_ID", "com.atv.universalremote")
 app = call("GET", f"/v1/apps?filter[bundleId]={bundle}")["data"][0]
 aid = app["id"]
 
-pbx = open("TVRemote.xcodeproj/project.pbxproj", encoding="utf-8").read()
-wanted = re.search(r"MARKETING_VERSION = ([0-9.]+);", pbx).group(1)
+pbx = open(os.environ.get("PBXPROJ") or "TVRemote.xcodeproj/project.pbxproj", encoding="utf-8").read()
+wanted = re.search(r"MARKETING_VERSION[ =:]+\"?([0-9.]+)", pbx).group(1)
 versions = items(f"/v1/apps/{aid}/appStoreVersions?filter[platform]=IOS&limit=50")
 ver = next((v for v in versions if v["attributes"]["versionString"] == wanted), None)
 if not ver:
