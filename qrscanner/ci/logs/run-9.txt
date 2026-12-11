@@ -1,0 +1,175 @@
+run 9 on 04bcdfbe86af8dcd1c0eaac296a308f8260c405b
+results: asc=skipped build=skipped shots=success meta=success submit=skipped
+
+=== dl/log-capture/crashes.txt
+
+=== dl/log-meta/meta.txt
+Version 1.0 — PREPARE_FOR_SUBMISSION
+App Information — PREPARE_FOR_SUBMISSION
+✓ English (U.S.): texts updated (en-US), name/subtitle updated (en-US)
+✓ English (U.K.): texts updated (en-GB), name/subtitle updated (en-GB)
+✓ Ukrainian: texts updated (uk), name/subtitle updated (uk) (name: Сканер QR і штрихкодів: Лінза)
+✓ Russian: texts updated (ru), name/subtitle updated (ru) (name: Сканер QR и штрихкодов: Линза)
+✓ German: texts updated (de-DE), name/subtitle updated (de-DE) (name: QR Code Leser & Barcode Lens)
+✓ French: texts updated (fr-FR), name/subtitle updated (fr-FR) (name: Lecteur QR & Code-barre: Lens)
+✓ Spanish (Spain): texts updated (es-ES), name/subtitle updated (es-ES) (name: Lector QR y Códigos: QR Lens)
+✓ Spanish (Mexico): texts updated (es-MX), name/subtitle updated (es-MX) (name: Lector QR y Códigos: QR Lens)
+✓ Italian: texts updated (it), name/subtitle updated (it)
+✓ Portuguese (Brazil): texts updated (pt-BR), name/subtitle updated (pt-BR) (name: Leitor QR e Código Barras Lens)
+✓ Polish: texts updated (pl), name/subtitle updated (pl) (name: Skaner QR i kodów kreskowych+)
+✓ Turkish: texts updated (tr), name/subtitle updated (tr) (name: QR Kod Okuyucu: Barkod Lens)
+✓ English (Australia): texts updated (en-AU), name/subtitle updated (en-AU)
+✓ English (Canada): texts updated (en-CA), name/subtitle updated (en-CA)
+✓ French (Canada): texts updated (fr-CA), name/subtitle updated (fr-CA)
+✓ Japanese: texts updated (ja), name/subtitle updated (ja) (name: QRコードリーダー・バーコード Lens)
+✓ Portuguese (Portugal): texts updated (pt-PT), name/subtitle updated (pt-PT)
+✓ Dutch: texts updated (nl-NL), name/subtitle updated (nl-NL)
+✓ Swedish: texts updated (sv), name/subtitle updated (sv)
+✓ Danish: texts updated (da), name/subtitle updated (da)
+✓ Norwegian: texts updated (no), name/subtitle updated (no)
+✓ Finnish: texts updated (fi), name/subtitle updated (fi)
+✓ Czech: texts updated (cs), name/subtitle updated (cs) (name: Čtečka QR a čárových kódů Lens)
+✓ Romanian: texts updated (ro), name/subtitle updated (ro) (name: Cititor QR și Cod de Bare Lens)
+✓ Hungarian: texts updated (hu), name/subtitle updated (hu)
+✓ Greek: texts updated (el), name/subtitle updated (el)
+✓ Korean: texts updated (ko), name/subtitle updated (ko)
+✓ Chinese (Simplified): texts updated (zh-Hans), name/subtitle updated (zh-Hans) (name: 二维码扫描器 - 条形码扫码 Lens)
+✓ Chinese (Traditional): texts updated (zh-Hant), name/subtitle updated (zh-Hant)
+✓ Vietnamese: texts updated (vi), name/subtitle updated (vi) (name: Quét Mã QR & Mã Vạch: QR Lens)
+✓ Thai: texts updated (th), name/subtitle updated (th) (name: สแกน QR Code และบาร์โค้ด Lens)
+✓ Indonesian: texts updated (id), name/subtitle updated (id)
+✓ Malay: texts updated (ms), name/subtitle updated (ms) (name: QR Lens: Pengimbas Kod Bar)
+✓ Hindi: texts updated (hi), name/subtitle updated (hi) (name: QR कोड स्कैनर - बारकोड Lens)
+✓ Arabic: texts updated (ar-SA), name/subtitle updated (ar-SA)
+✓ Hebrew: texts updated (he), name/subtitle updated (he)
+✓ Slovak: texts updated (sk), name/subtitle updated (sk) (name: Čítačka QR a čiarových kódov+)
+✓ Croatian: texts updated (hr), name/subtitle updated (hr) (name: Čitač QR koda i barkoda: Lens)
+✓ Catalan: texts updated (ca), name/subtitle updated (ca) (name: QR Lens: Lector Codi de Barres)
+✓ Slovenian: texts updated (sl-SI), name/subtitle updated (sl-SI)
+✓ Bangla: texts updated (bn-BD), name/subtitle updated (bn-BD)
+✓ Gujarati: texts updated (gu-IN), name/subtitle updated (gu-IN)
+✓ Kannada: texts updated (kn-IN), name/subtitle updated (kn-IN)
+✓ Malayalam: texts updated (ml-IN), name/subtitle updated (ml-IN)
+✓ Marathi: texts updated (mr-IN), name/subtitle updated (mr-IN)
+✓ Odia: texts updated (or-IN), name/subtitle updated (or-IN)
+✓ Punjabi: texts updated (pa-IN), name/subtitle updated (pa-IN)
+✓ Tamil: texts updated (ta-IN), name/subtitle updated (ta-IN)
+✓ Telugu: texts updated (te-IN), name/subtitle updated (te-IN)
+✓ Urdu: texts updated (ur-PK), name/subtitle updated (ur-PK)
+
+Saved 50 languages, 0 problems
+RESULT content rights: no third-party content
+RESULT category: Utilities / Productivity
+RESULT age rating: all answers None/No
+RESULT age rating fields still empty: ['datingAndRelationships', 'kidsAgeBand', 'sharedLocation', 'socialMediaAgeRestricted', 'gracRatingClassificationNumber', 'developerAgeRatingInfoUrl']
+App QR Reader: Code & Barcode Scan (com.atv.qrscanner) id=6845826666
+Version 1.0: PREPARE_FOR_SUBMISSION
+
+== Price
+Price schedule already set: ['eyJzIjoiNjg0NTgyNjY2NiIsInQiOiJVU0EiLCJwIjoiMTAwMDAiLCJzZCI6MC4wLCJlZCI6MC4wfQ']
+  price point 0.0
+
+== Availability
+Availability exists: 174 of 175 territories available
+China mainland already off
+
+== Copyright
+Copyright: 2026 Serhii Shcherbyna
+
+== App Review Information
+Contact copied: {'contactFirstName': 'S***', 'contactLastName': 'S***', 'contactPhone': '+***', 'contactEmail': 's***'} video: True
+App Review Information updated
+
+== Wait for build
+Pre-release versions: ['1.0']
+Upload: 1.0 8 {'errors': [], 'warnings': [{'code': '90725', 'description': 'SDK version issue. This app was built with the iOS 26.2 SDK. Starting April 2027, iOS and iPadOS apps must be built with the iOS 27 SDK or later, included in Xcode 27 or later, in order to be uploaded to App Store Connect or submitted for distribution.'}], 'infos': [], 'state': 'COMPLETE'}
+Upload: 1.0 8 {'errors': [], 'warnings': [], 'infos': [], 'state': 'AWAITING_UPLOAD'}
+Build 8: VALID, uploaded 2026-12-10T17:20:31-08:00
+
+== Export compliance
+Export compliance already answered: usesNonExemptEncryption=False
+
+== Attach build
+Build 8 attached to version 1.0
+
+== TestFlight internal group
+Internal group exists: Internal
+Direct assignment refused, inviting by e-mail instead: " : "Tester(s) cannot be assigned",
+    "meta" : {
+      "associatedErrors" : { 
+::error::TestFlight internal group: POST /v1/betaTesters -> HTTP 409: {
+  "errors" : [ {
+    "id" : "bcb1ee19-1335-456a-b494-1d6426605877",
+    "status" : "409",
+    "code" : "STATE_ERROR",
+    "title" : "The request cannot be fulfilled because of the state of another resource.",
+    "detail" : "Tester(s) cannot be assigned",
+    "meta" : {
+      "associatedErrors" : { }
+    }
+  } ]
+}
+
+== App Information (read only)
+App info PREPARE_FOR_SUBMISSION: age rating FOUR_PLUS
+  primary category: UTILITIES
+
+Problems: ['TestFlight internal group']
+
+=== dl/log-prepare/prepare.txt
+stages: meta shots; missing secrets: none
+
+=== dl/log-shots/shots.txt
+raw: 2 languages
++ ls raw/en
++ head
+1.png
+2.png
+3.png
+4.png
+5.png
++ for i in 1 2 3
++ sudo apt-get update -qq
++ break
++ sudo apt-get install -y -qq fonts-inter fonts-noto-core fonts-noto-cjk fonts-lohit-orya libraqm0
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
++ python3 -m pip install --quiet pillow 'pyjwt[crypto]'
++ python3 qrscanner/ci/compose.py raw shots
++ tail -2 compose.txt
+composed te-IN ui en
+composed ur-PK ui en
++ mkdir -p qrscanner/appstore/samples
++ for c in en-US uk
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/1.png qrscanner/appstore/samples/en-US-1.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/2.png qrscanner/appstore/samples/en-US-2.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/3.png qrscanner/appstore/samples/en-US-3.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/4.png qrscanner/appstore/samples/en-US-4.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/5.png qrscanner/appstore/samples/en-US-5.png
++ for c in en-US uk
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/1.png qrscanner/appstore/samples/uk-1.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/2.png qrscanner/appstore/samples/uk-2.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/3.png qrscanner/appstore/samples/uk-3.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/4.png qrscanner/appstore/samples/uk-4.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/5.png qrscanner/appstore/samples/uk-5.png
