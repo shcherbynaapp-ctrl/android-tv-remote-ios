@@ -71,9 +71,9 @@ def appinfo():
             "matureOrSuggestiveThemes", "violenceCartoonOrFantasy", "violenceRealistic",
             "violenceRealisticProlongedGraphicOrSadistic", "gunsOrOtherWeapons"}
     flags = {"gambling", "unrestrictedWebAccess", "lootBox", "advertising", "ageAssurance", "healthOrWellnessTopics",
-             "messagingAndChat", "parentalControls", "userGeneratedContent"}
-    attrs = {k: "NONE" for k in freq if k in have}
-    attrs.update({k: False for k in flags if k in have})
+             "messagingAndChat", "parentalControls", "userGeneratedContent", "socialMedia"}
+    attrs = {k: "NONE" for k in freq}
+    attrs.update({k: False for k in flags})
     unknown = [k for k, v in have.items() if k not in attrs and v is None]
     try:
         call("PATCH", f"/ageRatingDeclarations/{decl['id']}", {"data": {

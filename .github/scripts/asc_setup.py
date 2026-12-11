@@ -159,7 +159,7 @@ def review():
         raise RuntimeError("no review contact found in the old app")
     urls = re.findall(r"https?://\S+", src.get("notes") or "")
     video = [u for u in urls if "youtu" in u or "vimeo" in u or "drive.google" in u]
-    notes = (open(os.environ["REVIEW_NOTES"]).read() if os.environ.get("REVIEW_NOTES") else NOTES) + (f"\nVideo of the app working with a real Android TV: {video[0]}\n" if video else "")
+    notes = open(os.environ["REVIEW_NOTES"]).read() if os.environ.get("REVIEW_NOTES") else NOTES + (f"\nVideo of the app working with a real Android TV: {video[0]}\n" if video else "")
     attrs = {k: src.get(k) for k in ("contactFirstName", "contactLastName", "contactPhone", "contactEmail")}
     attrs.update(demoAccountRequired=False, notes=notes)
     print("Contact copied:", {k: mask(v) for k, v in attrs.items() if k.startswith("contact")}, "video:", bool(video))
