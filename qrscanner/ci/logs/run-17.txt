@@ -1,0 +1,39 @@
+run 17 on 3731782ee0a2d8ff69063d18df3526816b4f9509
+results: asc=skipped build=skipped shots=skipped meta=skipped submit=skipped
+
+=== dl/log-notes/notes.txt
+Version 1.0: REJECTED
+Review notes saved: True (2562 characters)
+QR Reader: Code & Barcode Scan. Free, no account, no sign-in, no ads, no in-app purchases.
+
+1. SCREEN RECORDING
+A screen recording from a physical iPhone on the latest iOS is attached to our reply in App Review (Resolution Center). It starts with launching the app and shows the typical flow: camera scan, result actions, flashlight, scan from a photo, history.
+
+2. PURPOSE AND AUDIENCE
+A fast, minimal scanner for QR codes and barcodes for everyday iPhone users: shoppers checking a product barcode, guests joining Wi-Fi from a QR code, anyone opening links, contacts, phone numbers or event tickets printed as codes. It solves the everyday need to read a code instantly and act on it in one tap, without ads, sign-up or paywalls, and keeps a private on-device history of every scan.
+
+3. HOW TO ACCESS THE FEATURES
+No setup, login or sample files are needed. Any QR code or barcode works (for example a QR code shown on a computer screen or a barcode on any product).
+- Launch the app and allow camera access. The camera opens immediately.
+- Point at a code: a result card opens with actions for its type (Open link, Copy password for Wi-Fi, Call, Write email, Open in Maps, Find product for barcodes, Copy, Share).
+- Light: turns the flashlight on and off. Pinch to zoom.
+- Photo: reads a code from a picture in the photo library.
+- History: all scans with search, favorites (star), swipe to delete, and a menu with Rate the app, Share the app, Privacy Policy and Clear history.
+
+4. EXTERNAL SERVICES
+- Firebase Analytics (Google): anonymous usage events only (for example "scan", code type). No personal data, no tracking, no advertising identifier.
+- Apple iTunes Search API (itunes.apple.com/lookup): checks whether a newer app version is available in the App Store, to show an update prompt.
+- "Find product" opens a regular Google web search for the barcode number in Safari.
+Scanning is done fully on the device with Apple frameworks (AVFoundation, Vision). The app has no own server, no authentication, no payments and no AI services. Scan history is stored only on the device.
+
+5. REGIONS
+The app works the same in all regions where it is available. The interface and store page are localized into 50 languages, functionality is identical everywhere.
+
+6. REGULATED INDUSTRY / THIRD-PARTY MATERIAL
+Not applicable. The app does not operate in a regulated industry and contains no protected third-party content. It only shows the contents of codes the user scans.
+
+7. IN-APP PURCHASES
+None. The app is completely free, with no in-app purchases and no ads.
+
+=== dl/log-prepare/prepare.txt
+stages: notes; missing secrets: none
