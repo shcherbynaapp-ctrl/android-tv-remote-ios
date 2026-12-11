@@ -202,10 +202,17 @@ jobs:
               xcrun simctl launch "$UDID" "$BUNDLE_ID" -AppleLanguages "($lang)" -AppleLocale "$locale" \
                 -screenshotScene "$scene" >/dev/null
               sleep 9
+              ref=""; [ "$scene" != scanner ] && ref="$out/$lang/1.png"
               for try in 1 2 3 4; do
                 xcrun simctl io "$UDID" screenshot "$out/$lang/$n.png" >/dev/null 2>&1
-                "$RUNNER_TEMP/v/bin/python" qrscanner/ci/is_ready.py "$out/$lang/$n.png" && break
-                echo "$(date +%T) $lang $scene not ready" | tee -a logs/capture.txt; sleep 6
+                "$RUNNER_TEMP/v/bin/python" qrscanner/ci/is_ready.py "$out/$lang/$n.png" $ref && break
+                echo "$(date +%T) $lang $scene not ready" | tee -a logs/capture.txt
+                if [ $try -ge 2 ]; then
+                  xcrun simctl terminate "$UDID" "$BUNDLE_ID" 2>/dev/null || true
+                  xcrun simctl launch "$UDID" "$BUNDLE_ID" -AppleLanguages "($lang)" -AppleLocale "$locale" \
+                    -screenshotScene "$scene" >/dev/null
+                  sleep 9
+                else sleep 6; fi
               done
             done
             echo "$(date +%T) captured $lang" | tee -a logs/capture.txt
@@ -282,7 +289,10 @@ jobs:
       - name: Upload to App Store Connect
         if: contains(needs.prepare.outputs.stages, ' upload ')
         timeout-minutes: 20
-        run: python3 .github/scripts/asc_screenshots.py shots 2>&1 | tail -70 | tee -a logs/shots.txt
+        run: |
+          # qrscanner/ci/upload-only (optional): comma-separated store locales to upload
+          [ -s qrscanner/ci/upload-only ] && export ONLY=$(head -1 qrscanner/ci/upload-only)
+          python3 .github/scripts/asc_screenshots.py shots 2>&1 | tail -70 | tee -a logs/shots.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: log-shots, path: logs }
