@@ -96,21 +96,27 @@ def compose(raw, text, ui, W, H):
     return img
 
 
+def one(args):
+    raw_dir, out_dir, s = args
+    code = s["codes"][0]
+    ui = s["ui"] if os.path.isdir(os.path.join(raw_dir, s["ui"])) else "en"
+    for n, text in enumerate(s["titles"], 1):
+        raw = Image.open(os.path.join(raw_dir, ui, f"{n}.png")).convert("RGB")
+        for size, (W, H) in SIZES.items():
+            os.makedirs(os.path.join(out_dir, code, size), exist_ok=True)
+            compose(raw, text, s["ui"], W, H).save(os.path.join(out_dir, code, size, f"{n}.png"))
+    return f"composed {code} ui {ui}"
+
+
 def main():
+    import multiprocessing
     raw_dir, out_dir = sys.argv[1], sys.argv[2]
     only = set(sys.argv[3:])
     cfg = json.load(open(os.path.join(HERE, "..", "appstore", "headlines.json")))
-    for s in cfg["sets"]:
-        code = s["codes"][0]
-        if only and code not in only:
-            continue
-        ui = s["ui"] if os.path.isdir(os.path.join(raw_dir, s["ui"])) else "en"
-        for n, text in enumerate(s["titles"], 1):
-            raw = Image.open(os.path.join(raw_dir, ui, f"{n}.png")).convert("RGB")
-            for size, (W, H) in SIZES.items():
-                os.makedirs(os.path.join(out_dir, code, size), exist_ok=True)
-                compose(raw, text, s["ui"], W, H).save(os.path.join(out_dir, code, size, f"{n}.png"), optimize=True)
-        print("composed", code, "ui", ui, flush=True)
+    jobs = [(raw_dir, out_dir, s) for s in cfg["sets"] if not only or s["codes"][0] in only]
+    with multiprocessing.Pool() as pool:
+        for line in pool.imap_unordered(one, jobs):
+            print(line, flush=True)
 
 
 if __name__ == "__main__":

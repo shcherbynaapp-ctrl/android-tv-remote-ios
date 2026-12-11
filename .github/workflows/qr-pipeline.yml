@@ -223,7 +223,7 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh run download "$(head -1 qrscanner/ci/raw-run)" -n raw-shots -D raw
       - name: Compose
-        timeout-minutes: 15
+        timeout-minutes: 30
         run: |
           mkdir -p logs
           echo "raw: $(ls raw | wc -l) languages" | tee logs/shots.txt
