@@ -227,10 +227,14 @@ jobs:
         run: |
           mkdir -p logs
           echo "raw: $(ls raw | wc -l) languages" | tee logs/shots.txt
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-inter fonts-noto-core fonts-noto-cjk fonts-lohit-orya libraqm0 >/dev/null
-          pip install --quiet pillow "pyjwt[crypto]"
-          python3 qrscanner/ci/compose.py raw shots 2>&1 | tail -3 | tee -a logs/shots.txt
+          exec >> logs/shots.txt 2>&1
+          set -x
+          ls raw/en | head
+          for i in 1 2 3; do sudo apt-get update -qq && break; sleep 10; done
+          sudo apt-get install -y -qq fonts-inter fonts-noto-core fonts-noto-cjk fonts-lohit-orya libraqm0 > /dev/null
+          python3 -m pip install --quiet pillow "pyjwt[crypto]"
+          python3 qrscanner/ci/compose.py raw shots > compose.txt 2>&1 || { tail -30 compose.txt; exit 1; }
+          tail -2 compose.txt
           mkdir -p qrscanner/appstore/samples
           for c in en-US uk; do for n in 1 2 3 4 5; do
             python3 -c "from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])" \
