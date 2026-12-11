@@ -5,6 +5,7 @@ Usage: compose.py RAW_DIR OUT_DIR
   RAW_DIR/<ui>/<n>.png   n = 1..5 (scanner, result, wifi, product, history), 1320x2868
   OUT_DIR/<code>/<6.9|6.3>/<n>.png  (code = first code of each set in appstore/headlines.json)
 """
+import functools
 import json
 import os
 import sys
@@ -26,6 +27,7 @@ TOP, BOTTOM = (38, 22, 92), (12, 120, 150)   # deep violet -> teal
 GLOW1, GLOW2 = (109, 93, 252), (34, 211, 238)
 
 
+@functools.lru_cache(maxsize=None)
 def background(W, H):
     bg = Image.new("RGB", (W, H))
     px = Image.linear_gradient("L").resize((W, H))
@@ -38,6 +40,7 @@ def background(W, H):
     return Image.blend(bg, glow, 0.45)
 
 
+@functools.lru_cache(maxsize=None)
 def font(ui, size):
     path, idx = SCRIPT.get(ui, (INTER, 0))
     if not os.path.exists(path):
@@ -79,7 +82,7 @@ def frame(ui_img, W, H):
 
 
 def compose(raw, text, ui, W, H):
-    img = background(W, H)
+    img = background(W, H).copy()
     x0, y0, pw, ph, bezel, r, shadow = frame(raw, W, H)
     img.paste((10, 8, 30), (0, 0), shadow)
     d = ImageDraw.Draw(img)

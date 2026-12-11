@@ -28,10 +28,11 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: qr-pipeline
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 env:
   BUNDLE_ID: com.atv.qrscanner
@@ -208,18 +209,28 @@ jobs:
 
   shots-upload:
     needs: [prepare, shots]
+    # "compose" reuses raw screens of an earlier run (its id in qrscanner/ci/raw-run)
+    if: always() && (needs.shots.result == 'success' || contains(needs.prepare.outputs.stages, ' compose '))
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
+        if: needs.shots.result == 'success'
         with: { name: raw-shots, path: raw }
+      - name: Raw screens from an earlier run
+        if: needs.shots.result != 'success'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh run download "$(head -1 qrscanner/ci/raw-run)" -n raw-shots -D raw
       - name: Compose
+        timeout-minutes: 15
         run: |
+          mkdir -p logs
+          echo "raw: $(ls raw | wc -l) languages" | tee logs/shots.txt
           sudo apt-get update -qq
           sudo apt-get install -y -qq fonts-inter fonts-noto-core fonts-noto-cjk fonts-lohit-orya libraqm0 >/dev/null
           pip install --quiet pillow "pyjwt[crypto]"
-          mkdir -p logs
-          python3 qrscanner/ci/compose.py raw shots 2>&1 | tail -5 | tee logs/shots.txt
+          python3 qrscanner/ci/compose.py raw shots 2>&1 | tail -3 | tee -a logs/shots.txt
           mkdir -p qrscanner/appstore/samples
           for c in en-US uk; do for n in 1 2 3 4 5; do
             python3 -c "from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])" \
@@ -227,7 +238,11 @@ jobs:
           done; done
       - uses: actions/upload-artifact@v4
         with: { name: samples, path: qrscanner/appstore/samples }
+      - uses: actions/upload-artifact@v4
+        with: { name: framed-shots, path: shots, retention-days: 7 }
       - name: Upload to App Store Connect
+        if: contains(needs.prepare.outputs.stages, ' upload ')
+        timeout-minutes: 20
         run: python3 .github/scripts/asc_screenshots.py shots 2>&1 | tail -70 | tee -a logs/shots.txt
       - uses: actions/upload-artifact@v4
         if: always()
