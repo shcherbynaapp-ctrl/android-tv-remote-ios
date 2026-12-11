@@ -242,6 +242,21 @@ jobs:
           bad=""
           for f in raw/*/*.png; do python3 qrscanner/ci/is_ready.py "$f" || bad="$bad $f"; done
           echo "blank raw screens:${bad:- none}" | tee logs/audit.txt
+          mkdir -p qrscanner/appstore/samples
+          python3 - <<'PY'
+          import os
+          from PIL import Image
+          langs = sorted(os.listdir("raw"))
+          W, H = 90, 196
+          sheet = Image.new("RGB", (W * 5, H * len(langs)))
+          for r, l in enumerate(langs):
+              for n in range(1, 6):
+                  p = f"raw/{l}/{n}.png"
+                  if os.path.exists(p):
+                      sheet.paste(Image.open(p).convert("RGB").resize((W, H)), ((n - 1) * W, r * H))
+          sheet.save("qrscanner/appstore/samples/contact.png")
+          print("contact sheet:", langs)
+          PY
       - name: Compose
         timeout-minutes: 30
         run: |
