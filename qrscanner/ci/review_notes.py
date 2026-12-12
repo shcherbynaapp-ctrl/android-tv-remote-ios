@@ -21,10 +21,14 @@ def call(method, path, body=None):
         sys.exit(f"::error::{method} {path} -> HTTP {e.code}: {e.read().decode(errors='replace')[:700]}")
 
 
-notes = open(sys.argv[1]).read().strip()
 app = call("GET", f"/v1/apps?filter[bundleId]={os.environ['BUNDLE_ID']}")["data"][0]
 ver = call("GET", f"/v1/apps/{app['id']}/appStoreVersions?filter[platform]=IOS&limit=5")["data"][0]
 print(f"Version {ver['attributes']['versionString']}: {ver['attributes'].get('appStoreState')}")
+if sys.argv[1] == "--status":
+    for s in call("GET", f"/v1/reviewSubmissions?filter[app]={app['id']}&limit=5")["data"]:
+        print("Review submission:", s["attributes"].get("state"), s["attributes"].get("submittedDate"))
+    sys.exit(0)
+notes = open(sys.argv[1]).read().strip()
 detail = call("GET", f"/v1/appStoreVersions/{ver['id']}/appStoreReviewDetail")["data"]
 call("PATCH", f"/v1/appStoreReviewDetails/{detail['id']}", {"data": {
     "type": "appStoreReviewDetails", "id": detail["id"], "attributes": {"notes": notes}}})
