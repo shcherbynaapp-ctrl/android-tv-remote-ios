@@ -54,7 +54,7 @@ final class VizioController: TVController {
     }
 
     private func startPairing() async {
-        let body = Net.encode(["DEVICE_ID": Self.deviceID, "DEVICE_NAME": "TV Remote (iPhone)"])
+        let body = Net.encode(["DEVICE_ID": Self.deviceID, "DEVICE_NAME": "Remotix (iPhone)"])
         guard let (data, _) = try? await Net.request(base + "/pairing/start", method: "PUT", body: body,
                                                      headers: ["Content-Type": "application/json"]),
               let item = Net.json(data)?["ITEM"] as? [String: Any], let token = item["PAIRING_REQ_TOKEN"] as? Int else {

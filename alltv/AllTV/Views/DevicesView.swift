@@ -105,7 +105,7 @@ struct DevicesView: View {
     private var permissionCard: some View {
         VStack(alignment: .leading, spacing: 8) {
             Label("Allow Local Network", systemImage: "wifi.exclamationmark").font(.headline).foregroundStyle(Theme.amber)
-            Text("TV Remote needs Local Network access to find and control your TV. Turn it on in Settings.")
+            Text("Remotix needs Local Network access to find and control your TV. Turn it on in Settings.")
                 .font(.footnote).foregroundStyle(.secondary)
             Button("Open Settings") {
                 if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
@@ -243,7 +243,7 @@ struct HelpList: View {
         VStack(alignment: .leading, spacing: 12) {
             tip("wifi", L("iPhone and TV must be on the same Wi-Fi network (not a guest network)."))
             tip("power", L("Turn the TV on. Some TVs can’t be found while in standby."))
-            tip("lock.shield", L("Allow Local Network for TV Remote in iPhone Settings."))
+            tip("lock.shield", L("Allow Local Network for Remotix in iPhone Settings."))
             tip("tv", L("Samsung: allow the connection on the TV when asked."))
             tip("tv", L("LG: turn on Settings → Connection → Mobile TV On / LG Connect Apps."))
             tip("tv", L("Sony (older Bravia): Settings → Network → IP control → Pre-Shared Key."))

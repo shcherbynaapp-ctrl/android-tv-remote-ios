@@ -37,7 +37,7 @@ final class AndroidTVController: TVController {
         session?.stop()
         session = nil
         pairing?.cancel()
-        let p = PairingSession(host: device.host, clientName: "TV Remote (iPhone)")
+        let p = PairingSession(host: device.host, clientName: "Remotix (iPhone)")
         p.onStatus = { [weak self] status in
             guard let self else { return }
             switch status {

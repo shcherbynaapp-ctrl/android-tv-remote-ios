@@ -22,9 +22,9 @@ targets:
         MARKETING_VERSION: "1.0"
         CURRENT_PROJECT_VERSION: "1"
         GENERATE_INFOPLIST_FILE: YES
-        INFOPLIST_KEY_CFBundleDisplayName: TV Remote
+        INFOPLIST_KEY_CFBundleDisplayName: Remotix
         INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
-        INFOPLIST_KEY_NSLocalNetworkUsageDescription: "TV Remote finds your TV on the Wi-Fi network and sends the buttons you press to it."
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: "Remotix finds your TV on the Wi-Fi network and sends the buttons you press to it."
         INFOPLIST_FILE: Config/Info.plist
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES

@@ -22,7 +22,7 @@ final class SamsungController: TVController {
         socket?.close()
         connected = false
         emit(.status(.connecting))
-        let name = Data("TV Remote".utf8).base64EncodedString()
+        let name = Data("Remotix".utf8).base64EncodedString()
         var url = secure ? "wss://\(device.host):8002" : "ws://\(device.host):8001"
         url += "/api/v2/channels/samsung.remote.control?name=\(name)"
         if secure, let token = Keychain.get(tokenKey) { url += "&token=\(token)" }
@@ -63,7 +63,7 @@ final class SamsungController: TVController {
             volumeTimer = Timer.scheduledTimer(withTimeInterval: 8, repeats: true) { [weak self] _ in self?.refreshVolume() }
         case "ms.channel.unauthorized":
             approvalTimer?.cancel()
-            emit(.status(.failed(L("The TV blocked this iPhone. On the TV open Settings → General → External Device Manager → Device Connection Manager and allow TV Remote."))))
+            emit(.status(.failed(L("The TV blocked this iPhone. On the TV open Settings → General → External Device Manager → Device Connection Manager and allow Remotix."))))
         case "ms.channel.timeOut":
             emit(.status(.failed(L("The TV did not answer. Try again and press Allow on the TV."))))
         default:

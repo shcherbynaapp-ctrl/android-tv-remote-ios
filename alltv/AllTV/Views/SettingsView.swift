@@ -50,7 +50,7 @@ struct SettingsView: View {
                 }
                 Section {
                 } footer: {
-                    Text("TV Remote is an independent app and is not affiliated with Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio or Google. All brand names are trademarks of their owners.")
+                    Text("Remotix is an independent app and is not affiliated with Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio or Google. All brand names are trademarks of their owners.")
                 }
             }
             .tint(Theme.cyan)

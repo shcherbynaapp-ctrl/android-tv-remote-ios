@@ -2154,271 +2154,271 @@
         }
       }
     },
-    "Allow Local Network for TV Remote in iPhone Settings.": {
+    "Allow Local Network for Remotix in iPhone Settings.": {
       "extractionState": "manual",
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "اسمح بـ«الشبكة المحلية» لتطبيق TV Remote في إعدادات iPhone."
+            "value": "اسمح بـ«الشبكة المحلية» لتطبيق Remotix في إعدادات iPhone."
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone সেটিংসে TV Remote-এর জন্য \"লোকাল নেটওয়ার্ক\" চালু করুন।"
+            "value": "iPhone সেটিংসে Remotix-এর জন্য \"লোকাল নেটওয়ার্ক\" চালু করুন।"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permet «Xarxa local» per a TV Remote a la Configuració de l’iPhone."
+            "value": "Permet «Xarxa local» per a Remotix a la Configuració de l’iPhone."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Povolte „Místní síť“ pro TV Remote v Nastavení iPhonu."
+            "value": "Povolte „Místní síť“ pro Remotix v Nastavení iPhonu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tillad \"Lokalt netværk\" for TV Remote i iPhones indstillinger."
+            "value": "Tillad \"Lokalt netværk\" for Remotix i iPhones indstillinger."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Erlaube „Lokales Netzwerk“ für TV Remote in den iPhone-Einstellungen."
+            "value": "Erlaube „Lokales Netzwerk“ für Remotix in den iPhone-Einstellungen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Επιτρέψτε το «Τοπικό δίκτυο» για το TV Remote στις Ρυθμίσεις του iPhone."
+            "value": "Επιτρέψτε το «Τοπικό δίκτυο» για το Remotix στις Ρυθμίσεις του iPhone."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permite «Red local» para TV Remote en Ajustes del iPhone."
+            "value": "Permite «Red local» para Remotix en Ajustes del iPhone."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Salli ”Paikallisverkko” TV Remotelle iPhonen asetuksissa."
+            "value": "Salli ”Paikallisverkko” Remotixlle iPhonen asetuksissa."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Autorisez « Réseau local » pour TV Remote dans les Réglages de l’iPhone."
+            "value": "Autorisez « Réseau local » pour Remotix dans les Réglages de l’iPhone."
           }
         },
         "gu": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone સેટિંગ્સમાં TV Remote માટે \"લોકલ નેટવર્ક\" ની મંજૂરી આપો."
+            "value": "iPhone સેટિંગ્સમાં Remotix માટે \"લોકલ નેટવર્ક\" ની મંજૂરી આપો."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "אפשרו \"רשת מקומית\" ל-TV Remote בהגדרות ה-iPhone."
+            "value": "אפשרו \"רשת מקומית\" ל-Remotix בהגדרות ה-iPhone."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone सेटिंग्स में TV Remote के लिए \"लोकल नेटवर्क\" की अनुमति दें।"
+            "value": "iPhone सेटिंग्स में Remotix के लिए \"लोकल नेटवर्क\" की अनुमति दें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dopustite „Lokalna mreža” za TV Remote u Postavkama iPhonea."
+            "value": "Dopustite „Lokalna mreža” za Remotix u Postavkama iPhonea."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Engedélyezd a „Helyi hálózat” elérést a TV Remote számára az iPhone beállításaiban."
+            "value": "Engedélyezd a „Helyi hálózat” elérést a Remotix számára az iPhone beállításaiban."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Izinkan \"Jaringan Lokal\" untuk TV Remote di Pengaturan iPhone."
+            "value": "Izinkan \"Jaringan Lokal\" untuk Remotix di Pengaturan iPhone."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Consenti «Rete locale» per TV Remote nelle Impostazioni dell’iPhone."
+            "value": "Consenti «Rete locale» per Remotix nelle Impostazioni dell’iPhone."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhoneの設定でTV Remoteの「ローカルネットワーク」を許可してください。"
+            "value": "iPhoneの設定でRemotixの「ローカルネットワーク」を許可してください。"
           }
         },
         "kn": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ TV Remote ಗೆ \"ಲೋಕಲ್ ನೆಟ್‌ವರ್ಕ್\" ಅನುಮತಿಸಿ."
+            "value": "iPhone ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ Remotix ಗೆ \"ಲೋಕಲ್ ನೆಟ್‌ವರ್ಕ್\" ಅನುಮತಿಸಿ."
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone 설정에서 TV Remote의 '로컬 네트워크'를 허용하세요."
+            "value": "iPhone 설정에서 Remotix의 '로컬 네트워크'를 허용하세요."
           }
         },
         "ml": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone ക്രമീകരണങ്ങളിൽ TV Remote-ന് \"ലോക്കൽ നെറ്റ്‌വർക്ക്\" അനുവദിക്കുക."
+            "value": "iPhone ക്രമീകരണങ്ങളിൽ Remotix-ന് \"ലോക്കൽ നെറ്റ്‌വർക്ക്\" അനുവദിക്കുക."
           }
         },
         "mr": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone सेटिंग्जमध्ये TV Remote साठी \"लोकल नेटवर्क\" ला परवानगी द्या."
+            "value": "iPhone सेटिंग्जमध्ये Remotix साठी \"लोकल नेटवर्क\" ला परवानगी द्या."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Benarkan \"Rangkaian Setempat\" untuk TV Remote dalam Tetapan iPhone."
+            "value": "Benarkan \"Rangkaian Setempat\" untuk Remotix dalam Tetapan iPhone."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tillat «Lokalt nettverk» for TV Remote i iPhone-innstillingene."
+            "value": "Tillat «Lokalt nettverk» for Remotix i iPhone-innstillingene."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sta 'Lokaal netwerk' toe voor TV Remote in de iPhone-instellingen."
+            "value": "Sta 'Lokaal netwerk' toe voor Remotix in de iPhone-instellingen."
           }
         },
         "or": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone ସେଟିଂସରେ TV Remote ପାଇଁ \"ଲୋକାଲ୍ ନେଟୱାର୍କ\" ଅନୁମତି ଦିଅନ୍ତୁ।"
+            "value": "iPhone ସେଟିଂସରେ Remotix ପାଇଁ \"ଲୋକାଲ୍ ନେଟୱାର୍କ\" ଅନୁମତି ଦିଅନ୍ତୁ।"
           }
         },
         "pa": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone ਸੈਟਿੰਗਾਂ ਵਿੱਚ TV Remote ਲਈ \"ਲੋਕਲ ਨੈੱਟਵਰਕ\" ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।"
+            "value": "iPhone ਸੈਟਿੰਗਾਂ ਵਿੱਚ Remotix ਲਈ \"ਲੋਕਲ ਨੈੱਟਵਰਕ\" ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zezwól na „Sieć lokalna” dla TV Remote w Ustawieniach iPhone’a."
+            "value": "Zezwól na „Sieć lokalna” dla Remotix w Ustawieniach iPhone’a."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permita “Rede local” para o TV Remote nos Ajustes do iPhone."
+            "value": "Permita “Rede local” para o Remotix nos Ajustes do iPhone."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permita “Rede local” para o TV Remote nos Definições do iPhone."
+            "value": "Permita “Rede local” para o Remotix nos Definições do iPhone."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Permiteți „Rețea locală” pentru TV Remote în Configurări iPhone."
+            "value": "Permiteți „Rețea locală” pentru Remotix în Configurări iPhone."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Разрешите «Локальная сеть» для TV Remote в Настройках iPhone."
+            "value": "Разрешите «Локальная сеть» для Remotix в Настройках iPhone."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Povoľte „Miestna sieť“ pre TV Remote v Nastaveniach iPhonu."
+            "value": "Povoľte „Miestna sieť“ pre Remotix v Nastaveniach iPhonu."
           }
         },
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dovolite »Lokalno omrežje« za TV Remote v Nastavitvah iPhona."
+            "value": "Dovolite »Lokalno omrežje« za Remotix v Nastavitvah iPhona."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tillåt ”Lokalt nätverk” för TV Remote i iPhones inställningar."
+            "value": "Tillåt ”Lokalt nätverk” för Remotix i iPhones inställningar."
           }
         },
         "ta": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone அமைப்புகளில் TV Remote-க்கு \"லோக்கல் நெட்வொர்க்\" அனுமதிக்கவும்."
+            "value": "iPhone அமைப்புகளில் Remotix-க்கு \"லோக்கல் நெட்வொர்க்\" அனுமதிக்கவும்."
           }
         },
         "te": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone సెట్టింగ్‌లలో TV Remoteకు \"లోకల్ నెట్‌వర్క్\" అనుమతించండి."
+            "value": "iPhone సెట్టింగ్‌లలో Remotixకు \"లోకల్ నెట్‌వర్క్\" అనుమతించండి."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "อนุญาต \"เครือข่ายเฉพาะที่\" ให้ TV Remote ในการตั้งค่า iPhone"
+            "value": "อนุญาต \"เครือข่ายเฉพาะที่\" ให้ Remotix ในการตั้งค่า iPhone"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone Ayarları'nda TV Remote için \"Yerel Ağ\"a izin verin."
+            "value": "iPhone Ayarları'nda Remotix için \"Yerel Ağ\"a izin verin."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Дозвольте «Локальна мережа» для TV Remote у Параметрах iPhone."
+            "value": "Дозвольте «Локальна мережа» для Remotix у Параметрах iPhone."
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "iPhone سیٹنگز میں TV Remote کے لیے \"لوکل نیٹ ورک\" کی اجازت دیں۔"
+            "value": "iPhone سیٹنگز میں Remotix کے لیے \"لوکل نیٹ ورک\" کی اجازت دیں۔"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cho phép \"Mạng cục bộ\" cho TV Remote trong Cài đặt iPhone."
+            "value": "Cho phép \"Mạng cục bộ\" cho Remotix trong Cài đặt iPhone."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "请在 iPhone 设置中为 TV Remote 打开“本地网络”。"
+            "value": "请在 iPhone 设置中为 Remotix 打开“本地网络”。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "請在 iPhone 設定中為 TV Remote 開啟「區域網路」。"
+            "value": "請在 iPhone 設定中為 Remotix 開啟「區域網路」。"
           }
         }
       }
@@ -30130,540 +30130,540 @@
         }
       }
     },
-    "TV Remote is an independent app and is not affiliated with Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio or Google. All brand names are trademarks of their owners.": {
+    "Remotix is an independent app and is not affiliated with Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio or Google. All brand names are trademarks of their owners.": {
       "extractionState": "manual",
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote تطبيق مستقل وغير تابع لـ Samsung أو LG أو Sony أو Xiaomi أو TCL أو Hisense أو Philips أو Roku أو Vizio أو Google. جميع أسماء العلامات التجارية ملك لأصحابها."
+            "value": "Remotix تطبيق مستقل وغير تابع لـ Samsung أو LG أو Sony أو Xiaomi أو TCL أو Hisense أو Philips أو Roku أو Vizio أو Google. جميع أسماء العلامات التجارية ملك لأصحابها."
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote একটি স্বাধীন অ্যাপ এবং Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio বা Google-এর সাথে যুক্ত নয়। সব ব্র্যান্ড নাম তাদের মালিকদের ট্রেডমার্ক।"
+            "value": "Remotix একটি স্বাধীন অ্যাপ এবং Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio বা Google-এর সাথে যুক্ত নয়। সব ব্র্যান্ড নাম তাদের মালিকদের ট্রেডমার্ক।"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote és una app independent i no està afiliada a Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ni Google. Totes les marques pertanyen als seus propietaris."
+            "value": "Remotix és una app independent i no està afiliada a Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ni Google. Totes les marques pertanyen als seus propietaris."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote je nezávislá aplikace a není spojena se společnostmi Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ani Google. Všechny názvy značek jsou ochranné známky jejich vlastníků."
+            "value": "Remotix je nezávislá aplikace a není spojena se společnostmi Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ani Google. Všechny názvy značek jsou ochranné známky jejich vlastníků."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote er en uafhængig app og er ikke tilknyttet Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio eller Google. Alle mærkenavne tilhører deres ejere."
+            "value": "Remotix er en uafhængig app og er ikke tilknyttet Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio eller Google. Alle mærkenavne tilhører deres ejere."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote ist eine unabhängige App und steht in keiner Verbindung zu Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio oder Google. Alle Markennamen sind Marken ihrer Inhaber."
+            "value": "Remotix ist eine unabhängige App und steht in keiner Verbindung zu Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio oder Google. Alle Markennamen sind Marken ihrer Inhaber."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Το TV Remote είναι ανεξάρτητη εφαρμογή και δεν συνδέεται με τις Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ή Google. Όλα τα εμπορικά σήματα ανήκουν στους κατόχους τους."
+            "value": "Το Remotix είναι ανεξάρτητη εφαρμογή και δεν συνδέεται με τις Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ή Google. Όλα τα εμπορικά σήματα ανήκουν στους κατόχους τους."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote es una app independiente y no está afiliada a Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ni Google. Todas las marcas pertenecen a sus propietarios."
+            "value": "Remotix es una app independiente y no está afiliada a Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ni Google. Todas las marcas pertenecen a sus propietarios."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote on itsenäinen sovellus, eikä se liity Samsungiin, LG:hen, Sonyyn, Xiaomiin, TCL:ään, Hisenseen, Philipsiin, Rokuun, Vizioon tai Googleen. Kaikki tuotemerkit kuuluvat omistajilleen."
+            "value": "Remotix on itsenäinen sovellus, eikä se liity Samsungiin, LG:hen, Sonyyn, Xiaomiin, TCL:ään, Hisenseen, Philipsiin, Rokuun, Vizioon tai Googleen. Kaikki tuotemerkit kuuluvat omistajilleen."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote est une app indépendante, sans lien avec Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ou Google. Toutes les marques appartiennent à leurs propriétaires."
+            "value": "Remotix est une app indépendante, sans lien avec Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ou Google. Toutes les marques appartiennent à leurs propriétaires."
           }
         },
         "gu": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote એક સ્વતંત્ર એપ છે અને Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio કે Google સાથે જોડાયેલી નથી. બધા બ્રાન્ડ નામ તેમના માલિકોના ટ્રેડમાર્ક છે."
+            "value": "Remotix એક સ્વતંત્ર એપ છે અને Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio કે Google સાથે જોડાયેલી નથી. બધા બ્રાન્ડ નામ તેમના માલિકોના ટ્રેડમાર્ક છે."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote היא אפליקציה עצמאית ואינה קשורה ל-Samsung,‏ LG,‏ Sony,‏ Xiaomi,‏ TCL,‏ Hisense,‏ Philips,‏ Roku,‏ Vizio או Google. כל שמות המותגים הם סימנים מסחריים של בעליהם."
+            "value": "Remotix היא אפליקציה עצמאית ואינה קשורה ל-Samsung,‏ LG,‏ Sony,‏ Xiaomi,‏ TCL,‏ Hisense,‏ Philips,‏ Roku,‏ Vizio או Google. כל שמות המותגים הם סימנים מסחריים של בעליהם."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote एक स्वतंत्र ऐप है और Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio या Google से संबद्ध नहीं है। सभी ब्रांड नाम उनके मालिकों के ट्रेडमार्क हैं।"
+            "value": "Remotix एक स्वतंत्र ऐप है और Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio या Google से संबद्ध नहीं है। सभी ब्रांड नाम उनके मालिकों के ट्रेडमार्क हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote je neovisna aplikacija i nije povezana sa Samsungom, LG-jem, Sonyjem, Xiaomijem, TCL-om, Hisenseom, Philipsom, Rokuom, Viziom ni Googleom. Svi nazivi marki zaštitni su znakovi njihovih vlasnika."
+            "value": "Remotix je neovisna aplikacija i nije povezana sa Samsungom, LG-jem, Sonyjem, Xiaomijem, TCL-om, Hisenseom, Philipsom, Rokuom, Viziom ni Googleom. Svi nazivi marki zaštitni su znakovi njihovih vlasnika."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A TV Remote független app, és nem kapcsolódik a Samsunghoz, LG-hez, Sonyhoz, Xiaomihoz, TCL-hez, Hisense-hez, Philipshez, Rokuhoz, Vizióhoz vagy a Google-höz. Minden márkanév a tulajdonosa védjegye."
+            "value": "A Remotix független app, és nem kapcsolódik a Samsunghoz, LG-hez, Sonyhoz, Xiaomihoz, TCL-hez, Hisense-hez, Philipshez, Rokuhoz, Vizióhoz vagy a Google-höz. Minden márkanév a tulajdonosa védjegye."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote adalah aplikasi independen dan tidak berafiliasi dengan Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio, atau Google. Semua nama merek adalah merek dagang pemiliknya."
+            "value": "Remotix adalah aplikasi independen dan tidak berafiliasi dengan Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio, atau Google. Semua nama merek adalah merek dagang pemiliknya."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote è un’app indipendente e non è affiliata a Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio o Google. Tutti i marchi appartengono ai rispettivi proprietari."
+            "value": "Remotix è un’app indipendente e non è affiliata a Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio o Google. Tutti i marchi appartengono ai rispettivi proprietari."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remoteは独立したアプリで、Samsung、LG、Sony、Xiaomi、TCL、Hisense、Philips、Roku、Vizio、Googleとは関係ありません。すべてのブランド名は各所有者の商標です。"
+            "value": "Remotixは独立したアプリで、Samsung、LG、Sony、Xiaomi、TCL、Hisense、Philips、Roku、Vizio、Googleとは関係ありません。すべてのブランド名は各所有者の商標です。"
           }
         },
         "kn": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote ಸ್ವತಂತ್ರ ಆ್ಯಪ್ ಆಗಿದ್ದು Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ಅಥವಾ Google ಜೊತೆ ಸಂಬಂಧ ಹೊಂದಿಲ್ಲ. ಎಲ್ಲಾ ಬ್ರ್ಯಾಂಡ್ ಹೆಸರುಗಳು ಅವುಗಳ ಮಾಲೀಕರ ಟ್ರೇಡ್‌ಮಾರ್ಕ್‌ಗಳು."
+            "value": "Remotix ಸ್ವತಂತ್ರ ಆ್ಯಪ್ ಆಗಿದ್ದು Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ಅಥವಾ Google ಜೊತೆ ಸಂಬಂಧ ಹೊಂದಿಲ್ಲ. ಎಲ್ಲಾ ಬ್ರ್ಯಾಂಡ್ ಹೆಸರುಗಳು ಅವುಗಳ ಮಾಲೀಕರ ಟ್ರೇಡ್‌ಮಾರ್ಕ್‌ಗಳು."
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote는 독립 앱이며 Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio, Google과 관련이 없습니다. 모든 브랜드 이름은 해당 소유자의 상표입니다."
+            "value": "Remotix는 독립 앱이며 Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio, Google과 관련이 없습니다. 모든 브랜드 이름은 해당 소유자의 상표입니다."
           }
         },
         "ml": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote ഒരു സ്വതന്ത്ര ആപ്പാണ്, Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio, Google എന്നിവയുമായി ബന്ധമില്ല. എല്ലാ ബ്രാൻഡ് പേരുകളും അവയുടെ ഉടമകളുടെ ട്രേഡ്‌മാർക്കുകളാണ്."
+            "value": "Remotix ഒരു സ്വതന്ത്ര ആപ്പാണ്, Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio, Google എന്നിവയുമായി ബന്ധമില്ല. എല്ലാ ബ്രാൻഡ് പേരുകളും അവയുടെ ഉടമകളുടെ ട്രേഡ്‌മാർക്കുകളാണ്."
           }
         },
         "mr": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote हे स्वतंत्र ॲप आहे आणि Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio किंवा Google शी संबंधित नाही. सर्व ब्रँड नावे त्यांच्या मालकांचे ट्रेडमार्क आहेत."
+            "value": "Remotix हे स्वतंत्र ॲप आहे आणि Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio किंवा Google शी संबंधित नाही. सर्व ब्रँड नावे त्यांच्या मालकांचे ट्रेडमार्क आहेत."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote ialah apl bebas dan tidak bergabung dengan Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio, atau Google. Semua nama jenama ialah tanda dagangan pemiliknya."
+            "value": "Remotix ialah apl bebas dan tidak bergabung dengan Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio, atau Google. Semua nama jenama ialah tanda dagangan pemiliknya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote er en uavhengig app og er ikke tilknyttet Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio eller Google. Alle merkenavn tilhører sine eiere."
+            "value": "Remotix er en uavhengig app og er ikke tilknyttet Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio eller Google. Alle merkenavn tilhører sine eiere."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote is een onafhankelijke app en is niet verbonden aan Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio of Google. Alle merknamen zijn handelsmerken van hun eigenaren."
+            "value": "Remotix is een onafhankelijke app en is niet verbonden aan Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio of Google. Alle merknamen zijn handelsmerken van hun eigenaren."
           }
         },
         "or": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote ଏକ ସ୍ୱାଧୀନ ଆପ୍ ଏବଂ Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio କିମ୍ବା Google ସହ ସମ୍ପର୍କିତ ନୁହେଁ। ସମସ୍ତ ବ୍ରାଣ୍ଡ ନାମ ସେମାନଙ୍କ ମାଲିକଙ୍କ ଟ୍ରେଡମାର୍କ।"
+            "value": "Remotix ଏକ ସ୍ୱାଧୀନ ଆପ୍ ଏବଂ Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio କିମ୍ବା Google ସହ ସମ୍ପର୍କିତ ନୁହେଁ। ସମସ୍ତ ବ୍ରାଣ୍ଡ ନାମ ସେମାନଙ୍କ ମାଲିକଙ୍କ ଟ୍ରେଡମାର୍କ।"
           }
         },
         "pa": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote ਇੱਕ ਸੁਤੰਤਰ ਐਪ ਹੈ ਅਤੇ Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ਜਾਂ Google ਨਾਲ ਸੰਬੰਧਿਤ ਨਹੀਂ। ਸਾਰੇ ਬ੍ਰਾਂਡ ਨਾਮ ਉਨ੍ਹਾਂ ਦੇ ਮਾਲਕਾਂ ਦੇ ਟ੍ਰੇਡਮਾਰਕ ਹਨ।"
+            "value": "Remotix ਇੱਕ ਸੁਤੰਤਰ ਐਪ ਹੈ ਅਤੇ Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ਜਾਂ Google ਨਾਲ ਸੰਬੰਧਿਤ ਨਹੀਂ। ਸਾਰੇ ਬ੍ਰਾਂਡ ਨਾਮ ਉਨ੍ਹਾਂ ਦੇ ਮਾਲਕਾਂ ਦੇ ਟ੍ਰੇਡਮਾਰਕ ਹਨ।"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote to niezależna aplikacja, niepowiązana z Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ani Google. Wszystkie nazwy marek są znakami towarowymi ich właścicieli."
+            "value": "Remotix to niezależna aplikacja, niepowiązana z Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ani Google. Wszystkie nazwy marek są znakami towarowymi ich właścicieli."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O TV Remote é um app independente e não é afiliado à Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ou Google. Todas as marcas pertencem aos seus donos."
+            "value": "O Remotix é um app independente e não é afiliado à Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ou Google. Todas as marcas pertencem aos seus donos."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O TV Remote é um app independente e não é afiliado à Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ou Google. Todas as marcas pertencem aos respetivos proprietários."
+            "value": "O Remotix é um app independente e não é afiliado à Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ou Google. Todas as marcas pertencem aos respetivos proprietários."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote este o aplicație independentă și nu este afiliată cu Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio sau Google. Toate mărcile aparțin proprietarilor lor."
+            "value": "Remotix este o aplicație independentă și nu este afiliată cu Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio sau Google. Toate mărcile aparțin proprietarilor lor."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote — независимое приложение и не связано с Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio или Google. Все названия брендов являются товарными знаками их владельцев."
+            "value": "Remotix — независимое приложение и не связано с Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio или Google. Все названия брендов являются товарными знаками их владельцев."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote je nezávislá aplikácia a nie je spojená so spoločnosťami Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ani Google. Všetky názvy značiek sú ochranné známky ich vlastníkov."
+            "value": "Remotix je nezávislá aplikácia a nie je spojená so spoločnosťami Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ani Google. Všetky názvy značiek sú ochranné známky ich vlastníkov."
           }
         },
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote je neodvisna aplikacija in ni povezana s podjetji Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ali Google. Vsa imena znamk so blagovne znamke njihovih lastnikov."
+            "value": "Remotix je neodvisna aplikacija in ni povezana s podjetji Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio ali Google. Vsa imena znamk so blagovne znamke njihovih lastnikov."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote är en fristående app och är inte knuten till Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio eller Google. Alla varumärken tillhör sina ägare."
+            "value": "Remotix är en fristående app och är inte knuten till Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio eller Google. Alla varumärken tillhör sina ägare."
           }
         },
         "ta": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote ஒரு சுயாதீன ஆப், Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio அல்லது Google உடன் தொடர்புடையது அல்ல. அனைத்து பிராண்ட் பெயர்களும் அவற்றின் உரிமையாளர்களின் வர்த்தக முத்திரைகள்."
+            "value": "Remotix ஒரு சுயாதீன ஆப், Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio அல்லது Google உடன் தொடர்புடையது அல்ல. அனைத்து பிராண்ட் பெயர்களும் அவற்றின் உரிமையாளர்களின் வர்த்தக முத்திரைகள்."
           }
         },
         "te": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote ఒక స్వతంత్ర యాప్, Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio లేదా Googleతో సంబంధం లేదు. అన్ని బ్రాండ్ పేర్లు వాటి యజమానుల ట్రేడ్‌మార్క్‌లు."
+            "value": "Remotix ఒక స్వతంత్ర యాప్, Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio లేదా Googleతో సంబంధం లేదు. అన్ని బ్రాండ్ పేర్లు వాటి యజమానుల ట్రేడ్‌మార్క్‌లు."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote เป็นแอปอิสระ ไม่มีส่วนเกี่ยวข้องกับ Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio หรือ Google ชื่อแบรนด์ทั้งหมดเป็นเครื่องหมายการค้าของเจ้าของ"
+            "value": "Remotix เป็นแอปอิสระ ไม่มีส่วนเกี่ยวข้องกับ Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio หรือ Google ชื่อแบรนด์ทั้งหมดเป็นเครื่องหมายการค้าของเจ้าของ"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote bağımsız bir uygulamadır; Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio veya Google ile bağlantılı değildir. Tüm marka adları sahiplerinin ticari markalarıdır."
+            "value": "Remotix bağımsız bir uygulamadır; Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio veya Google ile bağlantılı değildir. Tüm marka adları sahiplerinin ticari markalarıdır."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote — незалежний застосунок і не пов'язаний із Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio чи Google. Усі назви брендів є торговими марками їхніх власників."
+            "value": "Remotix — незалежний застосунок і не пов'язаний із Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio чи Google. Усі назви брендів є торговими марками їхніх власників."
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote ایک آزاد ایپ ہے اور Samsung، LG، Sony، Xiaomi، TCL، Hisense، Philips، Roku، Vizio یا Google سے منسلک نہیں۔ تمام برانڈ نام ان کے مالکان کے ٹریڈ مارک ہیں۔"
+            "value": "Remotix ایک آزاد ایپ ہے اور Samsung، LG، Sony، Xiaomi، TCL، Hisense، Philips، Roku، Vizio یا Google سے منسلک نہیں۔ تمام برانڈ نام ان کے مالکان کے ٹریڈ مارک ہیں۔"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote là ứng dụng độc lập, không liên kết với Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio hay Google. Mọi tên thương hiệu thuộc về chủ sở hữu."
+            "value": "Remotix là ứng dụng độc lập, không liên kết với Samsung, LG, Sony, Xiaomi, TCL, Hisense, Philips, Roku, Vizio hay Google. Mọi tên thương hiệu thuộc về chủ sở hữu."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote 是独立应用，与 Samsung、LG、Sony、Xiaomi、TCL、Hisense、Philips、Roku、Vizio 或 Google 无关。所有品牌名称均为其所有者的商标。"
+            "value": "Remotix 是独立应用，与 Samsung、LG、Sony、Xiaomi、TCL、Hisense、Philips、Roku、Vizio 或 Google 无关。所有品牌名称均为其所有者的商标。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote 是獨立 App，與 Samsung、LG、Sony、Xiaomi、TCL、Hisense、Philips、Roku、Vizio 或 Google 無關。所有品牌名稱均為其所有者的商標。"
+            "value": "Remotix 是獨立 App，與 Samsung、LG、Sony、Xiaomi、TCL、Hisense、Philips、Roku、Vizio 或 Google 無關。所有品牌名稱均為其所有者的商標。"
           }
         }
       }
     },
-    "TV Remote needs Local Network access to find and control your TV. Turn it on in Settings.": {
+    "Remotix needs Local Network access to find and control your TV. Turn it on in Settings.": {
       "extractionState": "manual",
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يحتاج TV Remote إلى الوصول للشبكة المحلية للعثور على تلفزيونك والتحكم به. فعّله في الإعدادات."
+            "value": "يحتاج Remotix إلى الوصول للشبكة المحلية للعثور على تلفزيونك والتحكم به. فعّله في الإعدادات."
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "টিভি খুঁজতে ও নিয়ন্ত্রণ করতে TV Remote-এর লোকাল নেটওয়ার্ক অ্যাক্সেস দরকার। সেটিংসে চালু করুন।"
+            "value": "টিভি খুঁজতে ও নিয়ন্ত্রণ করতে Remotix-এর লোকাল নেটওয়ার্ক অ্যাক্সেস দরকার। সেটিংসে চালু করুন।"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote necessita accés a la xarxa local per trobar i controlar el televisor. Activa-ho a Configuració."
+            "value": "Remotix necessita accés a la xarxa local per trobar i controlar el televisor. Activa-ho a Configuració."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote potřebuje přístup k místní síti, aby našel a ovládal vaši televizi. Zapněte jej v Nastavení."
+            "value": "Remotix potřebuje přístup k místní síti, aby našel a ovládal vaši televizi. Zapněte jej v Nastavení."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote skal have adgang til lokalt netværk for at finde og styre dit tv. Slå det til i Indstillinger."
+            "value": "Remotix skal have adgang til lokalt netværk for at finde og styre dit tv. Slå det til i Indstillinger."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote braucht Zugriff auf das lokale Netzwerk, um deinen Fernseher zu finden und zu steuern. Aktiviere ihn in den Einstellungen."
+            "value": "Remotix braucht Zugriff auf das lokale Netzwerk, um deinen Fernseher zu finden und zu steuern. Aktiviere ihn in den Einstellungen."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Το TV Remote χρειάζεται πρόσβαση στο τοπικό δίκτυο για να βρει και να ελέγξει την τηλεόρασή σας. Ενεργοποιήστε τη στις Ρυθμίσεις."
+            "value": "Το Remotix χρειάζεται πρόσβαση στο τοπικό δίκτυο για να βρει και να ελέγξει την τηλεόρασή σας. Ενεργοποιήστε τη στις Ρυθμίσεις."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote necesita acceso a la red local para encontrar y controlar tu TV. Actívalo en Ajustes."
+            "value": "Remotix necesita acceso a la red local para encontrar y controlar tu TV. Actívalo en Ajustes."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote tarvitsee pääsyn paikallisverkkoon löytääkseen ja ohjatakseen televisiota. Laita se päälle asetuksissa."
+            "value": "Remotix tarvitsee pääsyn paikallisverkkoon löytääkseen ja ohjatakseen televisiota. Laita se päälle asetuksissa."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote a besoin d’accéder au réseau local pour trouver et contrôler votre TV. Activez-le dans Réglages."
+            "value": "Remotix a besoin d’accéder au réseau local pour trouver et contrôler votre TV. Activez-le dans Réglages."
           }
         },
         "gu": {
           "stringUnit": {
             "state": "translated",
-            "value": "ટીવી શોધવા અને ચલાવવા માટે TV Remote ને લોકલ નેટવર્ક ઍક્સેસ જોઈએ. તેને સેટિંગ્સમાં ચાલુ કરો."
+            "value": "ટીવી શોધવા અને ચલાવવા માટે Remotix ને લોકલ નેટવર્ક ઍક્સેસ જોઈએ. તેને સેટિંગ્સમાં ચાલુ કરો."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote צריכה גישה לרשת המקומית כדי למצוא את הטלוויזיה ולשלוט בה. הפעילו אותה בהגדרות."
+            "value": "Remotix צריכה גישה לרשת המקומית כדי למצוא את הטלוויזיה ולשלוט בה. הפעילו אותה בהגדרות."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "टीवी खोजने और चलाने के लिए TV Remote को लोकल नेटवर्क की अनुमति चाहिए। इसे सेटिंग्स में चालू करें।"
+            "value": "टीवी खोजने और चलाने के लिए Remotix को लोकल नेटवर्क की अनुमति चाहिए। इसे सेटिंग्स में चालू करें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote treba pristup lokalnoj mreži kako bi pronašao televizor i upravljao njime. Uključite ga u Postavkama."
+            "value": "Remotix treba pristup lokalnoj mreži kako bi pronašao televizor i upravljao njime. Uključite ga u Postavkama."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A TV Remote-nak helyi hálózati hozzáférés kell a tévé megtalálásához és vezérléséhez. Kapcsold be a Beállításokban."
+            "value": "A Remotix-nak helyi hálózati hozzáférés kell a tévé megtalálásához és vezérléséhez. Kapcsold be a Beállításokban."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote memerlukan akses jaringan lokal untuk menemukan dan mengontrol TV Anda. Aktifkan di Pengaturan."
+            "value": "Remotix memerlukan akses jaringan lokal untuk menemukan dan mengontrol TV Anda. Aktifkan di Pengaturan."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote ha bisogno dell’accesso alla rete locale per trovare e controllare la TV. Attivalo in Impostazioni."
+            "value": "Remotix ha bisogno dell’accesso alla rete locale per trovare e controllare la TV. Attivalo in Impostazioni."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remoteはテレビを見つけて操作するためにローカルネットワークへのアクセスが必要です。設定でオンにしてください。"
+            "value": "Remotixはテレビを見つけて操作するためにローカルネットワークへのアクセスが必要です。設定でオンにしてください。"
           }
         },
         "kn": {
           "stringUnit": {
             "state": "translated",
-            "value": "ಟಿವಿ ಹುಡುಕಲು ಮತ್ತು ನಿಯಂತ್ರಿಸಲು TV Remote ಗೆ ಲೋಕಲ್ ನೆಟ್‌ವರ್ಕ್ ಪ್ರವೇಶ ಬೇಕು. ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಆನ್ ಮಾಡಿ."
+            "value": "ಟಿವಿ ಹುಡುಕಲು ಮತ್ತು ನಿಯಂತ್ರಿಸಲು Remotix ಗೆ ಲೋಕಲ್ ನೆಟ್‌ವರ್ಕ್ ಪ್ರವೇಶ ಬೇಕು. ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಆನ್ ಮಾಡಿ."
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote가 TV를 찾고 제어하려면 로컬 네트워크 접근이 필요합니다. 설정에서 켜세요."
+            "value": "Remotix가 TV를 찾고 제어하려면 로컬 네트워크 접근이 필요합니다. 설정에서 켜세요."
           }
         },
         "ml": {
           "stringUnit": {
             "state": "translated",
-            "value": "ടിവി കണ്ടെത്താനും നിയന്ത്രിക്കാനും TV Remote-ന് ലോക്കൽ നെറ്റ്‌വർക്ക് ആക്‌സസ് വേണം. ക്രമീകരണങ്ങളിൽ ഓണാക്കുക."
+            "value": "ടിവി കണ്ടെത്താനും നിയന്ത്രിക്കാനും Remotix-ന് ലോക്കൽ നെറ്റ്‌വർക്ക് ആക്‌സസ് വേണം. ക്രമീകരണങ്ങളിൽ ഓണാക്കുക."
           }
         },
         "mr": {
           "stringUnit": {
             "state": "translated",
-            "value": "टीव्ही शोधण्यासाठी आणि चालवण्यासाठी TV Remote ला लोकल नेटवर्क ॲक्सेस हवा. तो सेटिंग्जमध्ये चालू करा."
+            "value": "टीव्ही शोधण्यासाठी आणि चालवण्यासाठी Remotix ला लोकल नेटवर्क ॲक्सेस हवा. तो सेटिंग्जमध्ये चालू करा."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote memerlukan akses rangkaian setempat untuk mencari dan mengawal TV anda. Hidupkan dalam Tetapan."
+            "value": "Remotix memerlukan akses rangkaian setempat untuk mencari dan mengawal TV anda. Hidupkan dalam Tetapan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote trenger tilgang til lokalt nettverk for å finne og styre TV-en din. Slå det på i Innstillinger."
+            "value": "Remotix trenger tilgang til lokalt nettverk for å finne og styre TV-en din. Slå det på i Innstillinger."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote heeft toegang tot het lokale netwerk nodig om je tv te vinden en te bedienen. Zet het aan in Instellingen."
+            "value": "Remotix heeft toegang tot het lokale netwerk nodig om je tv te vinden en te bedienen. Zet het aan in Instellingen."
           }
         },
         "or": {
           "stringUnit": {
             "state": "translated",
-            "value": "ଟିଭି ଖୋଜିବା ଓ ନିୟନ୍ତ୍ରଣ ପାଇଁ TV Remote କୁ ଲୋକାଲ୍ ନେଟୱାର୍କ ଆକ୍ସେସ୍ ଦରକାର। ସେଟିଂସରେ ଚାଲୁ କରନ୍ତୁ।"
+            "value": "ଟିଭି ଖୋଜିବା ଓ ନିୟନ୍ତ୍ରଣ ପାଇଁ Remotix କୁ ଲୋକାଲ୍ ନେଟୱାର୍କ ଆକ୍ସେସ୍ ଦରକାର। ସେଟିଂସରେ ଚାଲୁ କରନ୍ତୁ।"
           }
         },
         "pa": {
           "stringUnit": {
             "state": "translated",
-            "value": "ਟੀਵੀ ਲੱਭਣ ਅਤੇ ਚਲਾਉਣ ਲਈ TV Remote ਨੂੰ ਲੋਕਲ ਨੈੱਟਵਰਕ ਪਹੁੰਚ ਚਾਹੀਦੀ ਹੈ। ਇਸਨੂੰ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਚਾਲੂ ਕਰੋ।"
+            "value": "ਟੀਵੀ ਲੱਭਣ ਅਤੇ ਚਲਾਉਣ ਲਈ Remotix ਨੂੰ ਲੋਕਲ ਨੈੱਟਵਰਕ ਪਹੁੰਚ ਚਾਹੀਦੀ ਹੈ। ਇਸਨੂੰ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਚਾਲੂ ਕਰੋ।"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote potrzebuje dostępu do sieci lokalnej, aby znaleźć telewizor i nim sterować. Włącz go w Ustawieniach."
+            "value": "Remotix potrzebuje dostępu do sieci lokalnej, aby znaleźć telewizor i nim sterować. Włącz go w Ustawieniach."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O TV Remote precisa de acesso à rede local para encontrar e controlar sua TV. Ative nos Ajustes."
+            "value": "O Remotix precisa de acesso à rede local para encontrar e controlar sua TV. Ative nos Ajustes."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "O TV Remote precisa de acesso à rede local para encontrar e controlar a sua TV. Ative nas Definições."
+            "value": "O Remotix precisa de acesso à rede local para encontrar e controlar a sua TV. Ative nas Definições."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote are nevoie de acces la rețeaua locală pentru a găsi și controla televizorul. Activați-l în Configurări."
+            "value": "Remotix are nevoie de acces la rețeaua locală pentru a găsi și controla televizorul. Activați-l în Configurări."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote нужен доступ к локальной сети, чтобы найти телевизор и управлять им. Включите его в Настройках."
+            "value": "Remotix нужен доступ к локальной сети, чтобы найти телевизор и управлять им. Включите его в Настройках."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote potrebuje prístup k miestnej sieti, aby našiel a ovládal váš televízor. Zapnite ho v Nastaveniach."
+            "value": "Remotix potrebuje prístup k miestnej sieti, aby našiel a ovládal váš televízor. Zapnite ho v Nastaveniach."
           }
         },
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote potrebuje dostop do lokalnega omrežja, da najde televizor in ga upravlja. Vklopite ga v Nastavitvah."
+            "value": "Remotix potrebuje dostop do lokalnega omrežja, da najde televizor in ga upravlja. Vklopite ga v Nastavitvah."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote behöver åtkomst till lokalt nätverk för att hitta och styra din tv. Slå på det i Inställningar."
+            "value": "Remotix behöver åtkomst till lokalt nätverk för att hitta och styra din tv. Slå på det i Inställningar."
           }
         },
         "ta": {
           "stringUnit": {
             "state": "translated",
-            "value": "டிவியைக் கண்டுபிடித்துக் கட்டுப்படுத்த TV Remote-க்கு லோக்கல் நெட்வொர்க் அணுகல் தேவை. அமைப்புகளில் இயக்கவும்."
+            "value": "டிவியைக் கண்டுபிடித்துக் கட்டுப்படுத்த Remotix-க்கு லோக்கல் நெட்வொர்க் அணுகல் தேவை. அமைப்புகளில் இயக்கவும்."
           }
         },
         "te": {
           "stringUnit": {
             "state": "translated",
-            "value": "టీవీని కనుగొని నియంత్రించడానికి TV Remoteకు లోకల్ నెట్‌వర్క్ యాక్సెస్ అవసరం. సెట్టింగ్‌లలో ఆన్ చేయండి."
+            "value": "టీవీని కనుగొని నియంత్రించడానికి Remotixకు లోకల్ నెట్‌వర్క్ యాక్సెస్ అవసరం. సెట్టింగ్‌లలో ఆన్ చేయండి."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote ต้องเข้าถึงเครือข่ายเฉพาะที่เพื่อค้นหาและควบคุมทีวี เปิดได้ในการตั้งค่า"
+            "value": "Remotix ต้องเข้าถึงเครือข่ายเฉพาะที่เพื่อค้นหาและควบคุมทีวี เปิดได้ในการตั้งค่า"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote'un TV'nizi bulup kontrol etmek için Yerel Ağ erişimine ihtiyacı var. Ayarlar'dan açın."
+            "value": "Remotix'un TV'nizi bulup kontrol etmek için Yerel Ağ erişimine ihtiyacı var. Ayarlar'dan açın."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote потребує доступу до локальної мережі, щоб знайти телевізор і керувати ним. Увімкніть його в Параметрах."
+            "value": "Remotix потребує доступу до локальної мережі, щоб знайти телевізор і керувати ним. Увімкніть його в Параметрах."
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "ٹی وی تلاش کرنے اور چلانے کے لیے TV Remote کو لوکل نیٹ ورک تک رسائی چاہیے۔ اسے سیٹنگز میں آن کریں۔"
+            "value": "ٹی وی تلاش کرنے اور چلانے کے لیے Remotix کو لوکل نیٹ ورک تک رسائی چاہیے۔ اسے سیٹنگز میں آن کریں۔"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote cần truy cập mạng cục bộ để tìm và điều khiển TV. Hãy bật trong Cài đặt."
+            "value": "Remotix cần truy cập mạng cục bộ để tìm và điều khiển TV. Hãy bật trong Cài đặt."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote 需要访问本地网络才能找到并控制你的电视。请在设置中打开。"
+            "value": "Remotix 需要访问本地网络才能找到并控制你的电视。请在设置中打开。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV Remote 需要存取區域網路才能找到並控制你的電視。請在設定中開啟。"
+            "value": "Remotix 需要存取區域網路才能找到並控制你的電視。請在設定中開啟。"
           }
         }
       }
@@ -31475,271 +31475,271 @@
         }
       }
     },
-    "The TV blocked this iPhone. On the TV open Settings → General → External Device Manager → Device Connection Manager and allow TV Remote.": {
+    "The TV blocked this iPhone. On the TV open Settings → General → External Device Manager → Device Connection Manager and allow Remotix.": {
       "extractionState": "manual",
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "حظر التلفزيون هذا الـ iPhone. على التلفزيون افتح الإعدادات ← عام ← مدير الأجهزة الخارجية ← مدير اتصال الأجهزة واسمح لـ TV Remote."
+            "value": "حظر التلفزيون هذا الـ iPhone. على التلفزيون افتح الإعدادات ← عام ← مدير الأجهزة الخارجية ← مدير اتصال الأجهزة واسمح لـ Remotix."
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "টিভি এই iPhone ব্লক করেছে। টিভিতে সেটিংস → সাধারণ → এক্সটার্নাল ডিভাইস ম্যানেজার → ডিভাইস কানেকশন ম্যানেজার খুলে TV Remote-কে অনুমতি দিন।"
+            "value": "টিভি এই iPhone ব্লক করেছে। টিভিতে সেটিংস → সাধারণ → এক্সটার্নাল ডিভাইস ম্যানেজার → ডিভাইস কানেকশন ম্যানেজার খুলে Remotix-কে অনুমতি দিন।"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "El televisor ha bloquejat aquest iPhone. Al TV obre Configuració → General → Gestor de dispositius externs → Gestor de connexió de dispositius i permet TV Remote."
+            "value": "El televisor ha bloquejat aquest iPhone. Al TV obre Configuració → General → Gestor de dispositius externs → Gestor de connexió de dispositius i permet Remotix."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Televize zablokovala tento iPhone. Na TV otevřete Nastavení → Obecné → Správce externích zařízení → Správce připojení zařízení a povolte TV Remote."
+            "value": "Televize zablokovala tento iPhone. Na TV otevřete Nastavení → Obecné → Správce externích zařízení → Správce připojení zařízení a povolte Remotix."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tv'et har blokeret denne iPhone. Åbn Indstillinger → Generelt → Administration af eksterne enheder → Administration af enhedsforbindelser på tv'et, og tillad TV Remote."
+            "value": "Tv'et har blokeret denne iPhone. Åbn Indstillinger → Generelt → Administration af eksterne enheder → Administration af enhedsforbindelser på tv'et, og tillad Remotix."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Der Fernseher hat dieses iPhone blockiert. Öffne am TV Einstellungen → Allgemein → Externe Geräteverwaltung → Geräteverbindungs-Manager und erlaube TV Remote."
+            "value": "Der Fernseher hat dieses iPhone blockiert. Öffne am TV Einstellungen → Allgemein → Externe Geräteverwaltung → Geräteverbindungs-Manager und erlaube Remotix."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Η τηλεόραση μπλόκαρε αυτό το iPhone. Στην TV ανοίξτε Ρυθμίσεις → Γενικά → Διαχείριση εξωτερικών συσκευών → Διαχείριση σύνδεσης συσκευών και επιτρέψτε το TV Remote."
+            "value": "Η τηλεόραση μπλόκαρε αυτό το iPhone. Στην TV ανοίξτε Ρυθμίσεις → Γενικά → Διαχείριση εξωτερικών συσκευών → Διαχείριση σύνδεσης συσκευών και επιτρέψτε το Remotix."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "El TV bloqueó este iPhone. En el TV abre Ajustes → General → Administrador de dispositivos externos → Administrador de conexión de dispositivos y permite TV Remote."
+            "value": "El TV bloqueó este iPhone. En el TV abre Ajustes → General → Administrador de dispositivos externos → Administrador de conexión de dispositivos y permite Remotix."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Televisio esti tämän iPhonen. Avaa televisiossa Asetukset → Yleiset → Ulkoisten laitteiden hallinta → Laiteyhteyksien hallinta ja salli TV Remote."
+            "value": "Televisio esti tämän iPhonen. Avaa televisiossa Asetukset → Yleiset → Ulkoisten laitteiden hallinta → Laiteyhteyksien hallinta ja salli Remotix."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "La TV a bloqué cet iPhone. Sur la TV, ouvrez Paramètres → Général → Gestionnaire de périphériques externes → Gestionnaire de connexion des périphériques et autorisez TV Remote."
+            "value": "La TV a bloqué cet iPhone. Sur la TV, ouvrez Paramètres → Général → Gestionnaire de périphériques externes → Gestionnaire de connexion des périphériques et autorisez Remotix."
           }
         },
         "gu": {
           "stringUnit": {
             "state": "translated",
-            "value": "ટીવીએ આ iPhone બ્લૉક કર્યો. ટીવી પર સેટિંગ્સ → સામાન્ય → બાહ્ય ડિવાઇસ મેનેજર → ડિવાઇસ કનેક્શન મેનેજર ખોલો અને TV Remote ને મંજૂરી આપો."
+            "value": "ટીવીએ આ iPhone બ્લૉક કર્યો. ટીવી પર સેટિંગ્સ → સામાન્ય → બાહ્ય ડિવાઇસ મેનેજર → ડિવાઇસ કનેક્શન મેનેજર ખોલો અને Remotix ને મંજૂરી આપો."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "הטלוויזיה חסמה את ה-iPhone הזה. בטלוויזיה פתחו הגדרות ← כללי ← מנהל התקנים חיצוניים ← מנהל חיבור התקנים ואפשרו את TV Remote."
+            "value": "הטלוויזיה חסמה את ה-iPhone הזה. בטלוויזיה פתחו הגדרות ← כללי ← מנהל התקנים חיצוניים ← מנהל חיבור התקנים ואפשרו את Remotix."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "टीवी ने इस iPhone को ब्लॉक कर दिया। टीवी पर सेटिंग्स → सामान्य → बाहरी डिवाइस मैनेजर → डिवाइस कनेक्शन मैनेजर खोलें और TV Remote को अनुमति दें।"
+            "value": "टीवी ने इस iPhone को ब्लॉक कर दिया। टीवी पर सेटिंग्स → सामान्य → बाहरी डिवाइस मैनेजर → डिवाइस कनेक्शन मैनेजर खोलें और Remotix को अनुमति दें।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Televizor je blokirao ovaj iPhone. Na TV-u otvorite Postavke → Općenito → Upravitelj vanjskih uređaja → Upravitelj povezivanja uređaja i dopustite TV Remote."
+            "value": "Televizor je blokirao ovaj iPhone. Na TV-u otvorite Postavke → Općenito → Upravitelj vanjskih uređaja → Upravitelj povezivanja uređaja i dopustite Remotix."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A tévé letiltotta ezt az iPhone-t. A tévén nyisd meg: Beállítások → Általános → Külső eszközkezelő → Eszközkapcsolat-kezelő, és engedélyezd a TV Remote-ot."
+            "value": "A tévé letiltotta ezt az iPhone-t. A tévén nyisd meg: Beállítások → Általános → Külső eszközkezelő → Eszközkapcsolat-kezelő, és engedélyezd a Remotix-ot."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV memblokir iPhone ini. Di TV buka Pengaturan → Umum → Pengelola Perangkat Eksternal → Pengelola Koneksi Perangkat dan izinkan TV Remote."
+            "value": "TV memblokir iPhone ini. Di TV buka Pengaturan → Umum → Pengelola Perangkat Eksternal → Pengelola Koneksi Perangkat dan izinkan Remotix."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "La TV ha bloccato questo iPhone. Sulla TV apri Impostazioni → Generali → Gestione dispositivi esterni → Gestione connessione dispositivi e consenti TV Remote."
+            "value": "La TV ha bloccato questo iPhone. Sulla TV apri Impostazioni → Generali → Gestione dispositivi esterni → Gestione connessione dispositivi e consenti Remotix."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "テレビがこのiPhoneをブロックしました。テレビで設定 → 一般 → 外部機器マネージャー → 機器接続マネージャーを開き、TV Remoteを許可してください。"
+            "value": "テレビがこのiPhoneをブロックしました。テレビで設定 → 一般 → 外部機器マネージャー → 機器接続マネージャーを開き、Remotixを許可してください。"
           }
         },
         "kn": {
           "stringUnit": {
             "state": "translated",
-            "value": "ಟಿವಿ ಈ iPhone ಅನ್ನು ನಿರ್ಬಂಧಿಸಿದೆ. ಟಿವಿಯಲ್ಲಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಸಾಮಾನ್ಯ → ಬಾಹ್ಯ ಸಾಧನ ವ್ಯವಸ್ಥಾಪಕ → ಸಾಧನ ಸಂಪರ್ಕ ವ್ಯವಸ್ಥಾಪಕ ತೆರೆದು TV Remote ಅನುಮತಿಸಿ."
+            "value": "ಟಿವಿ ಈ iPhone ಅನ್ನು ನಿರ್ಬಂಧಿಸಿದೆ. ಟಿವಿಯಲ್ಲಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳು → ಸಾಮಾನ್ಯ → ಬಾಹ್ಯ ಸಾಧನ ವ್ಯವಸ್ಥಾಪಕ → ಸಾಧನ ಸಂಪರ್ಕ ವ್ಯವಸ್ಥಾಪಕ ತೆರೆದು Remotix ಅನುಮತಿಸಿ."
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV가 이 iPhone을 차단했습니다. TV에서 설정 → 일반 → 외부 기기 관리자 → 기기 연결 관리자를 열고 TV Remote를 허용하세요."
+            "value": "TV가 이 iPhone을 차단했습니다. TV에서 설정 → 일반 → 외부 기기 관리자 → 기기 연결 관리자를 열고 Remotix를 허용하세요."
           }
         },
         "ml": {
           "stringUnit": {
             "state": "translated",
-            "value": "ടിവി ഈ iPhone തടഞ്ഞു. ടിവിയിൽ ക്രമീകരണങ്ങൾ → പൊതുവായത് → ബാഹ്യ ഉപകരണ മാനേജർ → ഉപകരണ കണക്ഷൻ മാനേജർ തുറന്ന് TV Remote അനുവദിക്കുക."
+            "value": "ടിവി ഈ iPhone തടഞ്ഞു. ടിവിയിൽ ക്രമീകരണങ്ങൾ → പൊതുവായത് → ബാഹ്യ ഉപകരണ മാനേജർ → ഉപകരണ കണക്ഷൻ മാനേജർ തുറന്ന് Remotix അനുവദിക്കുക."
           }
         },
         "mr": {
           "stringUnit": {
             "state": "translated",
-            "value": "टीव्हीने हा iPhone ब्लॉक केला. टीव्हीवर सेटिंग्ज → सामान्य → बाह्य डिव्हाइस व्यवस्थापक → डिव्हाइस कनेक्शन व्यवस्थापक उघडा आणि TV Remote ला परवानगी द्या."
+            "value": "टीव्हीने हा iPhone ब्लॉक केला. टीव्हीवर सेटिंग्ज → सामान्य → बाह्य डिव्हाइस व्यवस्थापक → डिव्हाइस कनेक्शन व्यवस्थापक उघडा आणि Remotix ला परवानगी द्या."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV menyekat iPhone ini. Pada TV buka Tetapan → Umum → Pengurus Peranti Luaran → Pengurus Sambungan Peranti dan benarkan TV Remote."
+            "value": "TV menyekat iPhone ini. Pada TV buka Tetapan → Umum → Pengurus Peranti Luaran → Pengurus Sambungan Peranti dan benarkan Remotix."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV-en har blokkert denne iPhonen. Åpne Innstillinger → Generelt → Behandling av eksterne enheter → Administration af enhedstilkoblingr på TV-en og tillat TV Remote."
+            "value": "TV-en har blokkert denne iPhonen. Åpne Innstillinger → Generelt → Behandling av eksterne enheter → Administration af enhedstilkoblingr på TV-en og tillat Remotix."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "De tv heeft deze iPhone geblokkeerd. Open op de tv Instellingen → Algemeen → Externe apparaatbeheer → Apparaatverbindingsbeheer en sta TV Remote toe."
+            "value": "De tv heeft deze iPhone geblokkeerd. Open op de tv Instellingen → Algemeen → Externe apparaatbeheer → Apparaatverbindingsbeheer en sta Remotix toe."
           }
         },
         "or": {
           "stringUnit": {
             "state": "translated",
-            "value": "ଟିଭି ଏହି iPhone କୁ ବ୍ଲକ୍ କରିଛି। ଟିଭିରେ ସେଟିଂସ → ସାଧାରଣ → ବାହ୍ୟ ଡିଭାଇସ୍ ମ୍ୟାନେଜର → ଡିଭାଇସ୍ ସଂଯୋଗ ମ୍ୟାନେଜର ଖୋଲି TV Remote କୁ ଅନୁମତି ଦିଅନ୍ତୁ।"
+            "value": "ଟିଭି ଏହି iPhone କୁ ବ୍ଲକ୍ କରିଛି। ଟିଭିରେ ସେଟିଂସ → ସାଧାରଣ → ବାହ୍ୟ ଡିଭାଇସ୍ ମ୍ୟାନେଜର → ଡିଭାଇସ୍ ସଂଯୋଗ ମ୍ୟାନେଜର ଖୋଲି Remotix କୁ ଅନୁମତି ଦିଅନ୍ତୁ।"
           }
         },
         "pa": {
           "stringUnit": {
             "state": "translated",
-            "value": "ਟੀਵੀ ਨੇ ਇਹ iPhone ਬਲੌਕ ਕੀਤਾ। ਟੀਵੀ 'ਤੇ ਸੈਟਿੰਗਾਂ → ਆਮ → ਬਾਹਰੀ ਡਿਵਾਈਸ ਮੈਨੇਜਰ → ਡਿਵਾਈਸ ਕਨੈਕਸ਼ਨ ਮੈਨੇਜਰ ਖੋਲ੍ਹੋ ਅਤੇ TV Remote ਨੂੰ ਇਜਾਜ਼ਤ ਦਿਓ।"
+            "value": "ਟੀਵੀ ਨੇ ਇਹ iPhone ਬਲੌਕ ਕੀਤਾ। ਟੀਵੀ 'ਤੇ ਸੈਟਿੰਗਾਂ → ਆਮ → ਬਾਹਰੀ ਡਿਵਾਈਸ ਮੈਨੇਜਰ → ਡਿਵਾਈਸ ਕਨੈਕਸ਼ਨ ਮੈਨੇਜਰ ਖੋਲ੍ਹੋ ਅਤੇ Remotix ਨੂੰ ਇਜਾਜ਼ਤ ਦਿਓ।"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Telewizor zablokował tego iPhone’a. Na TV otwórz Ustawienia → Ogólne → Menedżer urządzeń zewnętrznych → Menedżer połączeń urządzeń i zezwól na TV Remote."
+            "value": "Telewizor zablokował tego iPhone’a. Na TV otwórz Ustawienia → Ogólne → Menedżer urządzeń zewnętrznych → Menedżer połączeń urządzeń i zezwól na Remotix."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "A TV bloqueou este iPhone. Na TV abra Configurações → Geral → Gerenciador de dispositivos externos → Gerenciador de conexão de dispositivos e permita o TV Remote."
+            "value": "A TV bloqueou este iPhone. Na TV abra Configurações → Geral → Gerenciador de dispositivos externos → Gerenciador de conexão de dispositivos e permita o Remotix."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "A TV bloqueou este iPhone. Na TV abra Definições → Geral → Gestor de dispositivos externos → Gestor de ligação de dispositivos e permita o TV Remote."
+            "value": "A TV bloqueou este iPhone. Na TV abra Definições → Geral → Gestor de dispositivos externos → Gestor de ligação de dispositivos e permita o Remotix."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Televizorul a blocat acest iPhone. Pe TV deschideți Setări → General → Manager dispozitive externe → Manager conexiune dispozitive și permiteți TV Remote."
+            "value": "Televizorul a blocat acest iPhone. Pe TV deschideți Setări → General → Manager dispozitive externe → Manager conexiune dispozitive și permiteți Remotix."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Телевизор заблокировал этот iPhone. На ТВ откройте Настройки → Общие → Диспетчер внешних устройств → Диспетчер подключения устройств и разрешите TV Remote."
+            "value": "Телевизор заблокировал этот iPhone. На ТВ откройте Настройки → Общие → Диспетчер внешних устройств → Диспетчер подключения устройств и разрешите Remotix."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Televízor zablokoval tento iPhone. Na TV otvorte Nastavenia → Všeobecné → Správca externých zariadení → Správca pripojenia zariadení a povoľte TV Remote."
+            "value": "Televízor zablokoval tento iPhone. Na TV otvorte Nastavenia → Všeobecné → Správca externých zariadení → Správca pripojenia zariadení a povoľte Remotix."
           }
         },
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Televizor je blokiral ta iPhone. Na TV odprite Nastavitve → Splošno → Upravitelj zunanjih naprav → Upravitelj povezav naprav in dovolite TV Remote."
+            "value": "Televizor je blokiral ta iPhone. Na TV odprite Nastavitve → Splošno → Upravitelj zunanjih naprav → Upravitelj povezav naprav in dovolite Remotix."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tv:n blockerade den här iPhonen. Öppna Inställningar → Allmänt → Hanterare för externa enheter → Hanterare för enhetsanslutning på tv:n och tillåt TV Remote."
+            "value": "Tv:n blockerade den här iPhonen. Öppna Inställningar → Allmänt → Hanterare för externa enheter → Hanterare för enhetsanslutning på tv:n och tillåt Remotix."
           }
         },
         "ta": {
           "stringUnit": {
             "state": "translated",
-            "value": "டிவி இந்த iPhone-ஐத் தடுத்துள்ளது. டிவியில் அமைப்புகள் → பொது → வெளிப்புற சாதன மேலாளர் → சாதன இணைப்பு மேலாளர் திறந்து TV Remote-ஐ அனுமதிக்கவும்."
+            "value": "டிவி இந்த iPhone-ஐத் தடுத்துள்ளது. டிவியில் அமைப்புகள் → பொது → வெளிப்புற சாதன மேலாளர் → சாதன இணைப்பு மேலாளர் திறந்து Remotix-ஐ அனுமதிக்கவும்."
           }
         },
         "te": {
           "stringUnit": {
             "state": "translated",
-            "value": "టీవీ ఈ iPhoneను బ్లాక్ చేసింది. టీవీలో సెట్టింగ్‌లు → సాధారణం → బాహ్య పరికర నిర్వాహకుడు → పరికర కనెక్షన్ నిర్వాహకుడు తెరిచి TV Remoteను అనుమతించండి."
+            "value": "టీవీ ఈ iPhoneను బ్లాక్ చేసింది. టీవీలో సెట్టింగ్‌లు → సాధారణం → బాహ్య పరికర నిర్వాహకుడు → పరికర కనెక్షన్ నిర్వాహకుడు తెరిచి Remotixను అనుమతించండి."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ทีวีบล็อก iPhone เครื่องนี้ บนทีวีเปิด การตั้งค่า → ทั่วไป → ตัวจัดการอุปกรณ์ภายนอก → ตัวจัดการการเชื่อมต่ออุปกรณ์ แล้วอนุญาต TV Remote"
+            "value": "ทีวีบล็อก iPhone เครื่องนี้ บนทีวีเปิด การตั้งค่า → ทั่วไป → ตัวจัดการอุปกรณ์ภายนอก → ตัวจัดการการเชื่อมต่ออุปกรณ์ แล้วอนุญาต Remotix"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV bu iPhone'u engelledi. TV'de Ayarlar → Genel → Harici Cihaz Yöneticisi → Cihaz Bağlantı Yöneticisi'ni açın ve TV Remote'a izin verin."
+            "value": "TV bu iPhone'u engelledi. TV'de Ayarlar → Genel → Harici Cihaz Yöneticisi → Cihaz Bağlantı Yöneticisi'ni açın ve Remotix'a izin verin."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Телевізор заблокував цей iPhone. На ТВ відкрийте Налаштування → Загальні → Диспетчер зовнішніх пристроїв → Диспетчер підключення пристроїв і дозвольте TV Remote."
+            "value": "Телевізор заблокував цей iPhone. На ТВ відкрийте Налаштування → Загальні → Диспетчер зовнішніх пристроїв → Диспетчер підключення пристроїв і дозвольте Remotix."
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "ٹی وی نے اس iPhone کو بلاک کر دیا۔ ٹی وی پر سیٹنگز ← جنرل ← ایکسٹرنل ڈیوائس مینیجر ← ڈیوائس کنکشن مینیجر کھولیں اور TV Remote کو اجازت دیں۔"
+            "value": "ٹی وی نے اس iPhone کو بلاک کر دیا۔ ٹی وی پر سیٹنگز ← جنرل ← ایکسٹرنل ڈیوائس مینیجر ← ڈیوائس کنکشن مینیجر کھولیں اور Remotix کو اجازت دیں۔"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "TV đã chặn iPhone này. Trên TV mở Cài đặt → Chung → Trình quản lý thiết bị ngoài → Trình quản lý kết nối thiết bị và cho phép TV Remote."
+            "value": "TV đã chặn iPhone này. Trên TV mở Cài đặt → Chung → Trình quản lý thiết bị ngoài → Trình quản lý kết nối thiết bị và cho phép Remotix."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "电视阻止了这台 iPhone。请在电视上打开 设置 → 常规 → 外部设备管理器 → 设备连接管理器，并允许 TV Remote。"
+            "value": "电视阻止了这台 iPhone。请在电视上打开 设置 → 常规 → 外部设备管理器 → 设备连接管理器，并允许 Remotix。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "電視阻止了這台 iPhone。請在電視上開啟 設定 → 常規 → 外部裝置管理器 → 裝置連線管理器，並允許 TV Remote。"
+            "value": "電視阻止了這台 iPhone。請在電視上開啟 設定 → 常規 → 外部裝置管理器 → 裝置連線管理器，並允許 Remotix。"
           }
         }
       }

@@ -29,7 +29,7 @@ final class PairingSession {
     }
     private static let hexEncoding = 3, codeLength = 6, roleInput = 1
 
-    init(host: String, clientName: String = "TV Remote (iPhone)") {
+    init(host: String, clientName: String = "Remotix (iPhone)") {
         self.host = host
         self.clientName = clientName
     }
