@@ -1,2 +1,2 @@
-shots
-# run 4
+bundle firebase testflight shots upload meta check
+# run 5
