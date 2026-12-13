@@ -91,7 +91,7 @@ jobs:
   build:
     needs: prepare
     if: contains(needs.prepare.outputs.stages, ' build ') || contains(needs.prepare.outputs.stages, ' testflight ')
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -164,9 +164,10 @@ jobs:
         with: { name: log-build, path: logs }
 
   shots:
-    needs: prepare
-    if: contains(needs.prepare.outputs.stages, ' shots ')
-    runs-on: macos-15
+    # after build, so only one macOS runner is needed at a time
+    needs: [prepare, build]
+    if: always() && needs.prepare.result == 'success' && contains(needs.prepare.outputs.stages, ' shots ')
+    runs-on: macos-15-intel
     timeout-minutes: 170
     steps:
       - uses: actions/checkout@v4
