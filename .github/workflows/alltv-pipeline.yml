@@ -214,7 +214,7 @@ jobs:
               ref=""; [ "$scene" = brands ] && ref="$out/$lang/1.png"
               # a sheet that has not opened yet looks like the plain remote (screen 2)
               case "$scene" in devices|keyboard) ref="$out/$lang/2.png";; esac
-              for try in 1 2 3 4; do
+              for try in 1 2 3 4 5 6; do
                 xcrun simctl io "$UDID" screenshot "$out/$lang/$n.png" >/dev/null 2>&1
                 "$RUNNER_TEMP/v/bin/python" alltv/ci/is_ready.py "$out/$lang/$n.png" $ref && break
                 echo "$(date +%T) $lang $scene not ready" | tee -a logs/capture.txt

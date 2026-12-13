@@ -44,9 +44,18 @@ def call(method, path, body=None):
     req = urllib.request.Request(url, data=data, method=method, headers={
         "Authorization": "Bearer " + token(), "Content-Type": "application/json"})
     try:
-        with urllib.request.urlopen(req, timeout=60) as r:
-            raw = r.read()
-            return json.loads(raw) if raw else {}
+        for attempt in range(4):
+            try:
+                with urllib.request.urlopen(req, timeout=60) as r:
+                    raw = r.read()
+                    return json.loads(raw) if raw else {}
+            except urllib.error.HTTPError:
+                raise
+            except (TimeoutError, urllib.error.URLError, ConnectionError):
+                # Apple's API sometimes stalls; a POST is not repeated, it could create a duplicate.
+                if method == "POST" or attempt == 3:
+                    raise
+                time.sleep(5 * (attempt + 1))
     except urllib.error.HTTPError as e:
         msg = e.read().decode(errors="replace")
         try:
