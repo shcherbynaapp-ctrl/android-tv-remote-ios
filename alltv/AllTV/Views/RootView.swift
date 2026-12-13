@@ -88,9 +88,10 @@ struct RootView: View {
     private func startUp() {
         switch ScreenshotMode.scene {
         case "devices": showDevices = true
-        case "keyboard": showNumbers = true
+        case "keyboard": touchpad = true; showKeyboard = true
         default: break
         }
+        if ScreenshotMode.isOn && ScreenshotMode.scene != "keyboard" { touchpad = false }
         if onboarded { remote.reconnectLast() }
     }
 
