@@ -8,3 +8,5 @@ TVRemote/GoogleService-Info.plist
 __pycache__/
 qrscanner/QRScanner/GoogleService-Info.plist
 qrscanner/QRScanner.xcodeproj/
+alltv/AllTV/GoogleService-Info.plist
+alltv/AllTV.xcodeproj/
