@@ -1,0 +1,83 @@
+run 2 on cb1c415ce08b6b750378873c313344f5527f7564
+results: asc=success build=skipped shots=success meta=skipped submit=skipped
+
+=== dl/log-asc/asc.txt
+RESULT bundle: com.atv.alltvremote registered now
+RESULT app record: missing (create it in App Store Connect)
+RESULT name 'TV Remote: Universal Smart TV': no exact match on the US store
+RESULT name 'TV Remote: Universal Smart TV' (29): free on US store ['TV Remote: Universal Control.', 'Smart TV Remote: Universal', 'TV Remote: Universal Control ·']
+RESULT name 'Universal TV Remote: All Brands' (31): free on US store ['Universal TV Remote Control', 'Universal TV Remote Control ™', 'Universal TV Remote™ Control']
+RESULT name 'TV Remote Control: Smart TV' (27): free on US store ['TV Remote Control: Smart App']
+RESULT name 'Smart TV Remote: Universal' (26): TAKEN ['Smart TV Remote: Universal', 'Smart TV Remote: Universal TVs']
+RESULT name 'Remote for All TV: Universal' (28): free on US store []
+
+=== dl/log-capture/capture.txt
+13:56:13 en remote not ready
+13:56:22 en remote not ready
+13:56:35 en remote not ready
+13:56:51 en remote not ready
+13:57:46 captured en
+13:58:53 captured uk
+
+=== dl/log-capture/crashes.txt
+
+=== dl/log-prepare/prepare.txt
+stages: bundle names shots; missing secrets: none
+
+=== dl/log-shots/audit.txt
+blank raw screens: raw/en/2.png
+
+=== dl/log-shots/shots.txt
+raw: 2 languages
++ ls raw/en
++ head
+1.png
+2.png
+3.png
+4.png
+5.png
++ for i in 1 2 3
++ sudo apt-get update -qq
++ break
++ sudo apt-get install -y -qq fonts-inter fonts-noto-core fonts-noto-cjk fonts-lohit-orya libraqm0
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
++ python3 -m pip install --quiet pillow 'pyjwt[crypto]'
++ python3 alltv/ci/compose.py raw shots
++ tail -2 compose.txt
+composed te-IN ui en
+composed ur-PK ui en
++ mkdir -p alltv/appstore/samples
++ for c in en-US uk
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/1.png alltv/appstore/samples/en-US-1.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/2.png alltv/appstore/samples/en-US-2.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/3.png alltv/appstore/samples/en-US-3.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/4.png alltv/appstore/samples/en-US-4.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/5.png alltv/appstore/samples/en-US-5.png
++ for c in en-US uk
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/1.png alltv/appstore/samples/uk-1.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/2.png alltv/appstore/samples/uk-2.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/3.png alltv/appstore/samples/uk-3.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/4.png alltv/appstore/samples/uk-4.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/5.png alltv/appstore/samples/uk-5.png
