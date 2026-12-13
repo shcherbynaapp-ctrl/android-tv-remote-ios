@@ -91,7 +91,7 @@ jobs:
   build:
     needs: prepare
     if: contains(needs.prepare.outputs.stages, ' build ') || contains(needs.prepare.outputs.stages, ' testflight ')
-    runs-on: macos-15-intel
+    runs-on: macos-15
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -166,7 +166,7 @@ jobs:
   shots:
     needs: prepare
     if: contains(needs.prepare.outputs.stages, ' shots ')
-    runs-on: macos-15-intel
+    runs-on: macos-15
     timeout-minutes: 170
     steps:
       - uses: actions/checkout@v4

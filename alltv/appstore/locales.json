@@ -1,5 +1,5 @@
 {
- "name": "TV Remote: Universal Smart TV",
+ "name": "Remotix: Universal TV Remote",
  "supportUrl": "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/alltv/support/",
  "marketingUrl": "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/alltv/",
  "privacyPolicyUrl": "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/alltv/privacy/",
@@ -9,7 +9,7 @@
    "codes": [
     "en-US"
    ],
-   "name": "TV Remote: Universal Smart TV",
+   "name": "Remotix: Universal TV Remote",
    "subtitle": "All Brands · Wi-Fi · No Ads",
    "keywords": "control,controller,television,tv,smart,universal,android,cast,stick,box,app,free,easy,wifi,ir,volume",
    "promotionalText": "One remote for every TV in your home. Finds your TV on Wi-Fi in seconds. Free, no ads.",
@@ -20,7 +20,7 @@
    "codes": [
     "en-GB"
    ],
-   "name": "TV Remote: Universal Smart TV",
+   "name": "Remotix: Universal TV Remote",
    "subtitle": "All Brands · Wi-Fi · No Ads",
    "keywords": "control,controller,television,tv,smart,universal,android,cast,stick,box,app,free,easy,wifi,ir,volume",
    "promotionalText": "One remote for every TV in your home. Finds your TV on Wi-Fi in seconds. Free, no ads.",
@@ -31,7 +31,7 @@
    "codes": [
     "uk"
    ],
-   "name": "Пульт для ТВ: Універсальний",
+   "name": "Remotix: Пульт для всіх ТВ",
    "subtitle": "Усі бренди ТВ, без реклами",
    "keywords": "телевізор,тв,смарт,керування,дистанційний,андроїд,приставка,гучність,безкоштовно,телевизор,пульт",
    "promotionalText": "Один пульт для всіх телевізорів удома. Знаходить ТВ у Wi-Fi за секунди. Безкоштовно, без реклами.",
@@ -42,7 +42,7 @@
    "codes": [
     "ru"
    ],
-   "name": "Пульт для ТВ: Универсальный",
+   "name": "Remotix: Пульт для всех ТВ",
    "subtitle": "Все бренды ТВ, без рекламы",
    "keywords": "телевизор,тв,смарт,управление,дистанционный,андроид,приставка,громкость,бесплатно,телевізор,пульт",
    "promotionalText": "Один пульт для всех телевизоров дома. Находит ТВ в Wi-Fi за секунды. Бесплатно, без рекламы.",
@@ -53,7 +53,7 @@
    "codes": [
     "de-DE"
    ],
-   "name": "TV Fernbedienung: Universal",
+   "name": "Remotix: TV Fernbedienung",
    "subtitle": "Alle Marken, ohne Werbung",
    "keywords": "fernseher,tv,smart,steuerung,android,box,stick,lautstärke,kostenlos,einfach,app,wifi,remote,control",
    "promotionalText": "Eine Fernbedienung für jeden Fernseher im Haus. Findet deinen TV im WLAN in Sekunden. Gratis, ohne Werbung.",
@@ -64,7 +64,7 @@
    "codes": [
     "fr-FR"
    ],
-   "name": "Télécommande TV Universelle",
+   "name": "Remotix: Télécommande TV",
    "subtitle": "Toutes marques, sans pub",
    "keywords": "télé,tv,smart,contrôle,android,box,clé,volume,gratuit,facile,app,wifi,remote,téléviseur,chaîne",
    "promotionalText": "Une télécommande pour toutes les TV de la maison. Trouve votre TV en Wi-Fi en quelques secondes. Gratuit, sans pub.",
@@ -86,7 +86,7 @@
    "codes": [
     "es-MX"
    ],
-   "name": "Control Remoto TV: Universal",
+   "name": "Remotix: Control Remoto TV",
    "subtitle": "Todas las marcas, sin anuncios",
    "keywords": "televisor,tele,tv,smart,mando,control,android,box,volumen,gratis,fácil,app,wifi,televisión,canal",
    "promotionalText": "Un control para todas las teles de tu casa. Encuentra tu TV por Wi-Fi en segundos. Gratis y sin anuncios.",
@@ -97,7 +97,7 @@
    "codes": [
     "it"
    ],
-   "name": "Telecomando TV Universale",
+   "name": "Remotix: Telecomando TV",
    "subtitle": "Tutte le marche via Wi-Fi",
    "keywords": "televisore,tv,smart,controllo,android,box,chiavetta,volume,gratis,facile,app,wifi,remote,canali",
    "promotionalText": "Un solo telecomando per tutte le TV di casa. Trova la TV in Wi-Fi in pochi secondi. Gratis, senza pubblicità.",
@@ -108,7 +108,7 @@
    "codes": [
     "pt-BR"
    ],
-   "name": "Controle Remoto TV: Universal",
+   "name": "Remotix: Controle Remoto TV",
    "subtitle": "Todas as marcas, sem anúncios",
    "keywords": "televisão,tv,smart,controlar,android,box,volume,grátis,fácil,app,wifi,remoto,canal,televisor",
    "promotionalText": "Um controle para todas as TVs da casa. Encontra sua TV no Wi-Fi em segundos. Grátis e sem anúncios.",
@@ -119,7 +119,7 @@
    "codes": [
     "pl"
    ],
-   "name": "Pilot do TV: Uniwersalny",
+   "name": "Remotix: Pilot do TV",
    "subtitle": "Wszystkie marki, bez reklam",
    "keywords": "telewizor,tv,smart,sterowanie,android,box,głośność,darmowy,łatwy,aplikacja,wifi,remote,kanały",
    "promotionalText": "Jeden pilot do wszystkich telewizorów w domu. Znajduje TV w Wi-Fi w kilka sekund. Za darmo, bez reklam.",
@@ -130,7 +130,7 @@
    "codes": [
     "tr"
    ],
-   "name": "TV Kumandası: Evrensel",
+   "name": "Remotix: TV Kumandası",
    "subtitle": "Tüm markalar, reklamsız",
    "keywords": "televizyon,tv,akıllı,smart,kontrol,android,box,ses,ücretsiz,kolay,uygulama,wifi,uzaktan,kanal",
    "promotionalText": "Evdeki tüm televizyonlar için tek kumanda. TV’nizi Wi-Fi’da saniyeler içinde bulur. Ücretsiz, reklamsız.",
@@ -141,7 +141,7 @@
    "codes": [
     "en-AU"
    ],
-   "name": "TV Remote: Universal Smart TV",
+   "name": "Remotix: Universal TV Remote",
    "subtitle": "All Brands · Wi-Fi · No Ads",
    "keywords": "control,controller,television,tv,smart,universal,android,cast,stick,box,app,free,easy,wifi,ir,volume",
    "promotionalText": "One remote for every TV in your home. Finds your TV on Wi-Fi in seconds. Free, no ads.",
@@ -152,7 +152,7 @@
    "codes": [
     "en-CA"
    ],
-   "name": "TV Remote: Universal Smart TV",
+   "name": "Remotix: Universal TV Remote",
    "subtitle": "All Brands · Wi-Fi · No Ads",
    "keywords": "control,controller,television,tv,smart,universal,android,cast,stick,box,app,free,easy,wifi,ir,volume",
    "promotionalText": "One remote for every TV in your home. Finds your TV on Wi-Fi in seconds. Free, no ads.",
@@ -163,7 +163,7 @@
    "codes": [
     "fr-CA"
    ],
-   "name": "Télécommande TV Universelle",
+   "name": "Remotix: Télécommande TV",
    "subtitle": "Toutes marques, sans pub",
    "keywords": "télé,tv,smart,contrôle,android,box,clé,volume,gratuit,facile,app,wifi,remote,téléviseur,chaîne",
    "promotionalText": "Une télécommande pour toutes les TV de la maison. Trouve votre TV en Wi-Fi en quelques secondes. Gratuit, sans pub.",
@@ -218,7 +218,7 @@
    "codes": [
     "da"
    ],
-   "name": "TV-fjernbetjening: Universal",
+   "name": "Remotix: TV-fjernbetjening",
    "subtitle": "Alle mærker, ingen reklamer",
    "keywords": "fjernsyn,tv,smart,styring,android,boks,lydstyrke,gratis,nem,app,wifi,remote,kanaler,betjening",
    "promotionalText": "Én fjernbetjening til alle tv’er i hjemmet. Finder dit tv på wi-fi på få sekunder. Gratis, uden reklamer.",
@@ -262,7 +262,7 @@
    "codes": [
     "ro"
    ],
-   "name": "Telecomandă TV: Universală",
+   "name": "Remotix: Telecomandă TV",
    "subtitle": "Toate mărcile, fără reclame",
    "keywords": "televizor,tv,smart,control,android,box,volum,gratuit,simplu,aplicație,wifi,remote,canale",
    "promotionalText": "O singură telecomandă pentru toate televizoarele din casă. Găsește TV-ul pe Wi-Fi în câteva secunde. Gratuit, fără reclame.",
@@ -273,7 +273,7 @@
    "codes": [
     "hu"
    ],
-   "name": "TV Távirányító: Univerzális",
+   "name": "Remotix: TV Távirányító",
    "subtitle": "Minden márka, reklám nélkül",
    "keywords": "televízió,tv,okostv,vezérlés,android,box,hangerő,ingyenes,egyszerű,app,wifi,távirányító,csatorna",
    "promotionalText": "Egy távirányító az otthon összes tévéjéhez. Másodpercek alatt megtalálja a tévét a Wi-Fin. Ingyenes, reklám nélkül.",
@@ -328,7 +328,7 @@
    "codes": [
     "vi"
    ],
-   "name": "Điều Khiển TV: Đa Năng",
+   "name": "Remotix: Điều Khiển TV",
    "subtitle": "Mọi hãng TV, không quảng cáo",
    "keywords": "tivi,tv,thông minh,smart,android,box,âm lượng,miễn phí,dễ dùng,ứng dụng,wifi,remote,kênh",
    "promotionalText": "Một điều khiển cho mọi TV trong nhà. Tìm TV qua Wi-Fi trong vài giây. Miễn phí, không quảng cáo.",
@@ -384,7 +384,7 @@
     "ar-SA",
     "ar"
    ],
-   "name": "ريموت التلفاز: لكل الشاشات",
+   "name": "Remotix: ريموت التلفاز",
    "subtitle": "كل العلامات، بدون إعلانات",
    "keywords": "تلفزيون,شاشة,ذكية,ريموت,تحكم,اندرويد,صوت,مجاني,سهل,تطبيق,قنوات,واي فاي,tv,remote",
    "promotionalText": "ريموت واحد لكل أجهزة التلفاز في المنزل. يعثر على التلفاز عبر Wi-Fi خلال ثوانٍ. مجاني وبدون إعلانات.",
@@ -428,7 +428,7 @@
    "codes": [
     "ca"
    ],
-   "name": "Comandament TV: Universal",
+   "name": "Remotix: Comandament TV",
    "subtitle": "Totes les marques, sense ads",
    "keywords": "televisor,tele,tv,smart,control,android,box,volum,gratis,fàcil,app,wifi,remot,canals",
    "promotionalText": "Un comandament per a tots els televisors de casa. Troba la TV a la Wi-Fi en segons. Gratis, sense anuncis.",
@@ -440,7 +440,7 @@
     "sl-SI",
     "sl"
    ],
-   "name": "Daljinec za TV: Univerzalni",
+   "name": "Remotix: Daljinec za TV",
    "subtitle": "Vse znamke, brez oglasov",
    "keywords": "televizor,tv,smart,upravljanje,android,box,glasnost,brezplačno,preprosto,aplikacija,wifi,kanali",
    "promotionalText": "En daljinec za vse televizorje doma. Najde TV v omrežju Wi-Fi v nekaj sekundah. Brezplačno, brez oglasov.",
