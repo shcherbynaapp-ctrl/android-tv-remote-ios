@@ -194,6 +194,9 @@ jobs:
       - name: Capture
         run: |
           out=raw; n=0; mkdir -p logs
+          # Warm-up: the very first launch after install is slow, so it is not captured.
+          xcrun simctl launch "$UDID" "$BUNDLE_ID" -screenshotScene remote >/dev/null; sleep 20
+          xcrun simctl terminate "$UDID" "$BUNDLE_ID" 2>/dev/null || true
           [ -s alltv/ci/shot-langs ] && UI_LANGS=$(head -1 alltv/ci/shot-langs)
           for lang in $UI_LANGS; do
             mkdir -p "$out/$lang"

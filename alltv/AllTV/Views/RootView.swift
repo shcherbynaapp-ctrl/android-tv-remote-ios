@@ -285,7 +285,7 @@ struct KeyboardSheet: View {
         .padding(24)
         .background(AppBackground())
         .preferredColorScheme(.dark)
-        .onAppear { focused = true }
+        .onAppear { if !ScreenshotMode.isOn { focused = true } }
     }
 
     private func send() {
