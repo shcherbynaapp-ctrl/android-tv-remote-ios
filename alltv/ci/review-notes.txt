@@ -1,0 +1,9 @@
+TV Remote is a free Wi-Fi remote control for smart TVs. It has no account, no ads and no in-app purchases.
+
+How to test: the iPhone and a smart TV must be on the same Wi-Fi network. Supported TVs: Google TV / Android TV (Sony, Xiaomi, TCL, Philips, Hisense and others), Samsung Tizen (2016 and newer), LG webOS, Roku TV, Sony Bravia and Vizio SmartCast. The app finds the TV automatically (Local Network permission). On first connection the TV asks to allow the connection, or shows a code to type in the app.
+
+Without a TV, the app still opens: the intro explains the supported brands, the remote screen shows the controls and the "Choose TV" screen searches the network and lets you add a TV by IP address.
+
+The app uses the Local Network permission only to find and control TVs on the user's own network. No data leaves the device except anonymous usage analytics (Firebase).
+
+The brand names in the description are used only to describe compatibility. The app is not affiliated with any TV maker, and says so in the description and in Settings.

@@ -1,0 +1,669 @@
+{
+ "_comment": "Screens: onboarding (all brands), remote, brand picker, devices, keyboard. '|' = line break.",
+ "sets": [
+  {
+   "codes": [
+    "en-US"
+   ],
+   "ui": "en",
+   "titles": [
+    "One Remote|for Every TV",
+    "Live Volume|on the Display",
+    "Samsung, LG, Xiaomi,|Sony, TCL & More",
+    "Finds Your TV|Automatically",
+    "Type, Swipe, Launch.|Free, No Ads."
+   ]
+  },
+  {
+   "codes": [
+    "en-GB"
+   ],
+   "ui": "en",
+   "titles": [
+    "One Remote|for Every TV",
+    "Live Volume|on the Display",
+    "Samsung, LG, Xiaomi,|Sony, TCL & More",
+    "Finds Your TV|Automatically",
+    "Type, Swipe, Launch.|Free, No Ads."
+   ]
+  },
+  {
+   "codes": [
+    "en-AU"
+   ],
+   "ui": "en",
+   "titles": [
+    "One Remote|for Every TV",
+    "Live Volume|on the Display",
+    "Samsung, LG, Xiaomi,|Sony, TCL & More",
+    "Finds Your TV|Automatically",
+    "Type, Swipe, Launch.|Free, No Ads."
+   ]
+  },
+  {
+   "codes": [
+    "en-CA"
+   ],
+   "ui": "en",
+   "titles": [
+    "One Remote|for Every TV",
+    "Live Volume|on the Display",
+    "Samsung, LG, Xiaomi,|Sony, TCL & More",
+    "Finds Your TV|Automatically",
+    "Type, Swipe, Launch.|Free, No Ads."
+   ]
+  },
+  {
+   "codes": [
+    "uk"
+   ],
+   "ui": "uk",
+   "titles": [
+    "Один пульт|для всіх ТВ",
+    "Гучність|на дисплеї",
+    "Samsung, LG, Xiaomi,|Sony, TCL та інші",
+    "Сам знаходить|ваш ТВ",
+    "Клавіатура й тачпад.|Без реклами."
+   ]
+  },
+  {
+   "codes": [
+    "ru"
+   ],
+   "ui": "ru",
+   "titles": [
+    "Один пульт|для всех ТВ",
+    "Громкость|на дисплее",
+    "Samsung, LG, Xiaomi,|Sony, TCL и другие",
+    "Сам находит|ваш ТВ",
+    "Клавиатура и тачпад.|Без рекламы."
+   ]
+  },
+  {
+   "codes": [
+    "de-DE"
+   ],
+   "ui": "de",
+   "titles": [
+    "Eine Fernbedienung|für jeden TV",
+    "Lautstärke|im Display",
+    "Samsung, LG, Xiaomi,|Sony, TCL & mehr",
+    "Findet deinen TV|automatisch",
+    "Tippen, wischen.|Ohne Werbung."
+   ]
+  },
+  {
+   "codes": [
+    "fr-FR"
+   ],
+   "ui": "fr",
+   "titles": [
+    "Une télécommande|pour toutes les TV",
+    "Le volume|sur l’écran",
+    "Samsung, LG, Xiaomi,|Sony, TCL et plus",
+    "Trouve votre TV|tout seul",
+    "Clavier, pavé tactile.|Sans pub."
+   ]
+  },
+  {
+   "codes": [
+    "fr-CA"
+   ],
+   "ui": "fr",
+   "titles": [
+    "Une télécommande|pour toutes les TV",
+    "Le volume|sur l’écran",
+    "Samsung, LG, Xiaomi,|Sony, TCL et plus",
+    "Trouve votre TV|tout seul",
+    "Clavier, pavé tactile.|Sans pub."
+   ]
+  },
+  {
+   "codes": [
+    "es-ES"
+   ],
+   "ui": "es",
+   "titles": [
+    "Un mando|para cada TV",
+    "El volumen|en pantalla",
+    "Samsung, LG, Xiaomi,|Sony, TCL y más",
+    "Encuentra tu TV|solo",
+    "Teclado y panel táctil.|Sin anuncios."
+   ]
+  },
+  {
+   "codes": [
+    "es-MX"
+   ],
+   "ui": "es",
+   "titles": [
+    "Un control|para cada TV",
+    "El volumen|en pantalla",
+    "Samsung, LG, Xiaomi,|Sony, TCL y más",
+    "Encuentra tu TV|solo",
+    "Teclado y panel táctil.|Sin anuncios."
+   ]
+  },
+  {
+   "codes": [
+    "it"
+   ],
+   "ui": "it",
+   "titles": [
+    "Un telecomando|per ogni TV",
+    "Il volume|sul display",
+    "Samsung, LG, Xiaomi,|Sony, TCL e altri",
+    "Trova la tua TV|da solo",
+    "Tastiera e touchpad.|Senza pubblicità."
+   ]
+  },
+  {
+   "codes": [
+    "pt-BR"
+   ],
+   "ui": "pt-BR",
+   "titles": [
+    "Um controle|para toda TV",
+    "O volume|no visor",
+    "Samsung, LG, Xiaomi,|Sony, TCL e mais",
+    "Encontra sua TV|sozinho",
+    "Teclado e touchpad.|Sem anúncios."
+   ]
+  },
+  {
+   "codes": [
+    "pt-PT"
+   ],
+   "ui": "pt-PT",
+   "titles": [
+    "Um comando|para cada TV",
+    "O volume|no ecrã",
+    "Samsung, LG, Xiaomi,|Sony, TCL e mais",
+    "Encontra a sua TV|sozinho",
+    "Teclado e touchpad.|Sem anúncios."
+   ]
+  },
+  {
+   "codes": [
+    "pl"
+   ],
+   "ui": "pl",
+   "titles": [
+    "Jeden pilot|do każdego TV",
+    "Głośność|na wyświetlaczu",
+    "Samsung, LG, Xiaomi,|Sony, TCL i inne",
+    "Sam znajduje|twój TV",
+    "Klawiatura i touchpad.|Bez reklam."
+   ]
+  },
+  {
+   "codes": [
+    "tr"
+   ],
+   "ui": "tr",
+   "titles": [
+    "Her TV için|tek kumanda",
+    "Ses seviyesi|ekranda",
+    "Samsung, LG, Xiaomi,|Sony, TCL ve dahası",
+    "TV’nizi|kendisi bulur",
+    "Klavye ve touchpad.|Reklamsız."
+   ]
+  },
+  {
+   "codes": [
+    "ja"
+   ],
+   "ui": "ja",
+   "titles": [
+    "すべてのテレビを|ひとつのリモコンで",
+    "音量を|ディスプレイに表示",
+    "Samsung、LG、Xiaomi、|Sony、TCLなど",
+    "テレビを|自動で検出",
+    "キーボードとタッチパッド|広告なし"
+   ]
+  },
+  {
+   "codes": [
+    "nl-NL"
+   ],
+   "ui": "nl",
+   "titles": [
+    "Eén bediening|voor elke tv",
+    "Het volume|op het display",
+    "Samsung, LG, Xiaomi,|Sony, TCL en meer",
+    "Vindt je tv|automatisch",
+    "Typen en vegen.|Zonder reclame."
+   ]
+  },
+  {
+   "codes": [
+    "sv"
+   ],
+   "ui": "sv",
+   "titles": [
+    "En kontroll|för varje tv",
+    "Volymen|på displayen",
+    "Samsung, LG, Xiaomi,|Sony, TCL med flera",
+    "Hittar din tv|automatiskt",
+    "Skriv och svep.|Ingen reklam."
+   ]
+  },
+  {
+   "codes": [
+    "da"
+   ],
+   "ui": "da",
+   "titles": [
+    "Én fjernbetjening|til alle tv’er",
+    "Lydstyrken|på displayet",
+    "Samsung, LG, Xiaomi,|Sony, TCL og flere",
+    "Finder dit tv|automatisk",
+    "Skriv og swipe.|Ingen reklamer."
+   ]
+  },
+  {
+   "codes": [
+    "no"
+   ],
+   "ui": "nb",
+   "titles": [
+    "Én fjernkontroll|for alle TV-er",
+    "Volumet|på displayet",
+    "Samsung, LG, Xiaomi,|Sony, TCL og flere",
+    "Finner TV-en|automatisk",
+    "Skriv og sveip.|Ingen reklame."
+   ]
+  },
+  {
+   "codes": [
+    "fi"
+   ],
+   "ui": "fi",
+   "titles": [
+    "Yksi kaukosäädin|joka televisioon",
+    "Äänenvoimakkuus|näytöllä",
+    "Samsung, LG, Xiaomi,|Sony, TCL ja muut",
+    "Löytää TV:n|itse",
+    "Kirjoita ja pyyhkäise.|Ei mainoksia."
+   ]
+  },
+  {
+   "codes": [
+    "cs"
+   ],
+   "ui": "cs",
+   "titles": [
+    "Jeden ovladač|pro každou TV",
+    "Hlasitost|na displeji",
+    "Samsung, LG, Xiaomi,|Sony, TCL a další",
+    "Najde vaši TV|sám",
+    "Klávesnice a touchpad.|Bez reklam."
+   ]
+  },
+  {
+   "codes": [
+    "ro"
+   ],
+   "ui": "ro",
+   "titles": [
+    "O telecomandă|pentru orice TV",
+    "Volumul|pe ecran",
+    "Samsung, LG, Xiaomi,|Sony, TCL și altele",
+    "Găsește TV-ul|singură",
+    "Tastatură și touchpad.|Fără reclame."
+   ]
+  },
+  {
+   "codes": [
+    "hu"
+   ],
+   "ui": "hu",
+   "titles": [
+    "Egy távirányító|minden tévéhez",
+    "Hangerő|a kijelzőn",
+    "Samsung, LG, Xiaomi,|Sony, TCL és mások",
+    "Megtalálja|a tévét",
+    "Billentyűzet, touchpad.|Reklám nélkül."
+   ]
+  },
+  {
+   "codes": [
+    "el"
+   ],
+   "ui": "el",
+   "titles": [
+    "Ένα χειριστήριο|για κάθε TV",
+    "Η ένταση|στην οθόνη",
+    "Samsung, LG, Xiaomi,|Sony, TCL και άλλες",
+    "Βρίσκει την TV|μόνο του",
+    "Πληκτρολόγιο, touchpad.|Χωρίς διαφημίσεις."
+   ]
+  },
+  {
+   "codes": [
+    "ko"
+   ],
+   "ui": "ko",
+   "titles": [
+    "모든 TV를|하나의 리모컨으로",
+    "볼륨을|디스플레이에",
+    "Samsung, LG, Xiaomi,|Sony, TCL 등",
+    "TV를|자동으로 찾기",
+    "키보드와 터치패드|광고 없음"
+   ]
+  },
+  {
+   "codes": [
+    "zh-Hans"
+   ],
+   "ui": "zh-Hans",
+   "titles": [
+    "一个遥控器|控制所有电视",
+    "音量|显示在屏幕上",
+    "Samsung、LG、Xiaomi、|Sony、TCL 等",
+    "自动找到|你的电视",
+    "键盘和触控板|无广告"
+   ]
+  },
+  {
+   "codes": [
+    "zh-Hant"
+   ],
+   "ui": "zh-Hant",
+   "titles": [
+    "一個遙控器|控制所有電視",
+    "音量|顯示在螢幕上",
+    "Samsung、LG、Xiaomi、|Sony、TCL 等",
+    "自動找到|你的電視",
+    "鍵盤和觸控板|無廣告"
+   ]
+  },
+  {
+   "codes": [
+    "vi"
+   ],
+   "ui": "vi",
+   "titles": [
+    "Một điều khiển|cho mọi TV",
+    "Âm lượng|trên màn hình",
+    "Samsung, LG, Xiaomi,|Sony, TCL và hơn nữa",
+    "Tự tìm|TV của bạn",
+    "Bàn phím và touchpad.|Không quảng cáo."
+   ]
+  },
+  {
+   "codes": [
+    "th"
+   ],
+   "ui": "th",
+   "titles": [
+    "รีโมทเดียว|สำหรับทุกทีวี",
+    "ระดับเสียง|บนหน้าจอ",
+    "Samsung, LG, Xiaomi,|Sony, TCL และอื่นๆ",
+    "ค้นหาทีวี|อัตโนมัติ",
+    "คีย์บอร์ดและทัชแพด|ไม่มีโฆษณา"
+   ]
+  },
+  {
+   "codes": [
+    "id"
+   ],
+   "ui": "id",
+   "titles": [
+    "Satu remote|untuk semua TV",
+    "Volume|di layar",
+    "Samsung, LG, Xiaomi,|Sony, TCL & lainnya",
+    "Menemukan TV|otomatis",
+    "Keyboard dan touchpad.|Tanpa iklan."
+   ]
+  },
+  {
+   "codes": [
+    "ms"
+   ],
+   "ui": "ms",
+   "titles": [
+    "Satu kawalan|untuk semua TV",
+    "Kelantangan|pada paparan",
+    "Samsung, LG, Xiaomi,|Sony, TCL & lagi",
+    "Mencari TV|sendiri",
+    "Papan kekunci, pad sentuh.|Tanpa iklan."
+   ]
+  },
+  {
+   "codes": [
+    "hi"
+   ],
+   "ui": "hi",
+   "titles": [
+    "हर टीवी के लिए|एक रिमोट",
+    "वॉल्यूम|डिस्प्ले पर",
+    "Samsung, LG, Xiaomi,|Sony, TCL और भी",
+    "आपका टीवी|अपने-आप ढूँढे",
+    "कीबोर्ड और टचपैड|कोई विज्ञापन नहीं"
+   ]
+  },
+  {
+   "codes": [
+    "ar-SA",
+    "ar"
+   ],
+   "ui": "ar",
+   "titles": [
+    "ريموت واحد|لكل تلفاز",
+    "مستوى الصوت|على الشاشة",
+    "Samsung وLG وXiaomi|وSony وTCL والمزيد",
+    "يعثر على التلفاز|تلقائيًا",
+    "لوحة مفاتيح ولمس|بدون إعلانات"
+   ]
+  },
+  {
+   "codes": [
+    "he"
+   ],
+   "ui": "he",
+   "titles": [
+    "שלט אחד|לכל טלוויזיה",
+    "עוצמת השמע|על הצג",
+    "Samsung, LG, Xiaomi,|Sony, TCL ועוד",
+    "מוצא את הטלוויזיה|לבד",
+    "מקלדת ומשטח מגע|בלי פרסומות"
+   ]
+  },
+  {
+   "codes": [
+    "sk"
+   ],
+   "ui": "sk",
+   "titles": [
+    "Jeden ovládač|pre každú TV",
+    "Hlasitosť|na displeji",
+    "Samsung, LG, Xiaomi,|Sony, TCL a ďalšie",
+    "Nájde vašu TV|sám",
+    "Klávesnica a touchpad.|Bez reklám."
+   ]
+  },
+  {
+   "codes": [
+    "hr"
+   ],
+   "ui": "hr",
+   "titles": [
+    "Jedan daljinski|za svaki TV",
+    "Glasnoća|na zaslonu",
+    "Samsung, LG, Xiaomi,|Sony, TCL i drugi",
+    "Sam pronalazi|vaš TV",
+    "Tipkovnica i touchpad.|Bez reklama."
+   ]
+  },
+  {
+   "codes": [
+    "ca"
+   ],
+   "ui": "ca",
+   "titles": [
+    "Un comandament|per a cada TV",
+    "El volum|a la pantalla",
+    "Samsung, LG, Xiaomi,|Sony, TCL i més",
+    "Troba la TV|tot sol",
+    "Teclat i touchpad.|Sense anuncis."
+   ]
+  },
+  {
+   "codes": [
+    "sl-SI",
+    "sl"
+   ],
+   "ui": "sl",
+   "titles": [
+    "En daljinec|za vsak TV",
+    "Glasnost|na zaslonu",
+    "Samsung, LG, Xiaomi,|Sony, TCL in drugi",
+    "Sam najde|vaš TV",
+    "Tipkovnica in touchpad.|Brez oglasov."
+   ]
+  },
+  {
+   "codes": [
+    "bn-BD",
+    "bn",
+    "bn-IN"
+   ],
+   "ui": "bn",
+   "titles": [
+    "সব টিভির জন্য|একটি রিমোট",
+    "ভলিউম|ডিসপ্লেতে",
+    "Samsung, LG, Xiaomi,|Sony, TCL ও আরও",
+    "টিভি খুঁজে নেয়|নিজেই",
+    "কীবোর্ড ও টাচপ্যাড|বিজ্ঞাপন নেই"
+   ]
+  },
+  {
+   "codes": [
+    "gu-IN",
+    "gu"
+   ],
+   "ui": "gu",
+   "titles": [
+    "દરેક ટીવી માટે|એક રિમોટ",
+    "વોલ્યુમ|ડિસ્પ્લે પર",
+    "Samsung, LG, Xiaomi,|Sony, TCL અને વધુ",
+    "તમારું ટીવી|જાતે શોધે",
+    "કીબોર્ડ અને ટચપેડ|જાહેરાત નહીં"
+   ]
+  },
+  {
+   "codes": [
+    "kn-IN",
+    "kn"
+   ],
+   "ui": "kn",
+   "titles": [
+    "ಪ್ರತಿ ಟಿವಿಗೆ|ಒಂದೇ ರಿಮೋಟ್",
+    "ವಾಲ್ಯೂಮ್|ಡಿಸ್‌ಪ್ಲೇಯಲ್ಲಿ",
+    "Samsung, LG, Xiaomi,|Sony, TCL ಮತ್ತು ಇನ್ನಷ್ಟು",
+    "ಟಿವಿಯನ್ನು|ತಾನೇ ಹುಡುಕುತ್ತದೆ",
+    "ಕೀಬೋರ್ಡ್ ಮತ್ತು ಟಚ್‌ಪ್ಯಾಡ್|ಜಾಹೀರಾತು ಇಲ್ಲ"
+   ]
+  },
+  {
+   "codes": [
+    "ml-IN",
+    "ml"
+   ],
+   "ui": "ml",
+   "titles": [
+    "എല്ലാ ടിവിക്കും|ഒരു റിമോട്ട്",
+    "വോളിയം|ഡിസ്‌പ്ലേയിൽ",
+    "Samsung, LG, Xiaomi,|Sony, TCL എന്നിവയും",
+    "ടിവി സ്വയം|കണ്ടെത്തുന്നു",
+    "കീബോർഡ്, ടച്ച്പാഡ്|പരസ്യമില്ല"
+   ]
+  },
+  {
+   "codes": [
+    "mr-IN",
+    "mr"
+   ],
+   "ui": "mr",
+   "titles": [
+    "प्रत्येक टीव्हीसाठी|एक रिमोट",
+    "आवाज पातळी|डिस्प्लेवर",
+    "Samsung, LG, Xiaomi,|Sony, TCL आणि इतर",
+    "तुमचा टीव्ही|आपोआप शोधतो",
+    "कीबोर्ड आणि टचपॅड|जाहिराती नाहीत"
+   ]
+  },
+  {
+   "codes": [
+    "or-IN",
+    "or"
+   ],
+   "ui": "or",
+   "titles": [
+    "ପ୍ରତି ଟିଭି ପାଇଁ|ଗୋଟିଏ ରିମୋଟ",
+    "ଭଲ୍ୟୁମ|ଡିସପ୍ଲେରେ",
+    "Samsung, LG, Xiaomi,|Sony, TCL ଓ ଅଧିକ",
+    "ଟିଭି ନିଜେ|ଖୋଜେ",
+    "କୀବୋର୍ଡ ଓ ଟଚପ୍ୟାଡ୍|ବିଜ୍ଞାପନ ନାହିଁ"
+   ]
+  },
+  {
+   "codes": [
+    "pa-IN",
+    "pa"
+   ],
+   "ui": "pa",
+   "titles": [
+    "ਹਰ ਟੀਵੀ ਲਈ|ਇੱਕ ਰਿਮੋਟ",
+    "ਆਵਾਜ਼|ਡਿਸਪਲੇ 'ਤੇ",
+    "Samsung, LG, Xiaomi,|Sony, TCL ਅਤੇ ਹੋਰ",
+    "ਟੀਵੀ ਆਪਣੇ-ਆਪ|ਲੱਭਦਾ ਹੈ",
+    "ਕੀਬੋਰਡ ਅਤੇ ਟੱਚਪੈਡ|ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ"
+   ]
+  },
+  {
+   "codes": [
+    "ta-IN",
+    "ta"
+   ],
+   "ui": "ta",
+   "titles": [
+    "எல்லா டிவிக்கும்|ஒரே ரிமோட்",
+    "ஒலி அளவு|திரையில்",
+    "Samsung, LG, Xiaomi,|Sony, TCL மற்றும் பல",
+    "டிவியைத் தானே|கண்டறியும்",
+    "கீபோர்டு, டச்பேட்|விளம்பரம் இல்லை"
+   ]
+  },
+  {
+   "codes": [
+    "te-IN",
+    "te"
+   ],
+   "ui": "te",
+   "titles": [
+    "ప్రతి టీవీకి|ఒకే రిమోట్",
+    "వాల్యూమ్|డిస్‌ప్లేపై",
+    "Samsung, LG, Xiaomi,|Sony, TCL ఇంకా",
+    "టీవీని తనే|కనుగొంటుంది",
+    "కీబోర్డ్, టచ్‌ప్యాడ్|ప్రకటనలు లేవు"
+   ]
+  },
+  {
+   "codes": [
+    "ur-PK",
+    "ur",
+    "ur-IN"
+   ],
+   "ui": "ur",
+   "titles": [
+    "ہر ٹی وی کے لیے|ایک ریموٹ",
+    "آواز|ڈسپلے پر",
+    "Samsung، LG، Xiaomi،|Sony، TCL اور مزید",
+    "ٹی وی خود|ڈھونڈتا ہے",
+    "کی بورڈ اور ٹچ پیڈ|اشتہارات نہیں"
+   ]
+  }
+ ]
+}

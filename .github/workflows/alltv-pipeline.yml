@@ -198,13 +198,13 @@ jobs:
           for lang in $UI_LANGS; do
             mkdir -p "$out/$lang"
             locale=$(echo "$lang" | sed 's/-Hans/_CN/; s/-Hant/_TW/; s/-/_/')
-            for scene in remote brands devices onboarding keyboard; do
+            for scene in onboarding remote brands devices keyboard; do
               n=$((n % 5 + 1))
               xcrun simctl terminate "$UDID" "$BUNDLE_ID" 2>/dev/null || true
               xcrun simctl launch "$UDID" "$BUNDLE_ID" -AppleLanguages "($lang)" -AppleLocale "$locale" \
                 -screenshotScene "$scene" >/dev/null
               sleep 9
-              ref=""; [ "$scene" != remote ] && ref="$out/$lang/1.png"
+              ref=""; [ "$scene" != onboarding ] && ref="$out/$lang/1.png"
               for try in 1 2 3 4; do
                 xcrun simctl io "$UDID" screenshot "$out/$lang/$n.png" >/dev/null 2>&1
                 "$RUNNER_TEMP/v/bin/python" alltv/ci/is_ready.py "$out/$lang/$n.png" $ref && break

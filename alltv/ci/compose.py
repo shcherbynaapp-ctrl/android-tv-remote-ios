@@ -2,7 +2,7 @@
 """Frames raw simulator screenshots for the App Store.
 
 Usage: compose.py RAW_DIR OUT_DIR
-  RAW_DIR/<ui>/<n>.png   n = 1..5 (remote, brands, devices, onboarding, keyboard), 1320x2868
+  RAW_DIR/<ui>/<n>.png   n = 1..5 (onboarding, remote, brands, devices, keyboard), 1320x2868
   OUT_DIR/<code>/<6.9|6.3>/<n>.png  (code = first code of each set in appstore/headlines.json)
 """
 import functools

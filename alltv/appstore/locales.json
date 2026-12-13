@@ -1,0 +1,572 @@
+{
+ "name": "TV Remote: Universal Smart TV",
+ "supportUrl": "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/alltv/support/",
+ "marketingUrl": "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/alltv/",
+ "privacyPolicyUrl": "https://shcherbynaapp-ctrl.github.io/android-tv-remote-ios/alltv/privacy/",
+ "locales": [
+  {
+   "language": "English (U.S.)",
+   "codes": [
+    "en-US"
+   ],
+   "name": "TV Remote: Universal Smart TV",
+   "subtitle": "All Brands · Wi-Fi · No Ads",
+   "keywords": "control,controller,television,tv,smart,universal,android,cast,stick,box,app,free,easy,wifi,ir,volume",
+   "promotionalText": "One remote for every TV in your home. Finds your TV on Wi-Fi in seconds. Free, no ads.",
+   "description": "One beautiful remote for all your TVs. Open the app, it finds your TV on Wi-Fi, and you are in control. No setup, no account, no ads.\n\nWORKS WITH\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TVs with Google TV / Android TV, Samsung Tizen (2016 and newer), LG webOS, Roku TV, Sony Bravia and Vizio SmartCast.\n\nFEATURES\n• Automatic TV discovery on your Wi-Fi\n• Display panel with live volume level, TV name and status\n• Smooth D-pad with swipes, or a full touchpad\n• Keyboard: type searches right on the TV\n• Quick launch: Netflix, YouTube, Prime Video, Disney+\n• Volume, mute, channels, power, input, numbers\n• Haptics, smooth animations and a dark design\n• Remembers your TVs and reconnects by itself\n\nHOW IT WORKS\nYour iPhone and TV must be on the same Wi-Fi network. The first time, allow the connection on the TV screen or enter the code it shows. That is all.\n\nFREE, NO ADS\nNo banners, no pop-ups, no subscriptions.\n\nTV Remote is an independent app and is not affiliated with or endorsed by Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google or any other TV maker. All trademarks belong to their owners."
+  },
+  {
+   "language": "English (U.K.)",
+   "codes": [
+    "en-GB"
+   ],
+   "name": "TV Remote: Universal Smart TV",
+   "subtitle": "All Brands · Wi-Fi · No Ads",
+   "keywords": "control,controller,television,tv,smart,universal,android,cast,stick,box,app,free,easy,wifi,ir,volume",
+   "promotionalText": "One remote for every TV in your home. Finds your TV on Wi-Fi in seconds. Free, no ads.",
+   "description": "One beautiful remote for all your TVs. Open the app, it finds your TV on Wi-Fi, and you are in control. No setup, no account, no ads.\n\nWORKS WITH\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TVs with Google TV / Android TV, Samsung Tizen (2016 and newer), LG webOS, Roku TV, Sony Bravia and Vizio SmartCast.\n\nFEATURES\n• Automatic TV discovery on your Wi-Fi\n• Display panel with live volume level, TV name and status\n• Smooth D-pad with swipes, or a full touchpad\n• Keyboard: type searches right on the TV\n• Quick launch: Netflix, YouTube, Prime Video, Disney+\n• Volume, mute, channels, power, input, numbers\n• Haptics, smooth animations and a dark design\n• Remembers your TVs and reconnects by itself\n\nHOW IT WORKS\nYour iPhone and TV must be on the same Wi-Fi network. The first time, allow the connection on the TV screen or enter the code it shows. That is all.\n\nFREE, NO ADS\nNo banners, no pop-ups, no subscriptions.\n\nTV Remote is an independent app and is not affiliated with or endorsed by Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google or any other TV maker. All trademarks belong to their owners."
+  },
+  {
+   "language": "Ukrainian",
+   "codes": [
+    "uk"
+   ],
+   "name": "Пульт для ТВ: Універсальний",
+   "subtitle": "Усі бренди ТВ, без реклами",
+   "keywords": "телевізор,тв,смарт,керування,дистанційний,андроїд,приставка,гучність,безкоштовно,телевизор,пульт",
+   "promotionalText": "Один пульт для всіх телевізорів удома. Знаходить ТВ у Wi-Fi за секунди. Безкоштовно, без реклами.",
+   "description": "Один красивий пульт для всіх ваших телевізорів. Відкрийте застосунок, він сам знайде ТВ у Wi-Fi, і можна керувати. Без налаштувань, акаунта й реклами.\n\nПРАЦЮЄ З\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV з Google TV / Android TV, Samsung Tizen (2016 і новіші), LG webOS, Roku TV, Sony Bravia і Vizio SmartCast.\n\nМОЖЛИВОСТІ\n• Автоматичний пошук телевізора у вашій Wi-Fi\n• Панель-дисплей: рівень гучності, назва ТВ і статус\n• Плавний джойстик зі свайпами або повноцінний тачпад\n• Клавіатура: вводьте пошук прямо на телевізорі\n• Швидкий запуск: Netflix, YouTube, Prime Video, Disney+\n• Гучність, звук, канали, живлення, джерело, цифри\n• Вібровідгук, плавні анімації й темний дизайн\n• Пам’ятає ваші ТВ і підключається сам\n\nЯК ЦЕ ПРАЦЮЄ\niPhone і телевізор мають бути в одній мережі Wi-Fi. Першого разу дозвольте підключення на екрані ТВ або введіть код, який він покаже. Це все.\n\nБЕЗКОШТОВНО, БЕЗ РЕКЛАМИ\nБез банерів, спливаючих вікон і підписок.\n\nПульт ТВ — незалежний застосунок і не пов’язаний із Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google чи іншими виробниками ТВ. Усі торговельні марки належать їхнім власникам."
+  },
+  {
+   "language": "Russian",
+   "codes": [
+    "ru"
+   ],
+   "name": "Пульт для ТВ: Универсальный",
+   "subtitle": "Все бренды ТВ, без рекламы",
+   "keywords": "телевизор,тв,смарт,управление,дистанционный,андроид,приставка,громкость,бесплатно,телевізор,пульт",
+   "promotionalText": "Один пульт для всех телевизоров дома. Находит ТВ в Wi-Fi за секунды. Бесплатно, без рекламы.",
+   "description": "Один красивый пульт для всех ваших телевизоров. Откройте приложение, оно само найдёт ТВ в Wi-Fi, и можно управлять. Без настроек, аккаунта и рекламы.\n\nРАБОТАЕТ С\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV с Google TV / Android TV, Samsung Tizen (2016 и новее), LG webOS, Roku TV, Sony Bravia и Vizio SmartCast.\n\nВОЗМОЖНОСТИ\n• Автоматический поиск телевизора в вашей Wi-Fi\n• Панель-дисплей: уровень громкости, имя ТВ и статус\n• Плавный джойстик со свайпами или полноценный тачпад\n• Клавиатура: вводите поиск прямо на телевизоре\n• Быстрый запуск: Netflix, YouTube, Prime Video, Disney+\n• Громкость, звук, каналы, питание, источник, цифры\n• Виброотклик, плавные анимации и тёмный дизайн\n• Помнит ваши ТВ и подключается сам\n\nКАК ЭТО РАБОТАЕТ\niPhone и телевизор должны быть в одной сети Wi-Fi. В первый раз разрешите подключение на экране ТВ или введите код, который он покажет. Это всё.\n\nБЕСПЛАТНО, БЕЗ РЕКЛАМЫ\nБез баннеров, всплывающих окон и подписок.\n\nПульт ТВ — независимое приложение и не связано с Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google или другими производителями ТВ. Все товарные знаки принадлежат их владельцам."
+  },
+  {
+   "language": "German",
+   "codes": [
+    "de-DE"
+   ],
+   "name": "TV Fernbedienung: Universal",
+   "subtitle": "Alle Marken, ohne Werbung",
+   "keywords": "fernseher,tv,smart,steuerung,android,box,stick,lautstärke,kostenlos,einfach,app,wifi,remote,control",
+   "promotionalText": "Eine Fernbedienung für jeden Fernseher im Haus. Findet deinen TV im WLAN in Sekunden. Gratis, ohne Werbung.",
+   "description": "Eine schöne Fernbedienung für alle deine Fernseher. App öffnen, sie findet den TV im WLAN, und los geht’s. Ohne Einrichtung, ohne Konto, ohne Werbung.\n\nFUNKTIONIERT MIT\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart-TVs mit Google TV / Android TV, Samsung Tizen (ab 2016), LG webOS, Roku TV, Sony Bravia und Vizio SmartCast.\n\nFUNKTIONEN\n• Automatische TV-Suche im WLAN\n• Display mit Lautstärke, TV-Name und Status in Echtzeit\n• Flüssiges Steuerkreuz mit Wischgesten oder ein Touchpad\n• Tastatur: Suchbegriffe direkt am TV eingeben\n• Schnellstart: Netflix, YouTube, Prime Video, Disney+\n• Lautstärke, Stumm, Sender, Power, Quelle, Ziffern\n• Haptik, flüssige Animationen und dunkles Design\n• Merkt sich deine TVs und verbindet sich selbst\n\nSO FUNKTIONIERT’S\niPhone und Fernseher müssen im selben WLAN sein. Beim ersten Mal die Verbindung am TV erlauben oder den angezeigten Code eingeben. Fertig.\n\nGRATIS, OHNE WERBUNG\nKeine Banner, keine Pop-ups, keine Abos.\n\nDiese App ist unabhängig und steht in keiner Verbindung zu Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google oder anderen TV-Herstellern. Alle Marken gehören ihren Inhabern."
+  },
+  {
+   "language": "French",
+   "codes": [
+    "fr-FR"
+   ],
+   "name": "Télécommande TV Universelle",
+   "subtitle": "Toutes marques, sans pub",
+   "keywords": "télé,tv,smart,contrôle,android,box,clé,volume,gratuit,facile,app,wifi,remote,téléviseur,chaîne",
+   "promotionalText": "Une télécommande pour toutes les TV de la maison. Trouve votre TV en Wi-Fi en quelques secondes. Gratuit, sans pub.",
+   "description": "Une belle télécommande pour toutes vos TV. Ouvrez l’app, elle trouve votre TV sur le Wi-Fi, et c’est parti. Sans réglages, sans compte, sans pub.\n\nCOMPATIBLE AVEC\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV Google TV / Android TV, Samsung Tizen (2016 et plus récentes), LG webOS, Roku TV, Sony Bravia et Vizio SmartCast.\n\nFONCTIONS\n• Détection automatique de la TV sur votre Wi-Fi\n• Écran avec volume en direct, nom de la TV et état\n• Croix directionnelle fluide avec glissements, ou pavé tactile\n• Clavier : tapez vos recherches directement sur la TV\n• Lancement rapide : Netflix, YouTube, Prime Video, Disney+\n• Volume, muet, chaînes, marche, source, chiffres\n• Retour haptique, animations fluides et design sombre\n• Mémorise vos TV et se reconnecte tout seul\n\nCOMMENT ÇA MARCHE\nL’iPhone et la TV doivent être sur le même Wi-Fi. La première fois, autorisez la connexion sur la TV ou saisissez le code affiché. C’est tout.\n\nGRATUIT, SANS PUB\nPas de bannières, pas de pop-ups, pas d’abonnement.\n\nCette app est indépendante et n’est ni affiliée ni approuvée par Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google ou un autre fabricant de TV. Les marques appartiennent à leurs propriétaires."
+  },
+  {
+   "language": "Spanish (Spain)",
+   "codes": [
+    "es-ES"
+   ],
+   "name": "Mando TV: Control Universal",
+   "subtitle": "Todas las marcas, sin anuncios",
+   "keywords": "televisor,tele,tv,smart,remoto,control,android,box,volumen,gratis,fácil,app,wifi,televisión,canal",
+   "promotionalText": "Un mando para todas las teles de casa. Encuentra tu TV por Wi-Fi en segundos. Gratis y sin anuncios.",
+   "description": "Un mando bonito para todos tus televisores. Abre la app, encuentra tu TV en el Wi-Fi y listo. Sin configurar, sin cuenta y sin anuncios.\n\nFUNCIONA CON\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV con Google TV / Android TV, Samsung Tizen (2016 y posteriores), LG webOS, Roku TV, Sony Bravia y Vizio SmartCast.\n\nFUNCIONES\n• Búsqueda automática de la TV en tu Wi-Fi\n• Pantalla con volumen en vivo, nombre de la TV y estado\n• Cruceta fluida con gestos o un panel táctil completo\n• Teclado: escribe búsquedas directamente en la TV\n• Acceso rápido: Netflix, YouTube, Prime Video, Disney+\n• Volumen, silencio, canales, encendido, fuente, números\n• Vibración, animaciones fluidas y diseño oscuro\n• Recuerda tus TV y se reconecta solo\n\nCÓMO FUNCIONA\nEl iPhone y la TV deben estar en la misma red Wi-Fi. La primera vez, acepta la conexión en la TV o escribe el código que muestra. Eso es todo.\n\nGRATIS, SIN ANUNCIOS\nSin banners, sin ventanas emergentes, sin suscripciones.\n\nEsta app es independiente y no está afiliada ni respaldada por Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google ni otros fabricantes de TV. Las marcas pertenecen a sus dueños."
+  },
+  {
+   "language": "Spanish (Mexico)",
+   "codes": [
+    "es-MX"
+   ],
+   "name": "Control Remoto TV: Universal",
+   "subtitle": "Todas las marcas, sin anuncios",
+   "keywords": "televisor,tele,tv,smart,mando,control,android,box,volumen,gratis,fácil,app,wifi,televisión,canal",
+   "promotionalText": "Un control para todas las teles de tu casa. Encuentra tu TV por Wi-Fi en segundos. Gratis y sin anuncios.",
+   "description": "Un control bonito para todos tus televisores. Abre la app, encuentra tu TV en el Wi-Fi y listo. Sin configurar, sin cuenta y sin anuncios.\n\nFUNCIONA CON\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV con Google TV / Android TV, Samsung Tizen (2016 y posteriores), LG webOS, Roku TV, Sony Bravia y Vizio SmartCast.\n\nFUNCIONES\n• Búsqueda automática de la TV en tu Wi-Fi\n• Pantalla con volumen en vivo, nombre de la TV y estado\n• Cruceta fluida con gestos o un panel táctil completo\n• Teclado: escribe búsquedas directamente en la TV\n• Acceso rápido: Netflix, YouTube, Prime Video, Disney+\n• Volumen, silencio, canales, encendido, fuente, números\n• Vibración, animaciones fluidas y diseño oscuro\n• Recuerda tus TV y se reconecta solo\n\nCÓMO FUNCIONA\nEl iPhone y la TV deben estar en la misma red Wi-Fi. La primera vez, acepta la conexión en la TV o escribe el código que muestra. Eso es todo.\n\nGRATIS, SIN ANUNCIOS\nSin banners, sin ventanas emergentes, sin suscripciones.\n\nEsta app es independiente y no está afiliada ni respaldada por Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google ni otros fabricantes de TV. Las marcas pertenecen a sus dueños."
+  },
+  {
+   "language": "Italian",
+   "codes": [
+    "it"
+   ],
+   "name": "Telecomando TV Universale",
+   "subtitle": "Tutte le marche via Wi-Fi",
+   "keywords": "televisore,tv,smart,controllo,android,box,chiavetta,volume,gratis,facile,app,wifi,remote,canali",
+   "promotionalText": "Un solo telecomando per tutte le TV di casa. Trova la TV in Wi-Fi in pochi secondi. Gratis, senza pubblicità.",
+   "description": "Un bel telecomando per tutti i tuoi televisori. Apri l’app, trova la TV sul Wi-Fi e sei pronto. Niente configurazione, niente account, niente pubblicità.\n\nFUNZIONA CON\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV con Google TV / Android TV, Samsung Tizen (dal 2016), LG webOS, Roku TV, Sony Bravia e Vizio SmartCast.\n\nFUNZIONI\n• Ricerca automatica della TV sul tuo Wi-Fi\n• Display con volume in tempo reale, nome della TV e stato\n• Croce direzionale fluida con swipe o un touchpad completo\n• Tastiera: scrivi le ricerche direttamente sulla TV\n• Avvio rapido: Netflix, YouTube, Prime Video, Disney+\n• Volume, muto, canali, accensione, sorgente, numeri\n• Feedback aptico, animazioni fluide e design scuro\n• Ricorda le tue TV e si riconnette da solo\n\nCOME FUNZIONA\niPhone e TV devono essere sulla stessa rete Wi-Fi. La prima volta consenti la connessione sulla TV o inserisci il codice mostrato. Tutto qui.\n\nGRATIS, SENZA PUBBLICITÀ\nNiente banner, niente pop-up, niente abbonamenti.\n\nQuesta app è indipendente e non è affiliata né approvata da Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google o altri produttori di TV. I marchi appartengono ai rispettivi proprietari."
+  },
+  {
+   "language": "Portuguese (Brazil)",
+   "codes": [
+    "pt-BR"
+   ],
+   "name": "Controle Remoto TV: Universal",
+   "subtitle": "Todas as marcas, sem anúncios",
+   "keywords": "televisão,tv,smart,controlar,android,box,volume,grátis,fácil,app,wifi,remoto,canal,televisor",
+   "promotionalText": "Um controle para todas as TVs da casa. Encontra sua TV no Wi-Fi em segundos. Grátis e sem anúncios.",
+   "description": "Um controle bonito para todas as suas TVs. Abra o app, ele encontra a TV no Wi-Fi e pronto. Sem configuração, sem conta e sem anúncios.\n\nFUNCIONA COM\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TVs com Google TV / Android TV, Samsung Tizen (2016 em diante), LG webOS, Roku TV, Sony Bravia e Vizio SmartCast.\n\nRECURSOS\n• Busca automática da TV no seu Wi-Fi\n• Painel com volume ao vivo, nome da TV e status\n• Direcional suave com gestos ou um touchpad completo\n• Teclado: digite buscas direto na TV\n• Atalhos: Netflix, YouTube, Prime Video, Disney+\n• Volume, mudo, canais, liga/desliga, fonte, números\n• Vibração, animações suaves e visual escuro\n• Lembra suas TVs e reconecta sozinho\n\nCOMO FUNCIONA\nO iPhone e a TV precisam estar na mesma rede Wi-Fi. Na primeira vez, permita a conexão na TV ou digite o código mostrado. Só isso.\n\nGRÁTIS, SEM ANÚNCIOS\nSem banners, sem pop-ups, sem assinaturas.\n\nEste app é independente e não é afiliado nem endossado por Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google ou outros fabricantes de TV. As marcas pertencem aos seus donos."
+  },
+  {
+   "language": "Polish",
+   "codes": [
+    "pl"
+   ],
+   "name": "Pilot do TV: Uniwersalny",
+   "subtitle": "Wszystkie marki, bez reklam",
+   "keywords": "telewizor,tv,smart,sterowanie,android,box,głośność,darmowy,łatwy,aplikacja,wifi,remote,kanały",
+   "promotionalText": "Jeden pilot do wszystkich telewizorów w domu. Znajduje TV w Wi-Fi w kilka sekund. Za darmo, bez reklam.",
+   "description": "Jeden piękny pilot do wszystkich twoich telewizorów. Otwórz aplikację, znajdzie TV w Wi-Fi i gotowe. Bez konfiguracji, konta i reklam.\n\nDZIAŁA Z\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV z Google TV / Android TV, Samsung Tizen (od 2016), LG webOS, Roku TV, Sony Bravia i Vizio SmartCast.\n\nFUNKCJE\n• Automatyczne wyszukiwanie TV w twojej sieci Wi-Fi\n• Wyświetlacz z głośnością na żywo, nazwą TV i stanem\n• Płynny krzyżak z gestami lub pełny touchpad\n• Klawiatura: wpisuj wyszukiwania prosto na TV\n• Szybki start: Netflix, YouTube, Prime Video, Disney+\n• Głośność, wyciszenie, kanały, zasilanie, źródło, cyfry\n• Wibracje, płynne animacje i ciemny wygląd\n• Pamięta twoje TV i łączy się sam\n\nJAK TO DZIAŁA\niPhone i telewizor muszą być w tej samej sieci Wi-Fi. Za pierwszym razem zezwól na połączenie na ekranie TV lub wpisz wyświetlony kod. To wszystko.\n\nZA DARMO, BEZ REKLAM\nBez banerów, wyskakujących okien i subskrypcji.\n\nTa aplikacja jest niezależna i nie jest powiązana z Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google ani innymi producentami TV. Znaki towarowe należą do ich właścicieli."
+  },
+  {
+   "language": "Turkish",
+   "codes": [
+    "tr"
+   ],
+   "name": "TV Kumandası: Evrensel",
+   "subtitle": "Tüm markalar, reklamsız",
+   "keywords": "televizyon,tv,akıllı,smart,kontrol,android,box,ses,ücretsiz,kolay,uygulama,wifi,uzaktan,kanal",
+   "promotionalText": "Evdeki tüm televizyonlar için tek kumanda. TV’nizi Wi-Fi’da saniyeler içinde bulur. Ücretsiz, reklamsız.",
+   "description": "Tüm televizyonlarınız için tek ve şık bir kumanda. Uygulamayı açın, TV’yi Wi-Fi’da bulsun, kontrol sizde. Kurulum, hesap ve reklam yok.\n\nUYUMLU\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nGoogle TV / Android TV’li akıllı TV’ler, Samsung Tizen (2016 ve sonrası), LG webOS, Roku TV, Sony Bravia ve Vizio SmartCast.\n\nÖZELLİKLER\n• Wi-Fi’da otomatik TV bulma\n• Canlı ses seviyesi, TV adı ve durum gösteren ekran\n• Kaydırma destekli akıcı yön tuşları veya tam touchpad\n• Klavye: aramaları doğrudan TV’de yazın\n• Hızlı açılış: Netflix, YouTube, Prime Video, Disney+\n• Ses, sessiz, kanallar, güç, kaynak, rakamlar\n• Titreşim, akıcı animasyonlar ve koyu tasarım\n• TV’lerinizi hatırlar ve kendisi bağlanır\n\nNASIL ÇALIŞIR\niPhone ve TV aynı Wi-Fi ağında olmalı. İlk seferde TV ekranında bağlantıya izin verin veya gösterilen kodu girin. Hepsi bu.\n\nÜCRETSİZ, REKLAMSIZ\nBanner yok, açılır pencere yok, abonelik yok.\n\nBu uygulama bağımsızdır; Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google veya başka bir TV üreticisiyle bağlantılı değildir. Tüm markalar sahiplerine aittir."
+  },
+  {
+   "language": "English (Australia)",
+   "codes": [
+    "en-AU"
+   ],
+   "name": "TV Remote: Universal Smart TV",
+   "subtitle": "All Brands · Wi-Fi · No Ads",
+   "keywords": "control,controller,television,tv,smart,universal,android,cast,stick,box,app,free,easy,wifi,ir,volume",
+   "promotionalText": "One remote for every TV in your home. Finds your TV on Wi-Fi in seconds. Free, no ads.",
+   "description": "One beautiful remote for all your TVs. Open the app, it finds your TV on Wi-Fi, and you are in control. No setup, no account, no ads.\n\nWORKS WITH\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TVs with Google TV / Android TV, Samsung Tizen (2016 and newer), LG webOS, Roku TV, Sony Bravia and Vizio SmartCast.\n\nFEATURES\n• Automatic TV discovery on your Wi-Fi\n• Display panel with live volume level, TV name and status\n• Smooth D-pad with swipes, or a full touchpad\n• Keyboard: type searches right on the TV\n• Quick launch: Netflix, YouTube, Prime Video, Disney+\n• Volume, mute, channels, power, input, numbers\n• Haptics, smooth animations and a dark design\n• Remembers your TVs and reconnects by itself\n\nHOW IT WORKS\nYour iPhone and TV must be on the same Wi-Fi network. The first time, allow the connection on the TV screen or enter the code it shows. That is all.\n\nFREE, NO ADS\nNo banners, no pop-ups, no subscriptions.\n\nTV Remote is an independent app and is not affiliated with or endorsed by Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google or any other TV maker. All trademarks belong to their owners."
+  },
+  {
+   "language": "English (Canada)",
+   "codes": [
+    "en-CA"
+   ],
+   "name": "TV Remote: Universal Smart TV",
+   "subtitle": "All Brands · Wi-Fi · No Ads",
+   "keywords": "control,controller,television,tv,smart,universal,android,cast,stick,box,app,free,easy,wifi,ir,volume",
+   "promotionalText": "One remote for every TV in your home. Finds your TV on Wi-Fi in seconds. Free, no ads.",
+   "description": "One beautiful remote for all your TVs. Open the app, it finds your TV on Wi-Fi, and you are in control. No setup, no account, no ads.\n\nWORKS WITH\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TVs with Google TV / Android TV, Samsung Tizen (2016 and newer), LG webOS, Roku TV, Sony Bravia and Vizio SmartCast.\n\nFEATURES\n• Automatic TV discovery on your Wi-Fi\n• Display panel with live volume level, TV name and status\n• Smooth D-pad with swipes, or a full touchpad\n• Keyboard: type searches right on the TV\n• Quick launch: Netflix, YouTube, Prime Video, Disney+\n• Volume, mute, channels, power, input, numbers\n• Haptics, smooth animations and a dark design\n• Remembers your TVs and reconnects by itself\n\nHOW IT WORKS\nYour iPhone and TV must be on the same Wi-Fi network. The first time, allow the connection on the TV screen or enter the code it shows. That is all.\n\nFREE, NO ADS\nNo banners, no pop-ups, no subscriptions.\n\nTV Remote is an independent app and is not affiliated with or endorsed by Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google or any other TV maker. All trademarks belong to their owners."
+  },
+  {
+   "language": "French (Canada)",
+   "codes": [
+    "fr-CA"
+   ],
+   "name": "Télécommande TV Universelle",
+   "subtitle": "Toutes marques, sans pub",
+   "keywords": "télé,tv,smart,contrôle,android,box,clé,volume,gratuit,facile,app,wifi,remote,téléviseur,chaîne",
+   "promotionalText": "Une télécommande pour toutes les TV de la maison. Trouve votre TV en Wi-Fi en quelques secondes. Gratuit, sans pub.",
+   "description": "Une belle télécommande pour toutes vos TV. Ouvrez l’app, elle trouve votre TV sur le Wi-Fi, et c’est parti. Sans réglages, sans compte, sans pub.\n\nCOMPATIBLE AVEC\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV Google TV / Android TV, Samsung Tizen (2016 et plus récentes), LG webOS, Roku TV, Sony Bravia et Vizio SmartCast.\n\nFONCTIONS\n• Détection automatique de la TV sur votre Wi-Fi\n• Écran avec volume en direct, nom de la TV et état\n• Croix directionnelle fluide avec glissements, ou pavé tactile\n• Clavier : tapez vos recherches directement sur la TV\n• Lancement rapide : Netflix, YouTube, Prime Video, Disney+\n• Volume, muet, chaînes, marche, source, chiffres\n• Retour haptique, animations fluides et design sombre\n• Mémorise vos TV et se reconnecte tout seul\n\nCOMMENT ÇA MARCHE\nL’iPhone et la TV doivent être sur le même Wi-Fi. La première fois, autorisez la connexion sur la TV ou saisissez le code affiché. C’est tout.\n\nGRATUIT, SANS PUB\nPas de bannières, pas de pop-ups, pas d’abonnement.\n\nCette app est indépendante et n’est ni affiliée ni approuvée par Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google ou un autre fabricant de TV. Les marques appartiennent à leurs propriétaires."
+  },
+  {
+   "language": "Japanese",
+   "codes": [
+    "ja"
+   ],
+   "name": "テレビリモコン: 全メーカー対応",
+   "subtitle": "Wi-Fiで操作・広告なし・無料",
+   "keywords": "テレビ,リモコン,スマートテレビ,アンドロイド,操作,音量,無料,簡単,アプリ,チャンネル,ユニバーサル,万能",
+   "promotionalText": "家中のテレビをひとつのリモコンで。Wi-Fi上のテレビを数秒で見つけます。無料、広告なし。",
+   "description": "すべてのテレビに使える、美しいリモコン。アプリを開くとWi-Fi上のテレビを自動で見つけ、すぐに操作できます。設定もアカウントも広告もありません。\n\n対応機種\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nGoogle TV / Android TV搭載テレビ、Samsung Tizen（2016年以降）、LG webOS、Roku TV、Sony Bravia、Vizio SmartCast。\n\n主な機能\n• Wi-Fi上のテレビを自動検出\n• 音量・テレビ名・状態をリアルタイム表示するディスプレイ\n• スワイプ対応のなめらかな十字キー、またはタッチパッド\n• キーボード：テレビで検索文字を入力\n• すぐ起動：Netflix、YouTube、Prime Video、Disney+\n• 音量、消音、チャンネル、電源、入力切替、数字\n• 触覚フィードバック、なめらかなアニメーション、ダークデザイン\n• テレビを記憶して自動で再接続\n\n使い方\niPhoneとテレビを同じWi-Fiに接続してください。初回はテレビ画面で接続を許可するか、表示されたコードを入力します。それだけです。\n\n無料・広告なし\nバナーもポップアップもサブスクリプションもありません。\n\n本アプリは独立したアプリであり、Samsung、LG、Xiaomi、Sony、TCL、Roku、Vizio、Googleその他のテレビメーカーとは関係ありません。各商標は各所有者に帰属します。"
+  },
+  {
+   "language": "Portuguese (Portugal)",
+   "codes": [
+    "pt-PT"
+   ],
+   "name": "Comando TV: Universal",
+   "subtitle": "Todas as marcas, sem anúncios",
+   "keywords": "televisão,tv,smart,controlo,android,box,volume,grátis,fácil,app,wifi,remoto,canal,televisor",
+   "promotionalText": "Um comando para todas as TV da casa. Encontra a sua TV no Wi-Fi em segundos. Grátis e sem anúncios.",
+   "description": "Um comando bonito para todas as suas TV. Abra a app, ela encontra a TV no Wi-Fi e pronto. Sem configuração, sem conta e sem anúncios.\n\nFUNCIONA COM\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV com Google TV / Android TV, Samsung Tizen (2016 em diante), LG webOS, Roku TV, Sony Bravia e Vizio SmartCast.\n\nFUNCIONALIDADES\n• Pesquisa automática da TV no seu Wi-Fi\n• Ecrã com volume em tempo real, nome da TV e estado\n• Direcional fluido com gestos ou um touchpad completo\n• Teclado: escreva pesquisas diretamente na TV\n• Atalhos: Netflix, YouTube, Prime Video, Disney+\n• Volume, silêncio, canais, ligar, fonte, números\n• Vibração, animações fluidas e design escuro\n• Memoriza as suas TV e volta a ligar-se sozinha\n\nCOMO FUNCIONA\nO iPhone e a TV têm de estar na mesma rede Wi-Fi. Da primeira vez, permita a ligação na TV ou introduza o código mostrado. É só isso.\n\nGRÁTIS, SEM ANÚNCIOS\nSem banners, sem pop-ups, sem subscrições.\n\nEsta app é independente e não está associada nem é aprovada pela Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google ou outros fabricantes de TV. As marcas pertencem aos seus titulares."
+  },
+  {
+   "language": "Dutch",
+   "codes": [
+    "nl-NL"
+   ],
+   "name": "TV Afstandsbediening: Alle tv",
+   "subtitle": "Alle merken, zonder reclame",
+   "keywords": "televisie,tv,smart,bediening,android,box,volume,gratis,makkelijk,app,wifi,remote,zenders,kastje",
+   "promotionalText": "Eén afstandsbediening voor elke tv in huis. Vindt je tv binnen seconden via wifi. Gratis, zonder reclame.",
+   "description": "Eén mooie afstandsbediening voor al je tv’s. Open de app, hij vindt je tv op wifi en je kunt meteen bedienen. Geen instellingen, geen account, geen reclame.\n\nWERKT MET\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart-tv’s met Google TV / Android TV, Samsung Tizen (2016 en nieuwer), LG webOS, Roku TV, Sony Bravia en Vizio SmartCast.\n\nFUNCTIES\n• Vindt je tv automatisch op wifi\n• Display met live volume, tv-naam en status\n• Soepele pijltjestoetsen met vegen of een volledig touchpad\n• Toetsenbord: typ zoekopdrachten direct op de tv\n• Snel starten: Netflix, YouTube, Prime Video, Disney+\n• Volume, dempen, zenders, aan/uit, bron, cijfers\n• Haptiek, vloeiende animaties en donker ontwerp\n• Onthoudt je tv’s en maakt zelf verbinding\n\nZO WERKT HET\nJe iPhone en tv moeten op hetzelfde wifi-netwerk zitten. Sta de eerste keer de verbinding toe op de tv of voer de getoonde code in. Klaar.\n\nGRATIS, ZONDER RECLAME\nGeen banners, geen pop-ups, geen abonnementen.\n\nDeze app is onafhankelijk en niet gelieerd aan of goedgekeurd door Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google of andere tv-merken. Alle merken zijn van hun eigenaars."
+  },
+  {
+   "language": "Swedish",
+   "codes": [
+    "sv"
+   ],
+   "name": "TV-fjärrkontroll: Universal",
+   "subtitle": "Alla märken, ingen reklam",
+   "keywords": "tv,smart,styrning,android,box,volym,gratis,enkel,app,wifi,remote,kanaler,dosa,television",
+   "promotionalText": "En fjärrkontroll för alla tv-apparater hemma. Hittar din tv på wifi på några sekunder. Gratis, utan reklam.",
+   "description": "En snygg fjärrkontroll för alla dina tv-apparater. Öppna appen, den hittar tv:n på wifi och du kan styra direkt. Inga inställningar, inget konto, ingen reklam.\n\nFUNGERAR MED\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart-tv med Google TV / Android TV, Samsung Tizen (2016 och senare), LG webOS, Roku TV, Sony Bravia och Vizio SmartCast.\n\nFUNKTIONER\n• Hittar tv:n automatiskt på wifi\n• Display med volym i realtid, tv-namn och status\n• Mjuk styrknapp med svep eller en hel styrplatta\n• Tangentbord: skriv sökningar direkt på tv:n\n• Snabbstart: Netflix, YouTube, Prime Video, Disney+\n• Volym, ljud av, kanaler, ström, källa, siffror\n• Haptik, mjuka animationer och mörk design\n• Minns dina tv-apparater och ansluter själv\n\nSÅ FUNGERAR DET\niPhone och tv måste vara på samma wifi. Första gången tillåter du anslutningen på tv:n eller anger koden som visas. Klart.\n\nGRATIS, INGEN REKLAM\nInga banners, inga popup-fönster, inga prenumerationer.\n\nAppen är fristående och inte ansluten till eller godkänd av Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google eller andra tv-tillverkare. Alla varumärken tillhör sina ägare."
+  },
+  {
+   "language": "Danish",
+   "codes": [
+    "da"
+   ],
+   "name": "TV-fjernbetjening: Universal",
+   "subtitle": "Alle mærker, ingen reklamer",
+   "keywords": "fjernsyn,tv,smart,styring,android,boks,lydstyrke,gratis,nem,app,wifi,remote,kanaler,betjening",
+   "promotionalText": "Én fjernbetjening til alle tv’er i hjemmet. Finder dit tv på wi-fi på få sekunder. Gratis, uden reklamer.",
+   "description": "Én flot fjernbetjening til alle dine tv’er. Åbn appen, den finder dit tv på wi-fi, og du kan styre med det samme. Ingen opsætning, ingen konto, ingen reklamer.\n\nVIRKER MED\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart-tv’er med Google TV / Android TV, Samsung Tizen (2016 og nyere), LG webOS, Roku TV, Sony Bravia og Vizio SmartCast.\n\nFUNKTIONER\n• Finder automatisk dit tv på wi-fi\n• Display med lydstyrke, tv-navn og status i realtid\n• Glat retningsknap med swipe eller en hel touchpad\n• Tastatur: skriv søgninger direkte på tv’et\n• Hurtigstart: Netflix, YouTube, Prime Video, Disney+\n• Lydstyrke, lydløs, kanaler, tænd/sluk, kilde, tal\n• Haptik, glatte animationer og mørkt design\n• Husker dine tv’er og forbinder selv\n\nSÅDAN VIRKER DET\niPhone og tv skal være på samme wi-fi. Første gang tillader du forbindelsen på tv’et eller indtaster koden, det viser. Det er det hele.\n\nGRATIS, INGEN REKLAMER\nIngen bannere, ingen pop-ups, ingen abonnementer.\n\nAppen er uafhængig og ikke tilknyttet eller godkendt af Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google eller andre tv-producenter. Alle varemærker tilhører deres ejere."
+  },
+  {
+   "language": "Norwegian",
+   "codes": [
+    "no"
+   ],
+   "name": "TV-fjernkontroll: Universal",
+   "subtitle": "Alle merker, ingen reklame",
+   "keywords": "fjernsyn,tv,smart,styring,android,boks,volum,gratis,enkel,app,wifi,remote,kanaler,kontroll",
+   "promotionalText": "Én fjernkontroll for alle TV-er hjemme. Finner TV-en på Wi-Fi på sekunder. Gratis, uten reklame.",
+   "description": "Én fin fjernkontroll for alle TV-ene dine. Åpne appen, den finner TV-en på Wi-Fi, og du kan styre med en gang. Ingen oppsett, ingen konto, ingen reklame.\n\nFUNGERER MED\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart-TV-er med Google TV / Android TV, Samsung Tizen (2016 og nyere), LG webOS, Roku TV, Sony Bravia og Vizio SmartCast.\n\nFUNKSJONER\n• Finner TV-en automatisk på Wi-Fi\n• Display med volum, TV-navn og status i sanntid\n• Myk retningsknapp med sveip eller en full styreplate\n• Tastatur: skriv søk rett på TV-en\n• Hurtigstart: Netflix, YouTube, Prime Video, Disney+\n• Volum, lydløs, kanaler, av/på, kilde, tall\n• Haptikk, myke animasjoner og mørkt design\n• Husker TV-ene dine og kobler til selv\n\nSLIK FUNGERER DET\niPhone og TV må være på samme Wi-Fi. Første gang tillater du tilkoblingen på TV-en eller skriver inn koden den viser. Det er alt.\n\nGRATIS, INGEN REKLAME\nIngen bannere, ingen popup-vinduer, ingen abonnementer.\n\nAppen er uavhengig og ikke tilknyttet eller godkjent av Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google eller andre TV-produsenter. Alle varemerker tilhører sine eiere."
+  },
+  {
+   "language": "Finnish",
+   "codes": [
+    "fi"
+   ],
+   "name": "TV-kaukosäädin: Universal",
+   "subtitle": "Kaikki merkit, ei mainoksia",
+   "keywords": "televisio,tv,älytv,ohjain,android,boksi,äänenvoimakkuus,ilmainen,helppo,sovellus,wifi,kanavat",
+   "promotionalText": "Yksi kaukosäädin kodin kaikkiin televisioihin. Löytää TV:n Wi-Fistä sekunneissa. Ilmainen, ei mainoksia.",
+   "description": "Yksi kaunis kaukosäädin kaikkiin televisioihisi. Avaa sovellus, se löytää TV:n Wi-Fistä ja voit ohjata heti. Ei asetuksia, ei tiliä, ei mainoksia.\n\nTOIMII\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nGoogle TV / Android TV -älytelevisiot, Samsung Tizen (2016 ja uudemmat), LG webOS, Roku TV, Sony Bravia ja Vizio SmartCast.\n\nOMINAISUUDET\n• Löytää TV:n automaattisesti Wi-Fistä\n• Näyttö, jossa äänenvoimakkuus, TV:n nimi ja tila reaaliajassa\n• Sujuva suuntanäppäin pyyhkäisyillä tai kokonainen kosketuslevy\n• Näppäimistö: kirjoita haut suoraan televisioon\n• Pikakäynnistys: Netflix, YouTube, Prime Video, Disney+\n• Äänenvoimakkuus, mykistys, kanavat, virta, lähde, numerot\n• Haptiikka, sujuvat animaatiot ja tumma ulkoasu\n• Muistaa televisiosi ja yhdistää itse\n\nNÄIN SE TOIMII\niPhonen ja TV:n täytyy olla samassa Wi-Fi-verkossa. Salli yhteys ensimmäisellä kerralla TV:ssä tai syötä sen näyttämä koodi. Siinä kaikki.\n\nILMAINEN, EI MAINOKSIA\nEi bannereita, ei ponnahdusikkunoita, ei tilauksia.\n\nSovellus on itsenäinen eikä liity Samsungiin, LG:hen, Xiaomiin, Sonyyn, TCL:ään, Rokuun, Vizioon, Googleen tai muihin TV-valmistajiin. Tavaramerkit kuuluvat omistajilleen."
+  },
+  {
+   "language": "Czech",
+   "codes": [
+    "cs"
+   ],
+   "name": "Ovladač na TV: Univerzální",
+   "subtitle": "Všechny značky, bez reklam",
+   "keywords": "televize,tv,smart,ovládání,android,box,hlasitost,zdarma,snadný,aplikace,wifi,dálkový,kanály",
+   "promotionalText": "Jeden ovladač pro všechny televize doma. Najde TV ve Wi-Fi za pár sekund. Zdarma, bez reklam.",
+   "description": "Jeden krásný ovladač pro všechny vaše televize. Otevřete aplikaci, najde TV ve Wi-Fi a můžete ovládat. Bez nastavování, účtu a reklam.\n\nFUNGUJE S\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV s Google TV / Android TV, Samsung Tizen (2016 a novější), LG webOS, Roku TV, Sony Bravia a Vizio SmartCast.\n\nFUNKCE\n• Automatické hledání TV ve vaší Wi-Fi\n• Displej s hlasitostí, názvem TV a stavem v reálném čase\n• Plynulý směrový ovladač s gesty nebo celý touchpad\n• Klávesnice: pište hledání přímo na TV\n• Rychlé spuštění: Netflix, YouTube, Prime Video, Disney+\n• Hlasitost, ztlumení, kanály, napájení, zdroj, čísla\n• Haptika, plynulé animace a tmavý design\n• Pamatuje si vaše TV a připojí se sám\n\nJAK TO FUNGUJE\niPhone a televize musí být ve stejné Wi-Fi. Poprvé povolte připojení na obrazovce TV nebo zadejte zobrazený kód. To je vše.\n\nZDARMA, BEZ REKLAM\nŽádné bannery, vyskakovací okna ani předplatné.\n\nTato aplikace je nezávislá a není spojena se Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google ani jinými výrobci TV. Ochranné známky patří jejich vlastníkům."
+  },
+  {
+   "language": "Romanian",
+   "codes": [
+    "ro"
+   ],
+   "name": "Telecomandă TV: Universală",
+   "subtitle": "Toate mărcile, fără reclame",
+   "keywords": "televizor,tv,smart,control,android,box,volum,gratuit,simplu,aplicație,wifi,remote,canale",
+   "promotionalText": "O singură telecomandă pentru toate televizoarele din casă. Găsește TV-ul pe Wi-Fi în câteva secunde. Gratuit, fără reclame.",
+   "description": "O telecomandă frumoasă pentru toate televizoarele tale. Deschide aplicația, găsește TV-ul pe Wi-Fi și poți controla imediat. Fără setări, fără cont, fără reclame.\n\nFUNCȚIONEAZĂ CU\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV cu Google TV / Android TV, Samsung Tizen (2016 și mai noi), LG webOS, Roku TV, Sony Bravia și Vizio SmartCast.\n\nFUNCȚII\n• Găsește automat TV-ul pe Wi-Fi\n• Ecran cu volumul în timp real, numele TV-ului și starea\n• Săgeți fluide cu glisare sau un touchpad complet\n• Tastatură: scrie căutări direct pe TV\n• Lansare rapidă: Netflix, YouTube, Prime Video, Disney+\n• Volum, mut, canale, pornire, sursă, cifre\n• Vibrații, animații fluide și design întunecat\n• Ține minte televizoarele și se reconectează singură\n\nCUM FUNCȚIONEAZĂ\niPhone-ul și TV-ul trebuie să fie în aceeași rețea Wi-Fi. Prima dată, permite conexiunea pe TV sau introdu codul afișat. Atât.\n\nGRATUIT, FĂRĂ RECLAME\nFără bannere, fără ferestre pop-up, fără abonamente.\n\nAceastă aplicație este independentă și nu este afiliată cu Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google sau alți producători de TV. Mărcile aparțin proprietarilor lor."
+  },
+  {
+   "language": "Hungarian",
+   "codes": [
+    "hu"
+   ],
+   "name": "TV Távirányító: Univerzális",
+   "subtitle": "Minden márka, reklám nélkül",
+   "keywords": "televízió,tv,okostv,vezérlés,android,box,hangerő,ingyenes,egyszerű,app,wifi,távirányító,csatorna",
+   "promotionalText": "Egy távirányító az otthon összes tévéjéhez. Másodpercek alatt megtalálja a tévét a Wi-Fin. Ingyenes, reklám nélkül.",
+   "description": "Egy szép távirányító minden tévédhez. Nyisd meg az appot, megtalálja a tévét a Wi-Fin, és már irányíthatod is. Beállítás, fiók és reklám nélkül.\n\nKOMPATIBILIS\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nGoogle TV / Android TV okostévék, Samsung Tizen (2016-tól), LG webOS, Roku TV, Sony Bravia és Vizio SmartCast.\n\nFUNKCIÓK\n• Automatikusan megtalálja a tévét a Wi-Fin\n• Kijelző élő hangerővel, tévénévvel és állapottal\n• Sima iránygombok húzással vagy teljes touchpad\n• Billentyűzet: keress közvetlenül a tévén\n• Gyorsindítás: Netflix, YouTube, Prime Video, Disney+\n• Hangerő, némítás, csatornák, be/ki, forrás, számok\n• Rezgés, sima animációk és sötét dizájn\n• Megjegyzi a tévéidet és magától csatlakozik\n\nHOGYAN MŰKÖDIK\nAz iPhone-nak és a tévének ugyanazon a Wi-Fin kell lennie. Először engedélyezd a kapcsolatot a tévén, vagy írd be a megjelenő kódot. Ennyi.\n\nINGYENES, REKLÁM NÉLKÜL\nNincs banner, nincs felugró ablak, nincs előfizetés.\n\nEz az app független, és nem áll kapcsolatban a Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google vagy más tévégyártó céggel. A védjegyek tulajdonosaikéi."
+  },
+  {
+   "language": "Greek",
+   "codes": [
+    "el"
+   ],
+   "name": "Τηλεχειριστήριο TV: Universal",
+   "subtitle": "Όλες οι μάρκες TV, μέσω Wi-Fi",
+   "keywords": "τηλεόραση,tv,smart,έλεγχος,android,box,ένταση,δωρεάν,εύκολο,εφαρμογή,wifi,κανάλια,remote",
+   "promotionalText": "Ένα τηλεχειριστήριο για όλες τις τηλεοράσεις του σπιτιού. Βρίσκει την TV στο Wi-Fi σε δευτερόλεπτα. Δωρεάν, χωρίς διαφημίσεις.",
+   "description": "Ένα όμορφο τηλεχειριστήριο για όλες τις τηλεοράσεις σας. Ανοίξτε την εφαρμογή, βρίσκει την TV στο Wi-Fi και την ελέγχετε αμέσως. Χωρίς ρυθμίσεις, λογαριασμό ή διαφημίσεις.\n\nΣΥΜΒΑΤΟ ΜΕ\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV με Google TV / Android TV, Samsung Tizen (2016 και νεότερες), LG webOS, Roku TV, Sony Bravia και Vizio SmartCast.\n\nΔΥΝΑΤΟΤΗΤΕΣ\n• Αυτόματη εύρεση της TV στο Wi-Fi\n• Οθόνη με ζωντανή ένταση, όνομα TV και κατάσταση\n• Ομαλά βελάκια με σάρωση ή πλήρες touchpad\n• Πληκτρολόγιο: γράψτε αναζητήσεις στην TV\n• Γρήγορη εκκίνηση: Netflix, YouTube, Prime Video, Disney+\n• Ένταση, σίγαση, κανάλια, ενεργοποίηση, πηγή, αριθμοί\n• Απτική απόκριση, ομαλά εφέ και σκούρο design\n• Θυμάται τις τηλεοράσεις σας και συνδέεται μόνο του\n\nΠΩΣ ΛΕΙΤΟΥΡΓΕΙ\nΤο iPhone και η TV πρέπει να είναι στο ίδιο Wi-Fi. Την πρώτη φορά επιτρέψτε τη σύνδεση στην TV ή πληκτρολογήστε τον κωδικό που εμφανίζει. Αυτό είναι όλο.\n\nΔΩΡΕΑΝ, ΧΩΡΙΣ ΔΙΑΦΗΜΙΣΕΙΣ\nΧωρίς banner, αναδυόμενα παράθυρα ή συνδρομές.\n\nΗ εφαρμογή είναι ανεξάρτητη και δεν συνδέεται με τις Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google ή άλλους κατασκευαστές TV. Τα σήματα ανήκουν στους κατόχους τους."
+  },
+  {
+   "language": "Korean",
+   "codes": [
+    "ko"
+   ],
+   "name": "TV 리모컨: 만능 스마트 TV",
+   "subtitle": "모든 브랜드 · Wi-Fi · 광고 없음",
+   "keywords": "티비,리모콘,스마트티비,안드로이드,조작,볼륨,무료,쉬운,앱,채널,유니버설,텔레비전,컨트롤",
+   "promotionalText": "집 안의 모든 TV를 하나의 리모컨으로. Wi-Fi에서 TV를 몇 초 만에 찾습니다. 무료, 광고 없음.",
+   "description": "모든 TV를 위한 아름다운 리모컨. 앱을 열면 Wi-Fi에서 TV를 찾아 바로 조작할 수 있습니다. 설정도, 계정도, 광고도 없습니다.\n\n지원 기기\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nGoogle TV / Android TV 스마트 TV, Samsung Tizen(2016년 이후), LG webOS, Roku TV, Sony Bravia, Vizio SmartCast.\n\n기능\n• Wi-Fi에서 TV 자동 검색\n• 실시간 볼륨, TV 이름, 상태를 보여주는 디스플레이\n• 스와이프를 지원하는 부드러운 방향키 또는 터치패드\n• 키보드: TV에서 검색어 바로 입력\n• 빠른 실행: Netflix, YouTube, Prime Video, Disney+\n• 볼륨, 음소거, 채널, 전원, 입력, 숫자\n• 햅틱, 부드러운 애니메이션, 다크 디자인\n• TV를 기억하고 자동으로 다시 연결\n\n사용 방법\niPhone과 TV가 같은 Wi-Fi에 있어야 합니다. 처음에는 TV 화면에서 연결을 허용하거나 표시된 코드를 입력하세요. 그게 전부입니다.\n\n무료, 광고 없음\n배너, 팝업, 구독이 없습니다.\n\n이 앱은 독립 앱이며 Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google 또는 기타 TV 제조사와 관련이 없습니다. 모든 상표는 해당 소유자의 것입니다."
+  },
+  {
+   "language": "Chinese (Simplified)",
+   "codes": [
+    "zh-Hans"
+   ],
+   "name": "电视遥控器：万能智能电视",
+   "subtitle": "支持所有品牌 · Wi-Fi · 无广告",
+   "keywords": "遥控,电视,智能电视,安卓,盒子,音量,免费,简单,应用,频道,万能,投屏,控制",
+   "promotionalText": "一个遥控器控制家里所有电视。几秒内在 Wi-Fi 中找到电视。免费，无广告。",
+   "description": "一款适用于所有电视的精美遥控器。打开应用，它会在 Wi-Fi 中找到电视，立即即可控制。无需设置，无需账户，没有广告。\n\n支持\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\n搭载 Google TV / Android TV 的智能电视、Samsung Tizen（2016 年及以后）、LG webOS、Roku TV、Sony Bravia 和 Vizio SmartCast。\n\n功能\n• 在 Wi-Fi 中自动发现电视\n• 实时显示音量、电视名称和状态的显示屏\n• 支持滑动的流畅方向键或完整触控板\n• 键盘：直接在电视上输入搜索内容\n• 快速启动：Netflix、YouTube、Prime Video、Disney+\n• 音量、静音、频道、电源、信号源、数字\n• 触感反馈、流畅动画和深色设计\n• 记住你的电视并自动重新连接\n\n使用方法\niPhone 和电视需连接同一 Wi-Fi。首次使用时，在电视上允许连接或输入显示的代码即可。\n\n免费，无广告\n没有横幅、没有弹窗、没有订阅。\n\n本应用为独立应用，与 Samsung、LG、Xiaomi、Sony、TCL、Roku、Vizio、Google 或其他电视制造商无关联。所有商标归其各自所有者所有。"
+  },
+  {
+   "language": "Chinese (Traditional)",
+   "codes": [
+    "zh-Hant"
+   ],
+   "name": "電視遙控器：萬用智慧電視",
+   "subtitle": "支援所有品牌 · Wi-Fi · 無廣告",
+   "keywords": "遙控,電視,智慧電視,安卓,盒子,音量,免費,簡單,應用程式,頻道,萬用,投影,控制",
+   "promotionalText": "一個遙控器控制家中所有電視。幾秒內在 Wi-Fi 中找到電視。免費，無廣告。",
+   "description": "一款適用於所有電視的精美遙控器。開啟 App，它會在 Wi-Fi 中找到電視，立即就能控制。無需設定、無需帳號、沒有廣告。\n\n支援\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\n搭載 Google TV / Android TV 的智慧電視、Samsung Tizen（2016 年及以後）、LG webOS、Roku TV、Sony Bravia 和 Vizio SmartCast。\n\n功能\n• 在 Wi-Fi 中自動尋找電視\n• 即時顯示音量、電視名稱和狀態的顯示面板\n• 支援滑動的流暢方向鍵或完整觸控板\n• 鍵盤：直接在電視上輸入搜尋內容\n• 快速開啟：Netflix、YouTube、Prime Video、Disney+\n• 音量、靜音、頻道、電源、訊號源、數字\n• 觸覺回饋、流暢動畫和深色設計\n• 記住你的電視並自動重新連線\n\n使用方式\niPhone 和電視需連接同一個 Wi-Fi。第一次使用時，在電視上允許連線或輸入顯示的代碼即可。\n\n免費，無廣告\n沒有橫幅、沒有彈出視窗、沒有訂閱。\n\n本 App 為獨立應用程式，與 Samsung、LG、Xiaomi、Sony、TCL、Roku、Vizio、Google 或其他電視製造商無關聯。所有商標歸其各自所有者所有。"
+  },
+  {
+   "language": "Vietnamese",
+   "codes": [
+    "vi"
+   ],
+   "name": "Điều Khiển TV: Đa Năng",
+   "subtitle": "Mọi hãng TV, không quảng cáo",
+   "keywords": "tivi,tv,thông minh,smart,android,box,âm lượng,miễn phí,dễ dùng,ứng dụng,wifi,remote,kênh",
+   "promotionalText": "Một điều khiển cho mọi TV trong nhà. Tìm TV qua Wi-Fi trong vài giây. Miễn phí, không quảng cáo.",
+   "description": "Một điều khiển đẹp cho tất cả TV của bạn. Mở ứng dụng, nó tìm TV trong Wi-Fi và bạn điều khiển ngay. Không cần cài đặt, tài khoản hay quảng cáo.\n\nHỖ TRỢ\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV chạy Google TV / Android TV, Samsung Tizen (2016 trở về sau), LG webOS, Roku TV, Sony Bravia và Vizio SmartCast.\n\nTÍNH NĂNG\n• Tự động tìm TV trong Wi-Fi\n• Màn hình hiển thị âm lượng, tên TV và trạng thái trực tiếp\n• Phím điều hướng mượt với vuốt hoặc touchpad đầy đủ\n• Bàn phím: gõ tìm kiếm thẳng trên TV\n• Mở nhanh: Netflix, YouTube, Prime Video, Disney+\n• Âm lượng, tắt tiếng, kênh, nguồn, đầu vào, số\n• Rung phản hồi, hiệu ứng mượt và giao diện tối\n• Ghi nhớ TV và tự kết nối lại\n\nCÁCH HOẠT ĐỘNG\niPhone và TV phải cùng mạng Wi-Fi. Lần đầu, cho phép kết nối trên TV hoặc nhập mã hiển thị. Vậy là xong.\n\nMIỄN PHÍ, KHÔNG QUẢNG CÁO\nKhông banner, không cửa sổ bật lên, không gói thuê bao.\n\nỨng dụng này độc lập và không liên kết với Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google hay nhà sản xuất TV nào khác. Mọi nhãn hiệu thuộc về chủ sở hữu."
+  },
+  {
+   "language": "Thai",
+   "codes": [
+    "th"
+   ],
+   "name": "รีโมททีวี: ใช้ได้ทุกยี่ห้อ",
+   "subtitle": "ทุกแบรนด์ · Wi-Fi · ไม่มีโฆษณา",
+   "keywords": "ทีวี,รีโมท,สมาร์ททีวี,แอนดรอยด์,กล่อง,เสียง,ฟรี,ง่าย,แอป,ช่อง,ควบคุม,remote,tv",
+   "promotionalText": "รีโมทเดียวสำหรับทีวีทุกเครื่องในบ้าน ค้นหาทีวีใน Wi-Fi ได้ในไม่กี่วินาที ฟรี ไม่มีโฆษณา",
+   "description": "รีโมทสวยงามสำหรับทีวีทุกเครื่องของคุณ เปิดแอป แอปจะค้นหาทีวีใน Wi-Fi แล้วควบคุมได้ทันที ไม่ต้องตั้งค่า ไม่ต้องมีบัญชี ไม่มีโฆษณา\n\nรองรับ\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nสมาร์ททีวีที่ใช้ Google TV / Android TV, Samsung Tizen (2016 ขึ้นไป), LG webOS, Roku TV, Sony Bravia และ Vizio SmartCast\n\nฟีเจอร์\n• ค้นหาทีวีใน Wi-Fi อัตโนมัติ\n• จอแสดงระดับเสียง ชื่อทีวี และสถานะแบบเรียลไทม์\n• ปุ่มทิศทางลื่นไหลพร้อมการปัด หรือทัชแพดเต็มรูปแบบ\n• คีย์บอร์ด: พิมพ์ค้นหาบนทีวีได้เลย\n• เปิดด่วน: Netflix, YouTube, Prime Video, Disney+\n• เสียง ปิดเสียง ช่อง เปิด/ปิด แหล่งสัญญาณ ตัวเลข\n• การสั่น แอนิเมชันลื่นไหล และดีไซน์โทนมืด\n• จำทีวีของคุณและเชื่อมต่อใหม่เอง\n\nวิธีใช้งาน\niPhone และทีวีต้องอยู่ใน Wi-Fi เดียวกัน ครั้งแรกให้อนุญาตการเชื่อมต่อบนทีวีหรือป้อนรหัสที่แสดง แค่นั้นเอง\n\nฟรี ไม่มีโฆษณา\nไม่มีแบนเนอร์ ไม่มีป๊อปอัป ไม่มีการสมัครสมาชิก\n\nแอปนี้เป็นแอปอิสระ ไม่มีส่วนเกี่ยวข้องกับ Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google หรือผู้ผลิตทีวีรายอื่น เครื่องหมายการค้าทั้งหมดเป็นของเจ้าของ"
+  },
+  {
+   "language": "Indonesian",
+   "codes": [
+    "id"
+   ],
+   "name": "Remote TV: Universal Smart TV",
+   "subtitle": "Semua merek, tanpa iklan",
+   "keywords": "televisi,tv,smart,kontrol,android,box,volume,gratis,mudah,aplikasi,wifi,remot,saluran,pengendali",
+   "promotionalText": "Satu remote untuk semua TV di rumah. Menemukan TV di Wi-Fi dalam hitungan detik. Gratis, tanpa iklan.",
+   "description": "Satu remote cantik untuk semua TV Anda. Buka aplikasi, TV ditemukan di Wi-Fi, dan langsung bisa dikendalikan. Tanpa pengaturan, akun, atau iklan.\n\nBEKERJA DENGAN\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV dengan Google TV / Android TV, Samsung Tizen (2016 ke atas), LG webOS, Roku TV, Sony Bravia, dan Vizio SmartCast.\n\nFITUR\n• Menemukan TV otomatis di Wi-Fi\n• Layar dengan volume langsung, nama TV, dan status\n• Tombol arah halus dengan usap atau touchpad penuh\n• Keyboard: ketik pencarian langsung di TV\n• Buka cepat: Netflix, YouTube, Prime Video, Disney+\n• Volume, bisu, saluran, daya, input, angka\n• Getaran, animasi halus, dan desain gelap\n• Mengingat TV Anda dan tersambung sendiri\n\nCARA KERJA\niPhone dan TV harus di Wi-Fi yang sama. Pertama kali, izinkan koneksi di TV atau masukkan kode yang muncul. Itu saja.\n\nGRATIS, TANPA IKLAN\nTanpa banner, tanpa pop-up, tanpa langganan.\n\nAplikasi ini independen dan tidak berafiliasi dengan Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google, atau produsen TV lain. Semua merek dagang milik pemiliknya."
+  },
+  {
+   "language": "Malay",
+   "codes": [
+    "ms"
+   ],
+   "name": "Alat Kawalan TV: Universal",
+   "subtitle": "Semua jenama, tanpa iklan",
+   "keywords": "televisyen,tv,pintar,smart,android,box,kelantangan,percuma,mudah,aplikasi,wifi,remote,saluran",
+   "promotionalText": "Satu alat kawalan untuk semua TV di rumah. Mencari TV dalam Wi-Fi dalam beberapa saat. Percuma, tanpa iklan.",
+   "description": "Satu alat kawalan cantik untuk semua TV anda. Buka apl, TV ditemui dalam Wi-Fi dan anda boleh mengawal serta-merta. Tanpa tetapan, akaun atau iklan.\n\nBERFUNGSI DENGAN\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nTV pintar dengan Google TV / Android TV, Samsung Tizen (2016 ke atas), LG webOS, Roku TV, Sony Bravia dan Vizio SmartCast.\n\nCIRI\n• Mencari TV secara automatik dalam Wi-Fi\n• Paparan kelantangan langsung, nama TV dan status\n• Butang arah lancar dengan leret atau pad sentuh penuh\n• Papan kekunci: taip carian terus pada TV\n• Buka pantas: Netflix, YouTube, Prime Video, Disney+\n• Kelantangan, senyap, saluran, kuasa, input, nombor\n• Haptik, animasi lancar dan reka bentuk gelap\n• Mengingati TV anda dan bersambung sendiri\n\nCARA IA BERFUNGSI\niPhone dan TV mesti dalam Wi-Fi yang sama. Kali pertama, benarkan sambungan pada TV atau masukkan kod yang dipaparkan. Itu sahaja.\n\nPERCUMA, TANPA IKLAN\nTiada sepanduk, tiada pop timbul, tiada langganan.\n\nApl ini bebas dan tidak bergabung dengan Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google atau pengeluar TV lain. Semua tanda dagangan milik pemiliknya."
+  },
+  {
+   "language": "Hindi",
+   "codes": [
+    "hi"
+   ],
+   "name": "टीवी रिमोट: सभी स्मार्ट टीवी",
+   "subtitle": "सभी ब्रांड, कोई विज्ञापन नहीं",
+   "keywords": "टीवी,रिमोट,स्मार्ट,एंड्रॉइड,बॉक्स,आवाज़,मुफ्त,आसान,ऐप,चैनल,कंट्रोल,tv,remote,smart",
+   "promotionalText": "घर के हर टीवी के लिए एक रिमोट। Wi-Fi पर कुछ ही सेकंड में टीवी ढूँढता है। मुफ्त, बिना विज्ञापन।",
+   "description": "आपके सभी टीवी के लिए एक सुंदर रिमोट। ऐप खोलें, यह Wi-Fi पर टीवी ढूँढ लेता है और आप तुरंत चला सकते हैं। कोई सेटअप, अकाउंट या विज्ञापन नहीं।\n\nइनके साथ काम करता है\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nGoogle TV / Android TV वाले स्मार्ट टीवी, Samsung Tizen (2016 और नए), LG webOS, Roku TV, Sony Bravia और Vizio SmartCast।\n\nसुविधाएँ\n• Wi-Fi पर टीवी अपने-आप ढूँढता है\n• लाइव वॉल्यूम, टीवी का नाम और स्थिति वाला डिस्प्ले\n• स्वाइप वाला स्मूद डी-पैड या पूरा टचपैड\n• कीबोर्ड: सीधे टीवी पर खोज टाइप करें\n• तुरंत खोलें: Netflix, YouTube, Prime Video, Disney+\n• वॉल्यूम, म्यूट, चैनल, पावर, इनपुट, नंबर\n• हैप्टिक, स्मूद एनिमेशन और डार्क डिज़ाइन\n• आपके टीवी याद रखता है और खुद जुड़ जाता है\n\nकैसे काम करता है\niPhone और टीवी एक ही Wi-Fi पर होने चाहिए। पहली बार टीवी पर कनेक्शन की अनुमति दें या दिखाया गया कोड डालें। बस इतना ही।\n\nमुफ्त, कोई विज्ञापन नहीं\nकोई बैनर, पॉप-अप या सब्सक्रिप्शन नहीं।\n\nयह ऐप स्वतंत्र है और Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google या किसी अन्य टीवी निर्माता से संबद्ध नहीं है। सभी ट्रेडमार्क उनके मालिकों के हैं।"
+  },
+  {
+   "language": "Arabic",
+   "codes": [
+    "ar-SA",
+    "ar"
+   ],
+   "name": "ريموت التلفاز: لكل الشاشات",
+   "subtitle": "كل العلامات، بدون إعلانات",
+   "keywords": "تلفزيون,شاشة,ذكية,ريموت,تحكم,اندرويد,صوت,مجاني,سهل,تطبيق,قنوات,واي فاي,tv,remote",
+   "promotionalText": "ريموت واحد لكل أجهزة التلفاز في المنزل. يعثر على التلفاز عبر Wi-Fi خلال ثوانٍ. مجاني وبدون إعلانات.",
+   "description": "ريموت أنيق واحد لكل أجهزة التلفاز لديك. افتح التطبيق، فيعثر على التلفاز في شبكة Wi-Fi وتتحكم فورًا. بدون إعداد أو حساب أو إعلانات.\n\nيعمل مع\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nالتلفزيونات الذكية بنظام Google TV / Android TV، وSamsung Tizen (2016 وأحدث)، وLG webOS، وRoku TV، وSony Bravia، وVizio SmartCast.\n\nالمزايا\n• يعثر على التلفاز تلقائيًا في Wi-Fi\n• شاشة تعرض مستوى الصوت واسم التلفاز والحالة مباشرة\n• أزرار اتجاه سلسة مع السحب أو لوحة لمس كاملة\n• لوحة مفاتيح: اكتب البحث مباشرة على التلفاز\n• تشغيل سريع: Netflix وYouTube وPrime Video وDisney+\n• الصوت، كتم الصوت، القنوات، التشغيل، المصدر، الأرقام\n• اهتزاز وحركات سلسة وتصميم داكن\n• يتذكر أجهزتك ويتصل تلقائيًا\n\nطريقة العمل\nيجب أن يكون iPhone والتلفاز على نفس شبكة Wi-Fi. في المرة الأولى، اسمح بالاتصال على التلفاز أو أدخل الرمز الظاهر. هذا كل شيء.\n\nمجاني وبدون إعلانات\nبلا لافتات أو نوافذ منبثقة أو اشتراكات.\n\nهذا التطبيق مستقل وغير تابع لـ Samsung أو LG أو Xiaomi أو Sony أو TCL أو Roku أو Vizio أو Google أو أي مصنّع تلفاز آخر. جميع العلامات التجارية مملوكة لأصحابها."
+  },
+  {
+   "language": "Hebrew",
+   "codes": [
+    "he"
+   ],
+   "name": "שלט לטלוויזיה: אוניברסלי",
+   "subtitle": "כל המותגים, בלי פרסומות",
+   "keywords": "טלוויזיה,שלט,חכמה,אנדרואיד,סטרימר,עוצמה,חינם,קל,אפליקציה,ערוצים,שליטה,tv,remote",
+   "promotionalText": "שלט אחד לכל הטלוויזיות בבית. מוצא את הטלוויזיה ב-Wi-Fi תוך שניות. חינם, בלי פרסומות.",
+   "description": "שלט יפה אחד לכל הטלוויזיות שלכם. פותחים את האפליקציה, היא מוצאת את הטלוויזיה ב-Wi-Fi ואפשר לשלוט מיד. בלי הגדרות, בלי חשבון ובלי פרסומות.\n\nעובד עם\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nטלוויזיות חכמות עם Google TV / Android TV, ‏Samsung Tizen (2016 ואילך), LG webOS, ‏Roku TV, ‏Sony Bravia ו-Vizio SmartCast.\n\nתכונות\n• מוצא את הטלוויזיה אוטומטית ב-Wi-Fi\n• תצוגה עם עוצמת שמע, שם הטלוויזיה ומצב בזמן אמת\n• חצים חלקים עם החלקה או משטח מגע מלא\n• מקלדת: מקלידים חיפוש ישירות בטלוויזיה\n• פתיחה מהירה: Netflix, ‏YouTube, ‏Prime Video, ‏Disney+\n• עוצמה, השתקה, ערוצים, הפעלה, מקור, מספרים\n• רטט, אנימציות חלקות ועיצוב כהה\n• זוכר את הטלוויזיות ומתחבר לבד\n\nאיך זה עובד\nה-iPhone והטלוויזיה צריכים להיות באותה רשת Wi-Fi. בפעם הראשונה מאשרים את החיבור בטלוויזיה או מקלידים את הקוד שמוצג. זהו.\n\nחינם, בלי פרסומות\nבלי באנרים, בלי חלונות קופצים ובלי מנויים.\n\nהאפליקציה עצמאית ואינה קשורה ל-Samsung, ‏LG, ‏Xiaomi, ‏Sony, ‏TCL, ‏Roku, ‏Vizio, ‏Google או ליצרני טלוויזיה אחרים. כל הסימנים המסחריים שייכים לבעליהם."
+  },
+  {
+   "language": "Slovak",
+   "codes": [
+    "sk"
+   ],
+   "name": "Ovládač na TV: Univerzálny",
+   "subtitle": "Všetky značky, bez reklám",
+   "keywords": "televízia,tv,smart,ovládanie,android,box,hlasitosť,zadarmo,jednoduchý,aplikácia,wifi,diaľkový",
+   "promotionalText": "Jeden ovládač pre všetky televízory doma. Nájde TV vo Wi-Fi za pár sekúnd. Zadarmo, bez reklám.",
+   "description": "Jeden krásny ovládač pre všetky vaše televízory. Otvorte aplikáciu, nájde TV vo Wi-Fi a môžete ovládať. Bez nastavovania, účtu a reklám.\n\nFUNGUJE S\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV s Google TV / Android TV, Samsung Tizen (2016 a novšie), LG webOS, Roku TV, Sony Bravia a Vizio SmartCast.\n\nFUNKCIE\n• Automatické hľadanie TV vo vašej Wi-Fi\n• Displej s hlasitosťou, názvom TV a stavom v reálnom čase\n• Plynulý smerový ovládač s gestami alebo celý touchpad\n• Klávesnica: píšte vyhľadávanie priamo na TV\n• Rýchle spustenie: Netflix, YouTube, Prime Video, Disney+\n• Hlasitosť, stlmenie, kanály, napájanie, zdroj, čísla\n• Haptika, plynulé animácie a tmavý dizajn\n• Pamätá si vaše TV a pripojí sa sám\n\nAKO TO FUNGUJE\niPhone a televízor musia byť v rovnakej Wi-Fi. Prvýkrát povoľte pripojenie na obrazovke TV alebo zadajte zobrazený kód. To je všetko.\n\nZADARMO, BEZ REKLÁM\nŽiadne bannery, vyskakovacie okná ani predplatné.\n\nTáto aplikácia je nezávislá a nie je spojená so Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google ani inými výrobcami TV. Ochranné známky patria ich vlastníkom."
+  },
+  {
+   "language": "Croatian",
+   "codes": [
+    "hr"
+   ],
+   "name": "Daljinski za TV: Univerzalni",
+   "subtitle": "Sve marke, bez reklama",
+   "keywords": "televizor,tv,smart,upravljanje,android,box,glasnoća,besplatno,jednostavno,aplikacija,wifi,kanali",
+   "promotionalText": "Jedan daljinski za sve televizore u kući. Pronalazi TV na Wi-Fi mreži u sekundi. Besplatno, bez reklama.",
+   "description": "Jedan lijep daljinski za sve vaše televizore. Otvorite aplikaciju, pronaći će TV na Wi-Fi mreži i odmah upravljate. Bez postavki, računa i reklama.\n\nRADI S\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV s Google TV / Android TV, Samsung Tizen (2016. i noviji), LG webOS, Roku TV, Sony Bravia i Vizio SmartCast.\n\nZNAČAJKE\n• Automatski pronalazi TV na Wi-Fi mreži\n• Zaslon s glasnoćom, nazivom TV-a i stanjem uživo\n• Glatke tipke smjera s povlačenjem ili cijeli touchpad\n• Tipkovnica: upisujte pretrage izravno na TV\n• Brzo pokretanje: Netflix, YouTube, Prime Video, Disney+\n• Glasnoća, utišavanje, kanali, uključivanje, izvor, brojevi\n• Haptika, glatke animacije i tamni dizajn\n• Pamti vaše TV-e i sam se spaja\n\nKAKO RADI\niPhone i TV moraju biti na istoj Wi-Fi mreži. Prvi put dopustite vezu na TV-u ili upišite prikazani kôd. To je sve.\n\nBESPLATNO, BEZ REKLAMA\nBez bannera, skočnih prozora i pretplata.\n\nOva aplikacija je neovisna i nije povezana sa Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google ni drugim proizvođačima TV-a. Zaštitni znakovi pripadaju vlasnicima."
+  },
+  {
+   "language": "Catalan",
+   "codes": [
+    "ca"
+   ],
+   "name": "Comandament TV: Universal",
+   "subtitle": "Totes les marques, sense ads",
+   "keywords": "televisor,tele,tv,smart,control,android,box,volum,gratis,fàcil,app,wifi,remot,canals",
+   "promotionalText": "Un comandament per a tots els televisors de casa. Troba la TV a la Wi-Fi en segons. Gratis, sense anuncis.",
+   "description": "Un comandament bonic per a tots els vostres televisors. Obriu l’app, troba la TV a la Wi-Fi i ja podeu controlar-la. Sense configuració, compte ni anuncis.\n\nFUNCIONA AMB\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nSmart TV amb Google TV / Android TV, Samsung Tizen (2016 i posteriors), LG webOS, Roku TV, Sony Bravia i Vizio SmartCast.\n\nFUNCIONS\n• Troba la TV automàticament a la Wi-Fi\n• Pantalla amb volum en directe, nom de la TV i estat\n• Creueta fluida amb gestos o un touchpad complet\n• Teclat: escriviu cerques directament a la TV\n• Accés ràpid: Netflix, YouTube, Prime Video, Disney+\n• Volum, silenci, canals, encesa, font, números\n• Vibració, animacions fluides i disseny fosc\n• Recorda les vostres TV i es reconnecta sol\n\nCOM FUNCIONA\nL’iPhone i la TV han d’estar a la mateixa Wi-Fi. La primera vegada, accepteu la connexió a la TV o escriviu el codi que mostra. Això és tot.\n\nGRATIS, SENSE ANUNCIS\nSense bàners, finestres emergents ni subscripcions.\n\nAquesta app és independent i no està afiliada a Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google ni altres fabricants de TV. Les marques pertanyen als seus propietaris."
+  },
+  {
+   "language": "Slovenian",
+   "codes": [
+    "sl-SI",
+    "sl"
+   ],
+   "name": "Daljinec za TV: Univerzalni",
+   "subtitle": "Vse znamke, brez oglasov",
+   "keywords": "televizor,tv,smart,upravljanje,android,box,glasnost,brezplačno,preprosto,aplikacija,wifi,kanali",
+   "promotionalText": "En daljinec za vse televizorje doma. Najde TV v omrežju Wi-Fi v nekaj sekundah. Brezplačno, brez oglasov.",
+   "description": "En lep daljinec za vse vaše televizorje. Odprite aplikacijo, najde TV v Wi-Fi in že upravljate. Brez nastavitev, računa in oglasov.\n\nDELUJE Z\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nPametni TV z Google TV / Android TV, Samsung Tizen (2016 in novejši), LG webOS, Roku TV, Sony Bravia in Vizio SmartCast.\n\nFUNKCIJE\n• Samodejno najde TV v omrežju Wi-Fi\n• Zaslon z glasnostjo, imenom TV in stanjem v živo\n• Gladke smerne tipke s potegi ali cel touchpad\n• Tipkovnica: iskanje vpišite kar na TV\n• Hiter zagon: Netflix, YouTube, Prime Video, Disney+\n• Glasnost, utišanje, kanali, vklop, vir, številke\n• Haptika, gladke animacije in temen dizajn\n• Si zapomni vaše TV in se poveže sam\n\nKAKO DELUJE\niPhone in TV morata biti v istem omrežju Wi-Fi. Prvič dovolite povezavo na TV ali vnesite prikazano kodo. To je vse.\n\nBREZPLAČNO, BREZ OGLASOV\nBrez pasic, pojavnih oken in naročnin.\n\nTa aplikacija je neodvisna in ni povezana s Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google ali drugimi proizvajalci TV. Blagovne znamke pripadajo lastnikom."
+  },
+  {
+   "language": "Bangla",
+   "codes": [
+    "bn-BD",
+    "bn",
+    "bn-IN"
+   ],
+   "name": "টিভি রিমোট: সব স্মার্ট টিভি",
+   "subtitle": "সব ব্র্যান্ড, বিজ্ঞাপন নেই",
+   "keywords": "টিভি,রিমোট,স্মার্ট,অ্যান্ড্রয়েড,বক্স,ভলিউম,ফ্রি,সহজ,অ্যাপ,চ্যানেল,নিয়ন্ত্রণ,tv,remote",
+   "promotionalText": "বাড়ির সব টিভির জন্য একটি রিমোট। Wi-Fi-এ কয়েক সেকেন্ডে টিভি খুঁজে নেয়। ফ্রি, বিজ্ঞাপন নেই।",
+   "description": "আপনার সব টিভির জন্য একটি সুন্দর রিমোট। অ্যাপ খুলুন, এটি Wi-Fi-এ টিভি খুঁজে নেবে, আর সঙ্গে সঙ্গে চালাতে পারবেন। কোনো সেটআপ, অ্যাকাউন্ট বা বিজ্ঞাপন নেই।\n\nযেগুলোর সঙ্গে কাজ করে\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nGoogle TV / Android TV স্মার্ট টিভি, Samsung Tizen (2016 ও নতুন), LG webOS, Roku TV, Sony Bravia ও Vizio SmartCast।\n\nবৈশিষ্ট্য\n• Wi-Fi-এ নিজে থেকেই টিভি খুঁজে নেয়\n• লাইভ ভলিউম, টিভির নাম ও অবস্থা দেখানো ডিসপ্লে\n• সোয়াইপসহ মসৃণ ডি-প্যাড বা পূর্ণ টাচপ্যাড\n• কীবোর্ড: সরাসরি টিভিতে সার্চ লিখুন\n• দ্রুত খুলুন: Netflix, YouTube, Prime Video, Disney+\n• ভলিউম, মিউট, চ্যানেল, পাওয়ার, ইনপুট, নম্বর\n• হ্যাপটিক, মসৃণ অ্যানিমেশন ও ডার্ক ডিজাইন\n• আপনার টিভি মনে রাখে ও নিজেই সংযুক্ত হয়\n\nকীভাবে কাজ করে\niPhone ও টিভি একই Wi-Fi-এ থাকতে হবে। প্রথমবার টিভিতে সংযোগের অনুমতি দিন বা দেখানো কোড লিখুন। ব্যস।\n\nফ্রি, বিজ্ঞাপন নেই\nকোনো ব্যানার, পপ-আপ বা সাবস্ক্রিপশন নেই।\n\nএই অ্যাপটি স্বাধীন এবং Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google বা অন্য কোনো টিভি নির্মাতার সঙ্গে যুক্ত নয়। সব ট্রেডমার্ক তাদের মালিকদের।"
+  },
+  {
+   "language": "Gujarati",
+   "codes": [
+    "gu-IN",
+    "gu"
+   ],
+   "name": "ટીવી રિમોટ: બધા સ્માર્ટ ટીવી",
+   "subtitle": "બધી બ્રાન્ડ, કોઈ જાહેરાત નહીં",
+   "keywords": "ટીવી,રિમોટ,સ્માર્ટ,એન્ડ્રોઇડ,બોક્સ,અવાજ,મફત,સરળ,એપ,ચેનલ,નિયંત્રણ,tv,remote",
+   "promotionalText": "ઘરના દરેક ટીવી માટે એક રિમોટ. Wi-Fi પર થોડી સેકન્ડમાં ટીવી શોધે છે. મફત, જાહેરાત વિના.",
+   "description": "તમારા બધા ટીવી માટે એક સુંદર રિમોટ. એપ ખોલો, તે Wi-Fi પર ટીવી શોધે છે અને તરત ચલાવો. કોઈ સેટઅપ, એકાઉન્ટ કે જાહેરાત નહીં.\n\nઆની સાથે કામ કરે છે\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nGoogle TV / Android TV સ્માર્ટ ટીવી, Samsung Tizen (2016 અને નવા), LG webOS, Roku TV, Sony Bravia અને Vizio SmartCast.\n\nસુવિધાઓ\n• Wi-Fi પર ટીવી આપમેળે શોધે છે\n• લાઇવ વોલ્યુમ, ટીવીનું નામ અને સ્થિતિ બતાવતો ડિસ્પ્લે\n• સ્વાઇપ સાથે સરળ ડી-પેડ અથવા પૂરું ટચપેડ\n• કીબોર્ડ: સીધું ટીવી પર શોધ લખો\n• ઝડપી શરૂઆત: Netflix, YouTube, Prime Video, Disney+\n• વોલ્યુમ, મ્યૂટ, ચેનલ, પાવર, ઇનપુટ, નંબર\n• હેપ્ટિક, સરળ એનિમેશન અને ડાર્ક ડિઝાઇન\n• તમારા ટીવી યાદ રાખે છે અને જાતે જોડાય છે\n\nકેવી રીતે કામ કરે છે\niPhone અને ટીવી એક જ Wi-Fi પર હોવા જોઈએ. પહેલી વાર ટીવી પર કનેક્શનની મંજૂરી આપો અથવા બતાવેલો કોડ લખો. બસ.\n\nમફત, જાહેરાત વિના\nકોઈ બેનર, પૉપ-અપ કે સબ્સ્ક્રિપ્શન નહીં.\n\nઆ એપ સ્વતંત્ર છે અને Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google કે અન્ય કોઈ ટીવી ઉત્પાદક સાથે જોડાયેલી નથી. બધા ટ્રેડમાર્ક તેમના માલિકોના છે."
+  },
+  {
+   "language": "Kannada",
+   "codes": [
+    "kn-IN",
+    "kn"
+   ],
+   "name": "ಟಿವಿ ರಿಮೋಟ್: ಎಲ್ಲಾ ಟಿವಿಗೆ",
+   "subtitle": "ಎಲ್ಲಾ ಬ್ರ್ಯಾಂಡ್, ಜಾಹೀರಾತು ಇಲ್ಲ",
+   "keywords": "ಟಿವಿ,ರಿಮೋಟ್,ಸ್ಮಾರ್ಟ್,ಆಂಡ್ರಾಯ್ಡ್,ಬಾಕ್ಸ್,ವಾಲ್ಯೂಮ್,ಉಚಿತ,ಸುಲಭ,ಆ್ಯಪ್,ಚಾನೆಲ್,tv,remote",
+   "promotionalText": "ಮನೆಯ ಎಲ್ಲಾ ಟಿವಿಗಳಿಗೆ ಒಂದೇ ರಿಮೋಟ್. Wi-Fi ನಲ್ಲಿ ಕೆಲವೇ ಸೆಕೆಂಡುಗಳಲ್ಲಿ ಟಿವಿ ಹುಡುಕುತ್ತದೆ. ಉಚಿತ, ಜಾಹೀರಾತು ಇಲ್ಲ.",
+   "description": "ನಿಮ್ಮ ಎಲ್ಲಾ ಟಿವಿಗಳಿಗೆ ಒಂದು ಸುಂದರ ರಿಮೋಟ್. ಆ್ಯಪ್ ತೆರೆಯಿರಿ, ಅದು Wi-Fi ನಲ್ಲಿ ಟಿವಿ ಹುಡುಕುತ್ತದೆ, ತಕ್ಷಣ ನಿಯಂತ್ರಿಸಿ. ಸೆಟಪ್, ಖಾತೆ ಅಥವಾ ಜಾಹೀರಾತು ಇಲ್ಲ.\n\nಇವುಗಳೊಂದಿಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nGoogle TV / Android TV ಸ್ಮಾರ್ಟ್ ಟಿವಿಗಳು, Samsung Tizen (2016 ಮತ್ತು ಹೊಸದು), LG webOS, Roku TV, Sony Bravia ಮತ್ತು Vizio SmartCast.\n\nವೈಶಿಷ್ಟ್ಯಗಳು\n• Wi-Fi ನಲ್ಲಿ ಟಿವಿಯನ್ನು ಸ್ವಯಂ ಹುಡುಕುತ್ತದೆ\n• ಲೈವ್ ವಾಲ್ಯೂಮ್, ಟಿವಿ ಹೆಸರು ಮತ್ತು ಸ್ಥಿತಿ ತೋರಿಸುವ ಡಿಸ್‌ಪ್ಲೇ\n• ಸ್ವೈಪ್ ಇರುವ ಸುಗಮ ಡಿ-ಪ್ಯಾಡ್ ಅಥವಾ ಪೂರ್ಣ ಟಚ್‌ಪ್ಯಾಡ್\n• ಕೀಬೋರ್ಡ್: ನೇರವಾಗಿ ಟಿವಿಯಲ್ಲಿ ಹುಡುಕಾಟ ಟೈಪ್ ಮಾಡಿ\n• ತ್ವರಿತ ಆರಂಭ: Netflix, YouTube, Prime Video, Disney+\n• ವಾಲ್ಯೂಮ್, ಮ್ಯೂಟ್, ಚಾನೆಲ್, ಪವರ್, ಇನ್‌ಪುಟ್, ಸಂಖ್ಯೆಗಳು\n• ಹ್ಯಾಪ್ಟಿಕ್, ಸುಗಮ ಅನಿಮೇಷನ್ ಮತ್ತು ಡಾರ್ಕ್ ವಿನ್ಯಾಸ\n• ನಿಮ್ಮ ಟಿವಿಗಳನ್ನು ನೆನಪಿಟ್ಟು ತಾನೇ ಸಂಪರ್ಕಿಸುತ್ತದೆ\n\nಇದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ\niPhone ಮತ್ತು ಟಿವಿ ಒಂದೇ Wi-Fi ನಲ್ಲಿರಬೇಕು. ಮೊದಲ ಬಾರಿ ಟಿವಿಯಲ್ಲಿ ಸಂಪರ್ಕವನ್ನು ಅನುಮತಿಸಿ ಅಥವಾ ತೋರಿಸಿದ ಕೋಡ್ ನಮೂದಿಸಿ. ಅಷ್ಟೇ.\n\nಉಚಿತ, ಜಾಹೀರಾತು ಇಲ್ಲ\nಬ್ಯಾನರ್, ಪಾಪ್-ಅಪ್ ಅಥವಾ ಚಂದಾದಾರಿಕೆ ಇಲ್ಲ.\n\nಈ ಆ್ಯಪ್ ಸ್ವತಂತ್ರವಾಗಿದೆ ಮತ್ತು Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google ಅಥವಾ ಇತರ ಟಿವಿ ತಯಾರಕರೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿಲ್ಲ. ಎಲ್ಲಾ ಟ್ರೇಡ್‌ಮಾರ್ಕ್‌ಗಳು ಅವುಗಳ ಮಾಲೀಕರಿಗೆ ಸೇರಿವೆ."
+  },
+  {
+   "language": "Malayalam",
+   "codes": [
+    "ml-IN",
+    "ml"
+   ],
+   "name": "ടിവി റിമോട്ട്: എല്ലാ ടിവിക്കും",
+   "subtitle": "എല്ലാ ബ്രാൻഡും, പരസ്യമില്ല",
+   "keywords": "ടിവി,റിമോട്ട്,സ്മാർട്ട്,ആൻഡ്രോയിഡ്,ബോക്സ്,ശബ്ദം,സൗജന്യം,എളുപ്പം,ആപ്പ്,ചാനൽ,tv,remote",
+   "promotionalText": "വീട്ടിലെ എല്ലാ ടിവിക്കും ഒരു റിമോട്ട്. Wi-Fi-ൽ നിമിഷങ്ങൾക്കുള്ളിൽ ടിവി കണ്ടെത്തുന്നു. സൗജന്യം, പരസ്യമില്ല.",
+   "description": "നിങ്ങളുടെ എല്ലാ ടിവികൾക്കും ഒരു മനോഹരമായ റിമോട്ട്. ആപ്പ് തുറക്കുക, അത് Wi-Fi-ൽ ടിവി കണ്ടെത്തും, ഉടൻ നിയന്ത്രിക്കാം. സജ്ജീകരണമോ അക്കൗണ്ടോ പരസ്യമോ ഇല്ല.\n\nഇവയിൽ പ്രവർത്തിക്കുന്നു\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nGoogle TV / Android TV സ്മാർട്ട് ടിവികൾ, Samsung Tizen (2016-ഉം പുതിയതും), LG webOS, Roku TV, Sony Bravia, Vizio SmartCast.\n\nസവിശേഷതകൾ\n• Wi-Fi-ൽ ടിവി സ്വയം കണ്ടെത്തുന്നു\n• ലൈവ് വോളിയം, ടിവിയുടെ പേര്, നില എന്നിവ കാണിക്കുന്ന ഡിസ്‌പ്ലേ\n• സ്വൈപ്പുള്ള സുഗമമായ ഡി-പാഡ് അല്ലെങ്കിൽ പൂർണ ടച്ച്പാഡ്\n• കീബോർഡ്: നേരിട്ട് ടിവിയിൽ തിരയൽ ടൈപ്പ് ചെയ്യൂ\n• വേഗത്തിൽ തുറക്കൂ: Netflix, YouTube, Prime Video, Disney+\n• വോളിയം, മ്യൂട്ട്, ചാനൽ, പവർ, ഇൻപുട്ട്, നമ്പറുകൾ\n• ഹാപ്റ്റിക്, സുഗമമായ ആനിമേഷൻ, ഡാർക്ക് ഡിസൈൻ\n• നിങ്ങളുടെ ടിവികൾ ഓർമ്മിച്ച് സ്വയം കണക്റ്റ് ചെയ്യുന്നു\n\nഇത് എങ്ങനെ പ്രവർത്തിക്കുന്നു\niPhone-ഉം ടിവിയും ഒരേ Wi-Fi-ൽ ആയിരിക്കണം. ആദ്യമായി ടിവിയിൽ കണക്ഷൻ അനുവദിക്കുക അല്ലെങ്കിൽ കാണിക്കുന്ന കോഡ് നൽകുക. അത്രമാത്രം.\n\nസൗജന്യം, പരസ്യമില്ല\nബാനറോ പോപ്പ്-അപ്പോ സബ്സ്ക്രിപ്ഷനോ ഇല്ല.\n\nഈ ആപ്പ് സ്വതന്ത്രമാണ്, Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google അല്ലെങ്കിൽ മറ്റ് ടിവി നിർമ്മാതാക്കളുമായി ബന്ധമില്ല. എല്ലാ വ്യാപാരമുദ്രകളും അവയുടെ ഉടമകളുടേതാണ്."
+  },
+  {
+   "language": "Marathi",
+   "codes": [
+    "mr-IN",
+    "mr"
+   ],
+   "name": "टीव्ही रिमोट: सर्व टीव्हीसाठी",
+   "subtitle": "सर्व ब्रँड, जाहिराती नाहीत",
+   "keywords": "टीव्ही,रिमोट,स्मार्ट,अँड्रॉइड,बॉक्स,आवाज,मोफत,सोपे,ॲप,चॅनेल,नियंत्रण,tv,remote",
+   "promotionalText": "घरातील प्रत्येक टीव्हीसाठी एक रिमोट. Wi-Fi वर काही सेकंदांत टीव्ही शोधतो. मोफत, जाहिरातींशिवाय.",
+   "description": "तुमच्या सर्व टीव्हीसाठी एक सुंदर रिमोट. ॲप उघडा, तो Wi-Fi वर टीव्ही शोधतो आणि लगेच नियंत्रण करा. सेटअप, खाते किंवा जाहिराती नाहीत.\n\nयांच्यासोबत चालतो\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nGoogle TV / Android TV स्मार्ट टीव्ही, Samsung Tizen (2016 आणि नवीन), LG webOS, Roku TV, Sony Bravia आणि Vizio SmartCast.\n\nवैशिष्ट्ये\n• Wi-Fi वर टीव्ही आपोआप शोधतो\n• लाइव्ह आवाज पातळी, टीव्हीचे नाव आणि स्थिती दाखवणारा डिस्प्ले\n• स्वाइपसह सहज डी-पॅड किंवा पूर्ण टचपॅड\n• कीबोर्ड: थेट टीव्हीवर शोध टाइप करा\n• झटपट उघडा: Netflix, YouTube, Prime Video, Disney+\n• आवाज, म्यूट, चॅनेल, पॉवर, इनपुट, अंक\n• हॅप्टिक, सहज ॲनिमेशन आणि डार्क डिझाइन\n• तुमचे टीव्ही लक्षात ठेवतो आणि स्वतः जोडतो\n\nहे कसे काम करते\niPhone आणि टीव्ही एकाच Wi-Fi वर असावेत. पहिल्यांदा टीव्हीवर कनेक्शनला परवानगी द्या किंवा दाखवलेला कोड टाका. बस्स.\n\nमोफत, जाहिराती नाहीत\nबॅनर, पॉप-अप किंवा सबस्क्रिप्शन नाही.\n\nहे ॲप स्वतंत्र आहे आणि Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google किंवा इतर कोणत्याही टीव्ही उत्पादकाशी संलग्न नाही. सर्व ट्रेडमार्क त्यांच्या मालकांचे आहेत."
+  },
+  {
+   "language": "Odia",
+   "codes": [
+    "or-IN",
+    "or"
+   ],
+   "name": "ଟିଭି ରିମୋଟ: ସମସ୍ତ ସ୍ମାର୍ଟ ଟିଭି",
+   "subtitle": "ସମସ୍ତ ବ୍ରାଣ୍ଡ, ବିଜ୍ଞାପନ ନାହିଁ",
+   "keywords": "ଟିଭି,ରିମୋଟ,ସ୍ମାର୍ଟ,ଆଣ୍ଡ୍ରଏଡ,ବକ୍ସ,ଭଲ୍ୟୁମ,ମାଗଣା,ସହଜ,ଆପ,ଚ୍ୟାନେଲ,tv,remote",
+   "promotionalText": "ଘରର ସମସ୍ତ ଟିଭି ପାଇଁ ଗୋଟିଏ ରିମୋଟ। Wi-Fiରେ କିଛି ସେକେଣ୍ଡରେ ଟିଭି ଖୋଜେ। ମାଗଣା, ବିଜ୍ଞାପନ ନାହିଁ।",
+   "description": "ଆପଣଙ୍କ ସମସ୍ତ ଟିଭି ପାଇଁ ଗୋଟିଏ ସୁନ୍ଦର ରିମୋଟ। ଆପ୍ ଖୋଲନ୍ତୁ, ଏହା Wi-Fiରେ ଟିଭି ଖୋଜେ ଏବଂ ତୁରନ୍ତ ନିୟନ୍ତ୍ରଣ କରନ୍ତୁ। ସେଟଅପ୍, ଆକାଉଣ୍ଟ କିମ୍ବା ବିଜ୍ଞାପନ ନାହିଁ।\n\nଏଗୁଡ଼ିକ ସହ କାମ କରେ\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nGoogle TV / Android TV ସ୍ମାର୍ଟ ଟିଭି, Samsung Tizen (2016 ଓ ନୂଆ), LG webOS, Roku TV, Sony Bravia ଏବଂ Vizio SmartCast।\n\nବୈଶିଷ୍ଟ୍ୟ\n• Wi-Fiରେ ଟିଭି ନିଜେ ଖୋଜେ\n• ଲାଇଭ୍ ଭଲ୍ୟୁମ, ଟିଭି ନାମ ଓ ସ୍ଥିତି ଦେଖାଉଥିବା ଡିସପ୍ଲେ\n• ସ୍ୱାଇପ୍ ସହ ସୁଗମ ଡି-ପ୍ୟାଡ୍ କିମ୍ବା ପୂର୍ଣ୍ଣ ଟଚପ୍ୟାଡ୍\n• କୀବୋର୍ଡ: ସିଧାସଳଖ ଟିଭିରେ ସନ୍ଧାନ ଲେଖନ୍ତୁ\n• ଶୀଘ୍ର ଖୋଲନ୍ତୁ: Netflix, YouTube, Prime Video, Disney+\n• ଭଲ୍ୟୁମ, ମ୍ୟୁଟ୍, ଚ୍ୟାନେଲ, ପାୱାର, ଇନପୁଟ, ସଂଖ୍ୟା\n• ହାପ୍ଟିକ୍, ସୁଗମ ଆନିମେସନ ଓ ଡାର୍କ ଡିଜାଇନ\n• ଆପଣଙ୍କ ଟିଭି ମନେ ରଖେ ଓ ନିଜେ ସଂଯୋଗ କରେ\n\nଏହା କିପରି କାମ କରେ\niPhone ଓ ଟିଭି ସମାନ Wi-Fiରେ ରହିବା ଦରକାର। ପ୍ରଥମ ଥର ଟିଭିରେ ସଂଯୋଗକୁ ଅନୁମତି ଦିଅନ୍ତୁ କିମ୍ବା ଦେଖାଯାଇଥିବା କୋଡ୍ ଲେଖନ୍ତୁ। ବାସ୍।\n\nମାଗଣା, ବିଜ୍ଞାପନ ନାହିଁ\nବ୍ୟାନର, ପପ୍-ଅପ୍ କିମ୍ବା ସବସ୍କ୍ରିପସନ ନାହିଁ।\n\nଏହି ଆପ୍ ସ୍ୱାଧୀନ ଏବଂ Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google କିମ୍ବା ଅନ୍ୟ କୌଣସି ଟିଭି ନିର୍ମାତାଙ୍କ ସହ ଜଡ଼ିତ ନୁହେଁ। ସମସ୍ତ ଟ୍ରେଡମାର୍କ ସେମାନଙ୍କ ମାଲିକଙ୍କର।"
+  },
+  {
+   "language": "Punjabi",
+   "codes": [
+    "pa-IN",
+    "pa"
+   ],
+   "name": "ਟੀਵੀ ਰਿਮੋਟ: ਸਾਰੇ ਸਮਾਰਟ ਟੀਵੀ",
+   "subtitle": "ਸਾਰੇ ਬ੍ਰਾਂਡ, ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ",
+   "keywords": "ਟੀਵੀ,ਰਿਮੋਟ,ਸਮਾਰਟ,ਐਂਡਰਾਇਡ,ਬਾਕਸ,ਆਵਾਜ਼,ਮੁਫ਼ਤ,ਆਸਾਨ,ਐਪ,ਚੈਨਲ,tv,remote",
+   "promotionalText": "ਘਰ ਦੇ ਹਰ ਟੀਵੀ ਲਈ ਇੱਕ ਰਿਮੋਟ। Wi-Fi 'ਤੇ ਕੁਝ ਸਕਿੰਟਾਂ ਵਿੱਚ ਟੀਵੀ ਲੱਭਦਾ ਹੈ। ਮੁਫ਼ਤ, ਬਿਨਾਂ ਇਸ਼ਤਿਹਾਰ।",
+   "description": "ਤੁਹਾਡੇ ਸਾਰੇ ਟੀਵੀ ਲਈ ਇੱਕ ਸੋਹਣਾ ਰਿਮੋਟ। ਐਪ ਖੋਲ੍ਹੋ, ਇਹ Wi-Fi 'ਤੇ ਟੀਵੀ ਲੱਭ ਲੈਂਦਾ ਹੈ ਅਤੇ ਤੁਰੰਤ ਚਲਾਓ। ਕੋਈ ਸੈੱਟਅੱਪ, ਖਾਤਾ ਜਾਂ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ।\n\nਇਹਨਾਂ ਨਾਲ ਕੰਮ ਕਰਦਾ ਹੈ\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nGoogle TV / Android TV ਸਮਾਰਟ ਟੀਵੀ, Samsung Tizen (2016 ਅਤੇ ਨਵੇਂ), LG webOS, Roku TV, Sony Bravia ਅਤੇ Vizio SmartCast।\n\nਵਿਸ਼ੇਸ਼ਤਾਵਾਂ\n• Wi-Fi 'ਤੇ ਟੀਵੀ ਆਪਣੇ-ਆਪ ਲੱਭਦਾ ਹੈ\n• ਲਾਈਵ ਆਵਾਜ਼, ਟੀਵੀ ਦਾ ਨਾਮ ਅਤੇ ਸਥਿਤੀ ਵਾਲਾ ਡਿਸਪਲੇ\n• ਸਵਾਈਪ ਵਾਲਾ ਨਿਰਵਿਘਨ ਡੀ-ਪੈਡ ਜਾਂ ਪੂਰਾ ਟੱਚਪੈਡ\n• ਕੀਬੋਰਡ: ਸਿੱਧਾ ਟੀਵੀ 'ਤੇ ਖੋਜ ਟਾਈਪ ਕਰੋ\n• ਤੁਰੰਤ ਖੋਲ੍ਹੋ: Netflix, YouTube, Prime Video, Disney+\n• ਆਵਾਜ਼, ਮਿਊਟ, ਚੈਨਲ, ਪਾਵਰ, ਇਨਪੁਟ, ਨੰਬਰ\n• ਹੈਪਟਿਕ, ਨਿਰਵਿਘਨ ਐਨੀਮੇਸ਼ਨ ਅਤੇ ਡਾਰਕ ਡਿਜ਼ਾਈਨ\n• ਤੁਹਾਡੇ ਟੀਵੀ ਯਾਦ ਰੱਖਦਾ ਹੈ ਅਤੇ ਖੁਦ ਜੁੜਦਾ ਹੈ\n\nਇਹ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ\niPhone ਅਤੇ ਟੀਵੀ ਇੱਕੋ Wi-Fi 'ਤੇ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ। ਪਹਿਲੀ ਵਾਰ ਟੀਵੀ 'ਤੇ ਕਨੈਕਸ਼ਨ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ ਜਾਂ ਦਿਖਾਇਆ ਕੋਡ ਪਾਓ। ਬੱਸ।\n\nਮੁਫ਼ਤ, ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ\nਕੋਈ ਬੈਨਰ, ਪੌਪ-ਅੱਪ ਜਾਂ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਨਹੀਂ।\n\nਇਹ ਐਪ ਸੁਤੰਤਰ ਹੈ ਅਤੇ Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google ਜਾਂ ਕਿਸੇ ਹੋਰ ਟੀਵੀ ਨਿਰਮਾਤਾ ਨਾਲ ਸੰਬੰਧਿਤ ਨਹੀਂ ਹੈ। ਸਾਰੇ ਟ੍ਰੇਡਮਾਰਕ ਉਹਨਾਂ ਦੇ ਮਾਲਕਾਂ ਦੇ ਹਨ।"
+  },
+  {
+   "language": "Tamil",
+   "codes": [
+    "ta-IN",
+    "ta"
+   ],
+   "name": "டிவி ரிமோட்: எல்லா டிவிக்கும்",
+   "subtitle": "எல்லா பிராண்டும், இலவசம்",
+   "keywords": "டிவி,ரிமோட்,ஸ்மார்ட்,ஆண்ட்ராய்டு,பாக்ஸ்,ஒலி,இலவசம்,எளிது,ஆப்,சேனல்,tv,remote",
+   "promotionalText": "வீட்டின் எல்லா டிவிக்கும் ஒரே ரிமோட். Wi-Fi-இல் சில நொடிகளில் டிவியைக் கண்டறியும். இலவசம், விளம்பரம் இல்லை.",
+   "description": "உங்கள் எல்லா டிவிக்கும் ஒரு அழகான ரிமோட். ஆப்பைத் திறந்தால் Wi-Fi-இல் டிவியைக் கண்டறிந்து உடனே இயக்கலாம். அமைப்பு, கணக்கு, விளம்பரம் எதுவும் இல்லை.\n\nஇவற்றுடன் இயங்கும்\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nGoogle TV / Android TV ஸ்மார்ட் டிவிகள், Samsung Tizen (2016 மற்றும் புதியவை), LG webOS, Roku TV, Sony Bravia மற்றும் Vizio SmartCast.\n\nஅம்சங்கள்\n• Wi-Fi-இல் டிவியைத் தானாகக் கண்டறியும்\n• நேரலை ஒலி அளவு, டிவி பெயர், நிலை காட்டும் திரை\n• ஸ்வைப் கொண்ட மென்மையான டி-பேட் அல்லது முழு டச்பேட்\n• கீபோர்டு: நேரடியாக டிவியில் தேடலைத் தட்டச்சு செய்யுங்கள்\n• விரைவாகத் திறக்க: Netflix, YouTube, Prime Video, Disney+\n• ஒலி, மியூட், சேனல், பவர், உள்ளீடு, எண்கள்\n• ஹேப்டிக், மென்மையான அனிமேஷன், டார்க் டிசைன்\n• உங்கள் டிவிகளை நினைவில் வைத்து தானே இணையும்\n\nஇது எப்படி இயங்குகிறது\niPhone-உம் டிவியும் ஒரே Wi-Fi-இல் இருக்க வேண்டும். முதல் முறை டிவியில் இணைப்பை அனுமதிக்கவும் அல்லது காட்டப்படும் குறியீட்டை உள்ளிடவும். அவ்வளவுதான்.\n\nஇலவசம், விளம்பரம் இல்லை\nபேனர், பாப்-அப், சந்தா எதுவும் இல்லை.\n\nஇந்த ஆப் சுயாதீனமானது; Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google அல்லது வேறு டிவி தயாரிப்பாளருடன் தொடர்புடையது அல்ல. எல்லா வர்த்தக முத்திரைகளும் அவற்றின் உரிமையாளர்களுக்குச் சொந்தமானவை."
+  },
+  {
+   "language": "Telugu",
+   "codes": [
+    "te-IN",
+    "te"
+   ],
+   "name": "టీవీ రిమోట్: అన్ని టీవీలకు",
+   "subtitle": "అన్ని బ్రాండ్‌లు, ఉచితం",
+   "keywords": "టీవీ,రిమోట్,స్మార్ట్,ఆండ్రాయిడ్,బాక్స్,వాల్యూమ్,ఉచితం,సులభం,యాప్,ఛానల్,tv,remote",
+   "promotionalText": "ఇంట్లోని అన్ని టీవీలకు ఒకే రిమోట్. Wi-Fiలో కొన్ని సెకన్లలో టీవీని కనుగొంటుంది. ఉచితం, ప్రకటనలు లేవు.",
+   "description": "మీ అన్ని టీవీలకు ఒక అందమైన రిమోట్. యాప్ తెరవండి, అది Wi-Fiలో టీవీని కనుగొంటుంది, వెంటనే నియంత్రించండి. సెటప్, ఖాతా లేదా ప్రకటనలు లేవు.\n\nవీటితో పనిచేస్తుంది\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nGoogle TV / Android TV స్మార్ట్ టీవీలు, Samsung Tizen (2016 మరియు కొత్తవి), LG webOS, Roku TV, Sony Bravia మరియు Vizio SmartCast.\n\nఫీచర్లు\n• Wi-Fiలో టీవీని ఆటోమేటిక్‌గా కనుగొంటుంది\n• లైవ్ వాల్యూమ్, టీవీ పేరు, స్థితి చూపే డిస్‌ప్లే\n• స్వైప్‌తో మృదువైన డి-ప్యాడ్ లేదా పూర్తి టచ్‌ప్యాడ్\n• కీబోర్డ్: నేరుగా టీవీలో శోధన టైప్ చేయండి\n• త్వరగా తెరవండి: Netflix, YouTube, Prime Video, Disney+\n• వాల్యూమ్, మ్యూట్, ఛానల్‌లు, పవర్, ఇన్‌పుట్, సంఖ్యలు\n• హాప్టిక్, మృదువైన యానిమేషన్లు, డార్క్ డిజైన్\n• మీ టీవీలను గుర్తుంచుకుని తనే కనెక్ట్ అవుతుంది\n\nఇది ఎలా పనిచేస్తుంది\niPhone మరియు టీవీ ఒకే Wi-Fiలో ఉండాలి. మొదటిసారి టీవీలో కనెక్షన్‌ను అనుమతించండి లేదా చూపిన కోడ్ నమోదు చేయండి. అంతే.\n\nఉచితం, ప్రకటనలు లేవు\nబ్యానర్లు, పాప్-అప్‌లు, సబ్‌స్క్రిప్షన్లు లేవు.\n\nఈ యాప్ స్వతంత్రమైనది మరియు Samsung, LG, Xiaomi, Sony, TCL, Roku, Vizio, Google లేదా ఇతర టీవీ తయారీదారులతో అనుబంధం లేదు. అన్ని ట్రేడ్‌మార్క్‌లు వాటి యజమానులవి."
+  },
+  {
+   "language": "Urdu",
+   "codes": [
+    "ur-PK",
+    "ur",
+    "ur-IN"
+   ],
+   "name": "ٹی وی ریموٹ: ہر اسمارٹ ٹی وی",
+   "subtitle": "تمام برانڈز، اشتہارات نہیں",
+   "keywords": "ٹی وی,ریموٹ,اسمارٹ,اینڈرائیڈ,باکس,آواز,مفت,آسان,ایپ,چینل,کنٹرول,tv,remote",
+   "promotionalText": "گھر کے ہر ٹی وی کے لیے ایک ریموٹ۔ Wi-Fi پر چند سیکنڈ میں ٹی وی ڈھونڈ لیتا ہے۔ مفت، اشتہارات کے بغیر۔",
+   "description": "آپ کے تمام ٹی وی کے لیے ایک خوبصورت ریموٹ۔ ایپ کھولیں، یہ Wi-Fi پر ٹی وی ڈھونڈ لیتی ہے اور آپ فوراً چلا سکتے ہیں۔ نہ سیٹ اپ، نہ اکاؤنٹ، نہ اشتہارات۔\n\nان کے ساتھ کام کرتا ہے\nSamsung · LG · Xiaomi · Sony · TCL · Philips · Hisense · Roku · Vizio · Sharp · Nokia · Kivi · Thomson · Skyworth · Haier · Panasonic · Toshiba · NVIDIA Shield · Chromecast with Google TV\nGoogle TV / Android TV اسمارٹ ٹی وی، Samsung Tizen (2016 اور نئے)، LG webOS، Roku TV، Sony Bravia اور Vizio SmartCast۔\n\nخصوصیات\n• Wi-Fi پر ٹی وی خود بخود ڈھونڈتا ہے\n• لائیو آواز، ٹی وی کا نام اور حالت دکھانے والا ڈسپلے\n• سوائپ کے ساتھ ہموار ڈی پیڈ یا مکمل ٹچ پیڈ\n• کی بورڈ: براہ راست ٹی وی پر تلاش لکھیں\n• فوری کھولیں: Netflix، YouTube، Prime Video، Disney+\n• آواز، خاموش، چینل، پاور، ان پٹ، نمبر\n• ہیپٹک، ہموار اینیمیشن اور ڈارک ڈیزائن\n• آپ کے ٹی وی یاد رکھتا ہے اور خود جڑ جاتا ہے\n\nیہ کیسے کام کرتا ہے\niPhone اور ٹی وی ایک ہی Wi-Fi پر ہونے چاہئیں۔ پہلی بار ٹی وی پر کنکشن کی اجازت دیں یا دکھایا گیا کوڈ درج کریں۔ بس۔\n\nمفت، اشتہارات نہیں\nنہ بینر، نہ پاپ اپ، نہ سبسکرپشن۔\n\nیہ ایپ آزاد ہے اور Samsung، LG، Xiaomi، Sony، TCL، Roku، Vizio، Google یا کسی دوسرے ٹی وی ساز سے وابستہ نہیں۔ تمام ٹریڈ مارکس ان کے مالکان کے ہیں۔"
+  }
+ ]
+}
