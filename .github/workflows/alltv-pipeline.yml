@@ -207,7 +207,9 @@ jobs:
               xcrun simctl launch "$UDID" "$BUNDLE_ID" -AppleLanguages "($lang)" -AppleLocale "$locale" \
                 -screenshotScene "$scene" >/dev/null
               sleep 9
-              ref=""; [ "$scene" != onboarding ] && ref="$out/$lang/1.png"
+              ref=""; [ "$scene" = brands ] && ref="$out/$lang/1.png"
+              # a sheet that has not opened yet looks like the plain remote (screen 2)
+              case "$scene" in devices|keyboard) ref="$out/$lang/2.png";; esac
               for try in 1 2 3 4; do
                 xcrun simctl io "$UDID" screenshot "$out/$lang/$n.png" >/dev/null 2>&1
                 "$RUNNER_TEMP/v/bin/python" alltv/ci/is_ready.py "$out/$lang/$n.png" $ref && break
