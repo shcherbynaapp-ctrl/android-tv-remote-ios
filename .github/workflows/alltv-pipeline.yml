@@ -202,6 +202,9 @@ jobs:
           for lang in $UI_LANGS; do
             mkdir -p "$out/$lang"
             locale=$(echo "$lang" | sed 's/-Hans/_CN/; s/-Hant/_TW/; s/-/_/')
+            # warm-up in this language: the first launch after a language change is slow
+            xcrun simctl launch "$UDID" "$BUNDLE_ID" -AppleLanguages "($lang)" -AppleLocale "$locale" -screenshotScene remote >/dev/null; sleep 12
+            xcrun simctl terminate "$UDID" "$BUNDLE_ID" 2>/dev/null || true
             for scene in onboarding remote brands devices keyboard; do
               n=$((n % 5 + 1))
               xcrun simctl terminate "$UDID" "$BUNDLE_ID" 2>/dev/null || true
