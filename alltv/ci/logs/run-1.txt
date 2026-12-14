@@ -1,0 +1,8 @@
+run 1 on 2fec208f6577509a00c034b892c759187b6cd9a9
+results: asc=skipped build=success shots=skipped meta=skipped submit=skipped
+
+=== dl/log-build/build.txt
+** BUILD SUCCEEDED **
+
+=== dl/log-prepare/prepare.txt
+stages: build; missing secrets: none

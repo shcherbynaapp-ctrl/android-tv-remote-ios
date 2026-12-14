@@ -1,0 +1,201 @@
+run 10 on 966519c8a85cbe4d153bd4cf42cd014fab2ad43b
+results: asc=skipped build=skipped shots=success meta=skipped submit=success
+
+=== dl/log-capture/capture.txt
+23:03:10 uk onboarding not ready
+23:03:21 uk onboarding not ready
+23:03:40 uk onboarding not ready
+23:06:16 uk brands not ready
+23:06:25 uk brands not ready
+23:06:45 uk brands not ready
+23:07:03 uk brands not ready
+23:07:31 uk devices not ready
+23:07:51 uk devices not ready
+23:08:08 uk devices not ready
+23:08:26 uk devices not ready
+23:09:02 uk keyboard not ready
+23:09:10 uk keyboard not ready
+23:09:51 captured uk
+
+=== dl/log-capture/crashes.txt
+
+=== dl/log-prepare/prepare.txt
+stages: shots upload check; missing secrets: none
+
+=== dl/log-shots/audit.txt
+blank raw screens: raw/uk/3.png
+
+=== dl/log-shots/shots.txt
+raw: 45 languages
++ ls raw/en
++ head
+1.png
+2.png
+3.png
+4.png
+5.png
++ for i in 1 2 3
++ sudo apt-get update -qq
++ break
++ sudo apt-get install -y -qq fonts-inter fonts-noto-core fonts-noto-cjk fonts-lohit-orya libraqm0
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
++ python3 -m pip install --quiet pillow 'pyjwt[crypto]'
++ python3 alltv/ci/compose.py raw shots
++ tail -2 compose.txt
+composed te-IN ui te
+composed ur-PK ui ur
++ mkdir -p alltv/appstore/samples
++ for c in en-US uk
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/1.png alltv/appstore/samples/en-US-1.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/2.png alltv/appstore/samples/en-US-2.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/3.png alltv/appstore/samples/en-US-3.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/4.png alltv/appstore/samples/en-US-4.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/5.png alltv/appstore/samples/en-US-5.png
++ for c in en-US uk
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/1.png alltv/appstore/samples/uk-1.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/2.png alltv/appstore/samples/uk-2.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/3.png alltv/appstore/samples/uk-3.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/4.png alltv/appstore/samples/uk-4.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/5.png alltv/appstore/samples/uk-5.png
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 639, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 311, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 443, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 395, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/home/runner/work/android-tv-remote-ios/android-tv-remote-ios/.github/scripts/asc_screenshots.py", line 137, in <lambda>
+    for locale, notes, errors, warnings in pool.map(lambda j: do_locale(*j), jobs):
+                                                              ~~~~~~~~~^^^^
+  File "/home/runner/work/android-tv-remote-ios/android-tv-remote-ios/.github/scripts/asc_screenshots.py", line 98, in do_locale
+    replace_set(loc["id"], sets, display, files)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/android-tv-remote-ios/android-tv-remote-ios/.github/scripts/asc_screenshots.py", line 76, in replace_set
+    ids = [upload_one(set_id, f) for f in files]
+           ~~~~~~~~~~^^^^^^^^^^^
+  File "/home/runner/work/android-tv-remote-ios/android-tv-remote-ios/.github/scripts/asc_screenshots.py", line 53, in upload_one
+    call("PATCH", f"/appScreenshots/{shot['id']}", {"data": {
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "type": "appScreenshots", "id": shot["id"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "attributes": {"uploaded": True, "sourceFileChecksum": hashlib.md5(data).hexdigest()}}})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/android-tv-remote-ios/android-tv-remote-ios/.github/scripts/asc_localize.py", line 47, in call
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 487, in open
+    response = self._open(req, data)
+  File "/usr/lib/python3.14/urllib/request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.14/urllib/request.py", line 1369, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 1325, in do_open
+    r = h.getresponse()
+  File "/usr/lib/python3.14/http/client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/http/client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.14/ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
+
+=== dl/log-submit/submit.txt
+Version 1.0: PREPARE_FOR_SUBMISSION
+Build 9 (1.0), uploaded 2026-12-13T13:01:44-08:00, encryption=False
+  he       ok=True screenshots=6 whatsNew=''
+  en-CA    ok=True screenshots=9 whatsNew=''
+Traceback (most recent call last):
+  File "/home/runner/work/android-tv-remote-ios/android-tv-remote-ios/.github/scripts/asc_submit.py", line 90, in <module>
+    sets = items(f"/v1/appStoreVersionLocalizations/{l['id']}/appScreenshotSets?limit=50")
+  File "/home/runner/work/android-tv-remote-ios/android-tv-remote-ios/.github/scripts/asc_submit.py", line 48, in items
+    res = call("GET", url)
+  File "/home/runner/work/android-tv-remote-ios/android-tv-remote-ios/.github/scripts/asc_submit.py", line 38, in call
+    with urllib.request.urlopen(req, timeout=60) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 487, in open
+    response = self._open(req, data)
+  File "/usr/lib/python3.14/urllib/request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/usr/lib/python3.14/urllib/request.py", line 1369, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/urllib/request.py", line 1325, in do_open
+    r = h.getresponse()
+  File "/usr/lib/python3.14/http/client.py", line 1459, in getresponse
+    response.begin()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/http/client.py", line 336, in begin
+    version, status, reason = self._read_status()
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/http/client.py", line 297, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/socket.py", line 725, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.14/ssl.py", line 1304, in recv_into
+    return self.read(nbytes, buffer)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/ssl.py", line 1138, in read
+    return self._sslobj.read(len, buffer)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+TimeoutError: The read operation timed out

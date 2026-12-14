@@ -1,0 +1,154 @@
+run 6 on 253a64d02d4f2fa23f144153c5d3fc1cd5ec9e6b
+results: asc=skipped build=abandoned shots=skipped meta=success submit=success
+
+=== dl/log-meta/meta.txt
+Version 1.0 — PREPARE_FOR_SUBMISSION
+App Information — PREPARE_FOR_SUBMISSION
+✓ English (U.S.): texts updated (en-US), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ English (U.K.): texts updated (en-GB), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ Ukrainian: texts updated (uk), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ Russian: texts updated (ru), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on this account.: The app name you entered is already being used for
+✓ German: texts updated (de-DE), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ French: texts updated (fr-FR), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ Spanish (Spain): texts updated (es-ES), name/subtitle updated (es-ES)
+✓ Spanish (Mexico): texts updated (es-MX), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ Italian: texts updated (it), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ Portuguese (Brazil): texts updated (pt-BR), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ Polish: texts updated (pl), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ Turkish: texts updated (tr), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ English (Australia): texts updated (en-AU), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ English (Canada): texts updated (en-CA), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ French (Canada): texts updated (fr-CA), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ Japanese: texts updated (ja), name/subtitle updated (ja)
+✓ Portuguese (Portugal): texts updated (pt-PT), name/subtitle updated (pt-PT)
+✓ Dutch: texts updated (nl-NL), name/subtitle updated (nl-NL)
+✓ Swedish: texts updated (sv), name/subtitle updated (sv)
+✓ Danish: texts updated (da), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ Norwegian: texts updated (no), name/subtitle updated (no)
+✓ Finnish: texts updated (fi), name/subtitle updated (fi)
+✓ Czech: texts updated (cs), name/subtitle updated (cs)
+✓ Romanian: texts updated (ro), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ Hungarian: texts updated (hu), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ Greek: texts updated (el), name/subtitle updated (el)
+✓ Korean: texts updated (ko), name/subtitle updated (ko)
+✓ Chinese (Simplified): texts updated (zh-Hans), name/subtitle updated (zh-Hans)
+✓ Chinese (Traditional): texts updated (zh-Hant), name/subtitle updated (zh-Hant)
+✓ Vietnamese: texts updated (vi), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ Thai: texts updated (th), name/subtitle updated (th)
+✓ Indonesian: texts updated (id), name/subtitle updated (id)
+✓ Malay: texts updated (ms), name/subtitle updated (ms)
+✓ Hindi: texts updated (hi), name/subtitle updated (hi)
+✓ Arabic: texts updated (ar-SA), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ Hebrew: texts updated (he), name/subtitle updated (he)
+✓ Slovak: texts updated (sk), name/subtitle updated (sk)
+✓ Croatian: texts updated (hr), name/subtitle updated (hr)
+✓ Catalan: texts updated (ca), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ Slovenian: texts updated (sl-SI), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ Bangla: texts updated (bn-BD), name/subtitle updated (bn-BD)
+✓ Gujarati: texts updated (gu-IN), name/subtitle updated (gu-IN)
+✓ Kannada: texts updated (kn-IN), name/subtitle updated (kn-IN)
+✓ Malayalam: texts updated (ml-IN), name/subtitle updated (ml-IN)
+✓ Marathi: texts updated (mr-IN), name/subtitle updated (mr-IN)
+✓ Odia: texts updated (or-IN), name/subtitle updated (or-IN)
+✓ Punjabi: texts updated (pa-IN), name/subtitle updated (pa-IN)
+✓ Tamil: texts updated (ta-IN), name/subtitle updated (ta-IN)
+✓ Telugu: texts updated (te-IN), name/subtitle updated (te-IN)
+✓ Urdu: texts updated (ur-PK), name/subtitle updated (ur-PK)
+
+Saved 50 languages, 21 problems
+RESULT content rights: no third-party content
+RESULT category: Utilities / Entertainment
+RESULT age rating: all answers None/No
+RESULT age rating fields still empty: ['datingAndRelationships', 'kidsAgeBand', 'sharedLocation', 'socialMediaAgeRestricted', 'gracRatingClassificationNumber', 'developerAgeRatingInfoUrl']
+App TV Remote: All Smart TV (com.atv.alltvremote) id=6846818064
+Version 1.0: PREPARE_FOR_SUBMISSION
+
+== Price
+Price schedule already set: ['eyJzIjoiNjg0NjgxODA2NCIsInQiOiJVU0EiLCJwIjoiMTAwMDAiLCJzZCI6MC4wLCJlZCI6MC4wfQ']
+  price point 0.0
+
+== Availability
+Availability exists: 174 of 175 territories available
+China mainland already off
+
+== Copyright
+Copyright: 2026 Serhii Shcherbyna
+
+== App Review Information
+Contact copied: {'contactFirstName': 'S***', 'contactLastName': 'S***', 'contactPhone': '+***', 'contactEmail': 's***'} video: True
+App Review Information updated
+
+== Wait for build
+Pre-release versions: []
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+::error::Wait for build: build still processing after 20 minutes
+
+== TestFlight internal group
+Internal group exists: Internal
+Direct assignment refused, inviting by e-mail instead: " : "Tester(s) cannot be assigned",
+    "meta" : {
+      "associatedErrors" : { 
+::error::TestFlight internal group: POST /v1/betaTesters -> HTTP 409: {
+  "errors" : [ {
+    "id" : "242b55f0-7960-4370-b7cb-8ef9cf2e8351",
+    "status" : "409",
+    "code" : "STATE_ERROR",
+    "title" : "The request cannot be fulfilled because of the state of another resource.",
+    "detail" : "Tester(s) cannot be assigned",
+    "meta" : {
+      "associatedErrors" : { }
+    }
+  } ]
+}
+
+== App Information (read only)
+App info PREPARE_FOR_SUBMISSION: age rating FOUR_PLUS
+  primary category: UTILITIES
+
+Problems: ['Wait for build', 'TestFlight internal group']
+
+=== dl/log-prepare/prepare.txt
+stages: testflight shots upload meta check; missing secrets: none
+
+=== dl/log-submit/submit.txt
+Version 1.0: PREPARE_FOR_SUBMISSION
+No valid build for version 1.0

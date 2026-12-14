@@ -1,0 +1,544 @@
+{
+  "sourceLanguage": "en",
+  "version": "1.0",
+  "strings": {
+    "CFBundleDisplayName": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix"
+          }
+        }
+      }
+    },
+    "NSLocalNetworkUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يعثر التطبيق على تلفازك في شبكة Wi-Fi ويرسل إليه الأزرار التي تضغطها."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "অ্যাপটি Wi-Fi নেটওয়ার্কে আপনার টিভি খুঁজে নেয় এবং আপনার চাপা বোতামগুলো টিভিতে পাঠায়।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’app troba el televisor a la xarxa Wi-Fi i li envia els botons que premeu."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikace najde váš televizor v síti Wi-Fi a posílá mu stisknutá tlačítka."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appen finder dit tv på wi-fi-netværket og sender de knapper, du trykker på, til det."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die App findet deinen Fernseher im WLAN und sendet ihm die gedrückten Tasten."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η εφαρμογή βρίσκει την τηλεόρασή σας στο δίκτυο Wi-Fi και της στέλνει τα κουμπιά που πατάτε."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La app busca tu televisor en la red Wi-Fi y le envía los botones que pulsas."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovellus löytää television Wi-Fi-verkosta ja lähettää sille painamasi painikkeet."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’app trouve votre téléviseur sur le réseau Wi-Fi et lui envoie les touches que vous appuyez."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "એપ Wi-Fi નેટવર્ક પર તમારું ટીવી શોધે છે અને તમે દબાવેલા બટન ટીવીને મોકલે છે."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "האפליקציה מוצאת את הטלוויזיה ברשת ה-Wi-Fi ושולחת אליה את הכפתורים שאתם לוחצים."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप Wi-Fi नेटवर्क पर आपका टीवी ढूँढता है और आपके दबाए बटन टीवी को भेजता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikacija pronalazi vaš televizor na Wi-Fi mreži i šalje mu tipke koje pritisnete."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az app megkeresi a tévét a Wi-Fi-hálózaton, és elküldi neki a megnyomott gombokat."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikasi mencari TV Anda di jaringan Wi-Fi dan mengirim tombol yang Anda tekan ke TV."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’app trova il tuo televisore sulla rete Wi-Fi e gli invia i tasti che premi."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fiネットワーク上のテレビを見つけて、押したボタンをテレビに送信します。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಆ್ಯಪ್ Wi-Fi ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಟಿವಿಯನ್ನು ಹುಡುಕಿ, ನೀವು ಒತ್ತುವ ಬಟನ್‌ಗಳನ್ನು ಅದಕ್ಕೆ ಕಳುಹಿಸುತ್ತದೆ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wi-Fi 네트워크에서 TV를 찾아 누른 버튼을 TV로 전송합니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ആപ്പ് Wi-Fi നെറ്റ്‌വർക്കിൽ നിങ്ങളുടെ ടിവി കണ്ടെത്തി നിങ്ങൾ അമർത്തുന്ന ബട്ടണുകൾ അതിലേക്ക് അയയ്ക്കുന്നു."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ॲप Wi-Fi नेटवर्कवर तुमचा टीव्ही शोधते आणि तुम्ही दाबलेली बटणे टीव्हीला पाठवते."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apl mencari TV anda dalam rangkaian Wi-Fi dan menghantar butang yang anda tekan kepadanya."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appen finner TV-en din på Wi-Fi-nettverket og sender knappene du trykker på til den."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De app vindt je tv op het wifi-netwerk en stuurt de knoppen die je indrukt naar de tv."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଆପ୍ Wi-Fi ନେଟୱାର୍କରେ ଆପଣଙ୍କ ଟିଭି ଖୋଜେ ଏବଂ ଆପଣ ଦବାଉଥିବା ବଟନ୍ ଟିଭିକୁ ପଠାଏ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਐਪ Wi-Fi ਨੈੱਟਵਰਕ 'ਤੇ ਤੁਹਾਡਾ ਟੀਵੀ ਲੱਭਦੀ ਹੈ ਅਤੇ ਤੁਹਾਡੇ ਦਬਾਏ ਬਟਨ ਟੀਵੀ ਨੂੰ ਭੇਜਦੀ ਹੈ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikacja znajduje telewizor w sieci Wi-Fi i wysyła do niego naciskane przyciski."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O app encontra sua TV na rede Wi-Fi e envia para ela os botões que você toca."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A app encontra a sua TV na rede Wi-Fi e envia-lhe os botões que toca."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplicația găsește televizorul în rețeaua Wi-Fi și îi trimite butoanele pe care le apeși."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix ищет ваш телевизор в сети Wi-Fi и отправляет ему нажатые кнопки."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikácia nájde váš televízor v sieti Wi-Fi a posiela mu stlačené tlačidlá."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aplikacija poišče vaš televizor v omrežju Wi-Fi in mu pošilja tipke, ki jih pritisnete."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appen hittar din tv på wifi-nätverket och skickar knapparna du trycker på till den."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஆப் Wi-Fi நெட்வொர்க்கில் உங்கள் டிவியைக் கண்டறிந்து நீங்கள் அழுத்தும் பொத்தான்களை அதற்கு அனுப்புகிறது."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "యాప్ Wi-Fi నెట్‌వర్క్‌లో మీ టీవీని కనుగొని, మీరు నొక్కే బటన్‌లను దానికి పంపుతుంది."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แอปค้นหาทีวีของคุณในเครือข่าย Wi-Fi และส่งปุ่มที่คุณกดไปยังทีวี"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uygulama Wi-Fi ağında televizyonunuzu bulur ve bastığınız tuşları ona gönderir."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remotix шукає ваш телевізор у мережі Wi-Fi і надсилає йому натиснуті кнопки."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ایپ Wi-Fi نیٹ ورک پر آپ کا ٹی وی ڈھونڈتی ہے اور آپ کے دبائے گئے بٹن اسے بھیجتی ہے۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ứng dụng tìm TV của bạn trong mạng Wi-Fi và gửi các nút bạn bấm tới TV."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Wi-Fi 网络中查找你的电视，并将你按下的按键发送给电视。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Wi-Fi 網路中尋找你的電視，並將你按下的按鍵傳送給電視。"
+          }
+        }
+      }
+    }
+  }
+}

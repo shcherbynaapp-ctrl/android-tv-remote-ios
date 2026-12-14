@@ -1,0 +1,426 @@
+run 9 on 73cb4a7c9bee8129087c46fe3206e363c0820281
+results: asc=success build=success shots=success meta=success submit=success
+
+=== dl/log-asc/asc.txt
+RESULT name 'Remotix TV: Universal Remote' (28): free on US store []
+RESULT name 'Remotix: Remote for Any TV' (26): free on US store []
+RESULT name 'Remotix TV Remote' (17): free on US store []
+
+=== dl/log-build/testflight.txt
+** ARCHIVE SUCCEEDED **
+Firebase config in app: yes
+2026-12-13 20:59:16.465 xcodebuild[19487:50102] [MT] IDEDistribution: -[IDEDistributionLogging _createLoggingBundleAtPath:]: Created bundle at path "/var/folders/kv/x00mssp103lc4kl5y1j8gn_h0000gn/T/AllTV_2026-12-13_20-59-16.451.xcdistributionlogs".
+2026-12-13 20:59:44.496 xcodebuild[19487:50102] Starting upload
+2026-12-13 20:59:45.546 xcodebuild[19487:50255] Progress 0%: Making copy of ‘AllTV.ipa’…
+2026-12-13 20:59:45.547 xcodebuild[19487:50255] Progress 0%: Making copy of ‘AllTV.ipa’…
+2026-12-13 20:59:45.549 xcodebuild[19487:50255] Progress 0%: Preparing to upload ‘AllTV.ipa’…
+2026-12-13 20:59:45.565 xcodebuild[19487:50255] Progress 0%: Analyzing package…
+2026-12-13 21:00:01.914 xcodebuild[19487:50259] Progress 0%: Sending analysis to App Store Connect…
+2026-12-13 21:00:03.621 xcodebuild[19487:50259] Progress 0%: Waiting for App Store Connect analysis response…
+2026-12-13 21:00:29.254 xcodebuild[19487:55452] Progress 0%: Sending SPI analysis to App Store Connect…
+2026-12-13 21:00:30.583 xcodebuild[19487:55452] Progress 0%: Waiting for App Store Connect SPI analysis response…
+2026-12-13 21:00:41.253 xcodebuild[19487:55452] Progress 0%: Requesting upload instructions from App Store Connect…
+2026-12-13 21:00:41.617 xcodebuild[19487:55452] Progress 0%: Preparing file for upload to App Store Connect…
+2026-12-13 21:00:41.628 xcodebuild[19487:55452] Progress 0%: Preparing file for upload to App Store Connect…
+2026-12-13 21:00:41.629 xcodebuild[19487:55452] Progress 0%: Uploading to App Store Connect…
+2026-12-13 21:00:41.745 xcodebuild[19487:55452] Progress 76%: Uploading to App Store Connect…
+2026-12-13 21:00:41.746 xcodebuild[19487:55452] Progress 76%: Uploading to App Store Connect…
+2026-12-13 21:00:42.370 xcodebuild[19487:55452] Progress 100%: Uploading to App Store Connect…
+2026-12-13 21:00:42.371 xcodebuild[19487:55452] Progress 100%: Uploading to App Store Connect…
+2026-12-13 21:00:42.880 xcodebuild[19487:55452] Progress 100%: Completing upload…
+2026-12-13 21:00:44.122 xcodebuild[19487:55452] Progress 100%: Waiting for package to begin processing…
+2026-12-13 21:00:44.270 xcodebuild[19487:55452] Progress 100%: Uploaded package is processing.
+2026-12-13 21:00:44.282 xcodebuild[19487:55452] Progress 100%: Upload succeeded.
+warning: exportArchive App Store Connect Warning. SDK version issue. This app was built with the iOS 26.2 SDK. Starting April 2027, iOS and iPadOS apps must be built with the iOS 27 SDK or later, included in Xcode 27 or later, in order to be uploaded to App Store Connect or submitted for distribution.
+
+warning: exportArchive Upload Symbols Failed. The archive did not include a dSYM for the FirebaseAnalytics.framework with the UUIDs [77FB1F16-93EC-3DE1-8515-BBC591C44C83]. Ensure that the archive's dSYM folder includes a DWARF file for FirebaseAnalytics.framework with the expected UUIDs.
+
+warning: exportArchive Upload Symbols Failed. The archive did not include a dSYM for the GoogleAdsOnDeviceConversion.framework with the UUIDs [BAE16CCA-B84E-3C11-80C0-284CDA649BB9]. Ensure that the archive's dSYM folder includes a DWARF file for GoogleAdsOnDeviceConversion.framework with the expected UUIDs.
+
+warning: exportArchive Upload Symbols Failed. The archive did not include a dSYM for the GoogleAppMeasurement.framework with the UUIDs [A84EEA04-435E-37C7-A0D5-8C4938E63D4C]. Ensure that the archive's dSYM folder includes a DWARF file for GoogleAppMeasurement.framework with the expected UUIDs.
+
+warning: exportArchive Upload Symbols Failed. The archive did not include a dSYM for the GoogleAppMeasurementIdentitySupport.framework with the UUIDs [5BF88248-AA4C-3C70-99C1-008319A110D6]. Ensure that the archive's dSYM folder includes a DWARF file for GoogleAppMeasurementIdentitySupport.framework with the expected UUIDs.
+
+Uploaded AllTV
+** EXPORT SUCCEEDED **
+
+Uploaded build 9
+
+=== dl/log-capture/capture.txt
+21:19:49 en onboarding not ready
+21:19:58 en onboarding not ready
+21:22:12 en devices not ready
+21:22:33 en devices not ready
+21:23:48 captured en
+21:24:02 uk onboarding not ready
+21:24:12 uk onboarding not ready
+21:24:28 uk onboarding not ready
+21:24:49 uk onboarding not ready
+21:26:16 captured uk
+21:27:43 captured ru
+21:28:59 captured de
+21:30:11 captured es
+21:31:20 captured fr
+21:32:30 captured it
+21:33:55 captured pt-BR
+21:35:05 captured pt-PT
+21:36:13 captured pl
+21:37:28 captured tr
+21:38:45 captured ja
+21:39:57 captured nl
+21:41:13 captured sv
+21:42:22 captured da
+21:43:30 captured nb
+21:44:31 captured fi
+21:45:32 captured cs
+21:46:35 captured ro
+21:47:40 captured hu
+21:48:56 captured el
+21:50:04 captured ko
+21:51:09 captured zh-Hans
+21:52:17 captured zh-Hant
+21:53:25 captured vi
+21:54:36 captured th
+21:55:44 captured id
+21:56:56 captured ms
+21:58:05 captured hi
+21:59:10 captured ar
+22:00:19 captured he
+22:01:38 captured sk
+22:02:52 captured hr
+22:03:56 captured ca
+22:05:03 captured sl
+22:06:14 captured bn
+22:07:13 captured gu
+22:08:17 captured kn
+22:09:16 captured ml
+22:10:20 captured mr
+22:11:27 captured or
+22:12:50 captured pa
+22:13:58 captured ta
+22:15:09 captured te
+22:16:15 captured ur
+
+=== dl/log-capture/crashes.txt
+
+=== dl/log-meta/meta.txt
+Version 1.0 — PREPARE_FOR_SUBMISSION
+App Information — PREPARE_FOR_SUBMISSION
+✓ English (U.S.): texts updated (en-US), name/subtitle updated (en-US)
+✓ English (U.K.): texts updated (en-GB), name/subtitle updated (en-GB)
+✓ Ukrainian: texts updated (uk), name/subtitle updated (uk)
+✓ Russian: texts updated (ru), name/subtitle updated (ru)
+✓ German: texts updated (de-DE), name/subtitle updated (de-DE)
+✓ French: texts updated (fr-FR), name/subtitle updated (fr-FR)
+✓ Spanish (Spain): texts updated (es-ES), name/subtitle updated (es-ES)
+✓ Spanish (Mexico): texts updated (es-MX), name/subtitle updated (es-MX)
+✓ Italian: texts updated (it), name/subtitle updated (it)
+✓ Portuguese (Brazil): texts updated (pt-BR), name/subtitle updated (pt-BR)
+✓ Polish: texts updated (pl), name/subtitle updated (pl)
+✓ Turkish: texts updated (tr), name/subtitle updated (tr)
+✓ English (Australia): texts updated (en-AU), name/subtitle updated (en-AU)
+✓ English (Canada): texts updated (en-CA), name/subtitle updated (en-CA)
+✓ French (Canada): texts updated (fr-CA), name/subtitle updated (fr-CA)
+✓ Japanese: texts updated (ja), name/subtitle updated (ja)
+✓ Portuguese (Portugal): texts updated (pt-PT), name/subtitle updated (pt-PT)
+✓ Dutch: texts updated (nl-NL), name/subtitle updated (nl-NL)
+✓ Swedish: texts updated (sv), name/subtitle updated (sv)
+✓ Danish: texts updated (da), name/subtitle updated (da)
+✓ Norwegian: texts updated (no), name/subtitle updated (no)
+✓ Finnish: texts updated (fi), name/subtitle updated (fi)
+✓ Czech: texts updated (cs), name/subtitle updated (cs)
+✓ Romanian: texts updated (ro), name/subtitle updated (ro)
+✓ Hungarian: texts updated (hu), name/subtitle updated (hu)
+✓ Greek: texts updated (el), name/subtitle updated (el)
+✓ Korean: texts updated (ko), name/subtitle updated (ko)
+✓ Chinese (Simplified): texts updated (zh-Hans), name/subtitle updated (zh-Hans)
+✓ Chinese (Traditional): texts updated (zh-Hant), name/subtitle updated (zh-Hant)
+✓ Vietnamese: texts updated (vi), name/subtitle updated (vi)
+✓ Thai: texts updated (th), name/subtitle updated (th)
+✓ Indonesian: texts updated (id), name/subtitle updated (id)
+✓ Malay: texts updated (ms), name/subtitle updated (ms)
+✓ Hindi: texts updated (hi), name/subtitle updated (hi)
+✓ Arabic: texts updated (ar-SA), name/subtitle updated (ar-SA)
+✓ Hebrew: texts updated (he), name/subtitle updated (he)
+✓ Slovak: texts updated (sk), name/subtitle updated (sk)
+✓ Croatian: texts updated (hr), name/subtitle updated (hr)
+✓ Catalan: texts updated (ca), name/subtitle updated (ca)
+✓ Slovenian: texts updated (sl-SI), name/subtitle updated (sl-SI)
+✓ Bangla: texts updated (bn-BD), name/subtitle updated (bn-BD)
+✓ Gujarati: texts updated (gu-IN), name/subtitle updated (gu-IN)
+✓ Kannada: texts updated (kn-IN), name/subtitle updated (kn-IN)
+✓ Malayalam: texts updated (ml-IN), name/subtitle updated (ml-IN)
+✓ Marathi: texts updated (mr-IN), name/subtitle updated (mr-IN)
+✓ Odia: texts updated (or-IN), name/subtitle updated (or-IN)
+✓ Punjabi: texts updated (pa-IN), name/subtitle updated (pa-IN)
+✓ Tamil: texts updated (ta-IN), name/subtitle updated (ta-IN)
+✓ Telugu: texts updated (te-IN), name/subtitle updated (te-IN)
+✓ Urdu: texts updated (ur-PK), name/subtitle updated (ur-PK)
+
+Saved 50 languages, 0 problems
+RESULT content rights: no third-party content
+RESULT category: Utilities / Entertainment
+RESULT age rating: all answers None/No
+RESULT age rating fields still empty: ['datingAndRelationships', 'kidsAgeBand', 'sharedLocation', 'socialMediaAgeRestricted', 'gracRatingClassificationNumber', 'developerAgeRatingInfoUrl']
+App Remotix TV: Universal Remote (com.atv.alltvremote) id=6846818064
+Version 1.0: PREPARE_FOR_SUBMISSION
+
+== Price
+Price schedule already set: ['eyJzIjoiNjg0NjgxODA2NCIsInQiOiJVU0EiLCJwIjoiMTAwMDAiLCJzZCI6MC4wLCJlZCI6MC4wfQ']
+  price point 0.0
+
+== Availability
+Availability exists: 174 of 175 territories available
+China mainland already off
+
+== Copyright
+Copyright: 2026 Serhii Shcherbyna
+
+== App Review Information
+Contact copied: {'contactFirstName': 'S***', 'contactLastName': 'S***', 'contactPhone': '+***', 'contactEmail': 's***'} video: True
+App Review Information updated
+
+== Wait for build
+Pre-release versions: []
+Upload: 1.0 8 {'errors': [{'code': '90129', 'description': 'The bundle uses a bundle name or display name that is already taken.'}], 'warnings': [{'code': '90725', 'description': 'SDK version issue. This app was built with the iOS 26.2 SDK. Starting April 2027, iOS and iPadOS apps must be built with the iOS 27 SDK or later, included in Xcode 27 or later, in order to be uploaded to App Store Connect or submitted for distribution.'}], 'infos': [], 'state': 'FAILED'}
+Upload: 1.0 8 {'errors': [], 'warnings': [], 'infos': [], 'state': 'AWAITING_UPLOAD'}
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+Build 9: VALID, uploaded 2026-12-13T13:01:44-08:00
+
+== Export compliance
+Export compliance already answered: usesNonExemptEncryption=False
+
+== Attach build
+Build 9 attached to version 1.0
+
+== TestFlight internal group
+Internal group exists: Internal
+Direct assignment refused, inviting by e-mail instead: " : "Tester(s) cannot be assigned",
+    "meta" : {
+      "associatedErrors" : { 
+::error::TestFlight internal group: POST /v1/betaTesters -> HTTP 409: {
+  "errors" : [ {
+    "id" : "96974d2f-1dfa-4293-9463-de8595ce5c39",
+    "status" : "409",
+    "code" : "STATE_ERROR",
+    "title" : "The request cannot be fulfilled because of the state of another resource.",
+    "detail" : "Tester(s) cannot be assigned",
+    "meta" : {
+      "associatedErrors" : { }
+    }
+  } ]
+}
+
+== App Information (read only)
+App info PREPARE_FOR_SUBMISSION: age rating FOUR_PLUS
+  primary category: UTILITIES
+
+Problems: ['TestFlight internal group']
+
+=== dl/log-prepare/prepare.txt
+stages: names testflight shots upload meta check; missing secrets: none
+
+=== dl/log-shots/audit.txt
+blank raw screens: raw/uk/1.png
+
+=== dl/log-shots/shots.txt
+raw: 45 languages
++ ls raw/en
++ head
+1.png
+2.png
+3.png
+4.png
+5.png
++ for i in 1 2 3
++ sudo apt-get update -qq
++ break
++ sudo apt-get install -y -qq fonts-inter fonts-noto-core fonts-noto-cjk fonts-lohit-orya libraqm0
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+
+Service restarts being deferred:
+ systemctl restart hosted-compute-agent.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
++ python3 -m pip install --quiet pillow 'pyjwt[crypto]'
++ python3 alltv/ci/compose.py raw shots
++ tail -2 compose.txt
+composed te-IN ui te
+composed ur-PK ui ur
++ mkdir -p alltv/appstore/samples
++ for c in en-US uk
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/1.png alltv/appstore/samples/en-US-1.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/2.png alltv/appstore/samples/en-US-2.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/3.png alltv/appstore/samples/en-US-3.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/4.png alltv/appstore/samples/en-US-4.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/en-US/6.9/5.png alltv/appstore/samples/en-US-5.png
++ for c in en-US uk
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/1.png alltv/appstore/samples/uk-1.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/2.png alltv/appstore/samples/uk-2.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/3.png alltv/appstore/samples/uk-3.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/4.png alltv/appstore/samples/uk-4.png
++ for n in 1 2 3 4 5
++ python3 -c 'from PIL import Image; import sys; Image.open(sys.argv[1]).resize((660,1434)).save(sys.argv[2])' shots/uk/6.9/5.png alltv/appstore/samples/uk-5.png
+uk: existing sets ['APP_IPHONE_61', 'APP_IPHONE_67']
+✓ cs: 6.9", 6.3"
+✓ hu: 6.9", 6.3"
+hi: existing sets ['APP_IPHONE_61', 'APP_IPHONE_67']
+✓ ar-SA: 6.9", 6.3"
+mr-IN: existing sets ['APP_IPHONE_61', 'APP_IPHONE_67']
+✓ fr-FR: 6.9", 6.3"
+en-US: existing sets ['APP_IPHONE_61', 'APP_IPHONE_67']
+✓ da: 6.9", 6.3"
+it: existing sets ['APP_IPHONE_61', 'APP_IPHONE_67']
+✓ zh-Hant: 6.9", 6.3"
+bn-BD: existing sets ['APP_IPHONE_61', 'APP_IPHONE_67']
+✓ uk: 6.9", 6.3"
+es-MX: existing sets []
+✓ hi: 6.9", 6.3"
+vi: existing sets []
+✓ mr-IN: 6.9", 6.3"
+ro: existing sets []
+✓ en-US: 6.9", 6.3"
+kn-IN: existing sets []
+✓ it: 6.9", 6.3"
+or-IN: existing sets []
+tr: existing sets []
+zh-Hans: existing sets []
+✓ bn-BD: 6.9", 6.3"
+✓ es-MX: 6.9", 6.3"
+✓ vi: 6.9", 6.3"
+ca: existing sets []
+✓ ro: 6.9", 6.3"
+ko: existing sets []
+✓ kn-IN: 6.9", 6.3"
+ta-IN: existing sets []
+✓ or-IN: 6.9", 6.3"
+en-GB: existing sets []
+✓ tr: 6.9", 6.3"
+sv: existing sets []
+✓ zh-Hans: 6.9", 6.3"
+✓ ca: 6.9", 6.3"
+pa-IN: existing sets []
+de-DE: existing sets []
+✓ ko: 6.9", 6.3"
+sl-SI: existing sets []
+✓ ta-IN: 6.9", 6.3"
+ur-PK: existing sets ['APP_IPHONE_61', 'APP_IPHONE_67']
+✓ en-GB: 6.9", 6.3"
+ml-IN: existing sets []
+✓ sv: 6.9", 6.3"
+✓ pa-IN: 6.9", 6.3"
+ms: existing sets []
+gu-IN: existing sets []
+✓ de-DE: 6.9", 6.3"
+ja: existing sets []
+✓ sl-SI: 6.9", 6.3"
+fi: existing sets []
+✓ ur-PK: 6.9", 6.3"
+no: existing sets []
+✓ ml-IN: 6.9", 6.3"
+nl-NL: existing sets []
+✓ ms: 6.9", 6.3"
+✓ gu-IN: 6.9", 6.3"
+sk: existing sets []
+ru: existing sets []
+✓ ja: 6.9", 6.3"
+✓ fi: 6.9", 6.3"
+✓ no: 6.9", 6.3"
+✓ nl-NL: 6.9", 6.3"
+✓ sk: 6.9", 6.3"
+✓ ru: 6.9", 6.3"
+
+50 languages uploaded, 5 problems, 0 iPad warnings
+
+=== dl/log-submit/submit.txt
+Version 1.0: PREPARE_FOR_SUBMISSION
+Build 9 (1.0), uploaded 2026-12-13T13:01:44-08:00, encryption=False
+  he       ok=True screenshots=9 whatsNew=''
+  en-CA    ok=True screenshots=6 whatsNew=''
+  en-AU    ok=True screenshots=10 whatsNew=''
+  id       ok=True screenshots=8 whatsNew=''
+  pt-BR    ok=True screenshots=10 whatsNew=''
+  th       ok=True screenshots=10 whatsNew=''
+  el       ok=True screenshots=8 whatsNew=''
+  cs       ok=True screenshots=10 whatsNew=''
+  hu       ok=True screenshots=10 whatsNew=''
+  ar-SA    ok=True screenshots=10 whatsNew=''
+  fr-FR    ok=True screenshots=10 whatsNew=''
+  da       ok=True screenshots=10 whatsNew=''
+  zh-Hant  ok=True screenshots=10 whatsNew=''
+  pt-PT    ok=True screenshots=10 whatsNew=''
+  uk       ok=True screenshots=10 whatsNew=''
+  hi       ok=True screenshots=10 whatsNew=''
+  hr       ok=True screenshots=10 whatsNew=''
+  mr-IN    ok=True screenshots=10 whatsNew=''
+  en-US    ok=True screenshots=10 whatsNew=''
+  it       ok=True screenshots=10 whatsNew=''
+  bn-BD    ok=True screenshots=10 whatsNew=''
+  es-MX    ok=True screenshots=10 whatsNew=''
+  vi       ok=True screenshots=10 whatsNew=''
+  ro       ok=True screenshots=10 whatsNew=''
+  kn-IN    ok=True screenshots=10 whatsNew=''
+  or-IN    ok=True screenshots=10 whatsNew=''
+  tr       ok=True screenshots=10 whatsNew=''
+  zh-Hans  ok=True screenshots=10 whatsNew=''
+  ca       ok=True screenshots=10 whatsNew=''
+  ko       ok=True screenshots=10 whatsNew=''
+  ta-IN    ok=True screenshots=10 whatsNew=''
+  en-GB    ok=True screenshots=10 whatsNew=''
+  sv       ok=True screenshots=10 whatsNew=''
+  pa-IN    ok=True screenshots=10 whatsNew=''
+  de-DE    ok=True screenshots=10 whatsNew=''
+  fr-CA    ok=True screenshots=8 whatsNew=''
+  pl       ok=True screenshots=10 whatsNew=''
+  sl-SI    ok=True screenshots=10 whatsNew=''
+  ur-PK    ok=True screenshots=10 whatsNew=''
+  ml-IN    ok=True screenshots=10 whatsNew=''
+  ms       ok=True screenshots=10 whatsNew=''
+  gu-IN    ok=True screenshots=10 whatsNew=''
+  ja       ok=True screenshots=10 whatsNew=''
+  te-IN    ok=True screenshots=10 whatsNew=''
+  fi       ok=True screenshots=10 whatsNew=''
+  no       ok=True screenshots=10 whatsNew=''
+  nl-NL    ok=True screenshots=10 whatsNew=''
+  sk       ok=True screenshots=10 whatsNew=''
+  ru       ok=True screenshots=10 whatsNew=''
+  es-ES    ok=True screenshots=10 whatsNew=''
+50 languages checked
+Attached build now: ca3bdbd8-c599-45ef-ae47-f7d5430f0dbf
+
+DRY RUN: everything is ready. Nothing changed.

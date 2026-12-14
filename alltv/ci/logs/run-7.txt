@@ -1,0 +1,161 @@
+run 7 on a58d7e1035ce909ae7695163f9212df9fe1132c8
+results: asc=success build=abandoned shots=skipped meta=success submit=success
+
+=== dl/log-asc/asc.txt
+RESULT name 'Remotix: Universal TV Remote' (28): TAKEN ['Remotix: Universal TV Remote']
+RESULT name 'Universal TV Remote: All Brands' (31): free on US store ['Universal TV Remote Control', 'Universal TV Remote™ Control', 'Universal TV Remote - iControl']
+RESULT name 'TV Remote Control: Smart TV' (27): free on US store ['TV Remote Control: Smart App', 'TV Remote Control: Smart TV+']
+RESULT name 'Smart TV Remote: Universal' (26): TAKEN ['Smart TV Remote: Universal', 'Smart TV Remote: Universal TVs']
+RESULT name 'Remote for All TV: Universal' (28): free on US store []
+
+=== dl/log-meta/meta.txt
+Version 1.0 — PREPARE_FOR_SUBMISSION
+App Information — PREPARE_FOR_SUBMISSION
+✓ English (U.S.): texts updated (en-US), name/subtitle NOT saved: HTTP 409: The provided entity includes an attribute with a value that has already been used on a different account.: The app name you entered is already being u
+✓ English (U.K.): texts updated (en-GB), name/subtitle updated (en-GB)
+✓ Ukrainian: texts updated (uk), name/subtitle updated (uk)
+✓ Russian: texts updated (ru), name/subtitle updated (ru)
+✓ German: texts updated (de-DE), name/subtitle updated (de-DE)
+✓ French: texts updated (fr-FR), name/subtitle updated (fr-FR)
+✓ Spanish (Spain): texts updated (es-ES), name/subtitle updated (es-ES)
+✓ Spanish (Mexico): texts updated (es-MX), name/subtitle updated (es-MX)
+✓ Italian: texts updated (it), name/subtitle updated (it)
+✓ Portuguese (Brazil): texts updated (pt-BR), name/subtitle updated (pt-BR)
+✓ Polish: texts updated (pl), name/subtitle updated (pl)
+✓ Turkish: texts updated (tr), name/subtitle updated (tr)
+✓ English (Australia): texts updated (en-AU), name/subtitle updated (en-AU)
+✓ English (Canada): texts updated (en-CA), name/subtitle updated (en-CA)
+✓ French (Canada): texts updated (fr-CA), name/subtitle updated (fr-CA)
+✓ Japanese: texts updated (ja), name/subtitle updated (ja)
+✓ Portuguese (Portugal): texts updated (pt-PT), name/subtitle updated (pt-PT)
+✓ Dutch: texts updated (nl-NL), name/subtitle updated (nl-NL)
+✓ Swedish: texts updated (sv), name/subtitle updated (sv)
+✓ Danish: texts updated (da), name/subtitle updated (da)
+✓ Norwegian: texts updated (no), name/subtitle updated (no)
+✓ Finnish: texts updated (fi), name/subtitle updated (fi)
+✓ Czech: texts updated (cs), name/subtitle updated (cs)
+✓ Romanian: texts updated (ro), name/subtitle updated (ro)
+✓ Hungarian: texts updated (hu), name/subtitle updated (hu)
+✓ Greek: texts updated (el), name/subtitle updated (el)
+✓ Korean: texts updated (ko), name/subtitle updated (ko)
+✓ Chinese (Simplified): texts updated (zh-Hans), name/subtitle updated (zh-Hans)
+✓ Chinese (Traditional): texts updated (zh-Hant), name/subtitle updated (zh-Hant)
+✓ Vietnamese: texts updated (vi), name/subtitle updated (vi)
+✓ Thai: texts updated (th), name/subtitle updated (th)
+✓ Indonesian: texts updated (id), name/subtitle updated (id)
+✓ Malay: texts updated (ms), name/subtitle updated (ms)
+✓ Hindi: texts updated (hi), name/subtitle updated (hi)
+✓ Arabic: texts updated (ar-SA), name/subtitle updated (ar-SA)
+✓ Hebrew: texts updated (he), name/subtitle updated (he)
+✓ Slovak: texts updated (sk), name/subtitle updated (sk)
+✓ Croatian: texts updated (hr), name/subtitle updated (hr)
+✓ Catalan: texts updated (ca), name/subtitle updated (ca)
+✓ Slovenian: texts updated (sl-SI), name/subtitle updated (sl-SI)
+✓ Bangla: texts updated (bn-BD), name/subtitle updated (bn-BD)
+✓ Gujarati: texts updated (gu-IN), name/subtitle updated (gu-IN)
+✓ Kannada: texts updated (kn-IN), name/subtitle updated (kn-IN)
+✓ Malayalam: texts updated (ml-IN), name/subtitle updated (ml-IN)
+✓ Marathi: texts updated (mr-IN), name/subtitle updated (mr-IN)
+✓ Odia: texts updated (or-IN), name/subtitle updated (or-IN)
+✓ Punjabi: texts updated (pa-IN), name/subtitle updated (pa-IN)
+✓ Tamil: texts updated (ta-IN), name/subtitle updated (ta-IN)
+✓ Telugu: texts updated (te-IN), name/subtitle updated (te-IN)
+✓ Urdu: texts updated (ur-PK), name/subtitle updated (ur-PK)
+
+Saved 50 languages, 1 problems
+RESULT content rights: no third-party content
+RESULT category: Utilities / Entertainment
+RESULT age rating: all answers None/No
+RESULT age rating fields still empty: ['datingAndRelationships', 'kidsAgeBand', 'sharedLocation', 'socialMediaAgeRestricted', 'gracRatingClassificationNumber', 'developerAgeRatingInfoUrl']
+App TV Remote: All Smart TV (com.atv.alltvremote) id=6846818064
+Version 1.0: PREPARE_FOR_SUBMISSION
+
+== Price
+Price schedule already set: ['eyJzIjoiNjg0NjgxODA2NCIsInQiOiJVU0EiLCJwIjoiMTAwMDAiLCJzZCI6MC4wLCJlZCI6MC4wfQ']
+  price point 0.0
+
+== Availability
+Availability exists: 174 of 175 territories available
+China mainland already off
+
+== Copyright
+Copyright: 2026 Serhii Shcherbyna
+
+== App Review Information
+Contact copied: {'contactFirstName': 'S***', 'contactLastName': 'S***', 'contactPhone': '+***', 'contactEmail': 's***'} video: True
+App Review Information updated
+
+== Wait for build
+Pre-release versions: []
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+No build yet
+::error::Wait for build: build still processing after 20 minutes
+
+== TestFlight internal group
+Internal group exists: Internal
+Direct assignment refused, inviting by e-mail instead: " : "Tester(s) cannot be assigned",
+    "meta" : {
+      "associatedErrors" : { 
+::error::TestFlight internal group: POST /v1/betaTesters -> HTTP 409: {
+  "errors" : [ {
+    "id" : "38e63302-656b-41c8-81c0-a84051c49dc6",
+    "status" : "409",
+    "code" : "STATE_ERROR",
+    "title" : "The request cannot be fulfilled because of the state of another resource.",
+    "detail" : "Tester(s) cannot be assigned",
+    "meta" : {
+      "associatedErrors" : { }
+    }
+  } ]
+}
+
+== App Information (read only)
+App info PREPARE_FOR_SUBMISSION: age rating FOUR_PLUS
+  primary category: UTILITIES
+
+Problems: ['Wait for build', 'TestFlight internal group']
+
+=== dl/log-prepare/prepare.txt
+stages: names testflight shots upload meta check; missing secrets: none
+
+=== dl/log-submit/submit.txt
+Version 1.0: PREPARE_FOR_SUBMISSION
+No valid build for version 1.0
