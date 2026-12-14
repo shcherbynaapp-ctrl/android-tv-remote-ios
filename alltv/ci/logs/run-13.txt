@@ -1,0 +1,64 @@
+run 13 on 5ff274c7d68c6fafbf5d92cc3b29289e9ea024ec
+results: asc=skipped build=skipped shots=skipped meta=skipped submit=success
+
+=== dl/log-prepare/prepare.txt
+stages: submit; missing secrets: none
+
+=== dl/log-submit/submit.txt
+Version 1.0: PREPARE_FOR_SUBMISSION
+Build 9 (1.0), uploaded 2026-12-13T13:01:44-08:00, encryption=False
+  he       ok=True screenshots=10 whatsNew=''
+  en-CA    ok=True screenshots=10 whatsNew=''
+  en-AU    ok=True screenshots=10 whatsNew=''
+  id       ok=True screenshots=10 whatsNew=''
+  pt-BR    ok=True screenshots=10 whatsNew=''
+  th       ok=True screenshots=10 whatsNew=''
+  el       ok=True screenshots=10 whatsNew=''
+  cs       ok=True screenshots=10 whatsNew=''
+  hu       ok=True screenshots=10 whatsNew=''
+  ar-SA    ok=True screenshots=10 whatsNew=''
+  fr-FR    ok=True screenshots=10 whatsNew=''
+  da       ok=True screenshots=10 whatsNew=''
+  zh-Hant  ok=True screenshots=10 whatsNew=''
+  pt-PT    ok=True screenshots=10 whatsNew=''
+  uk       ok=True screenshots=10 whatsNew=''
+  hi       ok=True screenshots=10 whatsNew=''
+  hr       ok=True screenshots=10 whatsNew=''
+  mr-IN    ok=True screenshots=10 whatsNew=''
+  en-US    ok=True screenshots=10 whatsNew=''
+  it       ok=True screenshots=10 whatsNew=''
+  bn-BD    ok=True screenshots=10 whatsNew=''
+  es-MX    ok=True screenshots=10 whatsNew=''
+  vi       ok=True screenshots=10 whatsNew=''
+  ro       ok=True screenshots=10 whatsNew=''
+  kn-IN    ok=True screenshots=10 whatsNew=''
+  or-IN    ok=True screenshots=10 whatsNew=''
+  tr       ok=True screenshots=10 whatsNew=''
+  zh-Hans  ok=True screenshots=10 whatsNew=''
+  ca       ok=True screenshots=10 whatsNew=''
+  ko       ok=True screenshots=10 whatsNew=''
+  ta-IN    ok=True screenshots=10 whatsNew=''
+  en-GB    ok=True screenshots=10 whatsNew=''
+  sv       ok=True screenshots=10 whatsNew=''
+  pa-IN    ok=True screenshots=10 whatsNew=''
+  de-DE    ok=True screenshots=10 whatsNew=''
+  fr-CA    ok=True screenshots=10 whatsNew=''
+  pl       ok=True screenshots=10 whatsNew=''
+  sl-SI    ok=True screenshots=10 whatsNew=''
+  ur-PK    ok=True screenshots=10 whatsNew=''
+  ml-IN    ok=True screenshots=10 whatsNew=''
+  ms       ok=True screenshots=10 whatsNew=''
+  gu-IN    ok=True screenshots=10 whatsNew=''
+  ja       ok=True screenshots=10 whatsNew=''
+  te-IN    ok=True screenshots=10 whatsNew=''
+  fi       ok=True screenshots=10 whatsNew=''
+  no       ok=True screenshots=10 whatsNew=''
+  nl-NL    ok=True screenshots=10 whatsNew=''
+  sk       ok=True screenshots=10 whatsNew=''
+  ru       ok=True screenshots=10 whatsNew=''
+  es-ES    ok=True screenshots=10 whatsNew=''
+50 languages checked
+Attached build now: ca3bdbd8-c599-45ef-ae47-f7d5430f0dbf
+Added version to the submission
+Submitted for review: state=WAITING_FOR_REVIEW
+Version 1.0 is now WAITING_FOR_REVIEW
